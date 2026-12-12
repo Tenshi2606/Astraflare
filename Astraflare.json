@@ -2218,56 +2218,6 @@
         "userAdded": false
       },
       {
-        "file": "mouseclick1.ogg",
-        "kind": "audio",
-        "metadata": "",
-        "name": "mouseclick1.ogg",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
-        "file": "switch8.ogg",
-        "kind": "audio",
-        "metadata": "",
-        "name": "switch8.ogg",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
-        "file": "switch1.ogg",
-        "kind": "audio",
-        "metadata": "",
-        "name": "switch1.ogg",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
-        "file": "click5.ogg",
-        "kind": "audio",
-        "metadata": "",
-        "name": "click5.ogg",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
-        "file": "jingles_STEEL00.ogg",
-        "kind": "audio",
-        "metadata": "",
-        "name": "jingles_STEEL00.ogg",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
         "file": "winner.mp3",
         "kind": "audio",
         "metadata": "",
@@ -2986,6 +2936,126 @@
         "kind": "audio",
         "metadata": "",
         "name": "sfx_canon_roca.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_intro_solarin.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_intro_solarin.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_critico.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_critico.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_mina_lanzar.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_mina_lanzar.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_mina_armar.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_mina_armar.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_mina_detona.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_mina_detona.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_fusion_oferta.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_fusion_oferta.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_fusion.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_fusion.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_hoja_desprende.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_hoja_desprende.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_plaga_nube.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_plaga_nube.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_ui_toque.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_ui_toque.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_ui_mapa.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_ui_mapa.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_ui_alterna.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_ui_alterna.wav",
         "preloadAsMusic": false,
         "preloadAsSound": true,
         "preloadInCache": false,
@@ -18006,7 +18076,7 @@
                       "name": "Recurso",
                       "persistentUuid": "7f5a5f75-2d44-463d-9013-5a2940c0f610",
                       "type": "string",
-                      "value": "MusicaHabilidades.ogg"
+                      "value": "MusicaTienda.ogg"
                     },
                     {
                       "name": "Volumen",
@@ -18050,7 +18120,7 @@
                       "name": "Recurso",
                       "persistentUuid": "5215bb5c-2e53-4aec-bdcb-aba495a1a5ca",
                       "type": "string",
-                      "value": "MusicaTienda.ogg"
+                      "value": "MusicaHabilidades.ogg"
                     },
                     {
                       "name": "Volumen",
@@ -20201,6 +20271,12 @@
               "value": "Test General"
             },
             {
+              "name": "Flotante_Critico_Sufijo",
+              "persistentUuid": "220766b5-a58d-4861-b6a0-4102534d7c3b",
+              "type": "string",
+              "value": "!"
+            },
+            {
               "name": "Flotante_Curacion_Sufijo",
               "persistentUuid": "eef7b15b-d2d6-4d44-9c45-b10a1af8d54a",
               "type": "string",
@@ -20543,6 +20619,36 @@
               "value": "Restoration"
             },
             {
+              "name": "Mejora_DetonadorAbisal_Descripcion",
+              "persistentUuid": "0571cdad-ba18-49e6-ac99-b8c43ccb55f0",
+              "type": "string",
+              "value": "Throws abyssal mines ahead of you that explode on contact"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel1",
+              "persistentUuid": "9f8e81ac-7dba-48ec-9b7a-417ddd277c37",
+              "type": "string",
+              "value": "Every 5 s throws a mine (max. 1) that explodes when an enemy touches it (150% damage)"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel2",
+              "persistentUuid": "c349ae18-9655-4546-a23d-9ed31b655905",
+              "type": "string",
+              "value": "Up to 2 active mines and a bigger explosion"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel3",
+              "persistentUuid": "2097cc74-c68e-4aeb-9ad1-20a8281b59e8",
+              "type": "string",
+              "value": "Up to 3 active mines and +33% explosion damage"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nombre",
+              "persistentUuid": "d58f4988-9f58-41e2-98dc-0d13412f71e0",
+              "type": "string",
+              "value": "Abyssal Detonator"
+            },
+            {
               "name": "Mejora_DispersionNuclear_Descripcion",
               "persistentUuid": "a43b0ec2-22df-4861-a02a-533d3677274b",
               "type": "string",
@@ -20715,6 +20821,54 @@
               "persistentUuid": "82df0f43-02c8-4171-af6b-316951c4eae6",
               "type": "string",
               "value": "HADES' BLADES"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Descripcion",
+              "persistentUuid": "cf9c7fc0-eafa-46f6-a0e4-b0fc93d7619d",
+              "type": "string",
+              "value": "Fusion of Hades Blades and Infernal Piercing"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nivel1",
+              "persistentUuid": "5c5bfee1-5df3-4271-9ad4-da9ef477222a",
+              "type": "string",
+              "value": "4 faster blades (90% damage) that break off to chase enemies"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nombre",
+              "persistentUuid": "52f36d5a-69fa-46f3-abec-c1740c82fd0a",
+              "type": "string",
+              "value": "TARTARUS BLADES"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Descripcion",
+              "persistentUuid": "fa254778-9d65-481c-a09a-511d25e376d5",
+              "type": "string",
+              "value": "Your shots can land critical hits for double damage"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel1",
+              "persistentUuid": "6679ee08-8d0b-447d-8338-42e252433919",
+              "type": "string",
+              "value": "+5% critical chance (7% total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel2",
+              "persistentUuid": "6c836e22-6340-4069-a4b0-f62090feab25",
+              "type": "string",
+              "value": "+10% critical chance (12% total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel3",
+              "persistentUuid": "65bebc73-4b52-4be2-89cc-93d2c8d9370e",
+              "type": "string",
+              "value": "+15% critical chance (17% total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nombre",
+              "persistentUuid": "7814e7d8-709f-496f-9061-09411cfc8793",
+              "type": "string",
+              "value": "Lethal Instinct"
             },
             {
               "name": "Mejora_InstintoSupervivencia_Descripcion",
@@ -21015,6 +21169,18 @@
               "persistentUuid": "0ebbefeb-1f94-4064-a4da-2dd0d0f5297d",
               "type": "string",
               "value": "Total Fragments"
+            },
+            {
+              "name": "UI_Fusion",
+              "persistentUuid": "f1352305-5405-46fe-b518-c0256fbc1d84",
+              "type": "string",
+              "value": "FUSION"
+            },
+            {
+              "name": "UI_Fusionable",
+              "persistentUuid": "0f214ef5-c4d2-4483-8e55-82ed1c216517",
+              "type": "string",
+              "value": "FUSIBLE"
             },
             {
               "name": "UI_GameOver",
@@ -21373,6 +21539,12 @@
               "value": "Test General"
             },
             {
+              "name": "Flotante_Critico_Sufijo",
+              "persistentUuid": "f0301a3c-3b5b-450f-bc1c-1010390b0c6a",
+              "type": "string",
+              "value": "!"
+            },
+            {
               "name": "Flotante_Curacion_Sufijo",
               "persistentUuid": "6d72be35-6fc6-4543-8f76-7b573c31c4bb",
               "type": "string",
@@ -21715,6 +21887,36 @@
               "value": "Restauración"
             },
             {
+              "name": "Mejora_DetonadorAbisal_Descripcion",
+              "persistentUuid": "fc7873de-64a4-4146-b63f-17fe690ccc22",
+              "type": "string",
+              "value": "Lanza minas abisales por delante de ti que estallan al contacto"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel1",
+              "persistentUuid": "d7ccf642-577e-450a-89b2-4151286f34c7",
+              "type": "string",
+              "value": "Cada 5 s lanza una mina (máx. 1) que explota al tocar un enemigo (150% de daño)"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel2",
+              "persistentUuid": "e57eff31-2111-47fc-9c40-41fe98e71447",
+              "type": "string",
+              "value": "Hasta 2 minas activas y explosión más grande"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel3",
+              "persistentUuid": "cebc6b88-e55b-4732-89e4-1b09fccb774f",
+              "type": "string",
+              "value": "Hasta 3 minas activas y +33% de daño de explosión"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nombre",
+              "persistentUuid": "a00baede-6c55-4931-855b-fe8604d52fd7",
+              "type": "string",
+              "value": "Detonador Abisal"
+            },
+            {
               "name": "Mejora_DispersionNuclear_Descripcion",
               "persistentUuid": "1e06d090-74ae-40a4-9efe-5c4454334bde",
               "type": "string",
@@ -21887,6 +22089,54 @@
               "persistentUuid": "24b05e4a-3568-4465-ae34-c065372b724f",
               "type": "string",
               "value": "HOJAS DE HADES"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Descripcion",
+              "persistentUuid": "0086eeea-d356-48e6-8217-abfede8659ed",
+              "type": "string",
+              "value": "Fusión de Hojas de Hades y Perforación Infernal"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nivel1",
+              "persistentUuid": "c912c2f3-16cd-4d82-bb1a-dab00f0498c1",
+              "type": "string",
+              "value": "4 hojas más rápidas (90% de daño) que se desprenden para perseguir enemigos"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nombre",
+              "persistentUuid": "456ee0d5-0caf-400b-b776-953ed88a8747",
+              "type": "string",
+              "value": "HOJAS DEL TÁRTARO"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Descripcion",
+              "persistentUuid": "e7b1a257-f44c-4365-aa56-f3caa0dfd0d1",
+              "type": "string",
+              "value": "Tus disparos pueden asestar golpes críticos de doble daño"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel1",
+              "persistentUuid": "a7f86371-4a1c-4f9d-ae65-230dfa0aa678",
+              "type": "string",
+              "value": "+5% de probabilidad de crítico (7% en total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel2",
+              "persistentUuid": "7bbdc8ce-f9aa-459b-a098-4348f36e4bc4",
+              "type": "string",
+              "value": "+10% de probabilidad de crítico (12% en total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel3",
+              "persistentUuid": "ea91b23a-1e2e-454a-82f8-2d15dc3a6b05",
+              "type": "string",
+              "value": "+15% de probabilidad de crítico (17% en total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nombre",
+              "persistentUuid": "40db5d52-28ed-49e1-a046-708adb4b2ac5",
+              "type": "string",
+              "value": "Instinto Letal"
             },
             {
               "name": "Mejora_InstintoSupervivencia_Descripcion",
@@ -22187,6 +22437,18 @@
               "persistentUuid": "d9168f04-2d4d-4a74-8eea-7a97c692cdde",
               "type": "string",
               "value": "Fragmentos Totales"
+            },
+            {
+              "name": "UI_Fusion",
+              "persistentUuid": "93ca4933-a9e6-4ef6-9a47-62514af26bf8",
+              "type": "string",
+              "value": "FUSIÓN"
+            },
+            {
+              "name": "UI_Fusionable",
+              "persistentUuid": "8c3b6fdb-1cae-4710-a498-5718e32d9f15",
+              "type": "string",
+              "value": "FUSIONABLE"
             },
             {
               "name": "UI_GameOver",
@@ -22545,6 +22807,12 @@
               "value": "Test General"
             },
             {
+              "name": "Flotante_Critico_Sufijo",
+              "persistentUuid": "37891850-6b19-4567-9f39-20382de5ba09",
+              "type": "string",
+              "value": "!"
+            },
+            {
               "name": "Flotante_Curacion_Sufijo",
               "persistentUuid": "94c29291-3688-4374-8f75-a39299fcd170",
               "type": "string",
@@ -22887,6 +23155,36 @@
               "value": "Restauração"
             },
             {
+              "name": "Mejora_DetonadorAbisal_Descripcion",
+              "persistentUuid": "2ebf0513-f0d5-469e-8951-de7357f89ca4",
+              "type": "string",
+              "value": "Lança minas abissais à sua frente que explodem ao contato"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel1",
+              "persistentUuid": "6a0e269f-a52d-4645-b6de-6b22fd4569bd",
+              "type": "string",
+              "value": "A cada 5 s lança uma mina (máx. 1) que explode ao tocar um inimigo (150% de dano)"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel2",
+              "persistentUuid": "ab9e8d7d-f530-4fb2-91cf-169fcd41bc47",
+              "type": "string",
+              "value": "Até 2 minas ativas e explosão maior"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nivel3",
+              "persistentUuid": "28795eae-a948-4019-84a7-073aade0157a",
+              "type": "string",
+              "value": "Até 3 minas ativas e +33% de dano de explosão"
+            },
+            {
+              "name": "Mejora_DetonadorAbisal_Nombre",
+              "persistentUuid": "17d0df3b-2ecf-45e3-a144-cd47c1440b73",
+              "type": "string",
+              "value": "Detonador Abissal"
+            },
+            {
               "name": "Mejora_DispersionNuclear_Descripcion",
               "persistentUuid": "56d5ca90-a9f6-4577-986c-a44d1209c30f",
               "type": "string",
@@ -23059,6 +23357,54 @@
               "persistentUuid": "29036bab-5f08-4b4c-9e66-fc9c1f096120",
               "type": "string",
               "value": "LÂMINAS DE HADES"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Descripcion",
+              "persistentUuid": "9cd83193-21d6-483a-96e4-d8daf2be692b",
+              "type": "string",
+              "value": "Fusão de Lâminas de Hades e Perfuração Infernal"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nivel1",
+              "persistentUuid": "7c013548-5efd-4553-bc11-00249536ec29",
+              "type": "string",
+              "value": "4 lâminas mais rápidas (90% de dano) que se soltam para perseguir inimigos"
+            },
+            {
+              "name": "Mejora_HojasTartaro_Nombre",
+              "persistentUuid": "7ae0d7de-0ade-4b71-8105-38532782db8d",
+              "type": "string",
+              "value": "LÂMINAS DO TÁRTARO"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Descripcion",
+              "persistentUuid": "cf80bc8f-1d9c-411e-b5c1-6b20f343201e",
+              "type": "string",
+              "value": "Seus disparos podem causar acertos críticos de dano dobrado"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel1",
+              "persistentUuid": "b9600430-fd96-49c4-aa3c-1498f70905fb",
+              "type": "string",
+              "value": "+5% de chance de crítico (7% no total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel2",
+              "persistentUuid": "d6e6335b-ddbf-4137-afc6-8bdb17e4fa89",
+              "type": "string",
+              "value": "+10% de chance de crítico (12% no total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nivel3",
+              "persistentUuid": "78c0323a-30b6-4e72-bd24-bb550d3adbbf",
+              "type": "string",
+              "value": "+15% de chance de crítico (17% no total)"
+            },
+            {
+              "name": "Mejora_InstintoLetal_Nombre",
+              "persistentUuid": "d25be210-e8dc-4a62-a499-1dfde319c552",
+              "type": "string",
+              "value": "Instinto Letal"
             },
             {
               "name": "Mejora_InstintoSupervivencia_Descripcion",
@@ -23361,6 +23707,18 @@
               "value": "Fragmentos Totais"
             },
             {
+              "name": "UI_Fusion",
+              "persistentUuid": "195dd87a-12b8-466d-b588-63eed01030d1",
+              "type": "string",
+              "value": "FUSÃO"
+            },
+            {
+              "name": "UI_Fusionable",
+              "persistentUuid": "d761c3da-567f-4048-b617-a9b481009b13",
+              "type": "string",
+              "value": "FUNDÍVEL"
+            },
+            {
               "name": "UI_GameOver",
               "persistentUuid": "4e606b4b-7d04-4ec3-b502-0b2a5ecb0be5",
               "type": "string",
@@ -23582,25 +23940,25 @@
                               "name": "IconoX",
                               "persistentUuid": "e52fb9eb-8f47-47a3-bcbc-166ee17d4b21",
                               "type": "number",
-                              "value": 58
+                              "value": 470
                             },
                             {
                               "name": "IconoY",
                               "persistentUuid": "cf4db37a-ce95-4b70-9d4e-f77c3ed045b8",
                               "type": "number",
-                              "value": 50
+                              "value": 122
                             },
                             {
                               "name": "TextoX",
                               "persistentUuid": "20f2cecb-11f7-4e51-be7b-601bcce5ce87",
                               "type": "number",
-                              "value": 88
+                              "value": 506
                             },
                             {
                               "name": "TextoY",
                               "persistentUuid": "b112c90c-c618-4e22-88ef-a18e0ce502ce",
                               "type": "number",
-                              "value": 32
+                              "value": 102
                             }
                           ]
                         },
@@ -30250,7 +30608,7 @@
                       },
                       "parameters": [
                         "",
-                        "jingles_STEEL00.ogg",
+                        "sfx_intro_solarin.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -30861,7 +31219,7 @@
                       },
                       "parameters": [
                         "",
-                        "mouseclick1.ogg",
+                        "sfx_ui_mapa.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -33575,6 +33933,9 @@
             },
             {
               "name": "PlagaZona"
+            },
+            {
+              "name": "MinaAbisal"
             }
           ]
         },
@@ -37244,6 +37605,12 @@
                           "value": 0.07
                         },
                         {
+                          "name": "Critico",
+                          "persistentUuid": "447f5570-0600-41af-a53d-e24261aae583",
+                          "type": "number",
+                          "value": 0.06
+                        },
+                        {
                           "name": "Cura",
                           "persistentUuid": "6492ff12-0ae4-496d-a52d-aa005d36c5a8",
                           "type": "number",
@@ -37296,6 +37663,12 @@
                           "persistentUuid": "0a282527-bb88-4a2d-afae-03684988a2e7",
                           "type": "number",
                           "value": 0.06
+                        },
+                        {
+                          "name": "PlagaNube",
+                          "persistentUuid": "39a05f1f-1aaa-4c54-bdf4-660fea6fbd1a",
+                          "type": "number",
+                          "value": 0.25
                         },
                         {
                           "name": "Roca",
@@ -39112,6 +39485,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "DetonadorAbisal",
+                          "persistentUuid": "33028f6b-75e8-4e81-80c0-540e3cb9e8ac",
+                          "type": "number",
+                          "value": 0.5
+                        },
+                        {
                           "name": "Disparo",
                           "persistentUuid": "38fa9ceb-44b1-4f4d-a359-65f9d7a70da2",
                           "type": "number",
@@ -39387,6 +39766,40 @@
                 },
                 {
                   "folded": true,
+                  "name": "Critico",
+                  "persistentUuid": "1bc46e9d-e83a-4e83-88fb-5393ad4011ed",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Mult",
+                      "persistentUuid": "3f148a97-fa08-4395-8d65-3b805cc9b859",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "ProbBase",
+                      "persistentUuid": "2e52a635-f50e-43d5-ab5f-091a1985aeac",
+                      "type": "number",
+                      "value": 0.02
+                    },
+                    {
+                      "folded": true,
+                      "name": "Fuentes",
+                      "persistentUuid": "1e8bbbf9-9b30-4dc7-b285-6ed36eaa8bd3",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Disparo",
+                          "persistentUuid": "26f50ce5-b477-4119-bdcf-677d5047d7f1",
+                          "type": "number",
+                          "value": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
                   "name": "Disparos",
                   "persistentUuid": "8f31da55-083b-4c97-ab78-07585c30cd63",
                   "type": "structure",
@@ -39480,6 +39893,12 @@
                         {
                           "name": "MaxHojasHades",
                           "persistentUuid": "00d9ea46-b84f-4a87-85ab-5aa02b31db91",
+                          "type": "number",
+                          "value": 4
+                        },
+                        {
+                          "name": "MaxMinasAbisales",
+                          "persistentUuid": "189cf503-8013-478b-8345-b29e0afbcf3d",
                           "type": "number",
                           "value": 3
                         },
@@ -45300,6 +45719,272 @@
                         },
                         {
                           "folded": true,
+                          "name": "DetonadorAbisal",
+                          "persistentUuid": "b1337d96-d2ef-4e74-9287-7546e6dc21eb",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Categoria",
+                              "persistentUuid": "e3de23bd-c875-454d-9790-85be5b06b6d0",
+                              "type": "string",
+                              "value": "Habilidad"
+                            },
+                            {
+                              "folded": true,
+                              "name": "Config",
+                              "persistentUuid": "841b433b-8228-4a75-a75d-1765414f94e7",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "AdelanteMax",
+                                  "persistentUuid": "117ade99-c555-48dd-bf26-0b367ee72013",
+                                  "type": "number",
+                                  "value": 420
+                                },
+                                {
+                                  "name": "AdelanteMin",
+                                  "persistentUuid": "e1d748e3-7093-49e2-811b-84dd24dc2f24",
+                                  "type": "number",
+                                  "value": 220
+                                },
+                                {
+                                  "name": "AlturaCaida",
+                                  "persistentUuid": "565f4817-22bb-45a6-8bcc-ab9bfa24897b",
+                                  "type": "number",
+                                  "value": 140
+                                },
+                                {
+                                  "name": "DuracionCaida",
+                                  "persistentUuid": "81d347f9-a48a-44f6-aeb1-7a463c1c2148",
+                                  "type": "number",
+                                  "value": 0.55
+                                },
+                                {
+                                  "name": "Escala",
+                                  "persistentUuid": "58dade57-805c-477a-9d9f-88a410b3e879",
+                                  "type": "number",
+                                  "value": 1.3
+                                },
+                                {
+                                  "name": "GiroCaida",
+                                  "persistentUuid": "836de272-6f38-454d-97e3-9d133a1c0708",
+                                  "type": "number",
+                                  "value": 540
+                                },
+                                {
+                                  "name": "Intervalo",
+                                  "persistentUuid": "fa6eadb9-2451-4535-9855-48e347f56737",
+                                  "type": "number",
+                                  "value": 5
+                                },
+                                {
+                                  "name": "Z",
+                                  "persistentUuid": "92a164fb-5b39-4021-a905-d1b14e7efb97",
+                                  "type": "number",
+                                  "value": 7
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Duracion",
+                              "persistentUuid": "70c4feb0-05ea-42c3-800c-2aaa9dce5ba7",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "GrupoExcl",
+                              "persistentUuid": "8f504261-3c24-4f29-8b59-e612fa0c4249",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "HabilidadReq",
+                              "persistentUuid": "48efc130-f048-4af5-9f38-a26ba586c90d",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Icono",
+                              "persistentUuid": "ef9537d6-0177-4d57-8209-d151398b4872",
+                              "type": "string",
+                              "value": "EsferaNucleoInestable"
+                            },
+                            {
+                              "name": "MaxNivel",
+                              "persistentUuid": "27acaa60-7569-4478-9102-dbd448bc24d2",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "folded": true,
+                              "name": "Niveles",
+                              "persistentUuid": "4a183783-a7d5-4a4d-bdd2-08318274a23f",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "persistentUuid": "02b640a8-8465-4d83-96a2-a1277ee9d2d1",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "MaxMinas",
+                                      "persistentUuid": "3c71b229-c193-495c-8340-e0765dc8e7f3",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "MultDano",
+                                      "persistentUuid": "aa9e5654-ec3d-4824-84f3-f7a211297504",
+                                      "type": "number",
+                                      "value": 1.5
+                                    },
+                                    {
+                                      "name": "Radio",
+                                      "persistentUuid": "3a89dc5c-a4e0-4a01-b97e-00b8fed65e9e",
+                                      "type": "number",
+                                      "value": 90
+                                    },
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "8683c53b-fdc5-413b-a639-6d014e87e8ff",
+                                      "type": "number",
+                                      "value": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "126cfc91-5c77-41c2-bd79-5c33fba22c9f",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "MaxMinas",
+                                      "persistentUuid": "e1e5da51-c731-476b-a811-e8e542da485f",
+                                      "type": "number",
+                                      "value": 2
+                                    },
+                                    {
+                                      "name": "MultDano",
+                                      "persistentUuid": "02aed21f-23c6-4122-8695-d272b4f6607a",
+                                      "type": "number",
+                                      "value": 1.5
+                                    },
+                                    {
+                                      "name": "Radio",
+                                      "persistentUuid": "5533f252-71a9-48e1-a572-9dbc0074ee1e",
+                                      "type": "number",
+                                      "value": 130
+                                    },
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "f7887c99-dd1c-46fa-af9f-3060ac6cd492",
+                                      "type": "number",
+                                      "value": 2
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "4d3d4170-af19-446e-85ad-27882a5ca2ba",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "MaxMinas",
+                                      "persistentUuid": "e2b9f8f0-9fbc-41ae-8c99-07f4a5e4fc27",
+                                      "type": "number",
+                                      "value": 3
+                                    },
+                                    {
+                                      "name": "MultDano",
+                                      "persistentUuid": "7af341ce-c831-46dc-805e-52fffb326456",
+                                      "type": "number",
+                                      "value": 2
+                                    },
+                                    {
+                                      "name": "Radio",
+                                      "persistentUuid": "6340bffc-fd1e-4001-8ccf-8eb9fd238ba7",
+                                      "type": "number",
+                                      "value": 130
+                                    },
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "dbf89e50-b906-4d20-b466-ee7aaa63920b",
+                                      "type": "number",
+                                      "value": 3
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "PatronDisparo",
+                              "persistentUuid": "226c69ce-9968-44ca-87ff-ca553f021c4f",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "209054aa-86ec-4135-8bf4-a3c878c3b9d2",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "ReqMejora",
+                              "persistentUuid": "865cfac2-1c8b-402a-a04d-1107492e39bc",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "ReqNivel",
+                              "persistentUuid": "02a3b117-f86f-4343-9a44-84a19c8c57b2",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "SinergiaBonus",
+                              "persistentUuid": "314b7e90-dd67-4751-923c-7701422d3ca9",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaFuentes",
+                              "persistentUuid": "f88bdb64-4eb6-4651-af5e-b13eb1acca42",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaHabilidades",
+                              "persistentUuid": "7258d1b3-b567-4f59-bc71-fa9a9798a56d",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "name": "Stat",
+                              "persistentUuid": "f472246a-357e-4657-a5aa-1d2a35ea526a",
+                              "type": "string",
+                              "value": "DetonadorAbisalNivel"
+                            },
+                            {
+                              "name": "TipoEfecto",
+                              "persistentUuid": "0a3d5d8f-326c-49cc-9fbb-0300cc44a06e",
+                              "type": "string",
+                              "value": "Suma"
+                            },
+                            {
+                              "name": "Umbral",
+                              "persistentUuid": "4485ee26-b8f8-4d7f-ae5b-046e267f748b",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Valor",
+                              "persistentUuid": "c4a1d215-0569-4094-9f43-e0de69772539",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
                           "name": "DispersionNuclear",
                           "persistentUuid": "dbd738f2-3474-4f5b-a256-d4650ee1d30c",
                           "type": "structure",
@@ -47105,6 +47790,42 @@
                                       "value": 240
                                     }
                                   ]
+                                },
+                                {
+                                  "persistentUuid": "81445935-b0f4-478e-b3f5-cd8b672beec6",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Cantidad",
+                                      "persistentUuid": "4c401d70-f6fc-401f-93fa-c27e590dde07",
+                                      "type": "number",
+                                      "value": 4
+                                    },
+                                    {
+                                      "name": "Desprende",
+                                      "persistentUuid": "208e9920-a66a-4bed-ba04-05eb55d3a435",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "MultDano",
+                                      "persistentUuid": "a2a1bfa7-f09d-4d83-b6a1-0bd4931b502d",
+                                      "type": "number",
+                                      "value": 0.9
+                                    },
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "cc81d93f-31bc-4b6b-b631-bc3266523178",
+                                      "type": "number",
+                                      "value": 4
+                                    },
+                                    {
+                                      "name": "VelOrbita",
+                                      "persistentUuid": "4cd1874f-c919-401c-9aaa-310247dc1c2c",
+                                      "type": "number",
+                                      "value": 300
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -47184,6 +47905,281 @@
                               "persistentUuid": "04f9fc6d-8c34-4fe8-916a-2d058ee9255d",
                               "type": "number",
                               "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "HojasTartaro",
+                          "persistentUuid": "742b60cb-adb0-4fd6-a79c-92d00243958f",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Categoria",
+                              "persistentUuid": "d0e05999-c3e8-467c-9fa1-636d6fa42a33",
+                              "type": "string",
+                              "value": "Fusion"
+                            },
+                            {
+                              "name": "Duracion",
+                              "persistentUuid": "dfa525ca-b42a-4ab1-8fda-a2e9724bd643",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "GrupoExcl",
+                              "persistentUuid": "1612ff14-c38b-4411-ab7a-48889efc6a81",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "HabilidadReq",
+                              "persistentUuid": "ab962336-677f-4fd0-b547-2177147d8f2d",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Icono",
+                              "persistentUuid": "db8c6143-055e-4cb4-871c-088ed2d0156c",
+                              "type": "string",
+                              "value": "HojasHades"
+                            },
+                            {
+                              "name": "MaxNivel",
+                              "persistentUuid": "03ddd666-24fb-4b77-9509-54ec5e999caa",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "folded": true,
+                              "name": "Niveles",
+                              "persistentUuid": "228c74c7-ae70-4c9f-a1ef-6246afd6034d",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "name": "PatronDisparo",
+                              "persistentUuid": "049737cb-af36-48e1-9571-91ca4b55d11d",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "8e8fef01-87cc-42b7-aaba-4ffa123acc6b",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ReqMejora",
+                              "persistentUuid": "256bcee9-281b-4cf9-b009-4dd7abe9c4e6",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "ReqNivel",
+                              "persistentUuid": "b62f6dad-c2db-4545-a3fe-a817e86ca9a7",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "SinergiaBonus",
+                              "persistentUuid": "1e2680a5-7fbe-4050-90d2-313ea682a1f5",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaFuentes",
+                              "persistentUuid": "025e149d-701c-4ec5-8cc0-94184fc6643e",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaHabilidades",
+                              "persistentUuid": "7ebf0db3-4804-4c65-ad32-931a828f58b8",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "name": "Stat",
+                              "persistentUuid": "36a760bb-b3fc-40a1-b947-fc6c4916f50c",
+                              "type": "string",
+                              "value": "HojasHadesNivel"
+                            },
+                            {
+                              "name": "TipoEfecto",
+                              "persistentUuid": "2c007527-5702-4a92-9a85-b9bfdf2d905a",
+                              "type": "string",
+                              "value": "Suma"
+                            },
+                            {
+                              "name": "Umbral",
+                              "persistentUuid": "0e770d8d-d871-4ec4-8d3a-518c8228caac",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Valor",
+                              "persistentUuid": "a1aa4d18-99dc-4299-a04e-841b220883de",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "InstintoLetal",
+                          "persistentUuid": "bc183b5f-55c6-4545-bca6-da6c8a724cba",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Categoria",
+                              "persistentUuid": "815aa2e0-542a-4146-9ac6-176d07a45292",
+                              "type": "string",
+                              "value": "Pasiva"
+                            },
+                            {
+                              "name": "Duracion",
+                              "persistentUuid": "2e37a348-331c-4fa5-89ff-fde6bc0f3edd",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "GrupoExcl",
+                              "persistentUuid": "8fd6692a-b033-4e39-93fd-9c57a6ab4d0d",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "HabilidadReq",
+                              "persistentUuid": "8b298541-c1a5-4c7a-ae77-c26e67ec1b2b",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Icono",
+                              "persistentUuid": "36e0f3de-9753-45af-9c70-1709fe67f918",
+                              "type": "string",
+                              "value": "NucleoReforzado"
+                            },
+                            {
+                              "name": "MaxNivel",
+                              "persistentUuid": "7490e2ba-7b21-4c9a-9e75-26baece17a7b",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "folded": true,
+                              "name": "Niveles",
+                              "persistentUuid": "a7140bf2-e931-4086-b630-f156b0ab1939",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "persistentUuid": "83c095e0-b30f-451d-88fa-8f8bd381ccec",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "e527f40a-81d2-416d-9152-bffc176e57a9",
+                                      "type": "number",
+                                      "value": 0.05
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "303bab8e-9f18-4977-aeb1-14bae3e50368",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "13d5553a-4e54-4dd9-ba7d-b5c934176190",
+                                      "type": "number",
+                                      "value": 0.1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "9395893b-3374-401a-808c-d9f9e8271b21",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Valor",
+                                      "persistentUuid": "68d3f3e0-1e25-4008-8a38-14bfed4b08a8",
+                                      "type": "number",
+                                      "value": 0.15
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "PatronDisparo",
+                              "persistentUuid": "38fea281-447d-4420-97d0-e7b7e29efa90",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "e3c7e23d-563b-4d8e-b6eb-ebf514bbfa52",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "ReqMejora",
+                              "persistentUuid": "053684bb-40d8-4218-9b3b-4c53ca3617ab",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "ReqNivel",
+                              "persistentUuid": "500e1014-0d20-458c-9f0a-d081a353b34a",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "SinergiaBonus",
+                              "persistentUuid": "74748151-9d03-450b-a785-8d620f047181",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaFuentes",
+                              "persistentUuid": "db6813b3-9917-47a8-bcaa-7f85f08ed694",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "folded": true,
+                              "name": "SinergiaHabilidades",
+                              "persistentUuid": "dd8fecfd-6fc1-49fe-95df-46beea369100",
+                              "type": "array",
+                              "children": []
+                            },
+                            {
+                              "name": "Stat",
+                              "persistentUuid": "097a50bf-d078-4ed2-9068-e164e96e0f76",
+                              "type": "string",
+                              "value": "CriticoBonus"
+                            },
+                            {
+                              "name": "TipoEfecto",
+                              "persistentUuid": "f54d0517-519d-4a5e-97eb-feb3791a8e81",
+                              "type": "string",
+                              "value": "Suma"
+                            },
+                            {
+                              "name": "Umbral",
+                              "persistentUuid": "225cf16d-c1b3-4bb2-9551-faa9202dd6bb",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Valor",
+                              "persistentUuid": "84d80075-39da-44d4-839a-8408d95d00f4",
+                              "type": "number",
+                              "value": 0.05
                             }
                           ]
                         },
@@ -48783,6 +49779,46 @@
                             {
                               "name": "Valor",
                               "persistentUuid": "db9f3f94-2348-4412-939a-1889525134f6",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
+                      "name": "Fusiones",
+                      "persistentUuid": "e13b4ab8-367e-4e3e-8c85-076ed866bda1",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "folded": true,
+                          "name": "HojasTartaro",
+                          "persistentUuid": "50915b9f-00b6-41da-b5d9-af14cf6dd8cc",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "2969540b-2581-47eb-8a30-a152264a0c24",
+                              "type": "string",
+                              "value": "HojasHades"
+                            },
+                            {
+                              "name": "Catalizador",
+                              "persistentUuid": "50da4bcf-0b53-48fd-bd0e-2db445e321c6",
+                              "type": "string",
+                              "value": "PerforacionInfernal"
+                            },
+                            {
+                              "name": "NivelBase",
+                              "persistentUuid": "d56cbee3-f004-4426-a9b6-ff6e77ea615c",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "NivelCatalizador",
+                              "persistentUuid": "c2792ec7-454e-435f-881e-efdb46268d5d",
                               "type": "number",
                               "value": 1
                             }
@@ -52875,6 +53911,122 @@
                       "children": [
                         {
                           "folded": true,
+                          "name": "Critico",
+                          "persistentUuid": "4b016c4b-606b-45ad-b94f-a5ec9860ef6b",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Arco",
+                              "persistentUuid": "e547af13-53bd-43a2-9f9e-f76878235f64",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Arcoiris",
+                              "persistentUuid": "8612d9bb-f5fc-48f2-ad7b-5178024871a2",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "978bf5b4-143e-4e06-a65d-8e5ed3d45849",
+                              "type": "string",
+                              "value": "255;230;40"
+                            },
+                            {
+                              "name": "ColorGrande",
+                              "persistentUuid": "6e6698b3-780c-4c6c-8a96-4dc6a29584e0",
+                              "type": "string",
+                              "value": "255;70;40"
+                            },
+                            {
+                              "name": "Crecimiento",
+                              "persistentUuid": "c2df6e50-b006-414f-92d0-d25f067d710c",
+                              "type": "number",
+                              "value": 0.6
+                            },
+                            {
+                              "name": "DesplazamientoX",
+                              "persistentUuid": "8e73c432-33ab-4f3a-a9f3-7ab30f1a9c7d",
+                              "type": "number",
+                              "value": 40
+                            },
+                            {
+                              "name": "DuracionFade",
+                              "persistentUuid": "58c5c4e8-42b0-4cf3-99a8-a86b7c9382a4",
+                              "type": "number",
+                              "value": 0.3
+                            },
+                            {
+                              "name": "DuracionSubida",
+                              "persistentUuid": "090f88b6-fdd4-4813-b84a-b8f68ca7857a",
+                              "type": "number",
+                              "value": 0.45
+                            },
+                            {
+                              "name": "Easing",
+                              "persistentUuid": "78000988-1ca7-448f-a93e-bb1e7eaf6854",
+                              "type": "string",
+                              "value": "linear"
+                            },
+                            {
+                              "name": "EscalaMax",
+                              "persistentUuid": "34d6d3e8-7b96-4c5e-af08-5b329ce9a5f0",
+                              "type": "number",
+                              "value": 2.4
+                            },
+                            {
+                              "name": "EscalaMin",
+                              "persistentUuid": "4e723a06-847e-4fa4-af66-689677949eb8",
+                              "type": "number",
+                              "value": 1.1
+                            },
+                            {
+                              "name": "Fusionar",
+                              "persistentUuid": "ab2aee15-ec05-4f5f-b08b-a5b5572eaa71",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Pausa",
+                              "persistentUuid": "2a332bec-7426-4c18-8d63-e0cbf628603e",
+                              "type": "number",
+                              "value": 0.3
+                            },
+                            {
+                              "name": "Prefijo",
+                              "persistentUuid": "9039b16b-9ada-489c-bb8a-a0427262912b",
+                              "type": "string",
+                              "value": "-"
+                            },
+                            {
+                              "name": "Prioridad",
+                              "persistentUuid": "a1144d64-16ab-4ae9-ba27-b0d767fd3830",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Subida",
+                              "persistentUuid": "28c54506-07e3-4a8b-81da-867174fbd6bf",
+                              "type": "number",
+                              "value": 90
+                            },
+                            {
+                              "name": "Tamano",
+                              "persistentUuid": "825ea536-be71-41a0-af20-107d4344bf66",
+                              "type": "number",
+                              "value": 64
+                            },
+                            {
+                              "name": "UmbralGrande",
+                              "persistentUuid": "098a592f-f27c-447a-a746-1b36a39a74a7",
+                              "type": "number",
+                              "value": 1.5
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
                           "name": "Curacion",
                           "persistentUuid": "11d5b91c-fdb4-467e-886f-bd894a0b4c6c",
                           "type": "structure",
@@ -54455,6 +55607,12 @@
                       "persistentUuid": "3f64be42-a730-4964-92db-0290b10e54e7",
                       "type": "string",
                       "value": "AbsorcionFeel"
+                    },
+                    {
+                      "name": "FusionSlot",
+                      "persistentUuid": "9113bfeb-61ce-42a5-8071-b8930d080e11",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "Margen",
@@ -56303,6 +57461,32 @@
                     {
                       "name": "Pendiente",
                       "persistentUuid": "e4050927-d4d7-4144-95a0-484279da6e02",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "DetonadorAbisal",
+                  "persistentUuid": "453e704a-eb12-44bf-a6c3-268a30c9666f",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "IdxNivel",
+                      "persistentUuid": "b3b1fda7-11ed-40c8-adc7-2d31f5b72c14",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MaxMinas",
+                      "persistentUuid": "7f358c84-ea4d-45df-8ee2-c236d8e5ab21",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "T",
+                      "persistentUuid": "567eea01-6dc4-4f05-91eb-f1ececc98cfd",
                       "type": "number",
                       "value": 0
                     }
@@ -58811,6 +59995,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Critico",
+                      "persistentUuid": "924b9624-988f-4524-98ec-06780666deae",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Estado",
                       "persistentUuid": "5dae2b22-17c3-4bb4-bc27-947eb64f70c6",
                       "type": "string",
@@ -58867,6 +60057,12 @@
                     {
                       "name": "Total",
                       "persistentUuid": "eeba3f0e-3da4-4f4d-8d2e-ce50d2ed952c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "UltimoTotal",
+                      "persistentUuid": "b102f228-f484-4328-8d11-fa17ad4839ce",
                       "type": "number",
                       "value": 0
                     }
@@ -62736,6 +63932,12 @@
                   "value": 0
                 },
                 {
+                  "name": "UltimoCritico",
+                  "persistentUuid": "87c83ead-d237-4925-aa25-9aa7fc6fc532",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "UltimoCura",
                   "persistentUuid": "00e64d41-c763-4ff8-9ea2-3fdc0f8e9ee2",
                   "type": "number",
@@ -62768,6 +63970,12 @@
                 {
                   "name": "UltimoLlama",
                   "persistentUuid": "0a7388db-f732-4ba5-aa45-ebfbab4f5396",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UltimoPlagaNube",
+                  "persistentUuid": "72ac7b09-ce14-46d2-aae8-2f874404e9f2",
                   "type": "number",
                   "value": 0
                 },
@@ -63671,10 +64879,51 @@
                   "children": [
                     {
                       "folded": true,
+                      "name": "Fusion",
+                      "persistentUuid": "c0c19f14-4eb8-447a-83e6-81e92992a1f0",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Id",
+                          "persistentUuid": "4f8ed4fd-0188-471a-8c20-d01867296a17",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "folded": true,
+                          "name": "Receta",
+                          "persistentUuid": "f54d654c-66a1-471f-a43f-8d92096d813c",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "3865e6b5-8fac-4f63-b2d1-d606d355a2f4",
+                              "type": "string",
+                              "value": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
                       "name": "Pools",
                       "persistentUuid": "7fd6f73d-453a-4076-9d6f-e929478761f5",
                       "type": "structure",
                       "children": [
+                        {
+                          "folded": true,
+                          "name": "PoolFusion",
+                          "persistentUuid": "eae48b5e-c982-4fce-b50b-4ab2708f8ba7",
+                          "type": "array",
+                          "children": []
+                        },
+                        {
+                          "name": "PoolFusionSize",
+                          "persistentUuid": "a80222d8-f41b-42bb-ad7e-a3b0ccb5c239",
+                          "type": "number",
+                          "value": 0
+                        },
                         {
                           "name": "PoolHabilidad",
                           "persistentUuid": "9c6e6019-0489-4aca-b426-38cddb4ea8c5",
@@ -65334,6 +66583,12 @@
                       "value": 0
                     },
                     {
+                      "name": "ProbCritico",
+                      "persistentUuid": "64b6aee4-3fe0-4578-81e4-8b1188403744",
+                      "type": "number",
+                      "value": 0.02
+                    },
+                    {
                       "name": "RadioIman",
                       "persistentUuid": "39bcf4cb-ed1a-41dd-af48-6f78f058cc3a",
                       "type": "number",
@@ -65626,8 +66881,20 @@
                       "value": 0
                     },
                     {
+                      "name": "CriticoBonus",
+                      "persistentUuid": "1a072fe6-e1a9-433f-b0fe-aeaa03a704c5",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "CuracionMultBonus",
                       "persistentUuid": "89d1ad6e-74f6-4926-aa5c-622c0efd3b55",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DetonadorAbisalNivel",
+                      "persistentUuid": "e739a999-cfd0-4131-8d89-6d005eee2c1a",
                       "type": "number",
                       "value": 0
                     },
@@ -71008,6 +72275,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "5b279873-c199-4f6b-85d6-1f947cb1302a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "58aef83c-373a-4856-90c5-26696593b4bb",
                       "type": "number",
@@ -71873,6 +73146,12 @@
                   "persistentUuid": "4b031045-ebad-4ea1-b566-a88ee5c503cb",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "4537e1b7-9777-4208-a642-2e640fe7dc9f",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "b36f712e-0674-42f6-8b87-8340ae2f8ebb",
@@ -73044,6 +74323,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "a3e6b9c6-dcad-44a6-95bc-7e94f909cfbe",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "245a747c-3765-4250-be06-de8cac2a1fe7",
                       "type": "number",
@@ -73988,6 +75273,12 @@
                   "persistentUuid": "aee5b646-2012-4723-9364-d27c75abfc4d",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "aad00d23-298b-40ce-927c-42b179381570",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "e1810ad1-ffce-41cf-a28b-d5a71b062f42",
@@ -77527,6 +78818,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "01861e31-ec18-4adf-86ee-842cb8630e87",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "fadecfd9-0283-4aab-8800-9d5fbe2008d2",
                       "type": "number",
@@ -79560,6 +80857,12 @@
                   "persistentUuid": "6092dcd8-f0da-4d0e-b2fe-79e32eb4b2ad",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "86e7c3f1-246e-45a2-86a8-03383380e6fc",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "6838186e-c3c0-4f43-8427-7b1677e6e73d",
@@ -82789,6 +84092,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "2dbfeab6-1140-45df-9719-64b05613e600",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "cdd987ec-6d84-4d10-9a8a-72e2152a0723",
                       "type": "number",
@@ -83849,6 +85158,12 @@
                   "persistentUuid": "1aada85d-b39e-4468-9eb2-be9430e0f05a",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "f9ca75b4-e3f6-4451-b3a3-ddd5bb192cd2",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "d864e48c-3347-4790-8c33-c956f9433ae6",
@@ -85330,6 +86645,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "abe6d999-c4f8-49d9-b403-444bb1b32f22",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "4d0bf569-cd7f-4de5-8708-bf3fff3566c1",
                       "type": "number",
@@ -86120,6 +87441,12 @@
                   "persistentUuid": "26f26d22-b74c-4a83-82d2-6c747844b404",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "bc96fc55-fcde-4658-aa06-66ce897391de",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "5ab26554-d991-40e5-a311-bdd7d3fac9b7",
@@ -87048,6 +88375,12 @@
                   "persistentUuid": "29a8734b-5f2c-4b7a-a637-1ff31139c76f",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "99caf18c-06d8-4011-87aa-d291a747cad1",
+                      "type": "number",
+                      "value": 0
+                    },
                     {
                       "name": "DanoEstadoPendiente",
                       "persistentUuid": "1b09636f-857b-43ae-b8ba-5d1c7dc1abae",
@@ -92763,6 +94096,227 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "MinaAbisal",
+          "persistentUuid": "7adf9a66-51d9-4140-bf71-3714ef6803af",
+          "preScale": 1,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "folded": true,
+              "name": "Mina",
+              "persistentUuid": "d7a77e76-1a91-4f45-832b-35b8e3fe0664",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "DestX",
+                  "persistentUuid": "d8bebf18-8177-4dc9-a56d-6ba93c0584d5",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DestY",
+                  "persistentUuid": "b6c0a876-0b1d-411b-a3f7-3c96cb77b795",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "2121a94b-733c-4301-a94d-1e33322a28ee",
+                  "type": "string",
+                  "value": "Cayendo"
+                },
+                {
+                  "name": "K",
+                  "persistentUuid": "6a06d152-75c1-42d6-9434-32b1407023e7",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "OrigenX",
+                  "persistentUuid": "5d3ec632-8f71-4690-8fc3-5af5352bf45a",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "OrigenY",
+                  "persistentUuid": "9d25dc54-16b8-418e-ba25-e2079cdea291",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "ea8b468f-863a-4a2f-8e32-e9dcb374921a",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Mina",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "492 sin título_20261206133849.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 33,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 33,
+                        "y": 41
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 19,
+                            "y": 22
+                          },
+                          {
+                            "x": 45,
+                            "y": 22
+                          },
+                          {
+                            "x": 45,
+                            "y": 41
+                          },
+                          {
+                            "x": 19,
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "492 sin título_20261206133854.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 33,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 33,
+                        "y": 41
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 53,
+                            "y": 20
+                          },
+                          {
+                            "x": 75,
+                            "y": 20
+                          },
+                          {
+                            "x": 66,
+                            "y": 69
+                          },
+                          {
+                            "x": 62,
+                            "y": 69
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "492 sin título_20261206133857.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 33,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 33,
+                        "y": 41
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 53,
+                            "y": 20
+                          },
+                          {
+                            "x": 75,
+                            "y": 20
+                          },
+                          {
+                            "x": 66,
+                            "y": 69
+                          },
+                          {
+                            "x": 62,
+                            "y": 69
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "492 sin título_20261206133901.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 33,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 33,
+                        "y": 41
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 53,
+                            "y": 20
+                          },
+                          {
+                            "x": 75,
+                            "y": 20
+                          },
+                          {
+                            "x": 66,
+                            "y": 69
+                          },
+                          {
+                            "x": 62,
+                            "y": 69
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -92827,6 +94381,9 @@
                   },
                   {
                     "objectName": "PlagaZona"
+                  },
+                  {
+                    "objectName": "MinaAbisal"
                   }
                 ]
               },
@@ -93803,6 +95360,17 @@
                             "StatsFinales.Stats.CuracionMult",
                             "=",
                             "1 + Jugador.MejorasRun.Bonos.CuracionMultBonus"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Jugador",
+                            "StatsFinales.Stats.ProbCritico",
+                            "=",
+                            "ConfigGame.Combate.Critico.ProbBase + Jugador.MejorasRun.Bonos.CriticoBonus"
                           ]
                         }
                       ]
@@ -99875,6 +101443,25 @@
                         }
                       ],
                       "parameters": []
+                    },
+                    {
+                      "colorB": 0,
+                      "colorG": 0,
+                      "colorR": 0,
+                      "creationTime": 0,
+                      "name": "7.2.7) Detonador Abisal (modulo Habilidad_DetonadorAbisal; habilidad independiente, no excluyente)",
+                      "source": "",
+                      "type": "BuiltinCommonInstructions::Group",
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Link",
+                          "include": {
+                            "includeConfig": 0
+                          },
+                          "target": "Habilidad_DetonadorAbisal"
+                        }
+                      ],
+                      "parameters": []
                     }
                   ]
                 }
@@ -100278,6 +101865,13 @@
                           "include": {
                             "includeConfig": 0
                           },
+                          "target": "Combate_TiradaCritico"
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Link",
+                          "include": {
+                            "includeConfig": 0
+                          },
                           "target": "Combate_DanoPeticion"
                         },
                         {
@@ -100310,7 +101904,7 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Grp_Enemigos.Stats.Salud.VidaBase - Grp_Enemigos.Stats.Salud.DanoPendiente + ProyectilesJugador.Stats.Dano",
+                                "Grp_Enemigos.Stats.Salud.VidaBase - Grp_Enemigos.Stats.Salud.DanoPendiente + Temporal.Combate.PeticionDano.UltimoTotal",
                                 ">",
                                 "0"
                               ]
@@ -101284,6 +102878,13 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Link",
+                          "include": {
+                            "includeConfig": 0
+                          },
+                          "target": "Combate_TiradaCritico"
                         },
                         {
                           "type": "BuiltinCommonInstructions::Link",
@@ -127286,6 +128887,24 @@
                   "parameters": [
                     "Temporal.UI.Tarjetas.Slots.Lista"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "ClearVariableChildren"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Pools.PoolFusion"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Pools.PoolFusionSize",
+                    "=",
+                    "0"
+                  ]
                 }
               ]
             },
@@ -127958,6 +129577,85 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Fusion: entra en PoolFusion (sin peso) si se cumple su receta en Mejoras.Fusiones[Id] (Base a NivelBase y Catalizador a NivelCatalizador). Mejora sin receta = nunca entra. Ya obtenida = la descarta el filtro de MaxNivel."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Requisitos.DatosMejora.Categoria",
+                        "=",
+                        "\"Fusion\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2"
+                      },
+                      "parameters": [
+                        "ConfigGame.Combate.Mejoras.Fusiones",
+                        "Temporal.UI.Tarjetas.Slots.NombreMejora"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].Base)])",
+                        ">=",
+                        "Variable(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].NivelBase)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].Catalizador)])",
+                        ">=",
+                        "max(1, Variable(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].NivelCatalizador))"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Pools.PoolFusion[Temporal.UI.Tarjetas.Pools.PoolFusionSize]",
+                        "=",
+                        "Temporal.UI.Tarjetas.Slots.NombreMejora"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Pools.PoolFusionSize",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "events": []
                 }
               ]
             },
@@ -128249,6 +129947,78 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Fusion disponible: sustituye la carta del hueco ConfigGame.UI.SubidaNivel.FusionSlot (antes de marcar los Slots como generados)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Mejoras.MejoraPendiente",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.SlotsGenerados",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Pools.PoolFusionSize",
+                    ">=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.Lista[ConfigGame.UI.SubidaNivel.FusionSlot]",
+                    "=",
+                    "Temporal.UI.Tarjetas.Pools.PoolFusion[RandomInRange(0, Temporal.UI.Tarjetas.Pools.PoolFusionSize - 1)]"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_fusion_oferta.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.8",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -128750,6 +130520,52 @@
               ]
             },
             {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Mejoras.MejoraConfirmada",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Categoria",
+                    "=",
+                    "\"Fusion\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_fusion.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.9",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
               "type": "BuiltinCommonInstructions::Comment",
               "color": {
                 "b": 254,
@@ -129192,7 +131008,7 @@
                           },
                           "parameters": [
                             "",
-                            "switch8.ogg",
+                            "sfx_ui_toque.wav",
                             "no",
                             "Perfil.Audio.SFX",
                             ""
@@ -129296,7 +131112,7 @@
                           },
                           "parameters": [
                             "",
-                            "switch8.ogg",
+                            "sfx_ui_toque.wav",
                             "no",
                             "Perfil.Audio.SFX",
                             ""
@@ -129697,6 +131513,16 @@
                                 "=",
                                 "0"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Categoria",
+                                "!=",
+                                "\"Fusion\""
+                              ]
                             }
                           ],
                           "actions": [
@@ -129883,6 +131709,16 @@
                                 "=",
                                 "0"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Categoria",
+                                "!=",
+                                "\"Fusion\""
+                              ]
                             }
                           ],
                           "actions": [
@@ -129896,6 +131732,158 @@
                                 "=",
                                 "Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nombre\"] + NewLine() + Textos.Activo.UI_MejoraNueva + \" · \" + Textos.Activo.UI_NivelAbrev + \" 0/\" + ToString(Variable(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].MaxNivel))"
                               ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Fusion: sello FUSION en nombre y evolucion (receta Base + Catalizador). Base con receta (aun no fusionada): marca FUSIONABLE bajo el nombre."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "CartaNombre",
+                                "Indice",
+                                "=",
+                                "Temporal.UI.Tarjetas.Slots.Idx"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Categoria",
+                                "=",
+                                "\"Fusion\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                              },
+                              "parameters": [
+                                "CartaNombre",
+                                "Text",
+                                "=",
+                                "Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nombre\"] + NewLine() + Textos.Activo.UI_Fusion"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "CartaEvolucion",
+                                "Indice",
+                                "=",
+                                "Temporal.UI.Tarjetas.Slots.Idx"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Categoria",
+                                "=",
+                                "\"Fusion\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                              },
+                              "parameters": [
+                                "CartaEvolucion",
+                                "Text",
+                                "=",
+                                "Textos.Activo.UI_Fusion + NewLine() + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nivel1\"]"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                          "iterableVariableName": "ConfigGame.Combate.Mejoras.Fusiones",
+                          "valueIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Receta",
+                          "keyIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Id",
+                          "conditions": [],
+                          "actions": [],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Base",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaNombre",
+                                    "Indice",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaNombre",
+                                    "Text",
+                                    "+",
+                                    "NewLine() + Textos.Activo.UI_Fusionable"
+                                  ]
+                                }
+                              ],
+                              "events": []
                             }
                           ]
                         },
@@ -158918,7 +160906,7 @@
                   },
                   "parameters": [
                     "",
-                    "switch8.ogg",
+                    "sfx_ui_toque.wav",
                     "no",
                     "Perfil.Audio.SFX",
                     ""
@@ -160244,7 +162232,7 @@
                       },
                       "parameters": [
                         "",
-                        "switch8.ogg",
+                        "sfx_ui_toque.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -161352,7 +163340,7 @@
                           },
                           "parameters": [
                             "",
-                            "switch1.ogg",
+                            "sfx_ui_alterna.wav",
                             "no",
                             "Perfil.Audio.SFX",
                             ""
@@ -162419,7 +164407,7 @@
                       },
                       "parameters": [
                         "",
-                        "switch8.ogg",
+                        "sfx_ui_toque.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -162530,7 +164518,7 @@
                       },
                       "parameters": [
                         "",
-                        "switch8.ogg",
+                        "sfx_ui_toque.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -163256,7 +165244,7 @@
                       },
                       "parameters": [
                         "",
-                        "switch8.ogg",
+                        "sfx_ui_toque.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -166534,7 +168522,7 @@
                               },
                               "parameters": [
                                 "",
-                                "mouseclick1.ogg",
+                                "sfx_ui_mapa.wav",
                                 "no",
                                 "Perfil.Audio.SFX",
                                 ""
@@ -166603,7 +168591,7 @@
                               },
                               "parameters": [
                                 "",
-                                "mouseclick1.ogg",
+                                "sfx_ui_mapa.wav",
                                 "no",
                                 "Perfil.Audio.SFX",
                                 ""
@@ -167189,7 +169177,7 @@
                           },
                           "parameters": [
                             "",
-                            "mouseclick1.ogg",
+                            "sfx_ui_mapa.wav",
                             "no",
                             "Perfil.Audio.SFX",
                             ""
@@ -168693,7 +170681,7 @@
                       },
                       "parameters": [
                         "",
-                        "switch8.ogg",
+                        "sfx_ui_toque.wav",
                         "no",
                         "Perfil.Audio.SFX",
                         ""
@@ -197859,9 +199847,9 @@
                               },
                               "parameters": [
                                 "Grp_Enemigos",
-                                "Stats.Salud.DanoPendiente",
+                                "Stats.Salud.DanoCriticoPendiente",
                                 ">",
-                                "Grp_Enemigos.Stats.Salud.DanoExplosionPendiente + Grp_Enemigos.Stats.Salud.DanoEstadoPendiente + 0.01"
+                                "0"
                               ]
                             }
                           ],
@@ -197893,7 +199881,96 @@
                               "parameters": [
                                 "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
                                 "=",
-                                "Grp_Enemigos.Stats.Salud.DanoPendiente - Grp_Enemigos.Stats.Salud.DanoExplosionPendiente - Grp_Enemigos.Stats.Salud.DanoEstadoPendiente"
+                                "Grp_Enemigos.Stats.Salud.DanoCriticoPendiente"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
+                                "=",
+                                "\"Critico\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
+                                "=",
+                                "Grp_Enemigos.Visual.IdFlotante"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "+",
+                                "1"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "aiGeneratedEventId": "01M7ZSKDEQ4AA2J4NRH2993EZ1",
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "<",
+                                "ConfigGame.UI.NumerosFlotantes.MaxCola"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Stats.Salud.DanoPendiente",
+                                ">",
+                                "Grp_Enemigos.Stats.Salud.DanoExplosionPendiente + Grp_Enemigos.Stats.Salud.DanoEstadoPendiente + Grp_Enemigos.Stats.Salud.DanoCriticoPendiente + 0.01"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
+                                "=",
+                                "Grp_Enemigos.X() + RandomInRange(-Grp_Enemigos.Width() / 2, Grp_Enemigos.Width() / 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
+                                "=",
+                                "Grp_Enemigos.Y() - RandomInRange(0, Grp_Enemigos.Height() / 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
+                                "=",
+                                "Grp_Enemigos.Stats.Salud.DanoPendiente - Grp_Enemigos.Stats.Salud.DanoExplosionPendiente - Grp_Enemigos.Stats.Salud.DanoEstadoPendiente - Grp_Enemigos.Stats.Salud.DanoCriticoPendiente"
                               ]
                             },
                             {
@@ -198263,6 +200340,17 @@
                         "Stats.Salud.DanoEstadoTipo",
                         "=",
                         "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Salud.DanoCriticoPendiente",
+                        "=",
+                        "0"
                       ]
                     }
                   ],
@@ -199037,9 +201125,9 @@
                               },
                               "parameters": [
                                 "Grp_Bosses",
-                                "Stats.Salud.DanoPendiente",
+                                "Stats.Salud.DanoCriticoPendiente",
                                 ">",
-                                "Grp_Bosses.Stats.Salud.DanoExplosionPendiente + Grp_Bosses.Stats.Salud.DanoEstadoPendiente + 0.01"
+                                "0"
                               ]
                             }
                           ],
@@ -199071,7 +201159,96 @@
                               "parameters": [
                                 "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
                                 "=",
-                                "Grp_Bosses.Stats.Salud.DanoPendiente - Grp_Bosses.Stats.Salud.DanoExplosionPendiente - Grp_Bosses.Stats.Salud.DanoEstadoPendiente"
+                                "Grp_Bosses.Stats.Salud.DanoCriticoPendiente"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
+                                "=",
+                                "\"Critico\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
+                                "=",
+                                "Grp_Bosses.Visual.IdFlotante"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "+",
+                                "1"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "aiGeneratedEventId": "01M7ZSKDEQ4AA2J4NRH2993EZ1",
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "<",
+                                "ConfigGame.UI.NumerosFlotantes.MaxCola"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Bosses",
+                                "Stats.Salud.DanoPendiente",
+                                ">",
+                                "Grp_Bosses.Stats.Salud.DanoExplosionPendiente + Grp_Bosses.Stats.Salud.DanoEstadoPendiente + Grp_Bosses.Stats.Salud.DanoCriticoPendiente + 0.01"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
+                                "=",
+                                "Grp_Bosses.X() + RandomInRange(-Grp_Bosses.Width() / 2, Grp_Bosses.Width() / 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
+                                "=",
+                                "Grp_Bosses.Y() - RandomInRange(0, Grp_Bosses.Height() / 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
+                                "=",
+                                "Grp_Bosses.Stats.Salud.DanoPendiente - Grp_Bosses.Stats.Salud.DanoExplosionPendiente - Grp_Bosses.Stats.Salud.DanoEstadoPendiente - Grp_Bosses.Stats.Salud.DanoCriticoPendiente"
                               ]
                             },
                             {
@@ -199182,6 +201359,17 @@
                         "Stats.Salud.DanoEstadoTipo",
                         "=",
                         "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Salud.DanoCriticoPendiente",
+                        "=",
+                        "0"
                       ]
                     }
                   ],
@@ -199335,7 +201523,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Entrada: Objetivo (Enemigo / Boss / Pieza, obligatorio), Cantidad, Mult (multiplicadores del atacante; 1 por defecto, no repetir si Cantidad ya los incluye), Fuente, Habilidad, Tipo (Explosion: suma tambien a DanoExplosionPendiente). Debilitamiento = multiplicador del objetivo, se aplica en Combate_Dano. Se resetea al final."
+              "comment": "Entrada: Objetivo (Enemigo / Boss / Pieza, obligatorio), Cantidad, Mult (multiplicadores del atacante; 1 por defecto, no repetir si Cantidad ya los incluye), Fuente, Habilidad, Tipo (Explosion: suma tambien a DanoExplosionPendiente). Debilitamiento = multiplicador del objetivo, se aplica en Combate_Dano. Se resetea al final. Critico (opcional, 1 = golpe critico; lo fija Combate_TiradaCritico): suma tambien a DanoCriticoPendiente para el numero flotante. UltimoTotal = Total de la ultima peticion (no se resetea; lectura justo tras el Link)."
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -199383,6 +201571,16 @@
                     "Temporal.Combate.PeticionDano.Total",
                     "=",
                     "Temporal.Combate.PeticionDano.Cantidad * Temporal.Combate.PeticionDano.Mult"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.PeticionDano.UltimoTotal",
+                    "=",
+                    "Temporal.Combate.PeticionDano.Total"
                   ]
                 }
               ]
@@ -199597,6 +201795,35 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.PeticionDano.Critico",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Salud.DanoCriticoPendiente",
+                        "+",
+                        "Temporal.Combate.PeticionDano.Total"
+                      ]
+                    }
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -200106,6 +202333,35 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.PeticionDano.Critico",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Salud.DanoCriticoPendiente",
+                        "+",
+                        "Temporal.Combate.PeticionDano.Total"
+                      ]
+                    }
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -200838,6 +203094,16 @@
                   },
                   "parameters": [
                     "Temporal.Combate.PeticionDano.Carga",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.PeticionDano.Critico",
                     "=",
                     "0"
                   ]
@@ -205548,6 +207814,18 @@
                             "=",
                             "0"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_hoja_desprende.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.7",
+                            "RandomFloatInRange(0.97, 1.05)"
+                          ]
                         }
                       ]
                     }
@@ -207387,6 +209665,46 @@
                           "target": "Combate_DanoPeticion"
                         }
                       ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoPlagaNube",
+                            ">=",
+                            "ConfigGame.AudioCamara.Sonido.Intervalos.PlagaNube"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Sonido.UltimoPlagaNube",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_plaga_nube.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.75",
+                            "RandomFloatInRange(0.95, 1.05)"
+                          ]
+                        }
+                      ],
+                      "events": []
                     }
                   ]
                 },
@@ -208035,6 +210353,881 @@
                   ]
                 }
               ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Combate_TiradaCritico",
+      "events": [
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "Helper) Tirada de critico",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Helper: tirada de golpe critico para UNA peticion de dano ya rellenada (Cantidad, Habilidad). Solo via Link, justo antes del Link a Combate_DanoPeticion. Una tirada por impacto: el llamador ya evita repetir impacto (UltimoImpactoA/B)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Fuentes que pueden critar: ConfigGame.Combate.Critico.Fuentes[Habilidad] = 1 (nueva fuente = una entrada + una llamada). Probabilidad: Jugador.StatsFinales.Stats.ProbCritico (ProbBase + Bonos.CriticoBonus). Salida: Cantidad x Mult y PeticionDano.Critico = 1 (lo consume Combate_DanoPeticion y lo resetea en 1.12)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "VariableChildExists2"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Critico.Fuentes",
+                    "Temporal.Combate.PeticionDano.Habilidad"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Critico.Fuentes[Temporal.Combate.PeticionDano.Habilidad]",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "RandomFloatInRange(0, 1)",
+                    "<",
+                    "Jugador.StatsFinales.Stats.ProbCritico"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.PeticionDano.Cantidad",
+                    "*",
+                    "ConfigGame.Combate.Critico.Mult"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.PeticionDano.Critico",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoCritico",
+                        ">=",
+                        "ConfigGame.AudioCamara.Sonido.Intervalos.Critico"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Sonido.UltimoCritico",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_critico.wav",
+                        "no",
+                        "Perfil.Audio.SFX * 0.9",
+                        "RandomFloatInRange(0.96, 1.06)"
+                      ]
+                    }
+                  ],
+                  "events": []
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Habilidad_DetonadorAbisal",
+      "events": [
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "1) Configuracion",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Datos: Mejoras.DB.DetonadorAbisal (Config + Niveles[nivel-1]: MaxMinas, Radio, MultDano). Nivel = Jugador.MejorasRun.Bonos.DetonadorAbisalNivel. Tope absoluto: Disparos.Limites.MaxMinasAbisales. Carga: Carga.PorHabilidad.DetonadorAbisal."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Corre en Jugador_Control 7.2.7 (Jugando, jugador no caido). Habilidad independiente, no excluyente. Objeto MinaAbisal (placeholder: imagen del proyectil perseguidor; NO es ProyectilesJugador, no entra en las colisiones ni el homing del disparo). Limpieza: Grp_HabilidadesEntidades. Dano: cola central Combate_EncolarExplosion (atribucion Habilidad = DetonadorAbisal). Estados: Cayendo > Armada > Detonar > Detonada."
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "2) Colocacion (cada Intervalo, solo con hueco)",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Con el maximo de minas activas el temporizador se detiene: la siguiente mina sale Intervalo segundos despues de que estalle una. Destino aleatorio dentro del carril (Zona.CarrilXMin/XMax), por delante del jugador, sin salir de la franja visible."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "MejorasRun.Bonos.DetonadorAbisalNivel",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.DetonadorAbisal.IdxNivel",
+                    "=",
+                    "min(Jugador.MejorasRun.Bonos.DetonadorAbisalNivel, VariableChildCount(ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Niveles)) - 1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.DetonadorAbisal.MaxMinas",
+                    "=",
+                    "min(ConfigGame.Combate.Disparos.Limites.MaxMinasAbisales, ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Niveles[Temporal.Combate.DetonadorAbisal.IdxNivel].MaxMinas)"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "MinaAbisal",
+                        "<",
+                        "Temporal.Combate.DetonadorAbisal.MaxMinas"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.DetonadorAbisal.T",
+                        "+",
+                        "Temporal.Partida.Tiempo.Delta"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.DetonadorAbisal.T",
+                        ">=",
+                        "ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.Intervalo"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "MinaAbisal",
+                        "<",
+                        "Temporal.Combate.DetonadorAbisal.MaxMinas"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Estado.Finalizada",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Salida.Estado",
+                        "<",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.DetonadorAbisal.T",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "MinaAbisal",
+                        "Jugador.CenterX()",
+                        "Jugador.CenterY()",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.OrigenX",
+                        "=",
+                        "Jugador.CenterX()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.OrigenY",
+                        "=",
+                        "Jugador.CenterY()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.DestX",
+                        "=",
+                        "RandomInRange(ConfigGame.Combate.Zona.CarrilXMin, ConfigGame.Combate.Zona.CarrilXMax)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.DestY",
+                        "=",
+                        "clamp(Jugador.CenterY() - RandomInRange(ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.AdelanteMin, ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.AdelanteMax), ConfigGame.Combate.Zona.FranjaSuperiorY, Jugador.CenterY() - ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.AdelanteMin / 2)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.T",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.Estado",
+                        "=",
+                        "\"Cayendo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "=",
+                        "ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.Z"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ScalableCapability::ScalableBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Scale",
+                        "=",
+                        "ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.Escala"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_mina_lanzar.wav",
+                        "no",
+                        "Perfil.Audio.SFX * 0.7",
+                        "RandomFloatInRange(0.95, 1.05)"
+                      ]
+                    }
+                  ],
+                  "events": []
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "3) Caida (solo visual; la activacion solo mira Estado = Armada)",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Arco de lanzamiento: interpolacion Origen > Destino en DuracionCaida con altura parabolica (4k(1-k)) y giro. Cambiar esta animacion no afecta a la activacion."
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MinaAbisal",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.Estado",
+                    "=",
+                    "\"Cayendo\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.T",
+                    "+",
+                    "Temporal.Partida.Tiempo.Delta"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.K",
+                    "=",
+                    "min(1, MinaAbisal.Mina.T / max(0.01, ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.DuracionCaida))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetCenter"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "=",
+                    "MinaAbisal.Mina.OrigenX + (MinaAbisal.Mina.DestX - MinaAbisal.Mina.OrigenX) * MinaAbisal.Mina.K",
+                    "=",
+                    "MinaAbisal.Mina.OrigenY + (MinaAbisal.Mina.DestY - MinaAbisal.Mina.OrigenY) * MinaAbisal.Mina.K - ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.AlturaCaida * 4 * MinaAbisal.Mina.K * (1 - MinaAbisal.Mina.K)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetAngle"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "=",
+                    "ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Config.GiroCaida * MinaAbisal.Mina.K"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.K",
+                        ">=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.Estado",
+                        "=",
+                        "\"Armada\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetAngle"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_mina_armar.wav",
+                        "no",
+                        "Perfil.Audio.SFX * 0.55",
+                        ""
+                      ]
+                    }
+                  ],
+                  "events": []
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "4) Activacion y explosion (una sola vez por mina)",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Contacto con un enemigo o jefe valido (no Muriendo, no Intangible) > Detonar. La explosion se encola UNA vez (Combate_EncolarExplosion: dano unico por explosion, tope MaxExplosiones) y la mina pasa a Detonada y se borra. Con la cola llena la mina sigue en Detonar y lo reintenta el siguiente fotograma."
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MinaAbisal",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.Estado",
+                    "=",
+                    "\"Armada\""
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CollisionNP"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Grp_Enemigos",
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.IA.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Salud.Intangible",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.Estado",
+                        "=",
+                        "\"Detonar\""
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CollisionNP"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Grp_Bosses",
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.IA.Flags.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Salud.Intangible",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "MinaAbisal",
+                        "Mina.Estado",
+                        "=",
+                        "\"Detonar\""
+                      ]
+                    }
+                  ],
+                  "events": []
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MinaAbisal",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.Estado",
+                    "=",
+                    "\"Detonar\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.N",
+                    "<",
+                    "ConfigGame.Combate.Disparos.Limites.MaxExplosiones"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.Estado",
+                    "=",
+                    "\"Detonada\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.Solicitud.X",
+                    "=",
+                    "MinaAbisal.CenterX()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.Solicitud.Y",
+                    "=",
+                    "MinaAbisal.CenterY()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.Solicitud.Radio",
+                    "=",
+                    "ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Niveles[Temporal.Combate.DetonadorAbisal.IdxNivel].Radio"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.Solicitud.Dano",
+                    "=",
+                    "(Jugador.ArmaActual.Stats.Dano + Jugador.StatsFinales.Mods.DanoBase) * ConfigGame.Combate.Mejoras.DB.DetonadorAbisal.Niveles[Temporal.Combate.DetonadorAbisal.IdxNivel].MultDano"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Explosiones.Solicitud.Habilidad",
+                    "=",
+                    "\"DetonadorAbisal\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_mina_detona.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.85",
+                    "RandomFloatInRange(0.95, 1.05)"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Link",
+                  "include": {
+                    "includeConfig": 0
+                  },
+                  "target": "Combate_EncolarExplosion"
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    "Mina.Estado",
+                    "=",
+                    "\"Detonada\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "MinaAbisal",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
             }
           ],
           "parameters": []
