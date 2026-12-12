@@ -205,3 +205,16 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Vista: evento externo `Interfaz_PausaMejoras` (enlazado desde `Sistema_EstadosGame`), diseño en `ConfigGame.UI.PausaMejoras`. La habilidad equipada va primero y no ocupa slot.
 - Mejora nueva: añadir en `IconoMejora` una animación con el valor de `DB[Id].Icono` (si falta, se ve `Generico`). Iconos provisionales: `Herramientas/generar_iconos_mejoras.js`.
 - Sonidos de aviso: `Herramientas/generar_sfx_avisos.js`.
+
+## Créditos y ajustes de mejoras (2026-12-12)
+
+- Créditos: evento externo `Menu_Creditos` (Menu Principal, grupo B "6.6) Creditos"). Bloques en `MenuData.Creditos.Crawl.Bloques` (Clave de `Textos`, Color, Escala, Espacio); objeto `TextoCreditos`. Perspectiva: K = Focal / (Focal + distancia) da escala y altura. Un bloque nuevo = una entrada + su texto en es/en/pt.
+- Temporales con dos efectos: `Mejoras.DB[Id].StatExtra` + `ValorExtra` (misma Duracion).
+- Atracción Gravitatoria: canal `Temporal.Combate.Eventos.MonedasRecogidas` (solo Tipo Moneda) → `Efectos.AtraccionGravitatoria` (cargas) → DanoMult en 5.2.
+- Bloqueo de balas: `Proyectiles.DB[Tipo].Bloqueable` → `ProyectilesEnemigos.Extra.Combate.Bloqueable` al crear; `Habilidad_HojasHades` grupo 6 las pasa a Destruir.
+- Élites: efectos `Elites` (Outline) y `ElitesBrillo` (Glow) en cada enemigo, activados juntos en `Combate_Generador`.
+
+## Ataques del Brote y música de créditos (2026-12-12)
+
+- Arte provisional en `assets/brote/` (generador `Herramientas/generar_brote_ataques.js`): animaciones `Carril_Marca`, `Carril_Golpe`, `Raiz_Marca`, `Raiz_Golpe` de `ProyectilesEnemigos`. Dibujan dentro de la máscara (x16..48, y13..49). La duración de la animación debe igualar `Ruptura.Edad` (marca) o `VidaUtil` (golpe).
+- Créditos: `Datos.Musica.Estados.Creditos` → contexto `Creditos` (`MusicaCreditos.ogg`, `Herramientas/generar_musica_creditos.js`). Mantener el dedo multiplica la velocidad por `Crawl.Acelerar`.

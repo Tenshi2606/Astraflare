@@ -3300,6 +3300,184 @@
         "name": "icono_VenganzaIgnea.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/musica/MusicaCreditos.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "MusicaCreditos.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_marca_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_marca_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_marca_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_marca_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_marca_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_marca_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_marca_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_marca_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_marca_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_marca_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_golpe_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_golpe_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_golpe_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_golpe_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_golpe_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_golpe_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_golpe_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_golpe_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/carril_golpe_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "carril_golpe_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_marca_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_marca_6.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_golpe_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_golpe_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_golpe_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_golpe_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_golpe_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_golpe_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_golpe_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_golpe_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/brote/raiz_golpe_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "raiz_golpe_5.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -18101,12 +18279,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Creditos",
-                  "persistentUuid": "8151e4f7-126d-43cb-9117-1f26a007f3e6",
-                  "type": "number",
-                  "value": 0.5
-                },
-                {
                   "name": "Derrota",
                   "persistentUuid": "eccc578d-8cf4-497c-b0ae-6095e5f02178",
                   "type": "number",
@@ -18235,6 +18407,50 @@
                       "persistentUuid": "7cf76d6b-5a7d-4cdf-8852-4cac71725036",
                       "type": "number",
                       "value": 60
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Creditos",
+                  "persistentUuid": "d67cee37-3636-496f-957d-25df327188e7",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Bucle",
+                      "persistentUuid": "7dcb809b-7ecb-4907-afad-f83f177d9de8",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "FadeEntrada",
+                      "persistentUuid": "4015483c-3ec4-434d-b9db-1baacbf21d17",
+                      "type": "number",
+                      "value": -1
+                    },
+                    {
+                      "name": "FadeSalida",
+                      "persistentUuid": "e3bbad7e-c899-404e-b8b1-6fb982c3cbfd",
+                      "type": "number",
+                      "value": -1
+                    },
+                    {
+                      "name": "Reanudar",
+                      "persistentUuid": "88443f06-efd6-4486-a30c-16a7031a0110",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Recurso",
+                      "persistentUuid": "b57fd37c-09bf-424c-94ed-e15613e0af79",
+                      "type": "string",
+                      "value": "MusicaCreditos.ogg"
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "f4e6712e-ccf6-44e8-8377-35b36ff79e96",
+                      "type": "number",
+                      "value": 70
                     }
                   ]
                 },
@@ -18536,6 +18752,12 @@
               "persistentUuid": "ce23d7f3-ad2b-4230-963f-54e76aa87256",
               "type": "structure",
               "children": [
+                {
+                  "name": "Creditos",
+                  "persistentUuid": "d516741a-ef85-4dbc-b1db-83912bae836a",
+                  "type": "string",
+                  "value": "Creditos"
+                },
                 {
                   "name": "Habilidades",
                   "persistentUuid": "3cceab9b-05bc-46a7-8c6b-2536352957ea",
@@ -20445,6 +20667,90 @@
               "value": "Back"
             },
             {
+              "name": "Creditos_Ambos",
+              "persistentUuid": "783be605-2bc9-4e16-b186-72b3c2ebb713",
+              "type": "string",
+              "value": "BOTH OF THEM"
+            },
+            {
+              "name": "Creditos_AmbosTareas",
+              "persistentUuid": "73617ba5-0dc8-4471-b061-a5962dcb67e8",
+              "type": "string",
+              "value": "Game design\nTesting: dying 400 times to the first boss\nQuality control: \"almost done\"\nCatering: instant noodles\nHuman resources: none\nMarketing: telling mom"
+            },
+            {
+              "name": "Creditos_Aviso",
+              "persistentUuid": "7d7edad2-5304-4eb3-8a11-0f8b5f4e7601",
+              "type": "string",
+              "value": "No cats were burned during\nthe making of this game.\nWell, just one. And it liked it."
+            },
+            {
+              "name": "Creditos_Crawl",
+              "persistentUuid": "dfa46a49-6587-4986-9a80-acca601b3074",
+              "type": "string",
+              "value": "It is a period of total war.\nA cat-faced fireball stands\nalone against waves of\nenemies, bosses and bugs.\n\nTwo brave developers split\nthe work in a completely\nfair and balanced way...."
+            },
+            {
+              "name": "Creditos_Episodio",
+              "persistentUuid": "a92b8fa4-09db-481d-91db-46e18720dda7",
+              "type": "string",
+              "value": "EPISODE 0.0.2\nTHE PHANTOM BUG"
+            },
+            {
+              "name": "Creditos_Fin",
+              "persistentUuid": "0e8cbfc0-161a-4a2d-b44e-f97f8848604a",
+              "type": "string",
+              "value": "MAY THE FIRE\nBE WITH YOU"
+            },
+            {
+              "name": "Creditos_Gracias",
+              "persistentUuid": "f21a331f-5942-42d1-9649-7dc2b6f12e33",
+              "type": "string",
+              "value": "SPECIAL THANKS"
+            },
+            {
+              "name": "Creditos_GraciasTexto",
+              "persistentUuid": "fa505e62-a452-4853-9f82-55636479d37c",
+              "type": "string",
+              "value": "Coffee\nGDevelop, for almost never crashing\nYou, for playing"
+            },
+            {
+              "name": "Creditos_Intro",
+              "persistentUuid": "d52c83e5-0144-44f2-893e-957b83665aef",
+              "type": "string",
+              "value": "A long time ago, in a GDevelop\nfolder far, far away...."
+            },
+            {
+              "name": "Creditos_Reaper",
+              "persistentUuid": "02adb354-ab84-4f14-bf0f-1cb405533ccc",
+              "type": "string",
+              "value": "REAPER"
+            },
+            {
+              "name": "Creditos_ReaperTareas",
+              "persistentUuid": "49af1cb1-3605-4bf3-8e82-e335aa1b4f57",
+              "type": "string",
+              "value": "Art\nDrawing the cat face\nRedrawing the cat face\nPlacing every pixel by hand\nAsking \"what if we add more glow?\"\nAnimating very dramatic explosions\nPicking 47 shades of orange"
+            },
+            {
+              "name": "Creditos_Tenshi",
+              "persistentUuid": "9b4c80a1-61f8-43b3-abe6-853a41955265",
+              "type": "string",
+              "value": "TENSHI2607"
+            },
+            {
+              "name": "Creditos_TenshiTareas",
+              "persistentUuid": "69d48706-26b7-443b-a6df-8708d169c258",
+              "type": "string",
+              "value": "Programming\nCreating bugs\nFixing the bugs he created\nCreating new bugs while fixing them\nNaming variables in Spanish\nFighting FuegoVoraz and ExplosionNuclear\nSaying \"it works on my PC\"\nDated backups, just in case"
+            },
+            {
+              "name": "Creditos_Titulo",
+              "persistentUuid": "7f5034ad-85cd-410e-9dd7-a70ea3174130",
+              "type": "string",
+              "value": "ASTRAFLARE"
+            },
+            {
               "name": "Cuenta_Ya",
               "persistentUuid": "f39fcbf5-358c-40e6-ae14-8327abe5c7b9",
               "type": "string",
@@ -20712,25 +21018,25 @@
               "name": "Mejora_AtraccionGravitatoria_Descripcion",
               "persistentUuid": "49fcb780-0b14-4881-98b3-18337b51f430",
               "type": "string",
-              "value": "Collecting rewards propels you"
+              "value": "Collecting coins fuels your fire"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel1",
               "persistentUuid": "14c81b7d-180c-4d1e-842e-39cbb0602d04",
               "type": "string",
-              "value": "Pickup radius +40. Collecting a reward grants +10% movement speed for 2.5 s (another pickup resets the duration)"
+              "value": "Pickup radius +40. Each coin collected grants +2% damage for 3 s; stacks up to 5 times (+10%) and resets the duration"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel2",
               "persistentUuid": "22fe5d70-9fce-4f67-9b83-c49c27f4b9ad",
               "type": "string",
-              "value": "Pickup radius +80. On pickup, +15% speed for 3 s"
+              "value": "Pickup radius +80. Up to 7 stacks (+14%) for 3.5 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel3",
               "persistentUuid": "4fef6eba-93ed-40ec-b7ae-3ac6244773a4",
               "type": "string",
-              "value": "Pickup radius +120. On pickup, +20% speed for 3.5 s"
+              "value": "Pickup radius +120. Each coin grants +3% (max. +21%) for 4 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nombre",
@@ -20991,18 +21297,6 @@
               "value": "NUCLEAR EXPLOSION"
             },
             {
-              "name": "Mejora_Frenesi_Descripcion",
-              "persistentUuid": "0ca273e5-a153-4a8b-9a05-419c25ea11f1",
-              "type": "string",
-              "value": "Increases your fire rate by 40% for 8 s"
-            },
-            {
-              "name": "Mejora_Frenesi_Nombre",
-              "persistentUuid": "fdc7e6b7-0c84-4d52-8b92-2ab4716043d1",
-              "type": "string",
-              "value": "Frenzy"
-            },
-            {
               "name": "Mejora_FuegoVoraz_Descripcion",
               "persistentUuid": "848940d6-1790-47fa-b7bb-5704400867e8",
               "type": "string",
@@ -21036,13 +21330,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "b25f0b68-8d8b-4188-b3f0-6af326856f12",
               "type": "string",
-              "value": "Energy blades that spin around you and damage on contact"
+              "value": "Energy blades that spin around you, damage on contact and destroy enemy bullets"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "8341988b-c803-4cb0-a909-6eae1d0497c0",
               "type": "string",
-              "value": "2 blades spin around you and damage enemies they touch (60% damage)"
+              "value": "2 blades spin around you, damage enemies they touch (60% damage) and destroy enemy bullets"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -21072,7 +21366,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "5c5bfee1-5df3-4271-9ad4-da9ef477222a",
               "type": "string",
-              "value": "4 faster blades (90% damage) that break off to chase enemies"
+              "value": "4 faster blades (90% damage) that destroy bullets and break off to chase enemies"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -21216,7 +21510,7 @@
               "name": "Mejora_ReaccionCadena_Nivel2",
               "persistentUuid": "2d2d4aab-25ee-485b-9b1e-28241e077e60",
               "type": "string",
-              "value": "Also, Overload: each enemy killed by a Chain Reaction explosion recharges your ability by 3%"
+              "value": "Also, the chance rises to 18% and Recharge: each enemy killed by a Chain Reaction explosion recharges your ability by 3%"
             },
             {
               "name": "Mejora_ReaccionCadena_Nombre",
@@ -21240,31 +21534,31 @@
               "name": "Mejora_Resonancia_Descripcion",
               "persistentUuid": "ee520721-7621-47c5-b69e-fb33a353c308",
               "type": "string",
-              "value": "Boosts your damage, fire rate and explosions"
+              "value": "Boosts your damage and explosions"
             },
             {
               "name": "Mejora_Resonancia_Nivel1",
               "persistentUuid": "459cb2ab-e0ce-4062-b0ce-8c47f527c4f1",
               "type": "string",
-              "value": "Damage +10% and fire rate +10%"
+              "value": "Damage +12%"
             },
             {
               "name": "Mejora_Resonancia_Nivel2",
               "persistentUuid": "474859e4-b8b6-43a9-ba06-a77bf8bac6f5",
               "type": "string",
-              "value": "Damage +20% and fire rate +20%"
+              "value": "Damage +22%"
             },
             {
               "name": "Mejora_Resonancia_Nivel3",
               "persistentUuid": "f389c962-5191-4a26-9f86-fb6aefb66bdb",
               "type": "string",
-              "value": "Damage +25%, fire rate +30% and fixed base damage +15%"
+              "value": "Damage +28% and fixed base damage +15%"
             },
             {
               "name": "Mejora_Resonancia_Nivel4",
               "persistentUuid": "a24a27f3-4f59-498a-9c0c-ccc9a9e4d9f3",
               "type": "string",
-              "value": "Damage +30%, fire rate +40%, fixed base damage +15% and explosions +25%"
+              "value": "Damage +35%, fixed base damage +15% and explosions +25%"
             },
             {
               "name": "Mejora_Resonancia_Nombre",
@@ -21306,7 +21600,7 @@
               "name": "Mejora_Sobrecarga_Descripcion",
               "persistentUuid": "887ce271-d88c-482a-9837-f925cdecffbc",
               "type": "string",
-              "value": "Increases your damage by 40% for 8 s"
+              "value": "Increases your damage and fire rate by 25% for 8 s"
             },
             {
               "name": "Mejora_Sobrecarga_Nombre",
@@ -21719,6 +22013,90 @@
               "value": "Volver"
             },
             {
+              "name": "Creditos_Ambos",
+              "persistentUuid": "9c3c1b28-996e-4612-9574-fc901a1acfbf",
+              "type": "string",
+              "value": "LOS DOS"
+            },
+            {
+              "name": "Creditos_AmbosTareas",
+              "persistentUuid": "15832550-60cc-4ecd-9a8d-513c60580b17",
+              "type": "string",
+              "value": "Diseño de juego\nTesting: morir 400 veces con el primer jefe\nControl de calidad: \"ya casi está\"\nCatering: fideos instantáneos\nRecursos humanos: no hay\nMarketing: contárselo a mamá"
+            },
+            {
+              "name": "Creditos_Aviso",
+              "persistentUuid": "7e028b36-8ba8-4920-bb3c-e4fd506309fb",
+              "type": "string",
+              "value": "Ningún gato fue quemado durante\nla producción de este juego.\nBueno, solo uno. Y le gustó."
+            },
+            {
+              "name": "Creditos_Crawl",
+              "persistentUuid": "2dc030b3-e253-4b28-b233-7e83d3d369c0",
+              "type": "string",
+              "value": "Es una época de guerra total.\nUna bola de fuego con cara de gato\nse enfrenta sola a oleadas de\nenemigos, jefes y bugs.\n\nDos valientes desarrolladores\nse repartieron el trabajo de forma\ntotalmente justa y equilibrada...."
+            },
+            {
+              "name": "Creditos_Episodio",
+              "persistentUuid": "a7c53fa5-1ca7-42cf-986c-50c139ea496b",
+              "type": "string",
+              "value": "EPISODIO 0.0.2\nLA AMENAZA DEL BUG"
+            },
+            {
+              "name": "Creditos_Fin",
+              "persistentUuid": "b8bd4af7-51fe-4bae-860c-1614586579da",
+              "type": "string",
+              "value": "QUE EL FUEGO\nTE ACOMPAÑE"
+            },
+            {
+              "name": "Creditos_Gracias",
+              "persistentUuid": "f3bf683f-8430-4eb1-addf-78eccdd11cba",
+              "type": "string",
+              "value": "AGRADECIMIENTOS ESPECIALES"
+            },
+            {
+              "name": "Creditos_GraciasTexto",
+              "persistentUuid": "e6bf1873-b9b3-41b7-bb12-42468bfe65aa",
+              "type": "string",
+              "value": "Al café\nA GDevelop, por casi nunca cerrarse solo\nA ti, por jugar"
+            },
+            {
+              "name": "Creditos_Intro",
+              "persistentUuid": "75ef73a4-fee3-461c-9cf7-e566e008ede2",
+              "type": "string",
+              "value": "Hace mucho tiempo, en una carpeta\nde GDevelop muy, muy lejana...."
+            },
+            {
+              "name": "Creditos_Reaper",
+              "persistentUuid": "8fd6b8a6-5300-4838-b2d6-06946901d075",
+              "type": "string",
+              "value": "REAPER"
+            },
+            {
+              "name": "Creditos_ReaperTareas",
+              "persistentUuid": "636faf0c-8604-488a-9574-2bfef9264851",
+              "type": "string",
+              "value": "Arte\nDibujar la cara del gato\nRedibujar la cara del gato\nColocar cada píxel a mano\nPreguntar \"¿y si le ponemos más brillo?\"\nAnimar explosiones muy dramáticas\nElegir 47 tonos de naranja"
+            },
+            {
+              "name": "Creditos_Tenshi",
+              "persistentUuid": "5b02e908-0bdd-45be-a31a-002a4626c13d",
+              "type": "string",
+              "value": "TENSHI2607"
+            },
+            {
+              "name": "Creditos_TenshiTareas",
+              "persistentUuid": "f5ab37e0-1720-4599-a5cb-db7c6f2f8bd3",
+              "type": "string",
+              "value": "Programación\nCrear bugs\nArreglar los bugs que creó\nCrear bugs nuevos al arreglarlos\nNombrar variables en español\nPelear con FuegoVoraz y ExplosionNuclear\nDecir \"en mi PC sí funciona\"\nHacer backups con fecha, por si acaso"
+            },
+            {
+              "name": "Creditos_Titulo",
+              "persistentUuid": "b857fe56-8bf7-4c83-9682-f9fb57b77c49",
+              "type": "string",
+              "value": "ASTRAFLARE"
+            },
+            {
               "name": "Cuenta_Ya",
               "persistentUuid": "11f70a79-77c7-4267-8fdb-20e7b819792f",
               "type": "string",
@@ -21986,25 +22364,25 @@
               "name": "Mejora_AtraccionGravitatoria_Descripcion",
               "persistentUuid": "3be1e3d3-8127-4858-8ea2-ec1a95d79eb8",
               "type": "string",
-              "value": "Recoger recompensas te impulsa"
+              "value": "Recoger monedas aviva tu fuego"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel1",
               "persistentUuid": "d3abf253-521f-4111-85ad-df35f7d731e0",
               "type": "string",
-              "value": "Radio de recogida +40. Al recoger una recompensa ganas +10% de velocidad de movimiento durante 2,5 s (recoger otra reinicia la duración)"
+              "value": "Radio de recogida +40. Cada moneda recogida da +2% de daño durante 3 s; se acumula hasta 5 veces (+10%) y reinicia la duración"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel2",
               "persistentUuid": "0961163b-a0e5-40c4-8988-6d5879de172d",
               "type": "string",
-              "value": "Radio de recogida +80. Al recoger, +15% de velocidad durante 3 s"
+              "value": "Radio de recogida +80. Hasta 7 acumulaciones (+14%) durante 3,5 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel3",
               "persistentUuid": "693d87d4-f6e5-4802-a7a1-fae946f76667",
               "type": "string",
-              "value": "Radio de recogida +120. Al recoger, +20% de velocidad durante 3,5 s"
+              "value": "Radio de recogida +120. Cada moneda da +3% (máx. +21%) durante 4 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nombre",
@@ -22265,18 +22643,6 @@
               "value": "EXPLOSIÓN NUCLEAR"
             },
             {
-              "name": "Mejora_Frenesi_Descripcion",
-              "persistentUuid": "accbb166-7690-44fb-a7b8-3c3c0e612f4d",
-              "type": "string",
-              "value": "Aumenta tu cadencia un 40% durante 8 s"
-            },
-            {
-              "name": "Mejora_Frenesi_Nombre",
-              "persistentUuid": "d5f6b1e6-8e37-475c-989d-1f53ac1b5d92",
-              "type": "string",
-              "value": "Frenesí"
-            },
-            {
               "name": "Mejora_FuegoVoraz_Descripcion",
               "persistentUuid": "849cdb0e-2114-4f80-a4de-a1863cadcf9d",
               "type": "string",
@@ -22310,13 +22676,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "856d94b8-ae86-4007-9e0a-ba72fcc6c113",
               "type": "string",
-              "value": "Cuchillas de energía que giran a tu alrededor y dañan al contacto"
+              "value": "Cuchillas de energía que giran a tu alrededor, dañan al contacto y destruyen balas enemigas"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "c143b535-52fc-49ea-95ae-424e9b751ec7",
               "type": "string",
-              "value": "2 hojas giran a tu alrededor y dañan a los enemigos que tocan (60% de daño)"
+              "value": "2 hojas giran a tu alrededor, dañan a los enemigos que tocan (60% de daño) y destruyen las balas enemigas"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -22346,7 +22712,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "c912c2f3-16cd-4d82-bb1a-dab00f0498c1",
               "type": "string",
-              "value": "4 hojas más rápidas (90% de daño) que se desprenden para perseguir enemigos"
+              "value": "4 hojas más rápidas (90% de daño) que destruyen balas y se desprenden para perseguir enemigos"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -22490,7 +22856,7 @@
               "name": "Mejora_ReaccionCadena_Nivel2",
               "persistentUuid": "26bf8d26-f805-497f-8c03-daf7d36c0cee",
               "type": "string",
-              "value": "Además, Sobrecarga: cada enemigo eliminado por una explosión de Reacción en Cadena recarga un 3% tu habilidad"
+              "value": "Además, la probabilidad sube a 18% y Recarga: cada enemigo eliminado por una explosión de Reacción en Cadena recarga un 3% tu habilidad"
             },
             {
               "name": "Mejora_ReaccionCadena_Nombre",
@@ -22514,31 +22880,31 @@
               "name": "Mejora_Resonancia_Descripcion",
               "persistentUuid": "7564297a-7318-4702-8726-d5ddd043cac7",
               "type": "string",
-              "value": "Potencia tu daño, tu cadencia y tus explosiones"
+              "value": "Potencia tu daño y tus explosiones"
             },
             {
               "name": "Mejora_Resonancia_Nivel1",
               "persistentUuid": "b05de385-c6ae-4a78-aa3a-5909789cf403",
               "type": "string",
-              "value": "Daño +10% y cadencia +10%"
+              "value": "Daño +12%"
             },
             {
               "name": "Mejora_Resonancia_Nivel2",
               "persistentUuid": "6453c8a0-e95a-40b4-acf8-0386b2576ab3",
               "type": "string",
-              "value": "Daño +20% y cadencia +20%"
+              "value": "Daño +22%"
             },
             {
               "name": "Mejora_Resonancia_Nivel3",
               "persistentUuid": "eb6811c8-478c-41d0-8756-c8675eabd20c",
               "type": "string",
-              "value": "Daño +25%, cadencia +30% y daño base fijo +15%"
+              "value": "Daño +28% y daño base fijo +15%"
             },
             {
               "name": "Mejora_Resonancia_Nivel4",
               "persistentUuid": "4321e672-a6d2-4bda-965b-9767b6deecc9",
               "type": "string",
-              "value": "Daño +30%, cadencia +40%, daño base fijo +15% y explosiones +25%"
+              "value": "Daño +35%, daño base fijo +15% y explosiones +25%"
             },
             {
               "name": "Mejora_Resonancia_Nombre",
@@ -22580,7 +22946,7 @@
               "name": "Mejora_Sobrecarga_Descripcion",
               "persistentUuid": "0e0c5a2c-6f42-453f-baf2-83e2e9d05d14",
               "type": "string",
-              "value": "Aumenta tu daño un 40% durante 8 s"
+              "value": "Aumenta tu daño y tu cadencia un 25% durante 8 s"
             },
             {
               "name": "Mejora_Sobrecarga_Nombre",
@@ -22993,6 +23359,90 @@
               "value": "Voltar"
             },
             {
+              "name": "Creditos_Ambos",
+              "persistentUuid": "07c5ee48-dc27-4cfc-ba46-0ef6e0dd2af6",
+              "type": "string",
+              "value": "OS DOIS"
+            },
+            {
+              "name": "Creditos_AmbosTareas",
+              "persistentUuid": "24e77ec4-b787-4c08-b3fc-dec90a0ccbbd",
+              "type": "string",
+              "value": "Game design\nTestes: morrer 400 vezes no primeiro chefe\nControle de qualidade: \"já está quase\"\nCatering: miojo\nRecursos humanos: não tem\nMarketing: contar para a mãe"
+            },
+            {
+              "name": "Creditos_Aviso",
+              "persistentUuid": "6d45acac-d0b0-44aa-b07a-f2e898b0cc20",
+              "type": "string",
+              "value": "Nenhum gato foi queimado durante\na produção deste jogo.\nBom, só um. E ele gostou."
+            },
+            {
+              "name": "Creditos_Crawl",
+              "persistentUuid": "42a2dbf7-b6f3-410c-8ed6-762082754737",
+              "type": "string",
+              "value": "É uma época de guerra total.\nUma bola de fogo com cara de gato\nenfrenta sozinha ondas de\ninimigos, chefes e bugs.\n\nDois desenvolvedores corajosos\ndividiram o trabalho de forma\ntotalmente justa e equilibrada...."
+            },
+            {
+              "name": "Creditos_Episodio",
+              "persistentUuid": "015c6269-7d69-4988-843d-5a73f8b66ced",
+              "type": "string",
+              "value": "EPISÓDIO 0.0.2\nA AMEAÇA DO BUG"
+            },
+            {
+              "name": "Creditos_Fin",
+              "persistentUuid": "de7f8c4f-e512-4cd7-bc00-fff15ff2c825",
+              "type": "string",
+              "value": "QUE O FOGO\nESTEJA COM VOCÊ"
+            },
+            {
+              "name": "Creditos_Gracias",
+              "persistentUuid": "634e0479-e5c9-455b-98d9-efc55d4e9be7",
+              "type": "string",
+              "value": "AGRADECIMENTOS ESPECIAIS"
+            },
+            {
+              "name": "Creditos_GraciasTexto",
+              "persistentUuid": "4da23232-68fa-4de4-8682-169241878763",
+              "type": "string",
+              "value": "Ao café\nAo GDevelop, por quase nunca travar\nA você, por jogar"
+            },
+            {
+              "name": "Creditos_Intro",
+              "persistentUuid": "aab7c2ba-456f-4f33-8e7f-ae019c61b0c1",
+              "type": "string",
+              "value": "Há muito tempo, numa pasta\ndo GDevelop muito, muito distante...."
+            },
+            {
+              "name": "Creditos_Reaper",
+              "persistentUuid": "2bd3661d-e320-46b2-bd3e-11686b003e4c",
+              "type": "string",
+              "value": "REAPER"
+            },
+            {
+              "name": "Creditos_ReaperTareas",
+              "persistentUuid": "0ac41a88-3531-4e24-8d5a-1e6c3c8336c7",
+              "type": "string",
+              "value": "Arte\nDesenhar a cara do gato\nRedesenhar a cara do gato\nColocar cada pixel à mão\nPerguntar \"e se colocarmos mais brilho?\"\nAnimar explosões muito dramáticas\nEscolher 47 tons de laranja"
+            },
+            {
+              "name": "Creditos_Tenshi",
+              "persistentUuid": "18d196ed-3de5-40ac-84f0-ff329c7a4abc",
+              "type": "string",
+              "value": "TENSHI2607"
+            },
+            {
+              "name": "Creditos_TenshiTareas",
+              "persistentUuid": "ddd2c5a2-60f4-426c-8121-cb81d7c8bb95",
+              "type": "string",
+              "value": "Programação\nCriar bugs\nConsertar os bugs que criou\nCriar bugs novos ao consertá-los\nNomear variáveis em espanhol\nBrigar com FuegoVoraz e ExplosionNuclear\nDizer \"no meu PC funciona\"\nBackups com data, por via das dúvidas"
+            },
+            {
+              "name": "Creditos_Titulo",
+              "persistentUuid": "6d369e67-df49-44be-af64-86416108633a",
+              "type": "string",
+              "value": "ASTRAFLARE"
+            },
+            {
               "name": "Cuenta_Ya",
               "persistentUuid": "c69d1fad-05a7-47e9-b24c-08dc4ff81d6f",
               "type": "string",
@@ -23260,25 +23710,25 @@
               "name": "Mejora_AtraccionGravitatoria_Descripcion",
               "persistentUuid": "defadbac-6cff-409e-a647-0496320c9518",
               "type": "string",
-              "value": "Coletar recompensas te impulsiona"
+              "value": "Coletar moedas aviva seu fogo"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel1",
               "persistentUuid": "a9dc1779-36d8-4871-ad5a-7a1a527817e1",
               "type": "string",
-              "value": "Raio de coleta +40. Ao coletar uma recompensa você ganha +10% de velocidade de movimento por 2,5 s (coletar outra reinicia a duração)"
+              "value": "Raio de coleta +40. Cada moeda coletada dá +2% de dano por 3 s; acumula até 5 vezes (+10%) e reinicia a duração"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel2",
               "persistentUuid": "d4dde0b0-b60a-4873-b8c0-23e1814a0ec8",
               "type": "string",
-              "value": "Raio de coleta +80. Ao coletar, +15% de velocidade por 3 s"
+              "value": "Raio de coleta +80. Até 7 acúmulos (+14%) por 3,5 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nivel3",
               "persistentUuid": "5fafe676-c176-4053-a3f8-7f32fa1b5d4e",
               "type": "string",
-              "value": "Raio de coleta +120. Ao coletar, +20% de velocidade por 3,5 s"
+              "value": "Raio de coleta +120. Cada moeda dá +3% (máx. +21%) por 4 s"
             },
             {
               "name": "Mejora_AtraccionGravitatoria_Nombre",
@@ -23539,18 +23989,6 @@
               "value": "EXPLOSÃO NUCLEAR"
             },
             {
-              "name": "Mejora_Frenesi_Descripcion",
-              "persistentUuid": "816816bf-5a56-4605-aa63-ddc9a25c2cfd",
-              "type": "string",
-              "value": "Aumenta sua cadência em 40% por 8 s"
-            },
-            {
-              "name": "Mejora_Frenesi_Nombre",
-              "persistentUuid": "0a0dabee-8e80-46fa-8298-84a26422d936",
-              "type": "string",
-              "value": "Frenesi"
-            },
-            {
               "name": "Mejora_FuegoVoraz_Descripcion",
               "persistentUuid": "7bca1f32-d977-4045-977f-2c928de17834",
               "type": "string",
@@ -23584,13 +24022,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "92bc008b-65ac-46fe-adc6-827b88c1fbcd",
               "type": "string",
-              "value": "Lâminas de energia que giram ao seu redor e causam dano ao contato"
+              "value": "Lâminas de energia que giram ao seu redor, causam dano ao contato e destroem balas inimigas"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "ae3fe1c3-896b-428a-b7a2-ea38b31bf33d",
               "type": "string",
-              "value": "2 lâminas giram ao seu redor e causam dano aos inimigos que tocam (60% de dano)"
+              "value": "2 lâminas giram ao seu redor, causam dano aos inimigos que tocam (60% de dano) e destroem balas inimigas"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -23620,7 +24058,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "7c013548-5efd-4553-bc11-00249536ec29",
               "type": "string",
-              "value": "4 lâminas mais rápidas (90% de dano) que se soltam para perseguir inimigos"
+              "value": "4 lâminas mais rápidas (90% de dano) que destroem balas e se soltam para perseguir inimigos"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -23764,7 +24202,7 @@
               "name": "Mejora_ReaccionCadena_Nivel2",
               "persistentUuid": "4d81491f-b9c9-4bb0-a40e-fba1894c9b25",
               "type": "string",
-              "value": "Além disso, Sobrecarga: cada inimigo abatido por uma explosão de Reação em Cadeia recarrega 3% da sua habilidade"
+              "value": "Além disso, a chance sobe para 18% e Recarga: cada inimigo abatido por uma explosão de Reação em Cadeia recarrega 3% da sua habilidade"
             },
             {
               "name": "Mejora_ReaccionCadena_Nombre",
@@ -23788,31 +24226,31 @@
               "name": "Mejora_Resonancia_Descripcion",
               "persistentUuid": "655baa94-c249-489b-9a34-a0ffb06ca48d",
               "type": "string",
-              "value": "Potencializa seu dano, sua cadência e suas explosões"
+              "value": "Potencializa seu dano e suas explosões"
             },
             {
               "name": "Mejora_Resonancia_Nivel1",
               "persistentUuid": "01e14ef1-fd09-45ff-b427-3d939d176d4d",
               "type": "string",
-              "value": "Dano +10% e cadência +10%"
+              "value": "Dano +12%"
             },
             {
               "name": "Mejora_Resonancia_Nivel2",
               "persistentUuid": "4dcbec4f-46bb-44d8-befa-2b7456de6fa9",
               "type": "string",
-              "value": "Dano +20% e cadência +20%"
+              "value": "Dano +22%"
             },
             {
               "name": "Mejora_Resonancia_Nivel3",
               "persistentUuid": "3b8a1b08-8c89-46f2-b434-7cef19238110",
               "type": "string",
-              "value": "Dano +25%, cadência +30% e dano base fixo +15%"
+              "value": "Dano +28% e dano base fixo +15%"
             },
             {
               "name": "Mejora_Resonancia_Nivel4",
               "persistentUuid": "0128ed49-d49c-4641-8419-69ca64ba0782",
               "type": "string",
-              "value": "Dano +30%, cadência +40%, dano base fixo +15% e explosões +25%"
+              "value": "Dano +35%, dano base fixo +15% e explosões +25%"
             },
             {
               "name": "Mejora_Resonancia_Nombre",
@@ -23854,7 +24292,7 @@
               "name": "Mejora_Sobrecarga_Descripcion",
               "persistentUuid": "f464effd-44fa-4084-bd2c-b19739ccfecb",
               "type": "string",
-              "value": "Aumenta seu dano em 40% por 8 s"
+              "value": "Aumenta seu dano e sua cadência em 25% por 8 s"
             },
             {
               "name": "Mejora_Sobrecarga_Nombre",
@@ -24741,6 +25179,55 @@
                     {
                       "name": "SliderSFXArrastrando",
                       "persistentUuid": "bd983648-f59d-4c64-a2f7-11286bc79f00",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "Creditos",
+                  "persistentUuid": "77539bbf-c102-41de-912b-4adaead92258",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Acum",
+                      "persistentUuid": "360f333f-2310-44d2-9883-3e7fd574380c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Construido",
+                      "persistentUuid": "5727cb92-0873-4509-99b0-c9f722e86407",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Idx",
+                      "persistentUuid": "b3fd92b0-8902-434f-8080-5257a7371501",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "K",
+                      "persistentUuid": "92f549ee-cd55-4185-b61b-523b595b4d85",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Medido",
+                      "persistentUuid": "485db816-e912-4957-814c-efcf8ed05ead",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Scroll",
+                      "persistentUuid": "fa58841a-0996-47c4-a8b2-e750586a213d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Vel",
+                      "persistentUuid": "4ff4b60d-6ea2-4ae7-a3be-f39ff47b7990",
                       "type": "number",
                       "value": 0
                     }
@@ -25738,7 +26225,7 @@
                   "name": "AnimacionFondo",
                   "persistentUuid": "23434c80-3dbb-4eb9-a4cd-be75faa6ef2a",
                   "type": "string",
-                  "value": "Mejoras"
+                  "value": "Jugar"
                 },
                 {
                   "folded": true,
@@ -25794,6 +26281,506 @@
                           "value": 40
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Crawl",
+                  "persistentUuid": "f68f85c3-9ed1-4006-9c01-808fa4eb40f8",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Acelerar",
+                      "persistentUuid": "c23c5c79-7b29-4b4d-bf21-67dcca2d2585",
+                      "type": "number",
+                      "value": 5
+                    },
+                    {
+                      "name": "BaseY",
+                      "persistentUuid": "d6943645-d74e-4412-8077-4f06ec5f2ad7",
+                      "type": "number",
+                      "value": 1000
+                    },
+                    {
+                      "name": "Bloques",
+                      "persistentUuid": "799b5cbf-be17-4ab0-b268-b50ed70a003c",
+                      "type": "array",
+                      "children": [
+                        {
+                          "persistentUuid": "29a08272-0353-496d-b68e-b221242a13f2",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "6e129747-a9d4-4908-b864-3374ab16faca",
+                              "type": "string",
+                              "value": "Creditos_Intro"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "ffb9720c-dd87-43d8-aa21-6fc72e524647",
+                              "type": "string",
+                              "value": "80;200;255"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "0b6309f2-8b50-458f-8d6b-c89ab656f7f7",
+                              "type": "number",
+                              "value": 0.8
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "af9c8f58-c428-4b38-9c08-f3a258ee5ad3",
+                              "type": "number",
+                              "value": 320
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "b7abffb5-fe66-44c0-86b5-d8636dab4ef7",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "74e4c91a-44f1-4814-9085-56d714f32d4c",
+                              "type": "string",
+                              "value": "Creditos_Titulo"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "ca35134e-c3f8-4923-b524-d6dcf9987ae9",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "1b877ff3-f14d-45d1-8322-050bc7c672b4",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "73f51035-c536-4953-b197-4394005d15b2",
+                              "type": "number",
+                              "value": 70
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "994a2771-1d24-4c73-80a4-ae328eef23f4",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "3b2ebf77-21a4-4eb5-961f-0529dec4c996",
+                              "type": "string",
+                              "value": "Creditos_Episodio"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "269b9f16-6025-4410-8197-0cdd0007291a",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "63ec5d7f-6825-4621-9680-33d92708e9c1",
+                              "type": "number",
+                              "value": 1.1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "c255ea34-635e-4954-b0ae-fc2dccd9071d",
+                              "type": "number",
+                              "value": 90
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "085df2c6-c876-4d58-8445-77bc7c947e33",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "30277844-42cd-4384-95aa-0d528baa8723",
+                              "type": "string",
+                              "value": "Creditos_Crawl"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "9e668333-5446-47f6-83d6-991e8f4e2e1f",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "a7edc64e-da53-4c01-aea9-4c8adbcb94b3",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "b3f05c1f-0a24-482c-b9ae-6b5cfb712ac8",
+                              "type": "number",
+                              "value": 170
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "6a115e8f-bea7-409a-805c-1b4b035b5bfb",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "a9879ecb-894a-46f7-8665-3f1e16c10d40",
+                              "type": "string",
+                              "value": "Creditos_Tenshi"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "368162f7-18ef-435e-8bed-3d3a39ab45eb",
+                              "type": "string",
+                              "value": "255;240;160"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "a181862d-1615-492f-b547-89fbadc0674a",
+                              "type": "number",
+                              "value": 1.5
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "8bfde27b-d26f-4727-9b5a-7b478ad6845e",
+                              "type": "number",
+                              "value": 30
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "68b31969-8d5d-42dd-8495-59e6129b0230",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "effbe20a-a766-4d5e-bfec-c18772872a14",
+                              "type": "string",
+                              "value": "Creditos_TenshiTareas"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "d38e87e2-d3c9-4644-9d8d-6d45f7ed7033",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "d1368941-a020-420a-9662-ea82da12da1b",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "1e70038d-44db-4469-bab2-952cb26f3bfa",
+                              "type": "number",
+                              "value": 150
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "7e461b81-0d44-4f10-b880-9bd64fcc6811",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "3f135c29-5676-4ced-88e7-1f3d388712bd",
+                              "type": "string",
+                              "value": "Creditos_Reaper"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "cb93463c-b463-48cb-a682-0f4a596ec0eb",
+                              "type": "string",
+                              "value": "255;240;160"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "570dd139-473f-40c4-9c4e-7e2320526ab0",
+                              "type": "number",
+                              "value": 1.5
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "0609f28e-0546-4c72-9ffb-a3f3ff941750",
+                              "type": "number",
+                              "value": 30
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "6ae64a8e-2bec-497f-b7af-9cd4d77cd0f4",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "3140eba3-dcd1-4c77-8d09-accf8495719f",
+                              "type": "string",
+                              "value": "Creditos_ReaperTareas"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "14860aed-a2b1-4689-a364-8aa5905d7659",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "b30d3966-e6c9-4050-89cc-f24ff67efcbc",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "598c0f48-8a53-4e0a-a2ab-a066e28689ce",
+                              "type": "number",
+                              "value": 150
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "a9a99b24-9151-4b55-a9dd-a2c61a181e17",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "059f1c51-a1d7-43e8-b87e-4a34a5ca40b7",
+                              "type": "string",
+                              "value": "Creditos_Ambos"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "e4a68cb9-5713-4385-83e1-25c305074559",
+                              "type": "string",
+                              "value": "255;240;160"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "0e9436b9-8667-4e4c-baee-084f300e59a8",
+                              "type": "number",
+                              "value": 1.5
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "14147e01-d36a-4fc5-aefb-d012c133b8f0",
+                              "type": "number",
+                              "value": 30
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "49ea4c08-8daf-4df9-8de7-50ced06e6f52",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "63f10792-c931-4b34-bb63-c011eb1b0bc8",
+                              "type": "string",
+                              "value": "Creditos_AmbosTareas"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "dc0bbdcb-6449-424c-a9bd-264497d6df88",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "2aec8581-a4d1-42a7-9ae6-0cb85d57b823",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "4bb17144-c8ea-4567-9c3a-c91fdc85f688",
+                              "type": "number",
+                              "value": 150
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "d709bdf9-4eb3-47a7-b571-0cf681a95d2e",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "a59bd844-d684-497d-b57a-3dc47083bead",
+                              "type": "string",
+                              "value": "Creditos_Gracias"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "a5ee623c-6b8b-4b63-accd-e558786aa165",
+                              "type": "string",
+                              "value": "255;240;160"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "a55ba1e3-fd75-42d4-8477-f18a954df9a5",
+                              "type": "number",
+                              "value": 1.2
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "1aa690e6-e7a3-459b-9e28-9374810dbf95",
+                              "type": "number",
+                              "value": 30
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "96e660bf-514e-4912-a206-1bb78a190865",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "24f6fe91-dfe7-4589-9104-6ad2b17bebdb",
+                              "type": "string",
+                              "value": "Creditos_GraciasTexto"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "6e731c7d-911f-499d-ba20-a4c9c8b7f76c",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "96c99d88-daa9-4a92-9543-0d073308628a",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "61c34f0f-d85b-4a75-bc10-778fa4c666de",
+                              "type": "number",
+                              "value": 170
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "b47bd494-cbb5-4ec5-8885-0eca1e5f95b2",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "24b26a5a-84b8-47b2-8a3d-f85f70c8009b",
+                              "type": "string",
+                              "value": "Creditos_Aviso"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "c0bd21cf-2f11-476c-a260-0e3cab34ed91",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "137a2de7-fe4f-40b5-b998-86bc62a40235",
+                              "type": "number",
+                              "value": 0.85
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "79a06392-aff2-4bb0-930c-74169ebdd17e",
+                              "type": "number",
+                              "value": 220
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "f79278c1-7c6d-4779-ad2c-ba3a9f2c5259",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "e5730722-512a-49d8-9806-2e3537e5791a",
+                              "type": "string",
+                              "value": "Creditos_Fin"
+                            },
+                            {
+                              "name": "Color",
+                              "persistentUuid": "e4dde852-1234-462e-bceb-2da919db888f",
+                              "type": "string",
+                              "value": "255;214;0"
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "498707b7-1d17-4244-9e15-ec95d02f7777",
+                              "type": "number",
+                              "value": 1.6
+                            },
+                            {
+                              "name": "Espacio",
+                              "persistentUuid": "fb391da1-b9b6-47d4-a0d1-f558eefd2b78",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "CentroX",
+                      "persistentUuid": "1af89f12-aa3f-44bc-8196-5c0a8dfe44ee",
+                      "type": "number",
+                      "value": 360
+                    },
+                    {
+                      "name": "Entrada",
+                      "persistentUuid": "6e9c78cc-64cb-4045-aa3e-45681d25b1bd",
+                      "type": "number",
+                      "value": 150
+                    },
+                    {
+                      "name": "EscalaMax",
+                      "persistentUuid": "d2aec0b4-f2e4-4d94-92a6-13acdc29728e",
+                      "type": "number",
+                      "value": 1.1
+                    },
+                    {
+                      "name": "EscalaMin",
+                      "persistentUuid": "1c53ac4c-0ce8-42bd-93fe-659c025c59c5",
+                      "type": "number",
+                      "value": 0.2
+                    },
+                    {
+                      "name": "Fade",
+                      "persistentUuid": "b96bec0c-ede2-4a11-baa1-cd40a61cc545",
+                      "type": "number",
+                      "value": 0.25
+                    },
+                    {
+                      "name": "Focal",
+                      "persistentUuid": "7c69ce00-b638-4ea0-b74e-8fbaf9e67dba",
+                      "type": "number",
+                      "value": 700
+                    },
+                    {
+                      "name": "HorizonteY",
+                      "persistentUuid": "7f81e31c-f7a2-49d8-97da-0fa1705b482e",
+                      "type": "number",
+                      "value": 80
+                    },
+                    {
+                      "name": "Velocidad",
+                      "persistentUuid": "837911a2-ce8e-4327-a457-9acf28a54ab8",
+                      "type": "number",
+                      "value": 55
+                    },
+                    {
+                      "name": "ZOrder",
+                      "persistentUuid": "32224c1a-4198-44a9-9c16-8b38d8bd55ef",
+                      "type": "number",
+                      "value": 5
                     }
                   ]
                 },
@@ -30089,6 +31076,69 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TextoCreditos",
+          "persistentUuid": "2a25227d-d673-46f3-a5e8-e615a67029b7",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "Escala",
+              "persistentUuid": "fee31b0e-33c0-4f98-9076-95647d62335d",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "name": "Indice",
+              "persistentUuid": "fa8e6f3e-2ef2-4b3c-8e9d-fbcb404c95b1",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Offset",
+              "persistentUuid": "2f2c604b-af12-4491-8529-7c06fe5ec8d3",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "KiwiSoda.ttf",
+          "textAlignment": "center",
+          "characterSize": 34,
+          "color": {
+            "b": 0,
+            "g": 214,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "",
+            "font": "KiwiSoda.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 34,
+            "lineHeight": 0,
+            "color": "255;214;0"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -30159,6 +31209,9 @@
                   },
                   {
                     "objectName": "TextoCostoMejora"
+                  },
+                  {
+                    "objectName": "TextoCreditos"
                   }
                 ]
               },
@@ -32482,6 +33535,26 @@
                     "includeConfig": 0
                   },
                   "target": "Menu_SelectorIdioma"
+                }
+              ],
+              "parameters": []
+            },
+            {
+              "colorB": 194,
+              "colorG": 227,
+              "colorR": 80,
+              "creationTime": 0,
+              "folded": true,
+              "name": "6.6) Creditos",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Link",
+                  "include": {
+                    "includeConfig": 0
+                  },
+                  "target": "Menu_Creditos"
                 }
               ],
               "parameters": []
@@ -45095,22 +46168,28 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "DanoPorCarga",
+                                      "persistentUuid": "37c516e6-e177-4925-9dd0-2b877c35e457",
+                                      "type": "number",
+                                      "value": 0.02
+                                    },
+                                    {
                                       "name": "Duracion",
                                       "persistentUuid": "d07a0779-5a27-4da7-8588-6965f35340d5",
                                       "type": "number",
-                                      "value": 2.5
+                                      "value": 3
+                                    },
+                                    {
+                                      "name": "MaxCargas",
+                                      "persistentUuid": "5de7ca83-6b1c-4027-b3a9-d236fcd3954c",
+                                      "type": "number",
+                                      "value": 5
                                     },
                                     {
                                       "name": "Valor",
                                       "persistentUuid": "17afaab3-0b2f-48a2-bffb-81143c4ec149",
                                       "type": "number",
                                       "value": 40
-                                    },
-                                    {
-                                      "name": "VelocidadBonus",
-                                      "persistentUuid": "6bdd8cf1-e0ee-4241-8116-d12e04045840",
-                                      "type": "number",
-                                      "value": 0.1
                                     }
                                   ]
                                 },
@@ -45119,22 +46198,28 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "DanoPorCarga",
+                                      "persistentUuid": "5bfde4e8-80bb-4bba-9669-9498bb57d27e",
+                                      "type": "number",
+                                      "value": 0.02
+                                    },
+                                    {
                                       "name": "Duracion",
                                       "persistentUuid": "87afe8df-8dcc-49e0-8ce3-572c4a0bcef7",
                                       "type": "number",
-                                      "value": 3
+                                      "value": 3.5
+                                    },
+                                    {
+                                      "name": "MaxCargas",
+                                      "persistentUuid": "79a02e11-c2ab-484f-af4c-7f26646c70b1",
+                                      "type": "number",
+                                      "value": 7
                                     },
                                     {
                                       "name": "Valor",
                                       "persistentUuid": "a6223c14-0ea5-468b-af6a-ee86fa70ce52",
                                       "type": "number",
                                       "value": 80
-                                    },
-                                    {
-                                      "name": "VelocidadBonus",
-                                      "persistentUuid": "e87be3b2-152a-4c34-8684-d5e2d0c675fa",
-                                      "type": "number",
-                                      "value": 0.15
                                     }
                                   ]
                                 },
@@ -45143,22 +46228,28 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "DanoPorCarga",
+                                      "persistentUuid": "9ccb51b8-a9f2-4e0d-bc34-e53214241f49",
+                                      "type": "number",
+                                      "value": 0.03
+                                    },
+                                    {
                                       "name": "Duracion",
                                       "persistentUuid": "8ea8a672-81d1-47e4-90ca-c38cdab5f9c6",
                                       "type": "number",
-                                      "value": 3.5
+                                      "value": 4
+                                    },
+                                    {
+                                      "name": "MaxCargas",
+                                      "persistentUuid": "62c414dc-2508-4356-82de-6adf0f6a4908",
+                                      "type": "number",
+                                      "value": 7
                                     },
                                     {
                                       "name": "Valor",
                                       "persistentUuid": "cd914f2b-dbb3-4e58-8ab8-0e0f7c4c9414",
                                       "type": "number",
                                       "value": 120
-                                    },
-                                    {
-                                      "name": "VelocidadBonus",
-                                      "persistentUuid": "3ac81757-2df0-48b4-8de1-2f87b88ba233",
-                                      "type": "number",
-                                      "value": 0.2
                                     }
                                   ]
                                 }
@@ -47238,124 +48329,8 @@
                         },
                         {
                           "folded": true,
-                          "name": "Frenesi",
-                          "persistentUuid": "2581c313-217d-4fe8-adae-0eaa0a7e36e5",
-                          "type": "structure",
-                          "children": [
-                            {
-                              "name": "Categoria",
-                              "persistentUuid": "46f45933-6fa7-43eb-bf0a-494b760335b2",
-                              "type": "string",
-                              "value": "Instantaneo"
-                            },
-                            {
-                              "name": "Duracion",
-                              "persistentUuid": "9617dab2-ac28-485f-ae3a-b45980525b8b",
-                              "type": "number",
-                              "value": 8
-                            },
-                            {
-                              "name": "GrupoExcl",
-                              "persistentUuid": "fe4ac04d-ec67-42d1-90f2-916b2a454220",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "HabilidadReq",
-                              "persistentUuid": "66e93327-d36d-49e6-9a16-03eb2de036dc",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "Icono",
-                              "persistentUuid": "8aa0854c-7db7-496a-8f32-df6e4a98f00b",
-                              "type": "string",
-                              "value": "Frenesi"
-                            },
-                            {
-                              "name": "MaxNivel",
-                              "persistentUuid": "5284ca56-cc1b-4c0d-80f1-9e5c263e2a75",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "Niveles",
-                              "persistentUuid": "6720bef5-3603-4968-933b-cdb3266937f3",
-                              "type": "array",
-                              "children": []
-                            },
-                            {
-                              "name": "PatronDisparo",
-                              "persistentUuid": "b3022270-551d-41f9-a660-cae44e4737a2",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "Peso",
-                              "persistentUuid": "70b05dfd-c4ef-4aa0-83ab-59610c34e412",
-                              "type": "number",
-                              "value": 3
-                            },
-                            {
-                              "name": "ReqMejora",
-                              "persistentUuid": "a7e95b10-ddb7-4e20-9bb3-dc8bddcd1d69",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "ReqNivel",
-                              "persistentUuid": "74301f97-98ec-464f-9545-3aecad3c6eec",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "SinergiaBonus",
-                              "persistentUuid": "d8bc5673-a450-4f47-badb-88fbc8a06acc",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "SinergiaFuentes",
-                              "persistentUuid": "1693964f-ae9c-47ef-a6a5-0cdce11b8dd4",
-                              "type": "array",
-                              "children": []
-                            },
-                            {
-                              "name": "SinergiaHabilidades",
-                              "persistentUuid": "4a4961dc-536b-450f-a52e-3e085168c589",
-                              "type": "array",
-                              "children": []
-                            },
-                            {
-                              "name": "Stat",
-                              "persistentUuid": "9c936465-ff50-45f3-885c-bdf2eb6990ff",
-                              "type": "string",
-                              "value": "CadenciaTemporal"
-                            },
-                            {
-                              "name": "TipoEfecto",
-                              "persistentUuid": "641a1e70-0aed-46b6-9385-e057e7ee16b6",
-                              "type": "string",
-                              "value": "Temporal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "acbc1a73-66c0-411c-888e-dbede6a4bda4",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "Valor",
-                              "persistentUuid": "b17196a6-6ab3-4e4b-a95f-01edf160910e",
-                              "type": "number",
-                              "value": 0.4
-                            }
-                          ]
-                        },
-                        {
-                          "folded": true,
                           "name": "FuegoVoraz",
-                          "persistentUuid": "d734837d-3214-472b-95a7-b7598f330995",
+                          "persistentUuid": "458028b1-49ea-450b-ad9a-bb5608909fa1",
                           "type": "structure",
                           "children": [
                             {
@@ -49206,7 +50181,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "6cabcbd6-a18b-4fa8-bd10-85de51267e9c",
                                       "type": "number",
-                                      "value": 10
+                                      "value": 18
                                     }
                                   ]
                                 }
@@ -49449,12 +50424,6 @@
                                   "type": "structure",
                                   "children": [
                                     {
-                                      "name": "Cadencia",
-                                      "persistentUuid": "259b6ac2-ca6d-4280-927f-2135e73b1b06",
-                                      "type": "number",
-                                      "value": 0.1
-                                    },
-                                    {
                                       "name": "DanoBasePct",
                                       "persistentUuid": "57362ed3-455c-4d5a-871b-0f5d686b422f",
                                       "type": "number",
@@ -49464,7 +50433,7 @@
                                       "name": "DanoMult",
                                       "persistentUuid": "34d351b6-1396-4c08-a43a-456d97284268",
                                       "type": "number",
-                                      "value": 0.1
+                                      "value": 0.12
                                     },
                                     {
                                       "name": "Valor",
@@ -49479,12 +50448,6 @@
                                   "type": "structure",
                                   "children": [
                                     {
-                                      "name": "Cadencia",
-                                      "persistentUuid": "b5a65244-fe6c-4789-bc21-5d7f8dccb9c6",
-                                      "type": "number",
-                                      "value": 0.2
-                                    },
-                                    {
                                       "name": "DanoBasePct",
                                       "persistentUuid": "ce5dafde-d2a7-46c0-aa7d-43f37d3213bb",
                                       "type": "number",
@@ -49494,7 +50457,7 @@
                                       "name": "DanoMult",
                                       "persistentUuid": "d5bb1fea-5bad-472f-bfbb-474d88be5a44",
                                       "type": "number",
-                                      "value": 0.2
+                                      "value": 0.22
                                     },
                                     {
                                       "name": "Valor",
@@ -49509,12 +50472,6 @@
                                   "type": "structure",
                                   "children": [
                                     {
-                                      "name": "Cadencia",
-                                      "persistentUuid": "16f1a4ba-23a6-4f8f-943d-1a71de8b4dd8",
-                                      "type": "number",
-                                      "value": 0.3
-                                    },
-                                    {
                                       "name": "DanoBasePct",
                                       "persistentUuid": "34031859-a710-46e2-981d-ba764799dce7",
                                       "type": "number",
@@ -49524,7 +50481,7 @@
                                       "name": "DanoMult",
                                       "persistentUuid": "059cf893-44d0-4a46-be9a-db02f2729e85",
                                       "type": "number",
-                                      "value": 0.25
+                                      "value": 0.28
                                     },
                                     {
                                       "name": "Valor",
@@ -49539,12 +50496,6 @@
                                   "type": "structure",
                                   "children": [
                                     {
-                                      "name": "Cadencia",
-                                      "persistentUuid": "7daaf31a-02a8-4ec0-8a84-d02827d7d2ca",
-                                      "type": "number",
-                                      "value": 0.4
-                                    },
-                                    {
                                       "name": "DanoBasePct",
                                       "persistentUuid": "a638fe55-1fe1-4ff1-bf51-02605dc49514",
                                       "type": "number",
@@ -49554,7 +50505,7 @@
                                       "name": "DanoMult",
                                       "persistentUuid": "a2b82bc9-fe4b-47ea-a289-69b470f02a94",
                                       "type": "number",
-                                      "value": 0.3
+                                      "value": 0.35
                                     },
                                     {
                                       "name": "Valor",
@@ -49873,6 +50824,12 @@
                               "value": "DanoTemporal"
                             },
                             {
+                              "name": "StatExtra",
+                              "persistentUuid": "a174a410-d197-459b-9676-2abd9b175978",
+                              "type": "string",
+                              "value": "CadenciaTemporal"
+                            },
+                            {
                               "name": "TipoEfecto",
                               "persistentUuid": "94793f11-9836-4cd9-922a-9228e9f28c98",
                               "type": "string",
@@ -49888,7 +50845,13 @@
                               "name": "Valor",
                               "persistentUuid": "992c573c-ce6a-4d67-868b-03d5b1287c45",
                               "type": "number",
-                              "value": 0.4
+                              "value": 0.25
+                            },
+                            {
+                              "name": "ValorExtra",
+                              "persistentUuid": "ed212914-2a3d-4f5e-a5cb-7f627bfd1aac",
+                              "type": "number",
+                              "value": 0.25
                             }
                           ]
                         },
@@ -50170,7 +51133,7 @@
                               "name": "Animacion",
                               "persistentUuid": "fbf97e34-e397-417c-9fef-505050ce9916",
                               "type": "string",
-                              "value": "Roca"
+                              "value": "Carril_Golpe"
                             },
                             {
                               "name": "AnimacionImpacto",
@@ -50181,6 +51144,12 @@
                             {
                               "name": "Atravesar",
                               "persistentUuid": "a7bfaa8e-4de2-45b2-a96c-2e8aff733c0d",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "a4c9a2c4-6881-43da-ba04-0cc23e45c8b1",
                               "type": "number",
                               "value": 0
                             },
@@ -50282,7 +51251,7 @@
                               "name": "Animacion",
                               "persistentUuid": "87830164-9b9f-4f6d-83e1-277d1e96ee5b",
                               "type": "string",
-                              "value": "Roca"
+                              "value": "Carril_Marca"
                             },
                             {
                               "name": "AnimacionImpacto",
@@ -50297,10 +51266,16 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "b519ef40-e02f-46c7-8fe1-ba5de763c452",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "d1f2253d-9a67-451c-a250-0f1ae8344e43",
                               "type": "number",
-                              "value": 10
+                              "value": 5
                             },
                             {
                               "name": "Giro",
@@ -50404,6 +51379,12 @@
                             {
                               "name": "Atravesar",
                               "persistentUuid": "757bfcbc-790e-461b-8aef-642780d0d1ba",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "e9022847-ea69-4a18-99fd-6b7b15d2ca75",
                               "type": "number",
                               "value": 0
                             },
@@ -50520,6 +51501,12 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "0dc1d4fb-5ded-46cb-b03f-47779efbdb83",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "5371a7e8-a052-464f-a614-753618429629",
                               "type": "number",
@@ -50632,6 +51619,12 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "ee9049db-b044-4b1a-9185-cf102902e8ac",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "58851c1d-c8a4-4bdf-a2f9-a18aa5db8282",
                               "type": "number",
@@ -50741,6 +51734,12 @@
                               "persistentUuid": "2efc62bb-efc2-435a-b8c4-90d9ff5b8cda",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "c7726cd1-29e4-4f3a-adb2-20df26918269",
+                              "type": "number",
+                              "value": 1
                             },
                             {
                               "name": "Escala",
@@ -50855,6 +51854,12 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "15dcd55d-a810-4d2e-9aaa-54813558c6f7",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "2d1315ed-6737-4b1c-8770-b570395f8580",
                               "type": "number",
@@ -50965,6 +51970,12 @@
                               "persistentUuid": "1faad95d-90f1-45c5-887d-8e5fdf47a4a4",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "32d960fa-72f7-40b6-8c82-31407e65bb58",
+                              "type": "number",
+                              "value": 1
                             },
                             {
                               "name": "Escala",
@@ -51079,6 +52090,12 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "652039df-a77e-4831-84db-ba36639681a2",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "3988ddf7-adb7-42e1-8922-3d102b2a34e4",
                               "type": "number",
@@ -51176,7 +52193,7 @@
                               "name": "Animacion",
                               "persistentUuid": "e52bb099-d310-4c7b-b8d3-1ec74dcc7ac4",
                               "type": "string",
-                              "value": "Roca"
+                              "value": "Raiz_Golpe"
                             },
                             {
                               "name": "AnimacionImpacto",
@@ -51187,6 +52204,12 @@
                             {
                               "name": "Atravesar",
                               "persistentUuid": "a2667923-ee89-412b-a5c8-3dd6e991ee47",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "279c4f64-eaf2-4040-b9a3-42c49f3ec67b",
                               "type": "number",
                               "value": 0
                             },
@@ -51287,7 +52310,7 @@
                               "name": "Animacion",
                               "persistentUuid": "37d9e8bf-e20c-4b5e-97dc-6e35e49a9a24",
                               "type": "string",
-                              "value": "RocaImpacta"
+                              "value": "Raiz_Marca"
                             },
                             {
                               "name": "AnimacionImpacto",
@@ -51302,10 +52325,16 @@
                               "value": 0
                             },
                             {
+                              "name": "Bloqueable",
+                              "persistentUuid": "b33bedb9-acfe-41f6-a2a3-03e1128112e3",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
                               "name": "Escala",
                               "persistentUuid": "5f5fe953-8a0d-4a4b-8d37-5da31722ca24",
                               "type": "number",
-                              "value": 6
+                              "value": 3
                             },
                             {
                               "name": "Giro",
@@ -51409,6 +52438,12 @@
                             {
                               "name": "Atravesar",
                               "persistentUuid": "09dbeb2b-1348-453d-89a7-c0d40d47af82",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "775d10cf-4f4f-4329-8e16-83b9a8ffd908",
                               "type": "number",
                               "value": 0
                             },
@@ -51523,6 +52558,12 @@
                               "persistentUuid": "cc75df4f-ff12-4614-8737-9434eac2a02a",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "d852dd9d-541f-4535-9052-e54e72754b62",
+                              "type": "number",
+                              "value": 1
                             },
                             {
                               "name": "Escala",
@@ -55661,13 +56702,13 @@
                       "name": "YBase",
                       "persistentUuid": "faa3cb54-1249-42a2-82bf-947aae020e36",
                       "type": "number",
-                      "value": 1150
+                      "value": 150
                     },
                     {
                       "name": "YMax",
                       "persistentUuid": "1ea108e7-d2d2-498c-8087-1e966abfceaa",
                       "type": "number",
-                      "value": 1224
+                      "value": 330
                     },
                     {
                       "name": "ZOrder",
@@ -58118,6 +59159,12 @@
                     {
                       "name": "EnergiaGuerra",
                       "persistentUuid": "4af81a9d-c926-4ac6-bd04-bc4bccd0fa34",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MonedasRecogidas",
+                      "persistentUuid": "9393d54a-983b-49a7-9f20-b83cc4800fe1",
                       "type": "number",
                       "value": 0
                     },
@@ -63208,6 +64255,31 @@
                   "persistentUuid": "30d61e98-f8e5-4f1b-b6c9-6096faaf002c",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "AtraccionGravitatoria",
+                      "persistentUuid": "87ddf6ab-2ba2-4ad0-bd00-1ddd7590f952",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Neutro",
+                          "persistentUuid": "fdd8cfab-94d6-4786-b5a6-a1b1cbd296ee",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Tiempo",
+                          "persistentUuid": "1b5a2e7c-5aef-4c72-a436-685b141c3fdb",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Valor",
+                          "persistentUuid": "ca23079e-3722-4682-b66c-40cfc73f2eac",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
                     {
                       "folded": true,
                       "name": "CadenciaTemporal",
@@ -71264,6 +72336,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Bloqueable",
+                      "persistentUuid": "a1ce63f1-b3c3-4613-8062-723a8fe31084",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "DanoBase",
                       "persistentUuid": "a81a97fe-1b20-468b-8ba9-891d421ff7a9",
                       "type": "number",
@@ -71839,6 +72917,1170 @@
                           {
                             "x": 10,
                             "y": 22
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Carril_Marca",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.2,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_marca_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_marca_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_marca_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_marca_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_marca_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Carril_Golpe",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "carril_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Raiz_Marca",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_marca_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Raiz_Golpe",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_golpe_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_golpe_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 13
+                          },
+                          {
+                            "x": 48,
+                            "y": 49
+                          },
+                          {
+                            "x": 16,
+                            "y": 49
                           }
                         ]
                       ]
@@ -73014,11 +75256,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -73886,11 +76142,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -75062,11 +77332,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -76011,11 +78295,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -84831,11 +87129,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -85898,11 +88210,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -87384,11 +89710,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -88181,11 +90521,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -89116,11 +91470,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -89860,11 +92228,25 @@
               "effectType": "Outline",
               "name": "Elites",
               "doubleParameters": {
-                "padding": 5,
-                "thickness": 10
+                "padding": 4,
+                "thickness": 2.5
               },
               "stringParameters": {
                 "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
               },
               "booleanParameters": {}
             }
@@ -111669,6 +114051,17 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "EffectCapability::EffectBehavior::EnableEffect"
+                                  },
+                                  "parameters": [
+                                    "Grp_Enemigos",
+                                    "Effect",
+                                    "\"ElitesBrillo\"",
+                                    "yes"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "PlaySound"
                                   },
                                   "parameters": [
@@ -131814,6 +134207,18 @@
                   "comment": "TipoEfecto Temporal: Stat = efecto en Efectos; Valor y Duracion (segundos, refresca)."
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "StatExtra/ValorExtra (opcional): un segundo efecto temporal con la misma Duracion (Sobrecarga: dano + cadencia)."
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -131846,6 +134251,45 @@
                         "Temporal.Jugador.Efectos[VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Stat)].Tiempo",
                         "=",
                         "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Duracion"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].StatExtra",
+                            "!=",
+                            "\"\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Efectos[VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].StatExtra)].Valor",
+                            "=",
+                            "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].ValorExtra"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Efectos[VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].StatExtra)].Tiempo",
+                            "=",
+                            "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Duracion"
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -133734,17 +136178,6 @@
                         "=",
                         "Jugador.ArmaActual.Stats.Dano * ConfigGame.Combate.Mejoras.DB.Resonancia.Niveles[Temporal.Jugador.Mejoras.NivelPorMejora.Resonancia - 1].DanoBasePct"
                       ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "StatsFinales.Mods.Cadencia",
-                        "+",
-                        "ConfigGame.Combate.Mejoras.DB.Resonancia.Niveles[Temporal.Jugador.Mejoras.NivelPorMejora.Resonancia - 1].Cadencia"
-                      ]
                     }
                   ]
                 },
@@ -133758,7 +136191,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Pasivas: Cosecha de Guerra suma dano por carga; Atraccion Gravitatoria usa MultiplicadorVelocidad (independiente de FactorHabilidad del Lanzallamas)."
+                  "comment": "Pasivas: Cosecha de Guerra y Atraccion Gravitatoria suman dano por carga; la velocidad temporal queda en VelocidadTemporal (sin fuente activa)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -133773,6 +136206,17 @@
                         "StatsFinales.Mods.DanoMult",
                         "+",
                         "Temporal.Jugador.Efectos.CosechaGuerra.Valor * ConfigGame.Combate.Mejoras.DB.CosechaGuerra.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.CosechaGuerra - 1)].DanoPorCarga"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Jugador",
+                        "StatsFinales.Mods.DanoMult",
+                        "+",
+                        "Temporal.Jugador.Efectos.AtraccionGravitatoria.Valor * ConfigGame.Combate.Mejoras.DB.AtraccionGravitatoria.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AtraccionGravitatoria - 1)].DanoPorCarga"
                       ]
                     },
                     {
@@ -134631,7 +137075,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Atraccion: al recoger, fija +VelocidadBonus y reinicia Duracion (refresca, no acumula). El apagado lo hace 5.1."
+                  "comment": "Atraccion: cada moneda recogida suma una carga (+DanoPorCarga) hasta MaxCargas y reinicia Duracion. El apagado lo hace 5.1."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -134641,7 +137085,7 @@
                         "value": "NumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Combate.Eventos.Recogidas",
+                        "Temporal.Combate.Eventos.MonedasRecogidas",
                         ">",
                         "0"
                       ]
@@ -134663,9 +137107,9 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Jugador.Efectos.VelocidadTemporal.Valor",
+                        "Temporal.Jugador.Efectos.AtraccionGravitatoria.Valor",
                         "=",
-                        "ConfigGame.Combate.Mejoras.DB.AtraccionGravitatoria.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AtraccionGravitatoria - 1)].VelocidadBonus"
+                        "min(ConfigGame.Combate.Mejoras.DB.AtraccionGravitatoria.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AtraccionGravitatoria - 1)].MaxCargas, Temporal.Jugador.Efectos.AtraccionGravitatoria.Valor + Temporal.Combate.Eventos.MonedasRecogidas)"
                       ]
                     },
                     {
@@ -134673,7 +137117,7 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Jugador.Efectos.VelocidadTemporal.Tiempo",
+                        "Temporal.Jugador.Efectos.AtraccionGravitatoria.Tiempo",
                         "=",
                         "ConfigGame.Combate.Mejoras.DB.AtraccionGravitatoria.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AtraccionGravitatoria - 1)].Duracion"
                       ]
@@ -134874,6 +137318,16 @@
                       },
                       "parameters": [
                         "Temporal.Combate.Eventos.EnergiaGuerra",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Eventos.MonedasRecogidas",
                         "=",
                         "0"
                       ]
@@ -135311,6 +137765,33 @@
                             "Temporal.Combate.Recompensas.Colectables.TipoTemp",
                             "=",
                             "Grp_Colectables.Colectable.Tipo"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Recompensas.Colectables.TipoTemp",
+                            "=",
+                            "\"Moneda\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Eventos.MonedasRecogidas",
+                            "+",
+                            "1"
                           ]
                         }
                       ]
@@ -159049,6 +161530,17 @@
                             "Extra.Control.Listo",
                             "=",
                             "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "ProyectilesEnemigos",
+                            "Extra.Combate.Bloqueable",
+                            "=",
+                            "ConfigGame.Combate.Proyectiles.DB[Temporal.Combate.Proyectiles.TipoTemp].Bloqueable"
                           ]
                         }
                       ],
@@ -197341,6 +199833,16 @@
                     "  setT(rs, R.tRampa, 1);",
                     "}",
                     "",
+                    "// Detiene la pista del canal aunque aun este cargando: el motor ignora stop() sobre un sonido sin cargar y sonaria",
+                    "// al terminar (tipico en movil). Se silencia y se vuelve a detener en cuanto intente sonar.",
+                    "function silenciar(rs, ch) {",
+                    "  const viejo = rs.getSoundManager().getMusicOnChannel(ch);",
+                    "  if (!viejo) return;",
+                    "  viejo.setVolume(0);",
+                    "  viejo.once(\"play\", () => viejo.stop());",
+                    "  viejo.stop();",
+                    "}",
+                    "",
                     "const M = {",
                     "  // Escena nueva: reconcilia el estado persistente con el motor y refleja en Temporal.Musica.",
                     "  sincronizar(rs) {",
@@ -197369,7 +199871,7 @@
                     "    const o = temporal(rs, R.tObjetivo);",
                     "    const id = o ? o.getAsString() : \"\";",
                     "    const ch = canal(rs);",
-                    "    if (P.sonando) S.stopMusicOnChannel(rs, ch);",
+                    "    silenciar(rs, ch);",
                     "    P.sonando = false; P.rampa = null; setT(rs, R.tRampa, 0);",
                     "    const c = cfg(rs, id);",
                     "    if (id && c.recurso) {",
@@ -198205,7 +200707,6 @@
           "colorG": 233,
           "colorR": 184,
           "creationTime": 0,
-          "folded": true,
           "name": "3) Cono y dano directo",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -210551,6 +213052,81 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Bloqueo: las hojas destruyen proyectiles enemigos con Extra.Combate.Bloqueable = 1 (por tipo en Proyectiles.DB.Bloqueable). Pasan al estado Destruir (animacion de impacto y luz)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "HojaHades",
+                    "ProyectilesEnemigos",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "ProyectilesEnemigos",
+                    "Extra.Control.Estado",
+                    "!=",
+                    "\"Destruir\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "ProyectilesEnemigos",
+                    "Extra.Control.Estado",
+                    "!=",
+                    "\"Destruido\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "ProyectilesEnemigos",
+                    "Extra.Combate.Bloqueable",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringObjectVariable"
+                  },
+                  "parameters": [
+                    "ProyectilesEnemigos",
+                    "Extra.Control.Estado",
+                    "=",
+                    "\"Destruir\""
+                  ]
+                }
+              ]
             }
           ],
           "parameters": []
@@ -212078,6 +214654,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "Helper) Tirada de critico",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -212107,6 +214684,7 @@
               "comment": "Fuentes que pueden critar: ConfigGame.Combate.Critico.Fuentes[Habilidad] = 1 (nueva fuente = una entrada + una llamada). Probabilidad: Jugador.StatsFinales.Stats.ProbCritico (ProbBase + Bonos.CriticoBonus). Salida: Cantidad x Mult y PeticionDano.Critico = 1 (lo consume Combate_DanoPeticion y lo resetea en 1.12)."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -213482,6 +216060,593 @@
           ]
         }
       ]
+    },
+    {
+      "associatedLayout": "Menu Principal",
+      "name": "Menu_Creditos",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Creditos tipo Star Wars. Bloques de texto en MenuData.Creditos.Crawl.Bloques (Clave de Textos, Color, Escala, Espacio). Perspectiva falsa: cada bloque avanza por un plano; K = Focal / (Focal + distancia) da su escala y su altura."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "2) Medir: un fotograma despues de crear, apila los bloques por Indice segun su alto real."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Construido",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Medido",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Medido",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Idx",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Acum",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Repeat",
+              "repeatExpression": "VariableChildCount(MenuData.Creditos.Crawl.Bloques)",
+              "conditions": [],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Indice",
+                        "=",
+                        "Temporal.UI.Creditos.Idx"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Offset",
+                        "=",
+                        "Temporal.UI.Creditos.Acum"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Creditos.Acum",
+                        "+",
+                        "TextoCreditos.Height() * TextoCreditos.Escala + MenuData.Creditos.Crawl.Bloques[Temporal.UI.Creditos.Idx].Espacio"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Creditos.Idx",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "1) Crear: al entrar en Creditos, un texto por bloque (fuera de pantalla e invisible hasta medir)."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "=",
+                "\"Creditos\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Construido",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Construido",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Medido",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Scroll",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Idx",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Repeat",
+              "repeatExpression": "VariableChildCount(MenuData.Creditos.Crawl.Bloques)",
+              "conditions": [],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "TextoCreditos",
+                        "0",
+                        "-3000",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Text",
+                        "=",
+                        "Textos.Activo[VariableString(MenuData.Creditos.Crawl.Bloques[Temporal.UI.Creditos.Idx].Clave)]"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::ChangeColor"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "MenuData.Creditos.Crawl.Bloques[Temporal.UI.Creditos.Idx].Color"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Indice",
+                        "=",
+                        "Temporal.UI.Creditos.Idx"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Escala",
+                        "=",
+                        "MenuData.Creditos.Crawl.Bloques[Temporal.UI.Creditos.Idx].Escala"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "=",
+                        "MenuData.Creditos.Crawl.ZOrder"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoCreditos",
+                        "Opacity",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Creditos.Idx",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "3) Avance: el desplazamiento vuelve a 0 cuando el ultimo bloque se ha desvanecido en el horizonte."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "=",
+                "\"Creditos\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Medido",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.Vel",
+                    "=",
+                    "MenuData.Creditos.Crawl.Velocidad"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.Vel",
+                    "=",
+                    "MenuData.Creditos.Crawl.Velocidad * MenuData.Creditos.Crawl.Acelerar"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.Scroll",
+                    "+",
+                    "Temporal.UI.Creditos.Vel * TimeDelta()"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.Scroll",
+                    ">",
+                    "Temporal.UI.Creditos.Acum + MenuData.Creditos.Crawl.Entrada + MenuData.Creditos.Crawl.Focal * (1 / MenuData.Creditos.Crawl.EscalaMin - 1)"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.Scroll",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "TextoCreditos",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Creditos.K",
+                    "=",
+                    "MenuData.Creditos.Crawl.Focal / (MenuData.Creditos.Crawl.Focal + max(Temporal.UI.Creditos.Scroll - TextoCreditos.Offset - MenuData.Creditos.Crawl.Entrada, -MenuData.Creditos.Crawl.Focal * 0.6))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoCreditos",
+                    "Scale",
+                    "=",
+                    "TextoCreditos.Escala * min(Temporal.UI.Creditos.K, MenuData.Creditos.Crawl.EscalaMax)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetX"
+                  },
+                  "parameters": [
+                    "TextoCreditos",
+                    "=",
+                    "MenuData.Creditos.Crawl.CentroX - TextoCreditos.Width() / 2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetY"
+                  },
+                  "parameters": [
+                    "TextoCreditos",
+                    "=",
+                    "MenuData.Creditos.Crawl.HorizonteY + (MenuData.Creditos.Crawl.BaseY - MenuData.Creditos.Crawl.HorizonteY) * Temporal.UI.Creditos.K"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoCreditos",
+                    "Opacity",
+                    "=",
+                    "255 * clamp((Temporal.UI.Creditos.K - MenuData.Creditos.Crawl.EscalaMin) / MenuData.Creditos.Crawl.Fade, 0, 1)"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "4) Salir: al dejar Creditos se borran los textos."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "!=",
+                "\"Creditos\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Construido",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "TextoCreditos",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Construido",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.Creditos.Medido",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -213535,9 +216700,6 @@
       {
         "folderName": "Combate",
         "children": [
-          {
-            "itemName": "Combate_TiradaCritico"
-          },
           {
             "folderName": "Enemigos",
             "children": [
@@ -213593,6 +216755,9 @@
           {
             "folderName": "Dano",
             "children": [
+              {
+                "itemName": "Combate_TiradaCritico"
+              },
               {
                 "itemName": "Combate_Dano"
               },
@@ -213680,6 +216845,9 @@
               },
               {
                 "itemName": "Interfaz_Indicadores"
+              },
+              {
+                "itemName": "Menu_Creditos"
               }
             ]
           },
@@ -230041,14 +233209,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 0,
-          "height": 864,
+          "height": 600,
           "layer": "UI",
           "name": "PausaFondo",
           "opacity": 0,
           "persistentUuid": "8b02f484-0db7-4cdd-8f44-f8f8e4e50c85",
           "width": 480,
           "x": 128,
-          "y": 256,
+          "y": 400,
           "zOrder": 9,
           "numberProperties": [],
           "stringProperties": [],
