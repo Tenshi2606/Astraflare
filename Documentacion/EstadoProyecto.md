@@ -1,0 +1,134 @@
+# Astraflare — Estado del proyecto
+
+Última revisión: 2026-12-11 (fluidez y control).
+
+Categorías (no se mezclan):
+1. **Bugs confirmados:** causa demostrada en el archivo **y** reproducida en el juego.
+2. **Bugs potenciales:** hay evidencia en el archivo, pero falta la prueba o la causa no está demostrada.
+3. **Herramientas de debug:** atajos intencionados para pruebas. No son bugs.
+4. **Pendientes de auditoría:** zonas sin revisar o sin verificar.
+5. **Mejoras técnicas recomendadas:** cambios opcionales, no son errores.
+
+Un bug pasa a **Corregido** solo tras una revisión.
+
+## 1. Bugs confirmados
+Ninguno por ahora.
+
+## 2. Bugs potenciales pendientes de verificar
+
+### P1. Las migraciones de guardado v2 y v3 nunca se ejecutan
+- **Ubicación:** `Sistema_Guardado`, paso "6) Migraciones encadenadas".
+- **Evidencia en el archivo:**
+  - `Guardado.Config.VersionActual = 1`.
+  - Los bloques de migración exigen `Guardado.Config.VersionActual >= 2` y `>= 3`.
+  - Al guardar se hace `Perfil.Version = VersionActual`, es decir, 1.
+- **Impacto probable:** un guardado antiguo con la mejora `"Daño"` no copiaría su nivel a `"Dano"` (ID actual en `Datos.MejorasPermanentes.DB`).
+- **Falta para confirmar:** prueba con un guardado antiguo; saber si existen guardados reales anteriores a v3 (si no, impacto nulo); decidir la versión correcta del formato.
+
+### P2. La mejora permanente Suerte multiplica los drops por 7 en el nivel 1 — **Corregido** (probado en el juego, 2026-12-11)
+- **Ubicación:** `Datos.MejorasPermanentes.DB.Suerte`; se lee en `Game` > "3) Puentes Sincronizar" (bono = `ValorPorNivel * NivelActual`), `Stats.Suerte = 1 + SuerteBonus` y `Recompensas_Drops` > "Aplicar Suerte" (`min(100, Chance * Stats.Suerte)`).
+- **Causa (verificada en el archivo):** `ValorPorNivel = 6` daba x7 / x13 / x19 en los niveles 1 a 3.
+- **Cambio:** `ValorPorNivel 6 → 0.06`, `EscalaUI 1 → 100`, `Unidad "" → "%"` (mismo patrón que `Dano`). Ahora x1.06 / x1.12 / x1.18 y el menú muestra "+6%". Backup: `Backups/Astraflare_20261211_0615.json`.
+- **Guardado:** compatible; solo se guarda `NivelActual`, el bono se recalcula al iniciar `Game`.
+- **Falta:** prueba en el juego (menú muestra +6%/+12%/+18%; tasa de drops razonable) y validar el balance (+18% relativo al máximo puede quedarse corto).
+
+### P3. El tick de Quemadura usa el daño de la primera instancia — **Corregido** (Fase 2 validada en el juego, 2026-12-11)
+- **Resolución:** el tick DoT de `Combate_Dano` va ahora dentro de "Para cada objeto" (una petición por instancia).
+- **Ubicación:** `Combate_Dano` > "Aplicar daño", evento de tick de Quemadura.
+- **Evidencia en el archivo:**
+  - El evento no tiene "Para cada objeto".
+  - Fija `PeticionDano.Cantidad = Grp_Enemigos.Stats.Estados.QuemaduraDano` con varias instancias seleccionadas (se lee la primera).
+  - El Link a `Combate_DanoPeticion` aplica ese valor a todas.
+- **Impacto probable:** solo si las quemaduras activas tienen distinto daño (por ejemplo, si `DanoMult` cambió entre aplicaciones).
+- **Falta para confirmar:** prueba con varios enemigos quemados con distinto `QuemaduraDano`.
+- **Corrección propuesta (si se confirma):** envolver el tick en "Para cada objeto Grp_Enemigos".
+- **Decisión 2026-12-11:** no se parchea aislado; se resuelve dentro de la Fase 2 (DoT centralizado) de `PlanImplementacion.md`.
+
+### P4. Los niveles 2 y 3 de Suerte cuestan 0 monedas — **Corregido** (probado en el juego, 2026-12-11)
+- **Ubicación:** `Menu_SelectorMejoras` > "1) Coste de mejoras (fuente unica)".
+- **Evidencia en el archivo:** coste = `floor(CostoBase * pow(MultiplicadorCosto, NivelActual))` y `Suerte.MultiplicadorCosto = 0` → 500, 0, 0.
+- **Falta para confirmar:** comprobar en el menú que el nivel 2 sale gratis y la intención de diseño. `Revivir` también tiene 0 pero su máximo es 1, así que no le afecta.
+- **Corrección:** aplicado `MultiplicadorCosto 0 → 1.5` (500, 750, 1125), decisión de Tenshi. Backup previo: `Backups/*_preP4.json`.
+
+### P5. Seis expresiones leen datos de Fuego Voraz en la entrada de Explosión Nuclear — **Corregido** (probado en el juego, 2026-12-11)
+- **Ubicación:** `Jugador_Control` (FactorHabilidad, `ReduccionPenalizacion`), 3 acciones `PeticionDano.Quema = ...QuemaDuracion` fuera de `Habilidad_Lanzallamas`, `Combate_Enemigos` 1 (`ExplosionRadio`, `ExplosionDano`).
+- **Evidencia en el archivo:** usan `ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].<campo>` (antes `EsferaExplosionAmpliada`); esos campos solo existen en `DB.FuegoVoraz.Niveles`. `Habilidad_Lanzallamas` 5 usa correctamente `DB.FuegoVoraz`.
+- **Impacto probable:** valor 0 → sin reducción de penalización de movimiento, quemadura de duración 0 en esas rutas y explosión de radio/daño 0.
+- **Falta para confirmar:** prueba con Fuego Voraz nv1-3. **Corrección aplicada (decisión de Tenshi):** `ExplosionNuclear` → `FuegoVoraz` en las 6 expresiones; todos los campos existen en `DB.FuegoVoraz.Niveles`.
+
+## 3. Herramientas de debug
+Atajos de teclado intencionados. Solo se disparan con teclado físico (PC, web, o Android con teclado). Todos usan "Tecla de texto pulsada" + "Disparar una vez". Ninguno está desactivado.
+
+| ID | Escena > grupo | Tecla | Efecto |
+|---|---|---|---|
+| D1 | `Menu Principal` > "0) Debugs Temporales" | E | `Perfil.Economia.MonedasTotales += 1000` y `Guardado.SolicitudGuardado = 1`. |
+| D2 | `Menu Principal` > "0) Debugs Temporales" | Y | Transición de menú a "Opciones", efecto "Cortina". |
+| D3 | `Menu Principal` > "0) Debugs Temporales" | U | Transición de menú a "Jugar", efecto "Fundido". |
+| D4 | `Menu Principal` > "0) Debugs Temporales" | I | Transición de menú a "Opciones", efecto "Iris". |
+| D5 | `Game` > "A) BASE Y DEPURACION" | E | `Temporal.Partida.Progreso.Distancia += 300` y `Jugador.ArmaActual.Stats.Dano += 50`. |
+| D6 | `Game` > "A) BASE Y DEPURACION" | R | `Jugador.Barra.Energia += 100`. |
+
+Notas:
+- **D1 es el más delicado:** escribe en `Perfil` y pide guardado, así que las 1000 monedas **quedan persistidas** en el guardado ("PartidaGuardada"/"MiProgreso"). No se revierte al cerrar el juego.
+- D2 a D4 solo escriben `Escenario.Transiciones.Solicitud.{Destino, Modo, Efecto}`; sirven para probar los efectos de transición.
+- D5 y D6 solo afectan a la partida en curso. Las transiciones (D2 a D4) y D5/D6 no tocan el guardado directamente.
+- Los comentarios de D5/D6 dicen "Debug desactivado" y "+10 daño", pero los eventos están activos y la acción suma +50. Es un comentario desactualizado, no un fallo de lógica.
+- Antes de una build de publicación, desactivar o retirar D1 a D6 (ver M1).
+
+## 4. Pendientes de auditoría
+- [ ] **A1. Enemigos:** rol, IA y ataques de cada entrada de `ConfigGame.Combate.Enemigos.DB` (Abrojo_Alfa, Abrojo_Beta, Enemigo_Plantilla, Flor_Explosiva, Gravitator, Hexaptero_Esmeralda, Meteoro, Phantasma, Polilla_Espiral, Tronco). Confirmar que `Enemigo_Plantilla` no aparece en partida.
+- [ ] **A2. Jefes:** lista de jefes por escenario (`Datos.Escenarios.DB[esc].Bosses`), objetos `Nave` y `BroteGuardian` (`Grp_Bosses`), ataques, fases y recompensa.
+- [ ] **A3. Tiers:** contenido de `Datos.Escenarios.DB[esc].Tiers` por escenario, condiciones de avance (distancia y `KillsRequeridas`) y curva de dificultad.
+- [ ] **A4. Base de habilidades posiblemente duplicada:** `Datos.HabilidadesDB` y `ConfigGame.Combate.Habilidades.DB` tienen las mismas claves. Verificar si duplican datos o cumplen roles distintos (menú frente a combate).
+- [ ] **A5. Escenario `Test`:** confirmar que no es accesible para el jugador.
+- [ ] **A6. `Efectos_Luces`:** lógica y topes de instancias.
+- [ ] **A7. `Jugador_HabilidadesMejoras`:** selección de cartas y evoluciones.
+
+## 5. Mejoras técnicas recomendadas
+- **M1. Bandera de debug:** agrupar D1 a D6 bajo una sola condición (propuesta nueva: una variable global de debug que no exista hoy en el proyecto) o desactivar los grupos antes de publicar.
+- **M2. Comentarios de debug en `Game`:** actualizarlos para que digan lo que hacen los eventos (activos, +50 de daño).
+- **M3. Versión del formato de guardado:** decidir el valor correcto de `Guardado.Config.VersionActual` (relacionado con P1).
+- **M4. Revisión de traducciones:** hecha 2026-12-11 (2 claves huérfanas borradas: `Btn_Idioma`, `UI_SiguienteNivel`).
+- **M5. Portugués:** añadido 2026-12-11 (`Textos.pt` + selector existente). Prueba en el juego pendiente; revisar textos largos en pt.
+- **M6. Habilidades nuevas, pendientes de Tenshi:** iconos de carta (copia del de Esferas), texturas placeholder (Espina, círculo de marcas), balance, no hay mejora de "daño de contacto" (solo sinergia de Cadencia), la Plaga no envenena jefes por contagio.
+- **M7. Revisión QoL 2026-12-11 (solo lectura, sin cambios):** (a) Esferas Ígneas y Hojas de Hades siguen amontonándose según Tenshi; no se halla la causa leyendo eventos (bug potencial; prueba pendiente), (b) menú Opciones solo tiene Sonido/Créditos: faltan filtro CRT, vibración, modo de control (Arrastre/Joystick), sacudida de cámara, (c) Derrota/Victoria sin botón de reintentar, (d) `LockBotones` 0,3 s tras cada botón ignora toques rápidos, (e) `MenuAmbiente.mp3` SÍ se usa vía `Datos.Musica.Defecto.Menu` (corregido 2026-12-11). Resuelto 2026-12-11 (prueba pendiente): (a) órbitas rehechas, (b) opción Filtro CRT, (c) Derrota/Victoria vuelven al mapa. También resuelto 2026-12-11 (prueba pendiente): submenú Opciones > General (Filtro CRT + Vibración); el modo de control se quitó de Opciones por decisión de Tenshi (queda Arrastre fijo). Siguen abiertos: sacudida de cámara, `LockBotones`.
+- **M8. Música:** solo `MenuAmbiente` tiene audio; falta asignar `Recurso` a Nivel_*/Boss_*; Habilidades/Mejoras cortan la música (propuesta: usar `MenuAmbiente` en `Datos.Musica.Estados`).
+
+## Decisiones
+- 2026-12-11: aprobada la estructura `CLAUDE.md` (reglas), `Documentacion/Arquitectura.md` (mapa técnico) y `Documentacion/EstadoProyecto.md` (estado). Nombre oficial: Astraflare.
+- 2026-12-11: los atajos E/R de `Game` y E/Y/U/I de `Menu Principal` son herramientas de debug, no bugs.
+- 2026-12-11 (selector): `Datos.Escenarios.DB[Id]` tiene dos flags nuevos en TODAS las entradas: `Oculto` (1 = no se dibuja nodo, ruta ni etiqueta en `Menu_SelectorMapa`; Cueva, Test y Abismo = 1 para ocultarlos sin perder datos, para verlos poner 0) y `SoloAviso` (1 = Aceptar no entra en Game, solo `sfx_error`; Proximamente = 1). Nuevo escenario `Proximamente` (X360 Y450, `DesbloqueadoInicial` 0, se desbloquea al vencer a Bosque porque está en `Bosque.SiguienteDesbloqueo`, último de la lista). Scroll vertical conservado (`Alto` 3000): Bosque Y2800, Proximamente Y2350. Nombres ES/EN/PT: Test Abismo, Test General, Test Cueva.
+- 2026-12-11 (juego): `ConfigGame.Combate.Tiempo.Escalas.General = 0` (el menú General no existía en las escalas). `Combate_Generador` 3.8 borra las luces `VFX_LuzUniversal` ligadas a `ProyectilesJugador` antes de borrarlos. Fondos `BG_*`: ancho 800 → 720 y `ConfigGame.AudioCamara.Ambiente.Creacion.X` -32 → 0 (la textura mide 720: sobraban 80 px que repetían el borde). Sigue abierto: las texturas de 1588 px de alto no enlazan en vertical (arte).
+- 2026-12-11 (jefes): los presets `ConfigGame.Combate.Bosses.VFX.Presets.*` tienen `Sonido` (clave: CanonGrande, CanonPequeno, Espinas, Roca o "") y `Volumen`. `Efectos_Feedback` 4.9.2 reproduce el WAV de cada clave al crear el VFX, con antirrepetición `ConfigGame.AudioCamara.Sonido.Intervalos.<Clave>` / `Temporal.Sonido.Ultimo<Clave>`. Una clave nueva requiere su evento (el recurso de audio no puede ser dinámico). DisparoCanonGrande/Pequeno: `Adelante` 30 y `Centrar` 0 (antes +30 fijo hacia abajo, quedaba dentro del cañón cuando apuntaba arriba en Meteoros). El disparo pasivo de la Nave usa `EsferaCanonGrande` (copia de EsferaEnergia, velocidad 850). Generador de los WAV: `Herramientas/generar_sfx_jefes.js` (Node). Panel de escenarios: ajuste de línea a `Panel.Ancho - 2 * Panel.MargenTexto` (40).
+
+## Registro de revisiones
+| Fecha | Tipo | Alcance | Resultado |
+|---|---|---|---|
+| 2026-12-11 | Auditoría (sesión anterior) | Referencias a variables, objetos, traducciones, presets de feedback y sonidos | Consistentes. Hallazgos que hoy son P1 a P3 y D1 a D6. |
+| 2026-12-11 | Inspección de solo lectura | Arquitectura y evidencia de P1 a P3 | Evidencia en el archivo; ninguno probado en el juego. |
+| 2026-12-11 | Inspección de solo lectura | Grupos de debug de `Menu Principal` y `Game` | Documentados D1 a D6 con sus acciones exactas. |
+| 2026-12-11 | Implementación | P2 Suerte: `ValorPorNivel`, `EscalaUI`, `Unidad` en `Datos.MejorasPermanentes.DB.Suerte` | JSON válido, diff de 3 valores, sin cambios de referencias. Prueba en el juego pendiente. Detectado P4. |
+| 2026-12-11 | Implementación | P4: `Datos.MejorasPermanentes.DB.Suerte.MultiplicadorCosto` 0 → 1.5 | JSON válido, diff de 1 valor. Prueba en el juego pendiente. |
+| 2026-12-11 | Auditoría (Fase 0) | Dependencias de las 6 fases de `PlanImplementacion.md` | Mapa en `MapaDependencias.md`. Sin bugs nuevos. Hallazgos: 2 quemaduras distintas, carga solo por impactos de proyectil, contadores de menú en la misma posición. |
+| 2026-12-11 | Implementación (Fase 1) | Renombrado de 7 claves de `ConfigGame.Combate.Mejoras.DB` y todas sus referencias | JSON válido y con formato idéntico; 0 referencias viejas; NivelPorMejora = claves DB; iconos, textos es/en, sinergias y patrones resuelven; Links intactos. Detectado P5. Prueba en el juego pendiente. Sin backup (preferencia: cada 5 cambios; van 2 desde `_preP4`). |
+| 2026-12-11 | Implementación | P5: 6 expresiones de Fuego Voraz apuntan ahora a `DB.FuegoVoraz` | JSON válido, diff de 6 textos. Prueba en el juego pendiente. Cambios desde último backup: 3. |
+| 2026-12-11 | Implementación (Fase 2) | Sistema DoT centralizado: `ConfigGame.Combate.Estados.DB` (Quemadura, Veneno, Sangrado), `PeticionDano.Estado/EstadoDano`, ticks por instancia en `Combate_Dano` (enemigos y bosses), flotantes por tipo (naranja/verde/rojo), Venganza Ígnea nv2 migrada, limpiezas | JSON válido y con formato idéntico; 0 referencias a `QuemaduraT/Tick/Dano`, `Represalia.QuemaduraIntervalo/Duracion` (borradas, ahora en DB); textos es/en añadidos. Backup `_0652_preF2` (contador a 0). Prueba en el juego pendiente. Piezas de jefe: sin DoT. |
+| 2026-12-11 | Prueba en el juego (Tenshi) | Fases 1 y 2 | Funcionan. Fases 1 y 2 validadas; P3 corregido. |
+| 2026-12-11 | Implementación (Fase 3) | Carga de habilidad por daño efectivo: `ConfigGame.Combate.Carga` (`PorHabilidad`, `MultBoss`), `PeticionDano.Carga`, cálculo en `Combate_DanoPeticion` (enemigos, bosses, piezas); quitada la carga por impacto de `Jugador_Disparos` 2.2 | JSON válido y con formato idéntico; variables nuevas declaradas; Links intactos; Reacción en Cadena y Enfriamiento Ardiente sin cambios. Backup `_0714_preF3` (contador a 0). Prueba en el juego pendiente. |
+| 2026-12-11 | Prueba en el juego (Tenshi) | P2, P4, P5 | Funcionan. Corregidos. |
+| 2026-12-11 | Implementación (Fases 4, 5 y 6) | F4 desbloqueo → selector con cámara y pop; F5 alerta "¡ALERTA!" antes de todo jefe; F6 posiciones por menú de icono y contadores | JSON válido y con formato idéntico; variables, objeto `TextoAlertaBoss` (con carpeta) y textos es/en declarados; Links intactos. Sin backup nuevo (1 lote desde `_0714_preF3`). Prueba en el juego pendiente. |
+| 2026-12-11 | Implementación (fluidez y control) | Delta del jugador sin hitstop, suavizado `1-exp`, joystick 750/0.6, modo Arrastre 1:1 (por defecto), gracia al reanudar 0.8 s, pausa automática al minimizar (JsCode vía registro); plantillas `Boss_Plantilla` y `Enemigo_Plantilla` completadas con las variables que ya tienen todos los jefes/enemigos; 3 comentarios obsoletos de la primitiva Disparo | JSON válido y con formato idéntico; variables nuevas declaradas; helper JS probado con node (marca y consumo). Backup `_0811_preFeel`. Prueba en el juego pendiente (sobre todo el modo Arrastre en móvil y la pausa al minimizar en Android). |
+| 2026-12-11 | Implementación (jefes, decisión de Tenshi) | Nave: E5 Meteoros → primitiva nueva `LluviaEnemigos` (CreateByName en `Grp_Enemigos`, tope por nombre con `ObjectName()`); E6 Ráfagas → primitiva nueva `Rafagas` (`SlotsDisparo` en bits). Mismos valores y mismo fin (Recuperacion 0; LluviaEnemigos reinicia `TimerPasivo` como antes) | JSON válido y con formato idéntico; 0 referencias a `Ataques.Meteoros/Rafagas`; variables nuevas declaradas (`Estado.ObjetosVivos`, campos de datos). Backup `_0811_preFeel` (2 lotes desde él). Prueba en el juego pendiente: pelea de la Nave en fase 1-2. |
+| 2026-12-11 | Implementación (habilidades) | EsferasIgneas con 2 esferas en sentido opuesto; nuevas habilidades Hojas de Hades y Plaga Infernal (datos, textos es/en, objetos, eventos, Links) | JSON válido, formato idéntico. Prueba en el juego pendiente. Backup `_0846_preHabilidades` (cambios desde entonces: 3). |
+| 2026-12-11 | Investigación | Informe de Tenshi: `FuegoVoraz` cambia a `ExplosionNuclear` al guardar variables de escena | **Bug potencial, no reproducido:** en el archivo actual y en todos los backups `Habilidad_Lanzallamas` tiene 40 refs a `DB.FuegoVoraz` y 0 a `ExplosionNuclear`. Falta: comparar el archivo antes/después de guardar en GDevelop (posible refactor de renombrado). |
+| 2026-12-11 | Implementación (idioma) | Portugués (`Textos.pt`, `Datos.Idiomas.DB.pt`, overlay en `Sistema_Idioma`); 2 claves huérfanas borradas; `HojaHades`/`PlagaZona` a carpeta de objetos | JSON válido, formato idéntico. Backup `_0930_prePortugues`. Prueba pendiente. |
+| 2026-12-11 | Implementación (balance, permiso de Tenshi) | Bosque: Vida/Daño de tiers 1-4 y 8-11 (T4 y T11 = crescendo antes de jefe, más spawns y élites); Resonancia DanoMult 0.1/0.2/0.3; Daño permanente 5% → 8%/nivel (textos es/en/pt) | JSON válido. Estimación en papel, sin probar en el juego. |
+| 2026-12-11 | Implementación | Cadencia fusionada en Resonancia (4 niveles); 3 niveles para Adaptación/Atracción/Cosecha/Perforación; `CostoFragmentos` por escenario + escenario especial `Abismo`; 7 sonidos nuevos + explosión + vibración | JSON válido, formato idéntico, recursos de audio existen. Backup `_1000_preFusion`. Prueba en el juego pendiente. |
+| 2026-12-11 | Implementación | Órbitas con renumeración por fotograma; `Sistema_Opciones` + opción Filtro CRT (guardada); Derrota/Victoria → mapa en el último escenario; revisión del sistema de música | JSON válido, formato idéntico, sin variables duplicadas. Backup `_1500_preOrbitas`. Prueba en el juego pendiente. |
+- **M9. Sonidos de game feel 2026-12-11 (prueba pendiente):** 8 SFX nuevos generados (`sfx_xp`, `sfx_pieza`, `sfx_jefe_muerte`, `sfx_transicion`, `sfx_derrota`, `sfx_revivir`, `sfx_habilidad`, `sfx_elegir`) y `sfx_impacto`/`sfx_muerte_enemigo` rehechos (versiones anteriores en `Backups/sfx_v1/`). Impacto y XP con límite de frecuencia (`Temporal.Sonido.UltimoImpacto` 0,04 s, `UltimoXP` 0,035 s). Backup `_2015_preGeneralSonidos`.
+- **M10. Sonidos ronda 2 2026-12-11 (prueba pendiente):** 9 SFX nuevos (`sfx_compra`, `sfx_desbloqueo`, `sfx_cura`, `sfx_listo`, `sfx_pausa`, `sfx_reanudar`, `sfx_golpe_jefe`, `sfx_disparo_enemigo`, `sfx_victoria`) conectados en Menu_SelectorMejoras/Habilidades, Jugador_HabilidadesMejoras (cura), Interfaz_HUD (habilidad lista, una vez con `Once`), Sistema_EstadosGame (pausa/reanudar), Combate_DanoPeticion (golpe a jefe, sin DoT ni explosiones), Combate_ProyectilesEnemigos y Interfaz_DerrotaVictoria. Con límite de frecuencia: `Temporal.Sonido.UltimoCura/UltimoGolpeJefe/UltimoDisparoEnemigo`. El sonido de prueba del slider SFX ya existía. No hechos (QoL, Tenshi eligió solo sonidos): LockBotones, aviso de compra insuficiente, cuenta atrás al reanudar, sacudida de cámara apagable, música en Habilidades/Mejoras. Backup `_2045_preSonidos2`.
+- **M11. Música, lanzallamas y fragmento 2026-12-11 (prueba pendiente):** loops propios `assets/musica/MusicaHabilidades.ogg` (misteriosa, ~55 s) y `MusicaTienda.ogg` (relajante lo-fi, ~46 s), asignados solo con `Datos.Musica.Contextos.MenuHabilidades/MenuMejoras.Recurso` (el gestor ya los usaba por estado). `sfx_impacto` rehecho (mini explosión de fuego, sin saturar). Lanzallamas: `sfx_llama_inicio` al encender y `sfx_llama` en bucle cada `Intervalos.Llama` mientras exista el cono. `sfx_fragmento` sustituye a la moneda al recoger fragmentos. Texto arcoíris: `TextoFragmentoObtenido` (jefe) y flotantes con `Tipos[t].Arcoiris` (vueltas/s; solo Fragmento = 1,5). Todos los límites de frecuencia de sonido pasan a `ConfigGame.AudioCamara.Sonido.Intervalos.*` (impacto 0,06 s). Scripts generadores en `Herramientas/`. Música y sonidos no escuchados por mí (solo comprobados por análisis de señal: costura del loop, picos). Backup `_2110_preMusica`.
+- **M12. Música de nivel y jefes 2026-12-11 (prueba pendiente):** loops propios (estilo swing/Cuphead generado por script): `MusicaNivelBosque` (bosque mágico, Do mayor 150 BPM, ~51 s; también usada por Abismo), `MusicaBossNave` (swing marcial en Re menor 172 BPM, ~45 s), `MusicaBossBrote` (Mi menor 120 BPM, pesada, ~64 s, crece por secciones). Asignadas solo en `Datos.Musica.Contextos.Nivel_Bosque/Boss_Nave/Boss_BroteGuardian.Recurso`. Explosión de Esfera de Fuego: `sfx_explosion_esfera` (1,1 s; la explosión común sigue con Explosion 10), preset de cámara y hitstop `ExplosionEsfera` (shake 16 px, 0,45 s) y ráfaga de 5 `VFX_MiniExplosion` dentro del radio (tope 30). No hecho: efectos extra para otras habilidades. Backup `_2135_preNivelBoss`. Música no escuchada por mí; mezcla (melodía vs. ritmo) sin verificar.
+- **M13. Música v3 y atenuación 2026-12-11 (prueba pendiente):** Tenshi dijo que la v2 sonaba infantil y fuerte. Bosque, Nave y Brote Guardián recompuestos como big band de aventura (sin campanas; saxo/metales con brillo dinámico, ride, fills y platos; compresión suave, pico 0,45). v2 guardada en `Backups/musica_v2/`. Volumen por contexto: Nivel_Bosque 55, Boss_* 60, MenuHabilidades/MenuMejoras 60. Atenuación: `Datos.Musica.Atenuar[MenuEstado]` (Pausa/Opciones/General 0,35, Creditos 0,5, SubidaNivel 0,45, Derrota/Victoria 0,4) → `Temporal.Musica.Atenuacion`, aplicada por `gdjs.projectFireMusic.atenuar` con rampa de 0,35 s; Sonidos no atenúa (para oír el volumen real). Backup `_2150_preMusicaV3`.
+| 2026-12-11 | Implementación | Selector de escenarios, menú General, luces del jefe, fondos del Bosque | Backup `Backups/Astraflare_20261211_2215_preSelectorFondos.json`. JSON válido, formato idéntico salvo el cambio. Sin referencias rotas nuevas; es/en/pt = 194 claves. **Todo pendiente de prueba en el juego.** Ver "Decisiones". |
+| 2026-12-11 | Implementación | Nave/Brote: VFX de boca, sonidos de disparo, proyectil rápido del cañón grande; ajuste de texto del panel de escenarios | Backup `Backups/Astraflare_20261211_2240_preSonidosNave.json`. JSON válido, sin referencias rotas nuevas, 4 recursos WAV nuevos existentes. **Pendiente de prueba en el juego** (posición del VFX en Meteoros, mezcla de volúmenes, velocidad 850). |

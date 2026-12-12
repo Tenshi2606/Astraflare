@@ -1,0 +1,190 @@
+# Astraflare — Arquitectura técnica
+
+Revisado: 2026-12-11, con una inspección de solo lectura de `Astraflare.json` (volcado de eventos a texto).
+Leyenda: sin marca = verificado en el archivo; **[NV]** = no verificado o deducido.
+Comprueba el archivo antes de confiar en esta página: si no coinciden, manda el archivo.
+
+## Proyecto
+- `Astraflare.json` (~8 MB), versión 0.0.1, paquete `com.prototipe.AstraFlare`, orientación vertical. Resolución de referencia 720x1280 [NV: deducida de `Escenario.Mapa.VistaAncho/VistaAlto`].
+- Hay un repositorio git local en la carpeta del proyecto (un solo commit, "Initial commit").
+- Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake, Flash y FlashLayer. Comportamiento Tween en la mayoría de los objetos de interfaz.
+
+## Escenas
+| Escena | Capas | Rol |
+|---|---|---|
+| `Menu Principal` | (base), Mapa, UI, Transicion | Intro y logo, carga del guardado, menús (habilidades, mapa de escenarios, mejoras permanentes, idioma, opciones). |
+| `Game` | Fondo_Lejano, Fondo_Medio, Fondo_Cercano, (base), Luces, Efectos_VFX, UI, Transicion | Partida: combate, generador, jefes, HUD, fin de partida. |
+
+La escena solo contiene grupos de orquestación. La lógica vive en 44 eventos externos, enlazados por Link.
+
+### Orden de enlaces en `Game`
+- **A) Base:** atajos de debug E/R (ver `EstadoProyecto.md`, sección 3), `Sistema_Idioma`, `Sistema_Guardado`.
+- **B) Inicio:** inicialización, sincronización de escenario, habilidades y mejoras permanentes, y Stats finales.
+- **C) Ambiente:** `Efectos_Parallax` e iluminación.
+- **D) Sistemas:**
+  - 7.1: `Sistema_ReferenciasJs`, `Combate_Generador`.
+  - 7.2: `Jugador_Control`, `Jugador_Disparos`, `Recompensas_Colectables`, `Combate_Enemigos`, `Combate_Marcas`, `Combate_Bosses`, `Combate_ProyectilesEnemigos`.
+  - 7.3: `Efectos_Luces`, `Jugador_HabilidadesMejoras`, `Efectos_NumerosFlotantes`, `Efectos_ComboMonedas`.
+  - 7.4: `Sistema_EstadosGame`, `Efectos_Cinematicas`, `Interfaz_MotorMenus`, `Interfaz_DerrotaVictoria`, `Sistema_Transiciones`, `Sistema_MusicaJuego`, `Sistema_Musica`.
+  - 7.5: `Interfaz_HUD`, `Efectos_Feedback`, `Interfaz_Ventanas`, `Efectos_RecompensasFin`.
+
+### Orden de enlaces en `Menu Principal`
+- **A)** `Sistema_Idioma`, "0) Debugs Temporales" (atajos E/Y/U/I, ver `EstadoProyecto.md`, sección 3), inicialización, intro, `Sistema_Guardado` (en "2) Cargar Datos").
+- **B)** `Menu_SelectorHabilidades`, `Menu_SelectorMapa`, `Menu_SelectorMejoras`, `Menu_SelectorIdioma`.
+- **D)** `Interfaz_MotorMenus`, `Sistema_Transiciones`, `Interfaz_Indicadores`, `Sistema_Musica`.
+
+Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`.
+
+### Eventos externos que actúan como helpers (solo vía Link, no desde la escena)
+| Helper | Lo llaman | Contrato |
+|---|---|---|
+| `Combate_DanoPeticion` | Jugador_Disparos, Jugador_Control, Combate_Dano, Combate_Bosses, Habilidad_* | Fijar `Temporal.Combate.PeticionDano.*` (Objetivo, Cantidad, Mult, Fuente, Habilidad, Tipo; opcional `Estado` + `EstadoDano` para aplicar un DoT) con los objetivos ya seleccionados. Es el único escritor de `Stats.Salud.DanoPendiente`. |
+| `Combate_Dano` | Jugador_Control | Estados del objetivo (DoT de `ConfigGame.Combate.Estados.DB` por instancia, Debilitamiento), aplicación del daño, números, atribución de muerte. |
+| `Combate_EnemigosInit` | Combate_Generador, Combate_Enemigos, Combate_SpawnPatron | Copia `ConfigGame.Combate.Enemigos.DB[<objeto>]` al enemigo nuevo (`DBAplicada`). |
+| `Combate_SpawnLibre` / `Combate_SpawnPatron` | Combate_Generador, Combate_Bosses | Busca una X libre y crea la formación de un patrón. |
+| `Combate_EncolarExplosion` | Jugador_Disparos, Jugador_Control, Combate_Enemigos, Habilidad_EsferaFuego | Encola una explosión. Se procesa en Jugador_Disparos y respeta `MaxExplosiones`. |
+| `Combate_MarcasCrear` | Combate_Marcas, Combate_Bosses | Crea una marca de aviso desde `ConfigGame.Combate.Marcas.DB`. |
+| `Recompensas_Drops` | Combate_Enemigos, Combate_Generador | Aplica Suerte, tira el dado y crea el drop. |
+| `Habilidad_Lanzallamas` / `Habilidad_EsferaFuego` / `Habilidad_EsferasIgneas` / `Habilidades_Limpieza` | Jugador_Control | Habilidades activas y su limpieza común (`Grp_HabilidadesEntidades`). |
+
+## Variables
+### Globales
+- `Datos`: configuración persistente de solo lectura.
+  - `Escenarios.DB`: Bosque, Cueva, Test. Cada escenario tiene Tiers, Bosses, Ambiente, Musica y Mapa.
+  - `MejorasPermanentes.DB`: Dano, Iman, Regeneracion, Revivir, Suerte, VidaMax, XP.
+  - `HabilidadesDB`, `Fragmentos`, `Idiomas`, `Musica`, `UI`.
+- `Perfil`: **lo único que se guarda**. Contiene Audio, Economia (MonedasTotales, FragmentosTotales), Idioma, Progreso (Bosses, Escenarios, Habilidades, Mejoras) y Version.
+- `Guardado`: estado del sistema de guardado.
+  - `Config.GuardadoActivo=1`, `Config.VersionActual=1`.
+  - También: Estado, Carga, Iter, JSONTexto, SolicitudGuardado.
+- `Escenario`: Mapa, Transiciones, Intro y EscenarioSeleccionado.
+- `Idioma`: Actual, Solicitud y Reconstruir.
+- `Textos`: `es`, `en` y `Activo`. Activo es la base `es` más el overlay del idioma activo, lo que da fallback automático.
+
+### De escena (las dos escenas usan el mismo esquema de nombres)
+- `ConfigGame` (configuración).
+  - En Game: `Combate.{Enemigos, Bosses, Colectables, Disparos, Habilidades, Jugador, Marcas, Mejoras, Proyectiles, Tiempo, Zona}`, `Generador.{Patrones, Limites, Progreso}`, `AudioCamara`, `UI`.
+- `Temporal`: estado de ejecución. Incluye `Partida.Flujo.MenuEstado`, `Combate.*` y `UI.*`.
+- `MenuData`: definición de menús por estado.
+
+### Bases de datos (en Game)
+| DB | Entradas |
+|---|---|
+| `ConfigGame.Combate.Enemigos.DB` | Abrojo_Alfa, Abrojo_Beta, Enemigo_Plantilla, Flor_Explosiva, Gravitator, Hexaptero_Esmeralda, Meteoro, Phantasma, Polilla_Espiral, Tronco |
+| `ConfigGame.Combate.Enemigos.DropsPerfiles` | Basico, Avanzado |
+| `ConfigGame.Combate.Mejoras.DB` | 21 mejoras de partida, con niveles (`Niveles[n-1]`) |
+| `ConfigGame.Combate.Colectables.DB` | Moneda, OrbeXP Verde/Rojo/Morado, EnergiaGuerra, FragmentosBosses |
+| `ConfigGame.Combate.Proyectiles.DB` | 12 tipos de proyectil enemigo |
+| `ConfigGame.Combate.Marcas.DB` | 10 tipos de marca de aviso |
+| `ConfigGame.Generador.Patrones.DB` | 8 formaciones |
+| `ConfigGame.Combate.Habilidades.DB` | EsferaFuego, Lanzallamas |
+
+Notas:
+- Los jefes (objetos `Nave` y `BroteGuardian`, grupo `Grp_Bosses`) se definen por escenario en `Datos.Escenarios.DB[esc].Bosses`. Ataques, piezas, muerte y recompensa comunes están en `ConfigGame.Combate.Bosses`.
+- **[NV]** `Datos.HabilidadesDB` y `ConfigGame.Combate.Habilidades.DB` tienen las mismas claves. No está verificado si duplican datos o cumplen roles distintos (menú frente a combate).
+
+## Flujos principales
+- **Estados de partida:** `Temporal.Partida.Flujo.MenuEstado`. Casi todos los sistemas filtran por "Jugando" y `Jugador.Movimiento.Estado != 3` (caído). Las transiciones se piden por solicitud a `Sistema_EstadosGame` (SubidaNivel, Cinematica, Reanudar).
+- **Progresión:**
+  - `Combate_Generador` recorre `Datos.Escenarios.DB[esc].Tiers`. Un tier avanza por distancia y `KillsRequeridas`.
+  - La subida de nivel por XP sigue `ConfigGame.Combate.Mejoras.XPBase/XPPorNivel/XPCuadratico` y pasa por Espera > Menu > Confirmando > Cierre > Reanudar.
+- **Stats del jugador:**
+  - Las mejoras permanentes se suman a `Jugador.MejorasPermanentes.Bonos[Stat]` como `ValorPorNivel * NivelActual`, al iniciar la escena.
+  - "3.1) Stats Finales" combina base + permanentes + run en `Jugador.StatsFinales.Stats.*`.
+- **Daño:** atacante → fija `PeticionDano` → Link `Combate_DanoPeticion` → `DanoPendiente` → `Combate_Dano` (estados, aplicación, muerte) → drops vía `Recompensas_Drops`.
+- **HUD:** "Ley de interfaces". El modo se calcula desde MenuEstado y `ConfigGame.UI.Modos` define la visibilidad de cada grupo. Solo `Interfaz_HUD` hace Show/Hide.
+- **Hitstop:** `Efectos_Feedback` es el único que cambia la escala de tiempo de la escena.
+
+## Guardado (`Sistema_Guardado`, enlazado en las dos escenas)
+- **Carga:** una vez por ejecución (`CargaHecha`).
+  1. Lee "PartidaGuardada"/"MiProgreso".
+  2. Parsea a `Guardado.Carga`, nunca sobre `Datos`.
+  3. Detecta la versión. Un archivo sin Version se trata como v1.
+  4. Clasifica: Nuevo / Danado / Downgrade / Cargado / Migrado.
+  5. Escribe un backup (`MiProgreso_Backup_<Resultado>_v<N>`).
+  6. Aplica migraciones encadenadas v1→v2 y v2→v3, condicionadas a `Config.VersionActual`.
+  7. Hace merge hacia `Perfil`, solo con campos permitidos.
+  8. Vuelve a guardar si el resultado fue Nuevo, Danado o Migrado.
+- **Inicialización:** después crea en `Perfil.Progreso` los campos que falten, con los valores `*Inicial` de `Datos`, y valida la habilidad equipada.
+- **Escritura:** `Guardado.SolicitudGuardado=1` → `ToJSON(Perfil)` → "PartidaGuardada"/"MiProgreso". Requiere `GuardadoActivo`, que no haya bloqueo y que la carga esté hecha.
+- **Desbloqueo de escenarios:** `Escenario.Mapa.Completado` desbloquea las rutas de `SiguienteDesbloqueo`.  Flags `Oculto`/`SoloAviso` en cada entrada de `Escenarios.DB` (2026-12-11): ocultar nodo y aviso sin entrar a Game.
+
+## Idioma
+- Para cambiar de idioma: `Idioma.Solicitud = <codigo>`. `Sistema_Idioma` valida que exista `Textos.<codigo>`, reconstruye `Textos.Activo` y guarda el perfil.
+- Una clave nueva va en `Textos.es` y `Textos.en`.
+
+## JavaScript
+- `Sistema_ReferenciasJs` es el registro central de las rutas de variables que usan los bloques JsCode. Para renombrar una variable usada desde JS, edita solo ese bloque.
+- `Combate_EnemigosInit` usa JS para los drops del perfil.
+
+## Pendiente de documentar [NV]
+Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
+- Enemigos: rol, IA y ataques (A1).
+- Jefes por escenario (A2).
+- Contenido de los tiers (A3).
+- Posible duplicado de la base de habilidades (A4).
+- `Efectos_Luces` y sus topes (A6).
+- Lógica interna de `Jugador_HabilidadesMejoras` (A7).
+
+## Estados DoT (Fase 2, 2026-12-11)
+- **Datos:** `ConfigGame.Combate.Estados.DB.<Tipo>` = `Duracion`, `Intervalo`, `MaxAcum`, `DanoBase`, `DetonaEn` (0 = no detona), `DetonacionMult`. Color en `ConfigGame.UI.NumerosFlotantes.Tipos.<Tipo>`; sufijo en `Textos.es/en.Flotante_<Tipo>_Sufijo`.
+- **Aplicar:** fijar `PeticionDano.Estado = "<Tipo>"` (y opcional `EstadoDano` = daño por tick y acumulación; 0 → `DanoBase * Mult`) en cualquier petición → Link `Combate_DanoPeticion`. Solo Enemigo/Boss (Pieza lo ignora).
+- **Regla común:** cada aplicación suma 1 acumulación (tope `MaxAcum`), refresca `Duracion` y reemplaza el daño; tick = `Dano × Acum` cada `Intervalo`. Si `Acum >= DetonaEn` → daño extra `Dano × DetonacionMult` y se consumen las acumulaciones.
+- **Estado por objetivo:** `Stats.Estados.DoT.<Tipo>.{T, Tick, Dano, Acum, Habilidad}` (dinámico). Números: `Stats.Salud.DanoEstadoPendiente/DanoEstadoTipo` (cualquier petición con `Tipo` = clave DoT sale con su color, p. ej. la quemadura de Fuego Voraz).
+- **Tipo nuevo:** entrada en la DB + entrada en `Tipos` de flotantes + 2 textos. Sin eventos nuevos.
+
+## Carga de habilidad (Fase 3, 2026-12-11)
+- **Regla:** la energía (`Jugador.Barra.Energia`) se gana por daño efectivo, no por impactos. Se calcula en `Combate_DanoPeticion`, una vez por petición y objetivo (Para cada objeto).
+- **Fórmula:** `min(Total, vida restante del objetivo) × PorHabilidad[Habilidad] × Jugador.Barra.CargaPorDisparo / Jugador.StatsFinales.Stats.Dano`. Un disparo completo = `CargaPorDisparo` (5). El sobrante (overkill), los objetivos muriendo o intangibles y las piezas indestructibles no cargan. Jefes y piezas: `× ConfigGame.Combate.Carga.MultBoss`.
+- **Datos:** `ConfigGame.Combate.Carga.PorHabilidad.<Habilidad>` (clave = `PeticionDano.Habilidad`). Sin entrada = no carga (EsferaFuego y Lanzallamas no se recargan a sí mismas). Los DoT cargan según la habilidad que los aplicó.
+- **Otras fuentes (sin cambios):** Reacción en Cadena nv2 (`Combate_Enemigos` 1) y carta Enfriamiento Ardiente (`Jugador_HabilidadesMejoras` 5.3).
+
+## Desbloqueo, alerta de jefe y economía de menú (Fases 4-6, 2026-12-11)
+- **Desbloqueo:** `Sistema_Guardado` 2 → `Escenario.Mapa.NuevoDesbloqueo` (global) → `Menu Principal` 1.3 entra en "Jugar" → `Menu_SelectorMapa` 1.3.2 lo consume y anima con `Temporal.UI.Mapa.Desbloqueo` (cámara en 1.6, aspecto bloqueado en 1.8, pop con `Estados.Escala`). Durante la animación no se puede arrastrar.
+- **Alerta de jefe:** `Combate_Generador` 3, Fase 2: `Temporal.Generador.Boss.Alerta.Fase` 0→1 (crea `TextoAlertaBoss` en "UI") →2 (borra y deja pedir la entrada). Cubre la cinemática y la entrada directa.
+- **Economía de menú:** posiciones en `ConfigGame.UI.Economia.Menus.<Menu>` (Menu Principal), aplicadas en 7.5 una vez por cambio de menú.
+
+## Control del jugador (2026-12-11)
+- **Modo:** `Jugador.Movimiento.Config.Modo` = `"Arrastre"` (por defecto) o `"Joystick"`. Lo leerá el futuro menú de Ajustes.
+  - Arrastre 1:1: velocidad = desplazamiento del dedo desde el fotograma anterior × `SensibilidadArrastre` × `FactorHabilidad` / delta (`Joystick.AnchorX/Y` guarda la posición previa del dedo). Al soltar se detiene en seco. `MultiplicadorVelocidad` no aplica en este modo.
+  - Joystick flotante: `VelocidadMax` 750, `Saturacion` 0.6, `Aceleracion` 24, `Frenado` 30.
+- **Delta del jugador:** `Temporal.Partida.Tiempo.DeltaJugador` = `TimeDelta() × Escala.Estado` (sin hitstop), calculado en `Sistema_EstadosGame` 1.5. Lo usa solo `Jugador_Control` 1 (movimiento y empuje). El resto del gameplay sigue con `Delta`.
+- **Suavizado:** `lerp(v, objetivo, 1 - exp(-k × DeltaJugador))`, igual a cualquier FPS.
+- **Gracia al reanudar:** al volver a Jugando (pausa, mejora, cinemática) `Sistema_EstadosGame` 3 da inmunidad de `ConfigGame.Combate.Jugador.GraciaReanudar` s (Estado 1, con parpadeo), si el jugador estaba en Estado 0.
+- **Pausa automática:** listener `visibilitychange` en `Sistema_ReferenciasJs` (`pausaAutoPaso`) → `Temporal.Partida.Flujo.PausaAuto = 1` → entra en la condición Or de la entrada física a Pausa (`Sistema_EstadosGame` 4) y se pone a 0 en el evento siguiente.
+
+## Patrón para crear un jefe (2026-12-11)
+Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemáticas y recompensas son genéricos (`CreateByName` sobre `Grp_Bosses`).
+1. **Objeto:** duplicar `Boss_Plantilla` (variables completas, incluidos `Stats.Estados` y `Stats.Salud.DanoEstado*`) y añadirlo a `Grp_Bosses`.
+2. **Escenario:** entrada en `Datos.Escenarios.DB[esc].Bosses` (`NombreBoss` = nombre del objeto, Vida, umbrales, fragmentos, música).
+3. **Datos de combate:** `ConfigGame.Combate.Bosses.Bocas[<Nombre>]`, `.Piezas[<Nombre>]` y `.PoolAtaques[<Nombre>]`; VFX opcionales en `.VFX.Disparos[<Nombre>]`.
+4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` y no necesita eventos.
+   - `LluviaEnemigos`: crea `Objeto` (de `Grp_Enemigos`) arriba cada `Intervalo`, `Cantidad` veces; `SesgoJugador`/`DispersionJugador`, `SpawnXMin/Max`, `SpawnY`, `VelocidadMin/Max`, tope `MaxActivos` de ese objeto; `TiempoCarga`, `FlashInicio`; dispara `Slot` con `Modo`/`Angulo`/`Tipo`.
+   - `Rafagas`: sigue al jugador en X (`VelocidadSeguir`, `AlineacionTolerancia`, `AlineacionTimeout`) y dispara `Rafagas` × `Disparos` cada `Intervalo` (pausa `Pausa`) por cada slot de `SlotsDisparo` (bits 2^slot) con `Modo`/`Angulo`/`Tipo`.
+5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Ejemplo de referencia: `BroteGuardian` (5 primitivas + 2 propios). `Nave`: Meteoros y Ráfagas ya son primitivas (2026-12-11); conserva 6 ataques propios (Barrido, Círculos, Cañón pasivo, Abanico, Reposición, Embestida) y sus pesos contextuales.
+
+## Habilidades nuevas y receta (2026-12-11, prueba en juego pendiente)
+- **Receta para una habilidad:** entrada `ConfigGame.Combate.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
+- **EsferasIgneas:** cada esfera tiene `Esfera.AnguloOrbita` (sentido alterno por `Indice` par/impar, desfase 360/Cantidad), ForEach en formación y órbita. Antes leía `Esfera.Indice` fuera de ForEach (primera instancia).
+- **HojasHades** (`Habilidad_HojasHades`, Link 7.2.5): 2/3/3 hojas orbitando a `OrbitaRadio` 150; Nv3 desprende hojas que persiguen; golpe compartido con `Golpe.ID` renovado por `Reimpacto/Cadencia` (sinergia con Cadencia). Objeto `HojaHades` (textura: Espina).
+- **PlagaInfernal** (`Habilidad_PlagaInfernal`, Link 7.2.6): Nv1 en `Jugador_Disparos` 2.1 (subevento antes del Link a `Combate_DanoPeticion`, Enemigo y Boss) pone `PeticionDano.Estado="Veneno"`; contagio al morir y por proximidad con sensores `PlagaZona` (Tipo "Contagio", viven un fotograma); Nv3 nube (`Tipo "Nube"`, textura: Circulo de `MarcasEnemigo`) cuando el enemigo llega a `NubeAcum` acumulaciones. Solo contagia a enemigos sin veneno. Tope `Limites.MaxPlagaZonas`.
+
+## Idiomas y balance (2026-12-11)
+- **Idiomas:** añadir uno = `Textos.<codigo>` (mismas claves que `es`; vacío = usa `es`) + `Datos.Idiomas.DB.<codigo>.Icono` (animación de `LenguajeIcon`) + un bloque de overlay en `Sistema_Idioma` (copia del de `en`). Activos: es, en, pt.
+- **Balance Bosque:** dificultad en `Datos.Escenarios.DB.Bosque.Tiers[i].MultiplicadorVida/MultiplicadorDano` (+ spawns). Curva en dientes de sierra: sube hasta T4 (575-650, crescendo antes de la Nave), alivio en T5 tras el jefe, picos T7/T9 y crescendo T11 antes de BroteGuardian. `Resonancia.Niveles[n].DanoMult` es el total del nivel (no acumulativo): 0.1/0.2/0.3.
+
+## Fusión de pasivas, coste de entrada y audio (2026-12-11)
+- **Resonancia absorbe Cadencia:** 4 niveles con `DanoMult`, `Cadencia`, `DanoBasePct`, `Valor` (explosiones). La cadencia se suma en `Jugador_HabilidadesMejoras` 5.2 (`Mods.Cadencia`). `Mejoras.DB.Cadencia` conserva sus datos con `Peso 0` (no sale en cartas). Para desactivar una mejora sin borrarla: `Peso 0`.
+- **Pasivas con niveles:** Adaptación, Atracción, Cosecha y Perforación tienen 3 niveles; sus eventos leen `Niveles[max(0, NivelPorMejora.X - 1)]`.
+- **Coste de entrada:** `Datos.Escenarios.DB[Id].CostoFragmentos` (0 = libre). `Menu_SelectorMapa` 4 solo acepta si `Perfil.Economia.FragmentosTotales` alcanza, lo descuenta y guarda; si no, `sfx_error`. El panel muestra el coste. Ejemplo: `Abismo` (copia de Bosque ×1.5 vida, ×1.3 daño, jefes `Abismo_*` con más fragmentos, coste 2).
+- **Audio nuevo** (`assets/sfx/*.ogg`, generados): disparo (3.1 y salvas), impacto (sustituye Golpe.mp3 en impactos), muerte de enemigo (tope 1 cada 0,06 s, `Temporal.Sonido`), explosión (`Explosion 10.aac`, tope 0,08 s), daño al jugador, subida de nivel, alerta de jefe, error. Vibración (`DeviceVibration`) en daño, subida de nivel y alerta, configurable en `ConfigGame.UI.Vibracion`.
+
+## Órbitas, opciones y salida al mapa (2026-12-11, prueba pendiente)
+- **Órbitas** (`Habilidad_EsferasIgneas` 2, `Habilidad_HojasHades` 2): cada fotograma un ForEach renumera las instancias vivas con un contador (`Temporal.Combate.<X>.Orden` → `Esfera.Indice`); ya no se depende del índice guardado al crear. Esferas: pares/impares giran en sentidos contrarios y en radios distintos (`Config.OrbitaSepar`). Hojas: reparto uniforme. Nueva variable de objeto `Esfera.Radio`.
+- **Opciones con acción propia:** `Sistema_Opciones` (Link al inicio de `C)` en Menu Principal y en 7.4 de Game, antes del router/EstadosGame). Botón nuevo = entrada en `MenuData.Opciones.Botones` con `Accion` + rama en `Sistema_Opciones` 1. `FiltroCRT` alterna `Perfil.Opciones.FiltroCRT` (se guarda; restaurado en `Sistema_Guardado`) y activa/desactiva el efecto `CRT` en `ConfigGame.UI.Opciones.CRTCapas` de cada escena.
+- **Derrota/Victoria → Volver al menú:** `Sistema_EstadosGame` pone `Escenario.Mapa.VolverAMapa = 1`; el Menu Principal abre el estado `Jugar` (mapa) en `Escenario.EscenarioSeleccionado`. Pausa sigue yendo al menú principal.
+- **Música** (revisión): `Datos.Musica` (Defecto/Estados/Contextos/Opciones) + JS `gdjs.projectFireMusic` (sin errores a la vista). Solo `MenuAmbiente` tiene `Recurso`; Nivel_*, Boss_*, MenuHabilidades y MenuMejoras están vacíos = silencio (entrar a Habilidades/Mejoras corta la música y al volver reinicia).
+
+- Opciones (2026-12-11): `Perfil.Opciones.{FiltroCRT,Vibracion}` (0/1, guardados; restauración en `Sistema_Guardado`). Opciones tiene Sonido / General / (Créditos) / Volver; el submenú `MenuData.General` (ambas escenas) tiene Filtro CRT, Vibración y Volver (a Opciones). En Menu Principal la navegación es genérica (router); en Game, `Sistema_EstadosGame` tiene Opciones+General → General y General+Volver → Opciones. Toggles y texto en `Sistema_Opciones` (claves `Btn_CRT_`/`Btn_Vib_` + `1|0`, `Btn_General`). La vibración lee `Perfil.Opciones.Vibracion`. Layouts centrados: Menu Principal centro Y 680, Game centro Y 700, separación 130. El modo de control ya no está en Opciones (Jugador.Movimiento.Config.Modo = "Arrastre" por defecto).
+- SFX (2026-12-11): sonidos generados en `assets/sfx/` por script; se reproducen con `PlaySound` × `Perfil.Audio.SFX`. Los que pueden repetirse muchas veces por fotograma (impacto, muerte, XP, explosión) llevan límite de frecuencia con `Temporal.Sonido.Ultimo*` (patrón: `Reloj - Ultimo >= intervalo`).
+- Sonido data-driven (2026-12-11): intervalos mínimos entre repeticiones en `ConfigGame.AudioCamara.Sonido.Intervalos.<Nombre>`; el evento compara `Reloj - Temporal.Sonido.Ultimo<Nombre>`. Sonido nuevo repetible = 1 intervalo + 1 variable `Ultimo*` + un evento. Música por estado: `Datos.Musica.Estados[MenuEstado]` → contexto → `Recurso` (loops en `assets/musica/`). Texto arcoíris: `Tipos[t].Arcoiris` (flotantes) o el bloque del grupo 3 de `Recompensas_Colectables` (fragmento de jefe).

@@ -1,0 +1,149 @@
+{
+ "Sistema_Musica": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Interfaz_Indicadores": [
+  "Menu Principal"
+ ],
+ "Sistema_Transiciones": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Interfaz_MotorMenus": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Sistema_Opciones": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Menu_SelectorIdioma": [
+  "Menu Principal"
+ ],
+ "Menu_SelectorMejoras": [
+  "Menu Principal"
+ ],
+ "Menu_SelectorMapa": [
+  "Menu Principal"
+ ],
+ "Menu_SelectorHabilidades": [
+  "Menu Principal"
+ ],
+ "Sistema_Guardado": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Sistema_Idioma": [
+  "Menu Principal",
+  "Game"
+ ],
+ "Efectos_RecompensasFin": [
+  "Game"
+ ],
+ "Interfaz_Ventanas": [
+  "Game"
+ ],
+ "Efectos_Feedback": [
+  "Game"
+ ],
+ "Interfaz_HUD": [
+  "Game"
+ ],
+ "Sistema_MusicaJuego": [
+  "Game"
+ ],
+ "Interfaz_DerrotaVictoria": [
+  "Game"
+ ],
+ "Efectos_Cinematicas": [
+  "Game"
+ ],
+ "Sistema_EstadosGame": [
+  "Game"
+ ],
+ "Efectos_ComboMonedas": [
+  "Game"
+ ],
+ "Efectos_NumerosFlotantes": [
+  "Game"
+ ],
+ "Jugador_HabilidadesMejoras": [
+  "Game"
+ ],
+ "Efectos_Luces": [
+  "Game"
+ ],
+ "Combate_ProyectilesEnemigos": [
+  "Game"
+ ],
+ "Combate_Bosses": [
+  "Game"
+ ],
+ "Combate_DanoPeticion": [
+  "Game"
+ ],
+ "Combate_SpawnPatron": [
+  "Game"
+ ],
+ "Combate_EnemigosInit": [
+  "Game"
+ ],
+ "Combate_SpawnLibre": [
+  "Game"
+ ],
+ "Combate_MarcasCrear": [
+  "Game"
+ ],
+ "Combate_Marcas": [
+  "Game"
+ ],
+ "Combate_Enemigos": [
+  "Game"
+ ],
+ "Recompensas_Drops": [
+  "Game"
+ ],
+ "Combate_EncolarExplosion": [
+  "Game"
+ ],
+ "Recompensas_Colectables": [
+  "Game"
+ ],
+ "Jugador_Disparos": [
+  "Game"
+ ],
+ "Jugador_Control": [
+  "Game"
+ ],
+ "Combate_Dano": [
+  "Game"
+ ],
+ "Habilidad_PlagaInfernal": [
+  "Game"
+ ],
+ "Habilidad_HojasHades": [
+  "Game"
+ ],
+ "Habilidad_EsferasIgneas": [
+  "Game"
+ ],
+ "Habilidad_EsferaFuego": [
+  "Game"
+ ],
+ "Habilidad_Lanzallamas": [
+  "Game"
+ ],
+ "Habilidades_Limpieza": [
+  "Game"
+ ],
+ "Combate_Generador": [
+  "Game"
+ ],
+ "Sistema_ReferenciasJs": [
+  "Game"
+ ],
+ "Efectos_Parallax": [
+  "Game"
+ ]
+}
