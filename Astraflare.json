@@ -2260,16 +2260,6 @@
         "userAdded": false
       },
       {
-        "file": "MenuAmbiente.mp3",
-        "kind": "audio",
-        "metadata": "",
-        "name": "MenuAmbiente.mp3",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
         "file": "Golpe.mp3",
         "kind": "audio",
         "metadata": "",
@@ -3059,6 +3049,256 @@
         "preloadAsMusic": false,
         "preloadAsSound": true,
         "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_derrota_letras.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_derrota_letras.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/musica/MusicaMenuRelax.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "MusicaMenuRelax.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_aviso_circulos.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_aviso_circulos.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_aviso_abanico.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_aviso_abanico.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_aviso_embestida.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_aviso_embestida.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_aviso_barrido.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_aviso_barrido.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_elite.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_elite.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_latido.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_latido.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_denegado.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_denegado.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_Generico.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_Generico.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_AdaptacionBiologica.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_AdaptacionBiologica.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_AtraccionGravitatoria.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_AtraccionGravitatoria.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_Cadencia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_Cadencia.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_CazadorAdaptativo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_CazadorAdaptativo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_CosechaGuerra.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_CosechaGuerra.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_DispersionNuclear.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_DispersionNuclear.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_EsferaNucleoInestable.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_EsferaNucleoInestable.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_EsferasIgneas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_EsferasIgneas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_ExplosionNuclear.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_ExplosionNuclear.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_FuegoVoraz.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_FuegoVoraz.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_HojasHades.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_HojasHades.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_InstintoSupervivencia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_InstintoSupervivencia.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_NucleoReforzado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_NucleoReforzado.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_PerforacionInfernal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_PerforacionInfernal.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_PlagaInfernal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_PlagaInfernal.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_ReaccionCadena.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_ReaccionCadena.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_Resonancia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_Resonancia.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_SalvaPrismatica.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_SalvaPrismatica.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_VenganzaIgnea.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_VenganzaIgnea.png",
+        "smoothed": false,
         "userAdded": false
       }
     ]
@@ -18032,13 +18272,13 @@
                       "name": "Recurso",
                       "persistentUuid": "27d6e1ac-7502-42da-8366-16c0da8f2b33",
                       "type": "string",
-                      "value": "MenuAmbiente.mp3"
+                      "value": "MusicaMenuRelax.ogg"
                     },
                     {
                       "name": "Volumen",
                       "persistentUuid": "032cc912-9130-4c08-a9b7-0df731e4dd6e",
                       "type": "number",
-                      "value": 100
+                      "value": 80
                     }
                   ]
                 },
@@ -21231,6 +21471,12 @@
               "value": "Level reached"
             },
             {
+              "name": "UI_PausaMejoras",
+              "persistentUuid": "0d9fd962-7b04-4b2d-911c-277abb5efd92",
+              "type": "string",
+              "value": "UPGRADES"
+            },
+            {
               "name": "UI_ProximaEvolucion",
               "persistentUuid": "bdff473c-f07b-4430-8476-7c577b0b8780",
               "type": "string",
@@ -22497,6 +22743,12 @@
               "persistentUuid": "18889355-c382-46f5-ab84-b03069e2e7c3",
               "type": "string",
               "value": "Nivel alcanzado"
+            },
+            {
+              "name": "UI_PausaMejoras",
+              "persistentUuid": "5d5ecdfa-466e-49b1-9632-8d6f9845ff97",
+              "type": "string",
+              "value": "MEJORAS"
             },
             {
               "name": "UI_ProximaEvolucion",
@@ -23767,6 +24019,12 @@
               "value": "Nível alcançado"
             },
             {
+              "name": "UI_PausaMejoras",
+              "persistentUuid": "f74c63af-5ea4-4c7f-be8e-6eae7dfa73f4",
+              "type": "string",
+              "value": "MELHORIAS"
+            },
+            {
               "name": "UI_ProximaEvolucion",
               "persistentUuid": "fe97b88d-98f2-4dec-90ab-0b315a9e07df",
               "type": "string",
@@ -23904,13 +24162,11 @@
       ],
       "variables": [
         {
-          "folded": true,
           "name": "ConfigGame",
           "persistentUuid": "56d023be-d775-4869-90a8-e9c21620a1fc",
           "type": "structure",
           "children": [
             {
-              "folded": true,
               "name": "UI",
               "persistentUuid": "bc1e2044-ba59-4d43-a1c0-94ac3ece593a",
               "type": "structure",
@@ -23940,7 +24196,7 @@
                               "name": "IconoX",
                               "persistentUuid": "e52fb9eb-8f47-47a3-bcbc-166ee17d4b21",
                               "type": "number",
-                              "value": 470
+                              "value": 340
                             },
                             {
                               "name": "IconoY",
@@ -23952,7 +24208,7 @@
                               "name": "TextoX",
                               "persistentUuid": "20f2cecb-11f7-4e51-be7b-601bcce5ce87",
                               "type": "number",
-                              "value": 506
+                              "value": 376
                             },
                             {
                               "name": "TextoY",
@@ -37583,11 +37839,13 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Sonido",
                   "persistentUuid": "1e183ca8-f25b-4621-b132-98eafe97125b",
                   "type": "structure",
                   "children": [
                     {
+                      "folded": true,
                       "name": "Intervalos",
                       "persistentUuid": "16215398-36eb-4e51-9993-71466f966c6f",
                       "type": "structure",
@@ -37653,6 +37911,12 @@
                           "value": 0.06
                         },
                         {
+                          "name": "Latido",
+                          "persistentUuid": "0af13f40-4d06-4aaf-8d22-1e77ee7b788c",
+                          "type": "number",
+                          "value": 1.1
+                        },
+                        {
                           "name": "Llama",
                           "persistentUuid": "dce9eaa4-4c49-4bba-9779-f59024e0c471",
                           "type": "number",
@@ -37681,6 +37945,19 @@
                           "persistentUuid": "652dd0b8-f534-44ce-a82c-6d98deab6780",
                           "type": "number",
                           "value": 0.035
+                        }
+                      ]
+                    },
+                    {
+                      "name": "VidaBaja",
+                      "persistentUuid": "c919ab4a-7751-4dd3-aa22-5798c3d26f5e",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Umbral",
+                          "persistentUuid": "8167a144-d3d1-4994-8f42-bc3532a33ea7",
+                          "type": "number",
+                          "value": 0.3
                         }
                       ]
                     }
@@ -39771,18 +40048,6 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Mult",
-                      "persistentUuid": "3f148a97-fa08-4395-8d65-3b805cc9b859",
-                      "type": "number",
-                      "value": 2
-                    },
-                    {
-                      "name": "ProbBase",
-                      "persistentUuid": "2e52a635-f50e-43d5-ab5f-091a1985aeac",
-                      "type": "number",
-                      "value": 0.02
-                    },
-                    {
                       "folded": true,
                       "name": "Fuentes",
                       "persistentUuid": "1e8bbbf9-9b30-4dc7-b285-6ed36eaa8bd3",
@@ -39795,6 +40060,18 @@
                           "value": 1
                         }
                       ]
+                    },
+                    {
+                      "name": "Mult",
+                      "persistentUuid": "3f148a97-fa08-4395-8d65-3b805cc9b859",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "ProbBase",
+                      "persistentUuid": "2e52a635-f50e-43d5-ab5f-091a1985aeac",
+                      "type": "number",
+                      "value": 0.02
                     }
                   ]
                 },
@@ -49827,6 +50104,19 @@
                       ]
                     },
                     {
+                      "name": "Slots",
+                      "persistentUuid": "7843484b-136a-46ba-8a38-d2e7c118a9f4",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Max",
+                          "persistentUuid": "fc3f0b94-2a06-498d-bacb-fa012c13ebaa",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
                       "name": "XPBase",
                       "persistentUuid": "2fba10f3-fcbf-4568-a895-e4e82bf32ddf",
                       "type": "number",
@@ -55329,6 +55619,61 @@
                           "value": 255
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "PausaMejoras",
+                  "persistentUuid": "89d99ed0-b740-486d-b842-f4adf69919b5",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Celda",
+                      "persistentUuid": "c76dc012-d1aa-4a64-8d43-e3d0cf6c9dc1",
+                      "type": "number",
+                      "value": 68
+                    },
+                    {
+                      "name": "CentroX",
+                      "persistentUuid": "6ed2f076-f7fe-49c1-8a88-e02129cd1686",
+                      "type": "number",
+                      "value": 360
+                    },
+                    {
+                      "name": "Columnas",
+                      "persistentUuid": "4e9c1bd4-4cd5-47a4-877a-bbf640001dd0",
+                      "type": "number",
+                      "value": 10
+                    },
+                    {
+                      "name": "Tamano",
+                      "persistentUuid": "6de1d7f8-c934-4e76-86ce-547433828afc",
+                      "type": "number",
+                      "value": 60
+                    },
+                    {
+                      "name": "TituloSep",
+                      "persistentUuid": "2f08c84d-d833-413a-9e0b-beaa3e76850e",
+                      "type": "number",
+                      "value": 52
+                    },
+                    {
+                      "name": "YBase",
+                      "persistentUuid": "faa3cb54-1249-42a2-82bf-947aae020e36",
+                      "type": "number",
+                      "value": 1150
+                    },
+                    {
+                      "name": "YMax",
+                      "persistentUuid": "1ea108e7-d2d2-498c-8087-1e966abfceaa",
+                      "type": "number",
+                      "value": 1224
+                    },
+                    {
+                      "name": "ZOrder",
+                      "persistentUuid": "26b695b1-702c-4cd1-bf08-2f9cc8d0cea1",
+                      "type": "number",
+                      "value": 12
                     }
                   ]
                 },
@@ -63200,6 +63545,31 @@
                       ]
                     },
                     {
+                      "name": "Slots",
+                      "persistentUuid": "05a6a5be-edd7-4aa9-a286-e0fb865e10fa",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Idx",
+                          "persistentUuid": "6803a78e-0802-4487-969f-d304e3b952bf",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Lista",
+                          "persistentUuid": "67a6ee04-0597-4ae1-8778-af1456a6b2b6",
+                          "type": "array",
+                          "children": []
+                        },
+                        {
+                          "name": "Usados",
+                          "persistentUuid": "9e8dfb62-7931-4b8c-ac9f-6106b2570460",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
                       "name": "XPCorriente",
                       "persistentUuid": "73f797b8-b7cc-4852-bc72-6460b1fad408",
                       "type": "number",
@@ -63968,6 +64338,12 @@
                   "value": 0
                 },
                 {
+                  "name": "UltimoLatido",
+                  "persistentUuid": "343302f4-0ab0-4054-a220-60d56a47f401",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "UltimoLlama",
                   "persistentUuid": "0a7388db-f732-4ba5-aa45-ebfbab4f5396",
                   "type": "number",
@@ -64626,6 +65002,67 @@
                       "persistentUuid": "b539625b-af4e-4a8a-9fdf-9cca2f81fd5a",
                       "type": "string",
                       "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "PausaMejoras",
+                  "persistentUuid": "5b1c9b68-e688-4af6-9399-f7fad8a48de7",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Columnas",
+                      "persistentUuid": "ea3c6336-aa46-406b-a073-76d1fea7599a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Id",
+                      "persistentUuid": "7121d118-7d74-400f-82ff-e5edcdd7a796",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Idx",
+                      "persistentUuid": "070b297f-d867-4af0-85ae-374ac9ddaabb",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pos",
+                      "persistentUuid": "1d2b5822-e280-43cc-9b83-f73886bf0bb7",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Skill",
+                      "persistentUuid": "6faf646d-d738-436b-bb09-b96ec0dd345a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Total",
+                      "persistentUuid": "425c4ed7-0084-401f-a3a2-3e4b85c208bb",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "X",
+                      "persistentUuid": "eb12a2b2-db46-435f-b1df-bcfe5bd69eff",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Y",
+                      "persistentUuid": "eccdcfcd-e97c-49d6-888d-0ecb88caa91d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Y0",
+                      "persistentUuid": "5680c807-6e91-465c-ab57-a8ac51c07a72",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -94102,7 +94539,7 @@
           "assetStoreId": "",
           "name": "MinaAbisal",
           "persistentUuid": "7adf9a66-51d9-4140-bf71-3714ef6803af",
-          "preScale": 1,
+          "preScale": 1.5,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -94317,6 +94754,701 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "IconoMejora",
+          "persistentUuid": "d674cbd6-ddb1-45ef-9440-91af4a28c3df",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Generico",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Generico.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AdaptacionBiologica",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AdaptacionBiologica.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AtraccionGravitatoria",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AtraccionGravitatoria.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Cadencia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Cadencia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CazadorAdaptativo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CazadorAdaptativo.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CosechaGuerra",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CosechaGuerra.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "DispersionNuclear",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_DispersionNuclear.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "EsferaNucleoInestable",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_EsferaNucleoInestable.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "EsferasIgneas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_EsferasIgneas.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ExplosionNuclear",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_ExplosionNuclear.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "FuegoVoraz",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_FuegoVoraz.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HojasHades",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_HojasHades.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "InstintoSupervivencia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_InstintoSupervivencia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "NucleoReforzado",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_NucleoReforzado.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "PerforacionInfernal",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_PerforacionInfernal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "PlagaInfernal",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_PlagaInfernal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ReaccionCadena",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_ReaccionCadena.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Resonancia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Resonancia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "SalvaPrismatica",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_SalvaPrismatica.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "VenganzaIgnea",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_VenganzaIgnea.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "EsferaFuego",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Explosión .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lanzallamas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Lansallamas1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": false,
+          "name": "TextoIconoMejora",
+          "persistentUuid": "5b8eb562-f0f2-4806-b77f-7dbfa36e20b6",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 20,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "center",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -94724,6 +95856,12 @@
                 ]
               }
             ]
+          },
+          {
+            "objectName": "IconoMejora"
+          },
+          {
+            "objectName": "TextoIconoMejora"
           }
         ]
       },
@@ -98623,6 +99761,100 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Latido con vida baja: Sonido.VidaBaja.Umbral es la fraccion de la vida maxima; se repite cada Intervalos.Latido."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Salud.Salud",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Salud.Salud",
+                    "<=",
+                    "Jugador.StatsFinales.Stats.VidaMax * ConfigGame.AudioCamara.Sonido.VidaBaja.Umbral"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoLatido",
+                    ">=",
+                    "ConfigGame.AudioCamara.Sonido.Intervalos.Latido"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Sonido.UltimoLatido",
+                    "=",
+                    "Temporal.Partida.Tiempo.Reloj"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_latido.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.8",
+                    ""
+                  ]
+                }
+              ]
             }
           ],
           "parameters": []
@@ -100721,7 +101953,6 @@
                               ]
                             },
                             {
-                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -100977,7 +102208,6 @@
                               ]
                             },
                             {
-                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
                                 {
@@ -101411,6 +102641,7 @@
                       "colorG": 0,
                       "colorR": 0,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "7.2.5) Hojas de Hades (modulo Habilidad_HojasHades; habilidad independiente, no excluyente)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -101430,6 +102661,7 @@
                       "colorG": 0,
                       "colorR": 0,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "7.2.6) Plaga Infernal (modulo Habilidad_PlagaInfernal; habilidad independiente, no excluyente)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -101449,6 +102681,7 @@
                       "colorG": 0,
                       "colorR": 0,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "7.2.7) Detonador Abisal (modulo Habilidad_DetonadorAbisal; habilidad independiente, no excluyente)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -110433,6 +111666,18 @@
                                     "\"Elites\"",
                                     "yes"
                                   ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PlaySound"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "sfx_elite.wav",
+                                    "no",
+                                    "Perfil.Audio.SFX * 0.85",
+                                    ""
+                                  ]
                                 }
                               ],
                               "events": [
@@ -118598,6 +119843,37 @@
                     "1"
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.FinSecuencia.Tipo",
+                        "=",
+                        "\"Derrota\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_derrota_letras.wav",
+                        "no",
+                        "Perfil.Audio.SFX * 0.9",
+                        ""
+                      ]
+                    }
+                  ]
+                }
               ]
             },
             {
@@ -118894,6 +120170,16 @@
                     "Temporal.UI.FinSecuencia.T",
                     ">=",
                     "Datos.UI.FinPresentacion.Titulo.Caida"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.FinSecuencia.Tipo",
+                    "!=",
+                    "\"Derrota\""
                   ]
                 },
                 {
@@ -119706,6 +120992,7 @@
                   "comment": "Eliminar Enemigo al salir de la pantalla"
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -120033,6 +121320,7 @@
                       "comment": "Fuego Voraz Nv3: MuerteFuente = Fuente de la peticion letal (Combate_Dano): \"Lanzallamas\" (tick directo), \"OndaFuego\" o \"QuemaduraFV\". Otras quemaduras, balas y explosiones usan otras fuentes. Explosion Tipo 2: sin cadena. Una vez por enemigo (Muriendo)."
                     },
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -129341,6 +130629,75 @@
                 {
                   "type": "BuiltinCommonInstructions::Comment",
                   "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Slots de mejoras: con Slots.Max > 0 y todos ocupados solo se ofrecen las que ya se tienen y los instantaneos. Max = 0 = sin limite."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "ConfigGame.Combate.Mejoras.Slots.Max",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.Slots.Usados",
+                        ">=",
+                        "ConfigGame.Combate.Mejoras.Slots.Max"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)]",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Requisitos.DatosMejora.Categoria",
+                        "!=",
+                        "\"Instantaneo\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Requisitos.ReqCumplida",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
                     "b": 226,
                     "g": 144,
                     "r": 74,
@@ -129654,8 +131011,7 @@
                         "1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -130017,8 +131373,7 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -130231,6 +131586,75 @@
                         "MejorasRun.Bonos[VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Stat)]",
                         "+",
                         "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Niveles[ToString(Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)]))].Valor - ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Niveles[ToString(Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)]) - 1)].Valor"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Slot nuevo: primera vez que se elige una mejora con nivel."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)]",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Categoria",
+                        "!=",
+                        "\"Instantaneo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Categoria",
+                        "!=",
+                        "\"Fusion\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.Slots.Lista[Temporal.Jugador.Mejoras.Slots.Usados]",
+                        "=",
+                        "Temporal.UI.Tarjetas.Slots.MejoraElegida"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.Slots.Usados",
+                        "+",
+                        "1"
                       ]
                     }
                   ]
@@ -130563,7 +131987,77 @@
                   ]
                 }
               ],
-              "events": []
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.Slots.Idx",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Repeat",
+                      "repeatExpression": "Temporal.Jugador.Mejoras.Slots.Usados",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Mejoras.Slots.Lista[Temporal.Jugador.Mejoras.Slots.Idx]",
+                                "=",
+                                "VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)].Base)"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Mejoras.Slots.Lista[Temporal.Jugador.Mejoras.Slots.Idx]",
+                                "=",
+                                "Temporal.UI.Tarjetas.Slots.MejoraElegida"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Mejoras.Slots.Idx",
+                                "+",
+                                "1"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -131784,8 +133278,7 @@
                                 "Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nombre\"] + NewLine() + Textos.Activo.UI_Fusion"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -131824,8 +133317,7 @@
                                 "Textos.Activo.UI_Fusion + NewLine() + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nivel1\"]"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::ForEachChildVariable",
@@ -131882,8 +133374,7 @@
                                     "NewLine() + Textos.Activo.UI_Fusionable"
                                   ]
                                 }
-                              ],
-                              "events": []
+                              ]
                             }
                           ]
                         },
@@ -138690,6 +140181,18 @@
                                     "=",
                                     "1"
                                   ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PlaySound"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "sfx_aviso_circulos.wav",
+                                    "no",
+                                    "Perfil.Audio.SFX * 0.8",
+                                    ""
+                                  ]
                                 }
                               ],
                               "events": [
@@ -140042,6 +141545,18 @@
                                 "=",
                                 "0"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_aviso_abanico.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.8",
+                                ""
+                              ]
                             }
                           ],
                           "events": [
@@ -140720,6 +142235,18 @@
                                 "Temporal.Combate.Marcas.Independiente",
                                 "=",
                                 "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_aviso_embestida.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.8",
+                                ""
                               ]
                             }
                           ],
@@ -142527,6 +144054,18 @@
                                 "=",
                                 "\"Idle\""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_aviso_barrido.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.8",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
                             }
                           ]
                         },
@@ -143513,6 +145052,18 @@
                                 "Flash",
                                 "BroteGuardian.Stats.Ataques.BarridoBrazos.AvisoTiempo",
                                 ""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_aviso_barrido.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.8",
+                                "RandomFloatInRange(0.95, 1.05)"
                               ]
                             }
                           ]
@@ -160652,6 +162203,16 @@
                         "=",
                         "0"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Tiempo.Reloj",
+                        ">",
+                        "1"
+                      ]
                     }
                   ],
                   "actions": [
@@ -161468,6 +163029,13 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Interfaz_PausaMejoras"
         }
       ]
     },
@@ -165619,6 +167187,57 @@
                             "Temporal.UI.Habilidades.InventarioTemp",
                             "=",
                             "Datos.Fragmentos.DB[Temporal.UI.Habilidades.FragmentoTemp].Inventario"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "aiGeneratedEventId": "01M7GZFZXPGPKAY0JE2WV74HM8",
+                      "folded": true,
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Menu.PulsoKey",
+                            "=",
+                            "\"Boton2\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Economia[Temporal.UI.Habilidades.InventarioTemp]",
+                            "<",
+                            "Datos.HabilidadesDB[Temporal.UI.Habilidades.HabilidadSeleccionada].CostoDesbloqueo"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Progreso.Habilidades[Temporal.UI.Habilidades.HabilidadSeleccionada].Desbloqueada",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_denegado.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.8",
+                            ""
                           ]
                         }
                       ]
@@ -171090,6 +172709,87 @@
                     "textR": 0
                   },
                   "comment": "Click Comprar"
+                },
+                {
+                  "aiGeneratedEventId": "01M7JYA6N5PJ7Q7C3DPJBC4CS5",
+                  "folded": true,
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Mejoras\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.Solicitud",
+                        "=",
+                        "\"Mejoras\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Menu.PulsoKey",
+                        "=",
+                        "\"Boton2\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.MejorasPermanentes.MejoraSeleccionada",
+                        "!=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Progreso.Mejoras[Temporal.UI.MejorasPermanentes.MejoraSeleccionada].NivelActual",
+                        "<",
+                        "Datos.MejorasPermanentes.DB[Temporal.UI.MejorasPermanentes.MejoraSeleccionada].NivelMaximo"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Economia.MonedasTotales",
+                        "<",
+                        "Temporal.UI.MejorasPermanentes.CostoActual"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_denegado.wav",
+                        "no",
+                        "Perfil.Audio.SFX * 0.8",
+                        ""
+                      ]
+                    }
+                  ]
                 },
                 {
                   "aiGeneratedEventId": "01M7JYA6N5PJ7Q7C3DPJBC4CS5",
@@ -196505,6 +198205,7 @@
           "colorG": 233,
           "colorR": 184,
           "creationTime": 0,
+          "folded": true,
           "name": "3) Cono y dano directo",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -201822,8 +203523,7 @@
                         "Temporal.Combate.PeticionDano.Total"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -202360,8 +204060,7 @@
                         "Temporal.Combate.PeticionDano.Total"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -207257,6 +208956,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "1) Configuracion",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -207293,6 +208993,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "2) Alta, formacion y reimpacto",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -207310,6 +209011,7 @@
               "comment": "Alta persistente: una hoja por fotograma hasta Cantidad (subir de nivel o Revivir tras la limpieza). Todas las hojas comparten el mismo Golpe.ID y lo renuevan cada Reimpacto / Cadencia: un enemigo recibe como mucho un golpe por tic aunque lo toquen varias hojas."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -207841,6 +209543,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "3) Orbita",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -207894,6 +209597,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "4) Persecucion (niveles con Desprende)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -207911,6 +209615,7 @@
               "comment": "La hoja desprendida persigue al enemigo (o jefe) mas cercano a ella, con giro. Hace dano por contacto como siempre (grupo 6). Sin objetivo o pasado PersecucionMax regresa a su hueco."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "HojaHades",
               "conditions": [
@@ -208354,6 +210059,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "6) Dano por contacto",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -208371,6 +210077,7 @@
               "comment": "Un golpe por ID y objetivo (UltimoImpactoA/B). El ID se renueva en el grupo 2 cada Reimpacto / Cadencia, igual para todas las hojas. Atraviesan: danan todo lo que tocan."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "HojaHades",
               "conditions": [
@@ -208400,6 +210107,7 @@
               "actions": [],
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -208858,6 +210566,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "1) Configuracion",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -208894,11 +210603,13 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "2) Contagio y nube",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -209703,8 +211414,7 @@
                             "RandomFloatInRange(0.95, 1.05)"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     }
                   ]
                 },
@@ -210489,8 +212199,7 @@
                         "RandomFloatInRange(0.96, 1.06)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -210508,6 +212217,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "1) Configuracion",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -210544,6 +212254,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "2) Colocacion (cada Intervalo, solo con hueco)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -210561,6 +212272,7 @@
               "comment": "Con el maximo de minas activas el temporizador se detiene: la siguiente mina sale Intervalo segundos despues de que estalle una. Destino aleatorio dentro del carril (Zona.CarrilXMin/XMax), por delante del jugador, sin salir de la franja visible."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -210624,8 +212336,7 @@
                         "Temporal.Partida.Tiempo.Delta"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -210794,8 +212505,7 @@
                         "RandomFloatInRange(0.95, 1.05)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -210807,6 +212517,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "3) Caida (solo visual; la activacion solo mira Estado = Armada)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -210935,8 +212646,7 @@
                         ""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -210948,6 +212658,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "4) Activacion y explosion (una sola vez por mina)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -210965,6 +212676,7 @@
               "comment": "Contacto con un enemigo o jefe valido (no Muriendo, no Intangible) > Detonar. La explosion se encola UNA vez (Combate_EncolarExplosion: dano unico por explosion, tope MaxExplosiones) y la mina pasa a Detonada y se borra. Con la cola llena la mina sigue en Detonar y lo reintenta el siguiente fotograma."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "MinaAbisal",
               "conditions": [
@@ -211032,8 +212744,7 @@
                         "\"Detonar\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -211085,8 +212796,7 @@
                         "\"Detonar\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -211226,11 +212936,550 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
           ],
           "parameters": []
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Interfaz_PausaMejoras",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Vista de mejoras de la run en pausa. Lee Temporal.Jugador.Mejoras.Slots (orden de obtencion); diseno en ConfigGame.UI.PausaMejoras. Icono = DB[Id].Icono como animacion de IconoMejora (si no existe, queda Generico)."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "=",
+                "\"Pausa\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Skill",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Idx",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Habilidades.HabilidadActiva",
+                    "!=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Skill",
+                    "=",
+                    "1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Total",
+                    "=",
+                    "Temporal.Jugador.Mejoras.Slots.Usados + Temporal.UI.PausaMejoras.Skill"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Columnas",
+                    "=",
+                    "max(1, min(Temporal.UI.PausaMejoras.Total, ConfigGame.UI.PausaMejoras.Columnas))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Y0",
+                    "=",
+                    "min(ConfigGame.UI.PausaMejoras.YBase, ConfigGame.UI.PausaMejoras.YMax - max(0, ceil(Temporal.UI.PausaMejoras.Total / ConfigGame.UI.PausaMejoras.Columnas) - 1) * ConfigGame.UI.PausaMejoras.Celda)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.X",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.CentroX"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Total",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "TextoIconoMejora",
+                    "0",
+                    "0",
+                    "\"UI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TextoIconoMejora",
+                    "Text",
+                    "=",
+                    "Textos.Activo.UI_PausaMejoras"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "TextoIconoMejora",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.ZOrder + 1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "TextoIconoMejora",
+                    "=",
+                    "Temporal.UI.PausaMejoras.X - TextoIconoMejora.Width() / 2",
+                    "=",
+                    "Temporal.UI.PausaMejoras.Y0 - ConfigGame.UI.PausaMejoras.TituloSep - TextoIconoMejora.Height() / 2"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "ConfigGame.Combate.Mejoras.Slots.Max",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoIconoMejora",
+                        "Text",
+                        "+",
+                        "\" \" + ToString(Temporal.Jugador.Mejoras.Slots.Usados) + \"/\" + ToString(ConfigGame.Combate.Mejoras.Slots.Max)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetX"
+                      },
+                      "parameters": [
+                        "TextoIconoMejora",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.CentroX - TextoIconoMejora.Width() / 2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Skill",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Pos",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.X",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.CentroX - (Temporal.UI.PausaMejoras.Columnas - 1) * ConfigGame.UI.PausaMejoras.Celda / 2 + mod(Temporal.UI.PausaMejoras.Pos, ConfigGame.UI.PausaMejoras.Columnas) * ConfigGame.UI.PausaMejoras.Celda"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.PausaMejoras.Y",
+                    "=",
+                    "Temporal.UI.PausaMejoras.Y0 + floor(Temporal.UI.PausaMejoras.Pos / ConfigGame.UI.PausaMejoras.Columnas) * ConfigGame.UI.PausaMejoras.Celda"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "IconoMejora",
+                    "Temporal.UI.PausaMejoras.X",
+                    "Temporal.UI.PausaMejoras.Y",
+                    "\"UI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "IconoMejora",
+                    "Animation",
+                    "=",
+                    "Jugador.Habilidades.HabilidadActiva"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "IconoMejora",
+                    "Resizable",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.Tamano"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "IconoMejora",
+                    "Resizable",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.Tamano"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "IconoMejora",
+                    "=",
+                    "ConfigGame.UI.PausaMejoras.ZOrder"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Repeat",
+              "repeatExpression": "Temporal.Jugador.Mejoras.Slots.Usados",
+              "conditions": [],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.PausaMejoras.Id",
+                        "=",
+                        "Temporal.Jugador.Mejoras.Slots.Lista[Temporal.UI.PausaMejoras.Idx]"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.PausaMejoras.Pos",
+                        "=",
+                        "Temporal.UI.PausaMejoras.Idx + Temporal.UI.PausaMejoras.Skill"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.PausaMejoras.X",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.CentroX - (Temporal.UI.PausaMejoras.Columnas - 1) * ConfigGame.UI.PausaMejoras.Celda / 2 + mod(Temporal.UI.PausaMejoras.Pos, ConfigGame.UI.PausaMejoras.Columnas) * ConfigGame.UI.PausaMejoras.Celda"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.PausaMejoras.Y",
+                        "=",
+                        "Temporal.UI.PausaMejoras.Y0 + floor(Temporal.UI.PausaMejoras.Pos / ConfigGame.UI.PausaMejoras.Columnas) * ConfigGame.UI.PausaMejoras.Celda"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "IconoMejora",
+                        "Temporal.UI.PausaMejoras.X",
+                        "Temporal.UI.PausaMejoras.Y",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "IconoMejora",
+                        "Animation",
+                        "=",
+                        "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.PausaMejoras.Id)].Icono)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "IconoMejora",
+                        "Resizable",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.Tamano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "IconoMejora",
+                        "Resizable",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.Tamano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "IconoMejora",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.ZOrder"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "TextoIconoMejora",
+                        "0",
+                        "0",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoIconoMejora",
+                        "Text",
+                        "=",
+                        "Textos.Activo.UI_NivelAbrev + ToString(Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.PausaMejoras.Id)]))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "TextoIconoMejora",
+                        "=",
+                        "ConfigGame.UI.PausaMejoras.ZOrder + 1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "TextoIconoMejora",
+                        "=",
+                        "Temporal.UI.PausaMejoras.X - TextoIconoMejora.Width() / 2",
+                        "=",
+                        "Temporal.UI.PausaMejoras.Y + ConfigGame.UI.PausaMejoras.Tamano / 2 - TextoIconoMejora.Height() * 0.7"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.PausaMejoras.Idx",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "!=",
+                "\"Pausa\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "IconoMejora",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "TextoIconoMejora",
+                ""
+              ]
+            }
+          ]
         }
       ]
     }
@@ -211251,6 +213500,23 @@
             "itemName": "Jugador_HabilidadesMejoras"
           },
           {
+            "folderName": "Mejoras",
+            "children": [
+              {
+                "itemName": "Habilidad_PlagaInfernal"
+              },
+              {
+                "itemName": "Habilidad_HojasHades"
+              },
+              {
+                "itemName": "Habilidad_EsferasIgneas"
+              },
+              {
+                "itemName": "Habilidad_DetonadorAbisal"
+              }
+            ]
+          },
+          {
             "folderName": "Habilidades",
             "children": [
               {
@@ -211260,16 +213526,7 @@
                 "itemName": "Habilidad_EsferaFuego"
               },
               {
-                "itemName": "Habilidad_EsferasIgneas"
-              },
-              {
                 "itemName": "Habilidades_Limpieza"
-              },
-              {
-                "itemName": "Habilidad_HojasHades"
-              },
-              {
-                "itemName": "Habilidad_PlagaInfernal"
               }
             ]
           }
@@ -211278,6 +213535,9 @@
       {
         "folderName": "Combate",
         "children": [
+          {
+            "itemName": "Combate_TiradaCritico"
+          },
           {
             "folderName": "Enemigos",
             "children": [
@@ -211422,6 +213682,9 @@
                 "itemName": "Interfaz_Indicadores"
               }
             ]
+          },
+          {
+            "itemName": "Interfaz_PausaMejoras"
           }
         ]
       },
