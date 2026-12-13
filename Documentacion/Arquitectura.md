@@ -218,3 +218,9 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 - Arte provisional en `assets/brote/` (generador `Herramientas/generar_brote_ataques.js`): animaciones `Carril_Marca`, `Carril_Golpe`, `Raiz_Marca`, `Raiz_Golpe` de `ProyectilesEnemigos`. Dibujan dentro de la máscara (x16..48, y13..49). La duración de la animación debe igualar `Ruptura.Edad` (marca) o `VidaUtil` (golpe).
 - Créditos: `Datos.Musica.Estados.Creditos` → contexto `Creditos` (`MusicaCreditos.ogg`, `Herramientas/generar_musica_creditos.js`). Mantener el dedo multiplica la velocidad por `Crawl.Acelerar`.
+
+## Páginas de escenarios, versión y efectos de fuego (2026-12-13)
+- **Páginas:** `Datos.Paginas.DB.<Id> = {Fondo, Niveles[]}` + `Datos.Paginas.Orden`. Cada `Datos.Escenarios.DB[X]` tiene `Pagina` y `OcultoBase` (`Oculto` es calculado al abrir el mapa). Página nueva = entrada en `DB` y `Orden`, animación con el mismo nombre en el objeto `FondoPagina`, y `Pagina` en sus escenarios. `Niveles` va en orden de progresión: el último desbloqueado, visible y sin `SoloAviso` es el destino al abrir el mapa (Abismo, especial, va primero). Falta UI de cambio de página (`Escenario.Mapa.Pagina` es el punto de entrada).
+- **Versión:** `TextoVersion` ← `runtimeScene.getGame().getGameData().properties.version`.
+- **Música:** `gdjs.projectFireMusic.vigilar` (Sistema_Musica M5/M6) reinicia la pista objetivo si deja de sonar; solo se invoca en Créditos.
+- **VFX de habilidad:** `Hab_OndaFuego`=`Onda_Solar_*`, `Hab_QuemaFuego`=`Quema_Llama_*`; `FuegoBoton` (HUD 2.6) sigue al centro de `IconoHabilidadBoton`.

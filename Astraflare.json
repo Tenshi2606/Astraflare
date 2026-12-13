@@ -2496,38 +2496,6 @@
         "userAdded": false
       },
       {
-        "file": "Marcas_Formas/Marca_Cuadrado.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Marca_Cuadrado.png",
-        "smoothed": true,
-        "userAdded": true
-      },
-      {
-        "file": "Marcas_Formas/Marca_Anillo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Marca_Anillo.png",
-        "smoothed": true,
-        "userAdded": true
-      },
-      {
-        "file": "Marcas_Formas/Marca_Cono.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Marca_Cono.png",
-        "smoothed": true,
-        "userAdded": true
-      },
-      {
-        "file": "Marcas_Formas/Marca_Circulo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Marca_Circulo.png",
-        "smoothed": true,
-        "userAdded": true
-      },
-      {
         "file": "Marca_Anillo3.png",
         "kind": "image",
         "metadata": "",
@@ -3476,6 +3444,166 @@
         "kind": "image",
         "metadata": "",
         "name": "raiz_golpe_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_0.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_6.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Fuego_Boton_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego_Boton_7.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_0.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Onda_Solar_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Onda_Solar_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_0.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Quema_Llama_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quema_Llama_5.png",
         "smoothed": false,
         "userAdded": false
       }
@@ -9383,6 +9511,18 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "bc8b11b7-aba0-40e6-8450-6a7aaf221376",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "7e1cdd9b-a7d7-4f41-a3ca-35f54e37a28b",
+                      "type": "number",
+                      "value": 1
                     }
                   ]
                 },
@@ -14996,6 +15136,18 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "ef5d867a-3afa-437b-856e-85117db0bb38",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "ec51f2b8-9bab-4fc6-89e9-716661eaa8ae",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -15830,6 +15982,18 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "33e2fabe-a47c-4d94-a103-4d96a4eca379",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "3eea125c-c179-4084-ac07-24f120d3763f",
+                      "type": "number",
+                      "value": 1
                     }
                   ]
                 },
@@ -15929,6 +16093,18 @@
                       "persistentUuid": "fe9bab63-e100-444d-ab22-89a7b9b36f7f",
                       "type": "array",
                       "children": []
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "908c32d5-668b-4cad-b6f1-835b4120470b",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "4544c247-517d-4ddb-ba4d-9d1c2267b5cd",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -17583,6 +17759,18 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "f6bcbcd8-e825-47ed-8122-d16b7bf02b62",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "66233f72-9c20-478c-8fab-aa60f7b582e0",
+                      "type": "number",
+                      "value": 1
                     }
                   ]
                 }
@@ -17723,16 +17911,19 @@
           ]
         },
         {
+          "folded": true,
           "name": "Idiomas",
           "persistentUuid": "8e96bebb-4b21-480e-a23a-acc842f5a730",
           "type": "structure",
           "children": [
             {
+              "folded": true,
               "name": "DB",
               "persistentUuid": "cf5d4ba4-3422-4994-8c35-a98098048cdf",
               "type": "structure",
               "children": [
                 {
+                  "folded": true,
                   "name": "en",
                   "persistentUuid": "fa3ec0da-18de-4c5a-b428-75cabe43de57",
                   "type": "structure",
@@ -17746,6 +17937,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "es",
                   "persistentUuid": "7fcf5bbe-3ff3-4fda-9485-2de0aefc8c89",
                   "type": "structure",
@@ -17759,6 +17951,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "pt",
                   "persistentUuid": "219c9b09-1494-48bc-b17d-0c91148e811b",
                   "type": "structure",
@@ -17797,7 +17990,7 @@
                       "name": "CostoBase",
                       "persistentUuid": "dbcadd6d-5578-42e4-8685-229112f0f4dc",
                       "type": "number",
-                      "value": 100
+                      "value": 150
                     },
                     {
                       "name": "EscalaUI",
@@ -17815,7 +18008,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "6927cfd8-adcb-4234-a1d2-44e12c25f3aa",
                       "type": "number",
-                      "value": 1.2
+                      "value": 1.9
                     },
                     {
                       "name": "NivelInicial",
@@ -17827,7 +18020,7 @@
                       "name": "NivelMaximo",
                       "persistentUuid": "1a175648-a35d-487a-9e30-e44c3e3adb85",
                       "type": "number",
-                      "value": 3
+                      "value": 5
                     },
                     {
                       "name": "Stat",
@@ -17851,7 +18044,7 @@
                       "name": "ValorPorNivel",
                       "persistentUuid": "f8b1e2ba-4a55-4dcd-b158-49dae859882b",
                       "type": "number",
-                      "value": 0.08
+                      "value": 0.05
                     }
                   ]
                 },
@@ -17883,7 +18076,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "4c5d6cb8-6ca4-4be5-9748-5fafc9fcd1bd",
                       "type": "number",
-                      "value": 1.2
+                      "value": 2.2
                     },
                     {
                       "name": "NivelInicial",
@@ -17895,7 +18088,7 @@
                       "name": "NivelMaximo",
                       "persistentUuid": "e384e19c-3155-414d-9721-190bd40f3d1b",
                       "type": "number",
-                      "value": 2
+                      "value": 3
                     },
                     {
                       "name": "Stat",
@@ -17919,7 +18112,7 @@
                       "name": "ValorPorNivel",
                       "persistentUuid": "f5a874c3-f8bb-4461-8b91-5bc35c21efba",
                       "type": "number",
-                      "value": 100
+                      "value": 80
                     }
                   ]
                 },
@@ -17951,7 +18144,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "8f9cbfec-7123-4fc5-a288-4ef7ffa84e49",
                       "type": "number",
-                      "value": 2
+                      "value": 1.9
                     },
                     {
                       "name": "NivelInicial",
@@ -18069,7 +18262,7 @@
                       "name": "CostoBase",
                       "persistentUuid": "464b9c56-c30d-431d-b5d5-6a2d70d232ab",
                       "type": "number",
-                      "value": 500
+                      "value": 300
                     },
                     {
                       "name": "EscalaUI",
@@ -18087,7 +18280,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "aefceea1-f566-4ce2-b09f-73de40a6738e",
                       "type": "number",
-                      "value": 1.5
+                      "value": 1.8
                     },
                     {
                       "name": "NivelInicial",
@@ -18099,7 +18292,7 @@
                       "name": "NivelMaximo",
                       "persistentUuid": "8b203347-2a92-44c6-a387-81c1c7326b95",
                       "type": "number",
-                      "value": 3
+                      "value": 5
                     },
                     {
                       "name": "Stat",
@@ -18123,7 +18316,7 @@
                       "name": "ValorPorNivel",
                       "persistentUuid": "8ddbdf7d-a9f9-49f7-aba7-31930fa5f845",
                       "type": "number",
-                      "value": 0.06
+                      "value": 0.04
                     }
                   ]
                 },
@@ -18137,7 +18330,7 @@
                       "name": "CostoBase",
                       "persistentUuid": "76e0766c-1c0e-405e-b3b8-bbae55f8aa39",
                       "type": "number",
-                      "value": 400
+                      "value": 200
                     },
                     {
                       "name": "EscalaUI",
@@ -18155,7 +18348,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "cc8703f6-c095-4153-8d9c-fbcf172102e9",
                       "type": "number",
-                      "value": 1.4
+                      "value": 1.8
                     },
                     {
                       "name": "NivelInicial",
@@ -18167,7 +18360,7 @@
                       "name": "NivelMaximo",
                       "persistentUuid": "72de4119-a257-4672-936a-dccd430fda19",
                       "type": "number",
-                      "value": 3
+                      "value": 5
                     },
                     {
                       "name": "Stat",
@@ -18191,7 +18384,7 @@
                       "name": "ValorPorNivel",
                       "persistentUuid": "b376205d-7bc9-45a6-8766-331709f2c365",
                       "type": "number",
-                      "value": 500
+                      "value": 300
                     }
                   ]
                 },
@@ -18205,7 +18398,7 @@
                       "name": "CostoBase",
                       "persistentUuid": "65b601c7-a7b8-4877-b9d0-d188072176d3",
                       "type": "number",
-                      "value": 600
+                      "value": 250
                     },
                     {
                       "name": "EscalaUI",
@@ -18223,7 +18416,7 @@
                       "name": "MultiplicadorCosto",
                       "persistentUuid": "5fc736a7-2c5b-45d9-bbe5-6a226b7ae176",
                       "type": "number",
-                      "value": 1.5
+                      "value": 1.9
                     },
                     {
                       "name": "NivelInicial",
@@ -18235,7 +18428,7 @@
                       "name": "NivelMaximo",
                       "persistentUuid": "56033039-9fd6-44fc-b512-826247efc390",
                       "type": "number",
-                      "value": 3
+                      "value": 5
                     },
                     {
                       "name": "Stat",
@@ -18259,7 +18452,7 @@
                       "name": "ValorPorNivel",
                       "persistentUuid": "202d694f-a5f3-4ac4-9c92-4fd776f098e2",
                       "type": "number",
-                      "value": 0.5
+                      "value": 0.1
                     }
                   ]
                 }
@@ -19407,6 +19600,77 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Paginas",
+          "persistentUuid": "8c2e34b2-696c-4d65-96be-fe34b098ed4a",
+          "type": "structure",
+          "children": [
+            {
+              "name": "DB",
+              "persistentUuid": "ff5f99c2-5717-4e58-982f-e2c5b70fea74",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Mundo1",
+                  "persistentUuid": "e60176c2-8d3a-46e3-9326-6ea95e948973",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Fondo",
+                      "persistentUuid": "be0714af-6015-4a22-84c4-666e7629fe93",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "Niveles",
+                      "persistentUuid": "34b44eac-a881-4727-b5d3-cffe03907486",
+                      "type": "array",
+                      "children": [
+                        {
+                          "persistentUuid": "d6d904f7-4518-4a04-95dd-bd429f693358",
+                          "type": "string",
+                          "value": "Abismo"
+                        },
+                        {
+                          "persistentUuid": "23c29805-6740-44bf-b4a0-58db94bda4cf",
+                          "type": "string",
+                          "value": "Bosque"
+                        },
+                        {
+                          "persistentUuid": "82272aa0-fb4e-4781-96e9-6a006173d978",
+                          "type": "string",
+                          "value": "Cueva"
+                        },
+                        {
+                          "persistentUuid": "6a36c873-f0f1-41f1-9b47-5226ea03e6ae",
+                          "type": "string",
+                          "value": "Test"
+                        },
+                        {
+                          "persistentUuid": "d0fd86b3-b8b5-4a16-8dd2-f5407290313a",
+                          "type": "string",
+                          "value": "Proximamente"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Orden",
+              "persistentUuid": "99c27a75-975e-4c25-91eb-0cf41945bfa5",
+              "type": "array",
+              "children": [
+                {
+                  "persistentUuid": "092f7063-0e9b-4235-9e1c-1525485d1a39",
+                  "type": "string",
+                  "value": "Mundo1"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -19947,6 +20211,12 @@
               "persistentUuid": "b96f2e3d-c7ff-492d-944a-bca88a95c4fe",
               "type": "number",
               "value": 0
+            },
+            {
+              "name": "Pagina",
+              "persistentUuid": "2bc62016-e999-45a8-bf49-8c02ed395860",
+              "type": "string",
+              "value": "Mundo1"
             }
           ]
         },
@@ -29092,7 +29362,7 @@
           "effects": [],
           "behaviors": [],
           "string": "Prompt",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "center",
           "characterSize": 30,
           "color": {
@@ -29115,7 +29385,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "Prompt",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "top",
             "characterSize": 30,
@@ -31139,6 +31409,91 @@
             "lineHeight": 0,
             "color": "255;214;0"
           }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TextoVersion",
+          "persistentUuid": "b1b03aa3-f4ea-4f50-9636-2609e366638f",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "v0.0.1",
+          "font": "KiwiSoda.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "b": 235,
+            "g": 235,
+            "r": 235
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "v0.0.1",
+            "font": "KiwiSoda.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "235;235;235"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "FondoPagina",
+          "persistentUuid": "91304b2e-cf67-4f36-a16d-8267aa315332",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Mundo1",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fondo del selector de mapas .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -31189,6 +31544,9 @@
                   },
                   {
                     "objectName": "IconoEconomia"
+                  },
+                  {
+                    "objectName": "TextoVersion"
                   }
                 ]
               },
@@ -31255,6 +31613,9 @@
                   },
                   {
                     "objectName": "FondoMapa"
+                  },
+                  {
+                    "objectName": "FondoPagina"
                   }
                 ]
               }
@@ -34633,6 +34994,122 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "name": "E) VERSION DEL JUEGO",
+          "source": "",
+          "creationTime": 0,
+          "colorR": 40,
+          "colorG": 120,
+          "colorB": 180,
+          "folded": true,
+          "parameters": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Version en la esquina inferior izquierda (capa UI). Se lee de properties.version; oculta durante la Intro.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "TextoVersion",
+                    "20",
+                    "1236",
+                    "\"UI\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "// Version del juego: Propiedades del proyecto > Version (properties.version). Unico origen; no se escribe a mano.\nconst v = runtimeScene.getGame().getGameData().properties.version || \"\";\nfor (const t of runtimeScene.getObjects(\"TextoVersion\")) t.setText(\"v\" + v);",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Intro\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextoVersion",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "!=",
+                    "\"Intro\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TextoVersion",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
+            }
+          ]
         }
       ],
       "layers": [
@@ -38945,7 +39422,7 @@
                           "name": "Cura",
                           "persistentUuid": "6492ff12-0ae4-496d-a52d-aa005d36c5a8",
                           "type": "number",
-                          "value": 0.3
+                          "value": 1.0
                         },
                         {
                           "name": "DisparoEnemigo",
@@ -41474,13 +41951,13 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "0e89b690-5fd8-40b6-8744-36b16bc83c5d",
                                       "type": "number",
-                                      "value": 0.4
+                                      "value": 0.08
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "9968960c-2f27-4494-8df3-9de57d3bd7d6",
                                       "type": "number",
-                                      "value": 0.6
+                                      "value": 0.35
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -41606,19 +42083,19 @@
                                       "name": "DivisionGeneraciones",
                                       "persistentUuid": "7a3a6e44-365c-40dd-ad31-0bc2a31040cb",
                                       "type": "number",
-                                      "value": 2
+                                      "value": 1
                                     },
                                     {
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "8c03a83c-739a-4135-8189-783df7c25c7c",
                                       "type": "number",
-                                      "value": 0.35
+                                      "value": 0.14
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "b1c3ffc5-e50a-4595-b549-33681d746810",
                                       "type": "number",
-                                      "value": 0.6
+                                      "value": 0.35
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -41750,13 +42227,13 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "c106def2-14c9-44d9-a801-4ebdad4d8354",
                                       "type": "number",
-                                      "value": 0.35
+                                      "value": 0.08
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "3d6e4c61-d499-4c3c-9f59-8cce85738bcc",
                                       "type": "number",
-                                      "value": 0.6
+                                      "value": 0.4
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -41992,7 +42469,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "691b263d-8c38-4627-bb43-e29b36555848",
                                       "type": "number",
-                                      "value": 0.85
+                                      "value": 0.7
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -42130,7 +42607,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "1a4de2be-50b5-4a06-9e09-49973ddf324c",
                                       "type": "number",
-                                      "value": 0.75
+                                      "value": 0.7
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -42268,7 +42745,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "97c1bf00-ac92-4dd3-a29b-c65b3fa14f79",
                                       "type": "number",
-                                      "value": 0.85
+                                      "value": 0.8
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -42496,7 +42973,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "edc92fb8-5bab-4267-bf0a-6389de9fde0c",
                                       "type": "number",
-                                      "value": 1.2
+                                      "value": 0.8
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -42628,13 +43105,13 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "d063e7f2-4d95-4edf-b54b-6ef9cac28e8e",
                                       "type": "number",
-                                      "value": 0.4
+                                      "value": 0.25
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "df99d9f7-f5d9-4a1a-991b-9ce6bdf2d21c",
                                       "type": "number",
-                                      "value": 1.35
+                                      "value": 0.9
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -42766,13 +43243,13 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "423b706a-f7f3-4fa8-99a7-8f7ea23d728c",
                                       "type": "number",
-                                      "value": 0.5
+                                      "value": 0.3
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "12bd2aae-1ef4-4693-8f9c-fd04fb866e45",
                                       "type": "number",
-                                      "value": 1.9
+                                      "value": 1.1
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -46546,7 +47023,7 @@
                               "name": "Peso",
                               "persistentUuid": "805c9ae8-8bd8-4a7d-ac9c-d03997092f48",
                               "type": "number",
-                              "value": 5
+                              "value": 4
                             },
                             {
                               "name": "ReqMejora",
@@ -49766,7 +50243,7 @@
                               "name": "Peso",
                               "persistentUuid": "4afe5cd1-0d1a-4a8a-9d1a-6819a0c94a72",
                               "type": "number",
-                              "value": 6
+                              "value": 5
                             },
                             {
                               "name": "ReqMejora",
@@ -50527,7 +51004,7 @@
                               "name": "Peso",
                               "persistentUuid": "8ce070ed-a0c6-4ad9-983b-967ee489095f",
                               "type": "number",
-                              "value": 5
+                              "value": 4
                             },
                             {
                               "name": "ReqMejora",
@@ -50661,7 +51138,7 @@
                               "name": "Peso",
                               "persistentUuid": "9a6b3e5f-15c4-4f24-bccf-d686c450bd8a",
                               "type": "number",
-                              "value": 5
+                              "value": 4
                             },
                             {
                               "name": "ReqMejora",
@@ -50785,7 +51262,7 @@
                               "name": "Peso",
                               "persistentUuid": "3d978204-d584-4add-91c1-93c98fbe920e",
                               "type": "number",
-                              "value": 3
+                              "value": 2
                             },
                             {
                               "name": "ReqMejora",
@@ -56715,6 +57192,18 @@
                       "persistentUuid": "26b695b1-702c-4cd1-bf08-2f9cc8d0cea1",
                       "type": "number",
                       "value": 12
+                    },
+                    {
+                      "name": "FinYBase",
+                      "persistentUuid": "30359134-a608-4e19-97e6-c59cbd9946db",
+                      "type": "number",
+                      "value": 600
+                    },
+                    {
+                      "name": "FinYMax",
+                      "persistentUuid": "6e2fb3b7-5852-4c0d-a79a-030a1edf6c48",
+                      "type": "number",
+                      "value": 600
                     }
                   ]
                 },
@@ -66135,6 +66624,24 @@
                       "persistentUuid": "5680c807-6e91-465c-ab57-a8ac51c07a72",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Modo",
+                      "persistentUuid": "b5ff0ddd-7d81-477a-8606-659085f5735b",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "YB",
+                      "persistentUuid": "7af7750e-2aa0-4b69-9bf5-1f53360f98b3",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "YM",
+                      "persistentUuid": "b78592d5-e8f1-48ed-91e7-41ac3869b1f4",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -70185,7 +70692,7 @@
             }
           ],
           "string": "DañoRecibido",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -70208,7 +70715,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "DañoRecibido",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "center",
             "characterSize": 30,
@@ -74109,7 +74616,7 @@
             }
           ],
           "string": "EnemigosDerrotados",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -74132,7 +74639,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "EnemigosDerrotados",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "center",
             "characterSize": 30,
@@ -74158,7 +74665,7 @@
             }
           ],
           "string": "Tiempo",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -74181,7 +74688,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "Tiempo",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "center",
             "characterSize": 30,
@@ -79800,11 +80307,11 @@
               "directions": [
                 {
                   "looping": true,
-                  "timeBetweenFrames": 0.08,
+                  "timeBetweenFrames": 0.07,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192132.png",
+                      "image": "Quema_Llama_0.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -79840,7 +80347,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192137.png",
+                      "image": "Quema_Llama_1.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -79876,7 +80383,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192143.png",
+                      "image": "Quema_Llama_2.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -79912,7 +80419,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192147.png",
+                      "image": "Quema_Llama_3.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -79948,7 +80455,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192151.png",
+                      "image": "Quema_Llama_4.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -79984,7 +80491,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "640 sin título_20261110192156.png",
+                      "image": "Quema_Llama_5.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -80288,7 +80795,7 @@
             }
           ],
           "string": "Recompensas",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -80311,7 +80818,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "Recompensas",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
             "characterSize": 30,
@@ -80337,7 +80844,7 @@
             }
           ],
           "string": "Rendimiento",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -80360,7 +80867,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "Rendimiento",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
             "characterSize": 30,
@@ -80386,7 +80893,7 @@
             }
           ],
           "string": "Daño Causado",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
@@ -80409,7 +80916,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "Daño Causado",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "center",
             "characterSize": 30,
@@ -95489,9 +95996,9 @@
             }
           ],
           "string": "Test",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "center",
-          "characterSize": 22,
+          "characterSize": 24,
           "color": {
             "b": 255,
             "g": 255,
@@ -95512,10 +96019,10 @@
             "smoothed": true,
             "underlined": false,
             "text": "Test",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
-            "characterSize": 22,
+            "characterSize": 24,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -95669,7 +96176,7 @@
           "effects": [],
           "behaviors": [],
           "string": "3",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "center",
           "characterSize": 160,
           "color": {
@@ -95692,7 +96199,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "3",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
             "characterSize": 160,
@@ -95713,7 +96220,7 @@
           "effects": [],
           "behaviors": [],
           "string": "¡ALERTA!",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "center",
           "characterSize": 130,
           "color": {
@@ -95736,7 +96243,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "¡ALERTA!",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
             "characterSize": 130,
@@ -96068,7 +96575,7 @@
           "effects": [],
           "behaviors": [],
           "string": "LVL:1",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "right",
           "characterSize": 15,
           "color": {
@@ -96091,7 +96598,7 @@
             "smoothed": true,
             "underlined": false,
             "text": "LVL:1",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "right",
             "verticalTextAlignment": "center",
             "characterSize": 15,
@@ -96206,11 +96713,191 @@
               "directions": [
                 {
                   "looping": true,
-                  "timeBetweenFrames": 0.08,
+                  "timeBetweenFrames": 0.07,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Marca_Cuadrado5.png",
+                      "image": "Onda_Solar_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 64,
+                        "y": 64
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 125
+                          },
+                          {
+                            "x": 4,
+                            "y": 125
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Onda_Solar_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 64,
+                        "y": 64
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 125
+                          },
+                          {
+                            "x": 4,
+                            "y": 125
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Onda_Solar_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 64,
+                        "y": 64
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 125
+                          },
+                          {
+                            "x": 4,
+                            "y": 125
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Onda_Solar_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 64,
+                        "y": 64
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 125
+                          },
+                          {
+                            "x": 4,
+                            "y": 125
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Onda_Solar_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 64,
+                        "y": 64
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 4
+                          },
+                          {
+                            "x": 125,
+                            "y": 125
+                          },
+                          {
+                            "x": 4,
+                            "y": 125
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Onda_Solar_5.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -97801,7 +98488,7 @@
           "effects": [],
           "behaviors": [],
           "string": "",
-          "font": "",
+          "font": "KiwiSoda.ttf",
           "textAlignment": "center",
           "characterSize": 20,
           "color": {
@@ -97824,13 +98511,166 @@
             "smoothed": true,
             "underlined": false,
             "text": "",
-            "font": "",
+            "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
             "characterSize": 20,
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "FuegoBoton",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Ardiendo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.07,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fuego_Boton_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 128
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "persistentUuid": "bc2f7a35-7dda-40dc-b0fb-04b19fad178e"
         }
       ],
       "objectsFolderStructure": {
@@ -98157,6 +98997,9 @@
                   },
                   {
                     "objectName": "OverlayCarga"
+                  },
+                  {
+                    "objectName": "FuegoBoton"
                   }
                 ]
               },
@@ -119204,6 +120047,294 @@
           "parameters": []
         },
         {
+          "type": "BuiltinCommonInstructions::Group",
+          "name": "2.6) Fuego del boton de habilidad",
+          "source": "",
+          "creationTime": 0,
+          "colorR": 40,
+          "colorG": 120,
+          "colorB": 180,
+          "folded": true,
+          "parameters": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Anillo de fuego (FuegoBoton, animacion Ardiendo, 8 cuadros de assets/vfx; generador Herramientas/generar_fuego_boton.py) alrededor del boton cuando la habilidad esta lista (misma condicion que el temblor 2.5). Aparece rapido y, al usar la habilidad o perder la carga, se apaga suavemente (~0.45 s) y se borra. Velocidades: 700 y 560 de opacidad por segundo.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "IconoHabilidadBoton",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Habilidades.Extra.Activa",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VariableChildExists2"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Habilidades.DB",
+                    "Jugador.Habilidades.HabilidadActiva"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Barra.Energia",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB[Jugador.Habilidades.HabilidadActiva].CostoEnergia"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "FuegoBoton",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "FuegoBoton",
+                    "IconoHabilidadBoton.X(\"Center\")",
+                    "IconoHabilidadBoton.Y(\"Center\")",
+                    "\"UI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "=",
+                    "23"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "Opacity",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "IconoHabilidadBoton",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Habilidades.Extra.Activa",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VariableChildExists2"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Habilidades.DB",
+                    "Jugador.Habilidades.HabilidadActiva"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Barra.Energia",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB[Jugador.Habilidades.HabilidadActiva].CostoEnergia"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "=",
+                    "IconoHabilidadBoton.X(\"Center\")",
+                    "=",
+                    "IconoHabilidadBoton.Y(\"Center\")"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "Opacity",
+                    "=",
+                    "min(255, FuegoBoton.Opacity::Value() + 700 * TimeDelta())"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Else",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "=",
+                    "IconoHabilidadBoton.X(\"Center\")",
+                    "=",
+                    "IconoHabilidadBoton.Y(\"Center\")"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "Opacity",
+                    "=",
+                    "max(0, FuegoBoton.Opacity::Value() - 560 * TimeDelta())"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "FuegoBoton.Opacity::Value()",
+                    "<=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    ""
+                  ]
+                }
+              ],
+              "events": []
+            }
+          ]
+        },
+        {
           "colorB": 27,
           "colorG": 2,
           "colorR": 208,
@@ -136731,7 +137862,7 @@
                             "",
                             "sfx_cura.ogg",
                             "no",
-                            "Perfil.Audio.SFX * 0.5",
+                            "Perfil.Audio.SFX * 0.3",
                             ""
                           ]
                         }
@@ -171246,6 +172377,310 @@
                     "textG": 0,
                     "textR": 0
                   },
+                  "comment": "PAGINAS (base): cada escenario tiene Datos.Escenarios.DB[X].Pagina y OcultoBase; la pagina activa es Escenario.Mapa.Pagina y su fondo es la animacion Datos.Paginas.DB[Pagina].Fondo del objeto FondoPagina. Añadir pagina = entrada en Datos.Paginas.DB (+ Orden), animacion nueva en FondoPagina y asignar Pagina a sus escenarios. Oculto se recalcula al abrir el mapa (OcultoBase o pagina distinta). Al abrir sin desbloqueo pendiente se vuelve al ultimo nivel desbloqueado de Niveles (orden de progresion).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Escenarios.DB",
+                      "valueIteratorVariableName": "Temporal.UI.Mapa.Iteracion.ValorDB",
+                      "keyIteratorVariableName": "Temporal.UI.Mapa.Iteracion.Nombre",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Oculto",
+                                "=",
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].OcultoBase"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Pagina",
+                                "!=",
+                                "Escenario.Mapa.Pagina"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Oculto",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Mapa.NuevoDesbloqueo",
+                        "=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2"
+                      },
+                      "parameters": [
+                        "Datos.Paginas.DB",
+                        "Escenario.Mapa.Pagina"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Paginas.DB[Escenario.Mapa.Pagina].Niveles",
+                      "valueIteratorVariableName": "Temporal.UI.Mapa.Iteracion.Destino",
+                      "keyIteratorVariableName": "Temporal.UI.Mapa.Iteracion.Nombre",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "VariableChildExists2"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB",
+                                "Temporal.UI.Mapa.Iteracion.Destino"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.Escenarios[Temporal.UI.Mapa.Iteracion.Destino].Desbloqueado",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Destino].Oculto",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Destino].SoloAviso",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Escenarios.EscenarioSeleccionado",
+                                "=",
+                                "Temporal.UI.Mapa.Iteracion.Destino"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "FondoPagina",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "FondoPagina",
+                        "0",
+                        "-Escenario.Mapa.MargenSuperior",
+                        "\"Mapa\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "FondoPagina",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "FondoPagina",
+                        "Resizable",
+                        "=",
+                        "Escenario.Mapa.Ancho"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "FondoPagina",
+                        "Resizable",
+                        "=",
+                        "Escenario.Mapa.Alto + Escenario.Mapa.MargenSuperior + Escenario.Mapa.MargenInferior"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "FondoPagina",
+                        "Animation",
+                        "=",
+                        "Datos.Paginas.DB[Escenario.Mapa.Pagina].Fondo"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
                   "comment": "Construccion (una vez al entrar): limites de camara, rutas, nodos y etiquetas desde la DB. La camara arranca en el ultimo escenario elegido o abajo del todo. Fase 4: si hay NuevoDesbloqueo, arranca la presentacion (camara del escenario jugado al nuevo; el nodo se ve bloqueado hasta llegar y luego hace un pop)."
                 },
                 {
@@ -172111,6 +173546,15 @@
                         "Temporal.UI.Mapa.Interaccion.Marcado",
                         "=",
                         "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "FondoPagina",
+                        ""
                       ]
                     }
                   ]
@@ -199915,6 +201359,18 @@
                     "  if (reproduciendo(rs)) S.setMusicOnChannelVolume(rs, canal(rs), P.vol);",
                     "  if (k >= 1) { P.rampa = null; setT(rs, R.tRampa, 0); }",
                     "};",
+                    "// Vigilante (Creditos): si la pista objetivo debia sonar y no suena (parada por el motor, fin sin bucle, carga fallida), la reinicia DESDE EL PRINCIPIO.",
+                    "// Se llama cada fotograma desde el evento M6; maximo un reintento por segundo.",
+                    "M.vigilar = function (rs) {",
+                    "  const o = temporal(rs, R.tObjetivo);",
+                    "  const id = o ? o.getAsString() : \"\";",
+                    "  if (!id || id !== P.actual || reproduciendo(rs)) return;",
+                    "  const t = ahora();",
+                    "  if (P.vigT && t - P.vigT < 1000) return;",
+                    "  P.vigT = t;",
+                    "  P.pos[id] = undefined;",
+                    "  M.iniciar(rs);",
+                    "};",
                     "Object.assign(P, M);"
                   ],
                   "parameterObjects": "",
@@ -200301,7 +201757,7 @@
           "colorR": 40,
           "creationTime": 0,
           "folded": true,
-          "name": "M5) Avance de fundidos",
+          "name": "M5) Avance de fundidos y vigilante de creditos",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -200324,6 +201780,54 @@
                 {
                   "type": "BuiltinCommonInstructions::JsCode",
                   "inlineCode": "gdjs.projectFireMusic.paso(runtimeScene);",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "M6) Creditos: mientras se muestran, la pista Creditos debe sonar siempre (bucle, desde el inicio). Si el motor la detiene o termina, vigilar() la reinicia desde 0.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Creditos\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Estado",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "gdjs.projectFireMusic.vigilar(runtimeScene);",
                   "parameterObjects": "",
                   "useStrict": true,
                   "eventsSheetExpanded": false
@@ -200955,7 +202459,7 @@
                           },
                           "parameters": [
                             "Hab_OndaFuego",
-                            "\"255;120;30\""
+                            "\"255;255;255\""
                           ]
                         },
                         {
@@ -201011,6 +202515,18 @@
                             "Onda.Dano",
                             "=",
                             "(ConfigGame.Combate.Habilidades.DB.Lanzallamas.Dano + Jugador.MejorasRun.Bonos[VariableString(ConfigGame.Combate.Habilidades.DB.Lanzallamas.BonoDano)]) * ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaMult * Jugador.StatsFinales.Stats.DanoMult"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_llama_inicio.ogg",
+                            "no",
+                            "Perfil.Audio.SFX * 0.5",
+                            "0.7"
                           ]
                         }
                       ]
@@ -207944,6 +209460,18 @@
                         "Scale",
                         "=",
                         "ConfigGame.Combate.Mejoras.DB.EsferasIgneas.Config.Escala"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_llama_inicio.ogg",
+                        "no",
+                        "Perfil.Audio.SFX * 0.4",
+                        "1.3"
                       ]
                     }
                   ]
@@ -215549,6 +217077,140 @@
                 "=",
                 "\"Pausa\""
               ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Modo",
+                "=",
+                "\"Pausa\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.YB",
+                "=",
+                "ConfigGame.UI.PausaMejoras.YBase"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.YM",
+                "=",
+                "ConfigGame.UI.PausaMejoras.YMax"
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.FinSecuencia.Fase",
+                "=",
+                "4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Modo",
+                "=",
+                "\"Fin\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.YB",
+                "=",
+                "ConfigGame.UI.PausaMejoras.FinYBase"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.YM",
+                "=",
+                "ConfigGame.UI.PausaMejoras.FinYMax"
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "!=",
+                "\"Pausa\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Temporal.UI.FinSecuencia.Fase",
+                "!=",
+                "4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Modo",
+                "=",
+                "\"\""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Modo",
+                "!=",
+                "\"\""
+              ]
             },
             {
               "type": {
@@ -215639,7 +217301,7 @@
                   "parameters": [
                     "Temporal.UI.PausaMejoras.Y0",
                     "=",
-                    "min(ConfigGame.UI.PausaMejoras.YBase, ConfigGame.UI.PausaMejoras.YMax - max(0, ceil(Temporal.UI.PausaMejoras.Total / ConfigGame.UI.PausaMejoras.Columnas) - 1) * ConfigGame.UI.PausaMejoras.Celda)"
+                    "min(Temporal.UI.PausaMejoras.YB, Temporal.UI.PausaMejoras.YM - max(0, ceil(Temporal.UI.PausaMejoras.Total / ConfigGame.UI.PausaMejoras.Columnas) - 1) * ConfigGame.UI.PausaMejoras.Celda)"
                   ]
                 },
                 {
@@ -216032,9 +217694,9 @@
                 "value": "StringVariable"
               },
               "parameters": [
-                "Temporal.Partida.Flujo.MenuEstado",
-                "!=",
-                "\"Pausa\""
+                "Temporal.UI.PausaMejoras.Modo",
+                "=",
+                "\"\""
               ]
             }
           ],
@@ -216058,6 +217720,46 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.UI.PausaMejoras.Modo",
+                "=",
+                "\"Fin\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "IconoMejora",
+                "Opacity",
+                "=",
+                "PanelResultados.Opacity::Value()"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "TextoIconoMejora",
+                "Opacity",
+                "=",
+                "PanelResultados.Opacity::Value()"
+              ]
+            }
+          ],
+          "events": []
         }
       ]
     },
@@ -216443,8 +218145,7 @@
                     "MenuData.Creditos.Crawl.Velocidad"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -216470,8 +218171,7 @@
                     "MenuData.Creditos.Crawl.Velocidad * MenuData.Creditos.Crawl.Acelerar"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -216487,8 +218187,7 @@
                     "Temporal.UI.Creditos.Vel * TimeDelta()"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",

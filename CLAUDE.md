@@ -35,7 +35,7 @@ Además debe estar reproducido en el juego. Sin todo eso, se clasifica como **bu
 - No repitas una auditoría si `Documentacion/EstadoProyecto.md` la registra y el archivo no ha cambiado en esa zona.
 
 ## 4. Protección de archivos y control de cambios
-- Antes de editar `Astraflare.json`, crea un backup con fecha (`Backups/Astraflare_AAAAMMDD_HHMM.json`) o un commit de git si el repositorio local está limpio.
+- Backups: NO se crean copias en `Backups/`. Tenshi controla las versiones con git (decisión 2026-12-13); consulta `git diff`/`git log` para ver el estado previo.
 - Cambios quirúrgicos: conserva nombres, identificadores, jerarquías y referencias. No reestructures sistemas que funcionan.
 - Después de editar, valida:
   - que el JSON parsea;
