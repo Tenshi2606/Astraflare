@@ -3606,6 +3606,92 @@
         "name": "Quema_Llama_5.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/vistas/Vista_Bosque.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Vista_Bosque.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vistas/Vista_Cueva.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Vista_Cueva.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_disparo_salva.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_disparo_salva.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_disparo_dispersion.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_disparo_dispersion.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_disparo_perseguidor.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_disparo_perseguidor.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_quemadura_tick.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_quemadura_tick.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_veneno_tick.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_veneno_tick.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_hojas_giro.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_hojas_giro.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_esfera_golpe.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_esfera_golpe.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -6852,6 +6938,18 @@
                       "value": 1
                     },
                     {
+                      "name": "OcultoBase",
+                      "persistentUuid": "7e1cdd9b-a7d7-4f41-a3ca-35f54e37a28b",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "bc8b11b7-aba0-40e6-8450-6a7aaf221376",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
                       "folded": true,
                       "name": "Patrones",
                       "persistentUuid": "849ccc51-f5a7-4c07-9114-de9db134b8be",
@@ -9511,18 +9609,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "name": "Pagina",
-                      "persistentUuid": "bc8b11b7-aba0-40e6-8450-6a7aaf221376",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "OcultoBase",
-                      "persistentUuid": "7e1cdd9b-a7d7-4f41-a3ca-35f54e37a28b",
-                      "type": "number",
-                      "value": 1
                     }
                   ]
                 },
@@ -12461,6 +12547,18 @@
                       "value": 0
                     },
                     {
+                      "name": "OcultoBase",
+                      "persistentUuid": "ec51f2b8-9bab-4fc6-89e9-716661eaa8ae",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "ef5d867a-3afa-437b-856e-85117db0bb38",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
                       "folded": true,
                       "name": "Patrones",
                       "persistentUuid": "abfb41d3-b1ba-4ef0-baba-2e9cab288fb1",
@@ -15136,18 +15234,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "name": "Pagina",
-                      "persistentUuid": "ef5d867a-3afa-437b-856e-85117db0bb38",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "OcultoBase",
-                      "persistentUuid": "ec51f2b8-9bab-4fc6-89e9-716661eaa8ae",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
                 },
@@ -15755,6 +15841,18 @@
                       "value": 1
                     },
                     {
+                      "name": "OcultoBase",
+                      "persistentUuid": "3eea125c-c179-4084-ac07-24f120d3763f",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "33e2fabe-a47c-4d94-a103-4d96a4eca379",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
                       "folded": true,
                       "name": "Patrones",
                       "persistentUuid": "d79991f8-31c6-48f1-920d-8ef1da13b746",
@@ -15982,18 +16080,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "name": "Pagina",
-                      "persistentUuid": "33e2fabe-a47c-4d94-a103-4d96a4eca379",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "OcultoBase",
-                      "persistentUuid": "3eea125c-c179-4084-ac07-24f120d3763f",
-                      "type": "number",
-                      "value": 1
                     }
                   ]
                 },
@@ -16068,6 +16154,18 @@
                       "value": 0
                     },
                     {
+                      "name": "OcultoBase",
+                      "persistentUuid": "4544c247-517d-4ddb-ba4d-9d1c2267b5cd",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "908c32d5-668b-4cad-b6f1-835b4120470b",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
                       "folded": true,
                       "name": "Patrones",
                       "persistentUuid": "99008dc3-9c10-4b22-b39e-80092e05ba9e",
@@ -16093,18 +16191,6 @@
                       "persistentUuid": "fe9bab63-e100-444d-ab22-89a7b9b36f7f",
                       "type": "array",
                       "children": []
-                    },
-                    {
-                      "name": "Pagina",
-                      "persistentUuid": "908c32d5-668b-4cad-b6f1-835b4120470b",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "OcultoBase",
-                      "persistentUuid": "4544c247-517d-4ddb-ba4d-9d1c2267b5cd",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
                 },
@@ -17447,6 +17533,18 @@
                       "value": 1
                     },
                     {
+                      "name": "OcultoBase",
+                      "persistentUuid": "66233f72-9c20-478c-8fab-aa60f7b582e0",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "f6bcbcd8-e825-47ed-8122-d16b7bf02b62",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
                       "folded": true,
                       "name": "Patrones",
                       "persistentUuid": "fddf8381-efa2-4e62-a604-d1e4fc8b2c11",
@@ -17759,18 +17857,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "name": "Pagina",
-                      "persistentUuid": "f6bcbcd8-e825-47ed-8122-d16b7bf02b62",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "OcultoBase",
-                      "persistentUuid": "66233f72-9c20-478c-8fab-aa60f7b582e0",
-                      "type": "number",
-                      "value": 1
                     }
                   ]
                 }
@@ -18994,6 +19080,77 @@
           ]
         },
         {
+          "name": "Paginas",
+          "persistentUuid": "8c2e34b2-696c-4d65-96be-fe34b098ed4a",
+          "type": "structure",
+          "children": [
+            {
+              "name": "DB",
+              "persistentUuid": "ff5f99c2-5717-4e58-982f-e2c5b70fea74",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Mundo1",
+                  "persistentUuid": "e60176c2-8d3a-46e3-9326-6ea95e948973",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Fondo",
+                      "persistentUuid": "be0714af-6015-4a22-84c4-666e7629fe93",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "name": "Niveles",
+                      "persistentUuid": "34b44eac-a881-4727-b5d3-cffe03907486",
+                      "type": "array",
+                      "children": [
+                        {
+                          "persistentUuid": "d6d904f7-4518-4a04-95dd-bd429f693358",
+                          "type": "string",
+                          "value": "Abismo"
+                        },
+                        {
+                          "persistentUuid": "23c29805-6740-44bf-b4a0-58db94bda4cf",
+                          "type": "string",
+                          "value": "Bosque"
+                        },
+                        {
+                          "persistentUuid": "82272aa0-fb4e-4781-96e9-6a006173d978",
+                          "type": "string",
+                          "value": "Cueva"
+                        },
+                        {
+                          "persistentUuid": "6a36c873-f0f1-41f1-9b47-5226ea03e6ae",
+                          "type": "string",
+                          "value": "Test"
+                        },
+                        {
+                          "persistentUuid": "d0fd86b3-b8b5-4a16-8dd2-f5407290313a",
+                          "type": "string",
+                          "value": "Proximamente"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Orden",
+              "persistentUuid": "99c27a75-975e-4c25-91eb-0cf41945bfa5",
+              "type": "array",
+              "children": [
+                {
+                  "persistentUuid": "092f7063-0e9b-4235-9e1c-1525485d1a39",
+                  "type": "string",
+                  "value": "Mundo1"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "folded": true,
           "name": "UI",
           "persistentUuid": "d52c0a2a-cc4e-4eb0-9e66-a71008e55625",
@@ -19600,77 +19757,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "Paginas",
-          "persistentUuid": "8c2e34b2-696c-4d65-96be-fe34b098ed4a",
-          "type": "structure",
-          "children": [
-            {
-              "name": "DB",
-              "persistentUuid": "ff5f99c2-5717-4e58-982f-e2c5b70fea74",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "Mundo1",
-                  "persistentUuid": "e60176c2-8d3a-46e3-9326-6ea95e948973",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Fondo",
-                      "persistentUuid": "be0714af-6015-4a22-84c4-666e7629fe93",
-                      "type": "string",
-                      "value": "Mundo1"
-                    },
-                    {
-                      "name": "Niveles",
-                      "persistentUuid": "34b44eac-a881-4727-b5d3-cffe03907486",
-                      "type": "array",
-                      "children": [
-                        {
-                          "persistentUuid": "d6d904f7-4518-4a04-95dd-bd429f693358",
-                          "type": "string",
-                          "value": "Abismo"
-                        },
-                        {
-                          "persistentUuid": "23c29805-6740-44bf-b4a0-58db94bda4cf",
-                          "type": "string",
-                          "value": "Bosque"
-                        },
-                        {
-                          "persistentUuid": "82272aa0-fb4e-4781-96e9-6a006173d978",
-                          "type": "string",
-                          "value": "Cueva"
-                        },
-                        {
-                          "persistentUuid": "6a36c873-f0f1-41f1-9b47-5226ea03e6ae",
-                          "type": "string",
-                          "value": "Test"
-                        },
-                        {
-                          "persistentUuid": "d0fd86b3-b8b5-4a16-8dd2-f5407290313a",
-                          "type": "string",
-                          "value": "Proximamente"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Orden",
-              "persistentUuid": "99c27a75-975e-4c25-91eb-0cf41945bfa5",
-              "type": "array",
-              "children": [
-                {
-                  "persistentUuid": "092f7063-0e9b-4235-9e1c-1525485d1a39",
-                  "type": "string",
-                  "value": "Mundo1"
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -20065,6 +20151,12 @@
               "value": 110
             },
             {
+              "name": "Pagina",
+              "persistentUuid": "2bc62016-e999-45a8-bf49-8c02ed395860",
+              "type": "string",
+              "value": "Mundo1"
+            },
+            {
               "folded": true,
               "name": "Panel",
               "persistentUuid": "0b25c40c-02ec-48ae-b057-f95015e637c1",
@@ -20074,7 +20166,7 @@
                   "name": "Alto",
                   "persistentUuid": "9bfc6bfa-d051-4f88-8f94-6ec97d58dff3",
                   "type": "number",
-                  "value": 500
+                  "value": 660
                 },
                 {
                   "name": "Ancho",
@@ -20092,7 +20184,7 @@
                   "name": "DescripcionY",
                   "persistentUuid": "77cb35e7-4afe-4862-a111-910ca4164f90",
                   "type": "number",
-                  "value": 150
+                  "value": 315
                 },
                 {
                   "name": "MargenTexto",
@@ -20113,6 +20205,24 @@
                   "value": 50
                 },
                 {
+                  "name": "VistaAlto",
+                  "persistentUuid": "a04ff16b-ec82-4406-ae6e-69db456650bb",
+                  "type": "number",
+                  "value": 191
+                },
+                {
+                  "name": "VistaAncho",
+                  "persistentUuid": "8fe124d4-a9d9-4706-9c1f-ae619d6c8c8c",
+                  "type": "number",
+                  "value": 340
+                },
+                {
+                  "name": "VistaY",
+                  "persistentUuid": "59d67128-beca-439b-8ad5-f95e01a34b74",
+                  "type": "number",
+                  "value": 110
+                },
+                {
                   "name": "X",
                   "persistentUuid": "ea2c9cb0-49ce-4c3a-8337-981f781097b4",
                   "type": "number",
@@ -20122,7 +20232,7 @@
                   "name": "Y",
                   "persistentUuid": "4694e517-e971-41a5-913c-ca48139c1186",
                   "type": "number",
-                  "value": 380
+                  "value": 220
                 }
               ]
             },
@@ -20211,12 +20321,6 @@
               "persistentUuid": "b96f2e3d-c7ff-492d-944a-bca88a95c4fe",
               "type": "number",
               "value": 0
-            },
-            {
-              "name": "Pagina",
-              "persistentUuid": "2bc62016-e999-45a8-bf49-8c02ed395860",
-              "type": "string",
-              "value": "Mundo1"
             }
           ]
         },
@@ -31487,7 +31591,166 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "VistaPreviaNivel",
+          "persistentUuid": "e73a5343-0e5f-40d3-92ae-1793857d33a3",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Bosque",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Vista_Bosque.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Abismo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Vista_Bosque.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Test",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Vista_Bosque.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Cueva",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Vista_Cueva.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Proximamente",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Brecha (mapa no disponible).png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -31616,6 +31879,9 @@
                   },
                   {
                     "objectName": "FondoPagina"
+                  },
+                  {
+                    "objectName": "VistaPreviaNivel"
                   }
                 ]
               }
@@ -34996,15 +35262,14 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 180,
+          "colorG": 120,
+          "colorR": 40,
+          "creationTime": 0,
+          "folded": true,
           "name": "E) VERSION DEL JUEGO",
           "source": "",
-          "creationTime": 0,
-          "colorR": 40,
-          "colorG": 120,
-          "colorB": 180,
-          "folded": true,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -35016,8 +35281,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Version en la esquina inferior izquierda (capa UI). Se lee de properties.version; oculta durante la Intro.",
-              "comment2": ""
+              "comment": "Version en la esquina inferior izquierda (capa UI). Se lee de properties.version; oculta durante la Intro."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -35048,7 +35312,11 @@
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::JsCode",
-                  "inlineCode": "// Version del juego: Propiedades del proyecto > Version (properties.version). Unico origen; no se escribe a mano.\nconst v = runtimeScene.getGame().getGameData().properties.version || \"\";\nfor (const t of runtimeScene.getObjects(\"TextoVersion\")) t.setText(\"v\" + v);",
+                  "inlineCode": [
+                    "// Version del juego: Propiedades del proyecto > Version (properties.version). Unico origen; no se escribe a mano.",
+                    "const v = runtimeScene.getGame().getGameData().properties.version || \"\";",
+                    "for (const t of runtimeScene.getObjects(\"TextoVersion\")) t.setText(\"v\" + v);"
+                  ],
                   "parameterObjects": "",
                   "useStrict": true,
                   "eventsSheetExpanded": false
@@ -35079,8 +35347,7 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -35106,10 +35373,10 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         }
       ],
       "layers": [
@@ -39422,13 +39689,19 @@
                           "name": "Cura",
                           "persistentUuid": "6492ff12-0ae4-496d-a52d-aa005d36c5a8",
                           "type": "number",
-                          "value": 1.0
+                          "value": 1
                         },
                         {
                           "name": "DisparoEnemigo",
                           "persistentUuid": "f3cca80e-720d-476a-8949-cde9aff08b5b",
                           "type": "number",
                           "value": 0.08
+                        },
+                        {
+                          "name": "EsferaGolpe",
+                          "persistentUuid": "218fd7f4-5b02-4aa5-bf79-c1304b8ab0f2",
+                          "type": "number",
+                          "value": 0.12
                         },
                         {
                           "name": "Espinas",
@@ -39453,6 +39726,12 @@
                           "persistentUuid": "a6d81d95-3ee6-44c4-8e32-b8b70eed47d6",
                           "type": "number",
                           "value": 0.07
+                        },
+                        {
+                          "name": "HojasGiro",
+                          "persistentUuid": "a9aa10fb-7274-4b4a-8728-2960d6ea8fb2",
+                          "type": "number",
+                          "value": 2
                         },
                         {
                           "name": "Impacto",
@@ -39485,10 +39764,22 @@
                           "value": 0.25
                         },
                         {
+                          "name": "QuemaTick",
+                          "persistentUuid": "5ab205b2-a0ad-473d-abde-bd375a1ad026",
+                          "type": "number",
+                          "value": 0.35
+                        },
+                        {
                           "name": "Roca",
                           "persistentUuid": "35e5ee5d-52af-4e6a-81f5-9a80fc20da9f",
                           "type": "number",
                           "value": 0.12
+                        },
+                        {
+                          "name": "VenenoTick",
+                          "persistentUuid": "0da6be6e-9007-45bf-b6fc-efaf7802f58e",
+                          "type": "number",
+                          "value": 0.6
                         },
                         {
                           "name": "XP",
@@ -57164,6 +57455,18 @@
                       "value": 10
                     },
                     {
+                      "name": "FinYBase",
+                      "persistentUuid": "30359134-a608-4e19-97e6-c59cbd9946db",
+                      "type": "number",
+                      "value": 600
+                    },
+                    {
+                      "name": "FinYMax",
+                      "persistentUuid": "6e2fb3b7-5852-4c0d-a79a-030a1edf6c48",
+                      "type": "number",
+                      "value": 600
+                    },
+                    {
                       "name": "Tamano",
                       "persistentUuid": "6de1d7f8-c934-4e76-86ce-547433828afc",
                       "type": "number",
@@ -57192,18 +57495,6 @@
                       "persistentUuid": "26b695b1-702c-4cd1-bf08-2f9cc8d0cea1",
                       "type": "number",
                       "value": 12
-                    },
-                    {
-                      "name": "FinYBase",
-                      "persistentUuid": "30359134-a608-4e19-97e6-c59cbd9946db",
-                      "type": "number",
-                      "value": 600
-                    },
-                    {
-                      "name": "FinYMax",
-                      "persistentUuid": "6e2fb3b7-5852-4c0d-a79a-030a1edf6c48",
-                      "type": "number",
-                      "value": 600
                     }
                   ]
                 },
@@ -65881,6 +66172,12 @@
                   "value": 0
                 },
                 {
+                  "name": "UltimoEsferaGolpe",
+                  "persistentUuid": "0a94acd0-5259-4921-b57b-2d52c9555953",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "UltimoEspinas",
                   "persistentUuid": "759acb08-4318-465a-ae4f-325b6a4715da",
                   "type": "number",
@@ -65889,6 +66186,12 @@
                 {
                   "name": "UltimoGolpeJefe",
                   "persistentUuid": "cfc22137-4276-4460-aab0-90a692154212",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UltimoHojasGiro",
+                  "persistentUuid": "20c8a88e-cef3-4af3-a563-e16f7c7595c0",
                   "type": "number",
                   "value": 0
                 },
@@ -65917,8 +66220,20 @@
                   "value": 0
                 },
                 {
+                  "name": "UltimoQuemaTick",
+                  "persistentUuid": "3838da2e-cf70-45b1-8ffe-4ecf97465b3d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "UltimoRoca",
                   "persistentUuid": "c9ce4ae4-524d-42c4-a8c5-d8cb06ed59c0",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UltimoVenenoTick",
+                  "persistentUuid": "d300ad11-9821-4067-a181-d56d0d86b620",
                   "type": "number",
                   "value": 0
                 },
@@ -66590,6 +66905,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Modo",
+                      "persistentUuid": "b5ff0ddd-7d81-477a-8606-659085f5735b",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
                       "name": "Pos",
                       "persistentUuid": "1d2b5822-e280-43cc-9b83-f73886bf0bb7",
                       "type": "number",
@@ -66624,12 +66945,6 @@
                       "persistentUuid": "5680c807-6e91-465c-ab57-a8ac51c07a72",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "Modo",
-                      "persistentUuid": "b5ff0ddd-7d81-477a-8606-659085f5735b",
-                      "type": "string",
-                      "value": ""
                     },
                     {
                       "name": "YB",
@@ -74733,16 +75048,16 @@
           "textAlignment": "center",
           "characterSize": 50,
           "color": {
-            "b": 0,
-            "g": 0,
-            "r": 0
+            "b": 255,
+            "g": 255,
+            "r": 255
           },
           "content": {
             "bold": false,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": true,
             "italic": false,
-            "outlineColor": "255;255;255",
+            "outlineColor": "0;0;0",
             "outlineThickness": 2,
             "shadowAngle": 90,
             "shadowBlurRadius": 2,
@@ -74757,7 +75072,7 @@
             "verticalTextAlignment": "center",
             "characterSize": 50,
             "lineHeight": 0,
-            "color": "0;0;0"
+            "color": "255;255;255"
           }
         },
         {
@@ -98523,6 +98838,7 @@
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
           "name": "FuegoBoton",
+          "persistentUuid": "bc2f7a35-7dda-40dc-b0fb-04b19fad178e",
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -98551,7 +98867,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98567,7 +98884,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98583,7 +98901,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98599,7 +98918,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98615,7 +98935,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98631,7 +98952,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98647,7 +98969,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     },
                     {
                       "hasCustomCollisionMask": false,
@@ -98663,14 +98986,14 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
               ]
             }
-          ],
-          "persistentUuid": "bc2f7a35-7dda-40dc-b0fb-04b19fad178e"
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -98962,6 +99285,9 @@
                 "folderName": "HUD_Recorrido",
                 "children": [
                   {
+                    "objectName": "TextoCuentaRegresiva"
+                  },
+                  {
                     "objectName": "BarraProgreso"
                   },
                   {
@@ -99007,6 +99333,9 @@
                 "folderName": "HUD_Boss",
                 "children": [
                   {
+                    "objectName": "TextoAlertaBoss"
+                  },
+                  {
                     "objectName": "BarraVidaBoss"
                   },
                   {
@@ -99021,10 +99350,10 @@
                 "folderName": "Subida_de_Nivel",
                 "children": [
                   {
-                    "objectName": "TextoCuentaRegresiva"
+                    "objectName": "TextoIconoMejora"
                   },
                   {
-                    "objectName": "TextoAlertaBoss"
+                    "objectName": "IconoMejora"
                   },
                   {
                     "objectName": "CartaMejora"
@@ -99081,12 +99410,6 @@
                 ]
               }
             ]
-          },
-          {
-            "objectName": "IconoMejora"
-          },
-          {
-            "objectName": "TextoIconoMejora"
           }
         ]
       },
@@ -109127,7 +109450,7 @@
                             "",
                             "sfx_disparo.ogg",
                             "no",
-                            "Perfil.Audio.SFX * 0.35",
+                            "Perfil.Audio.SFX * 0.25",
                             "RandomFloatInRange(0.95, 1.08)"
                           ]
                         }
@@ -109544,7 +109867,7 @@
                             "",
                             "sfx_disparo.ogg",
                             "no",
-                            "Perfil.Audio.SFX * 0.35",
+                            "Perfil.Audio.SFX * 0.25",
                             "RandomFloatInRange(0.95, 1.08)"
                           ]
                         }
@@ -110235,6 +110558,93 @@
                               ],
                               "loopIndexVariable": "c"
                             }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Disparos.Salva.Patron",
+                            "=",
+                            "\"Multiple\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_disparo_salva.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.5",
+                            "RandomFloatInRange(0.96, 1.06)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Disparos.Salva.Patron",
+                            "=",
+                            "\"Fragmentacion\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_disparo_dispersion.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.6",
+                            "RandomFloatInRange(0.96, 1.06)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Disparos.Salva.Patron",
+                            "=",
+                            "\"Perseguidor\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_disparo_perseguidor.wav",
+                            "no",
+                            "Perfil.Audio.SFX * 0.5",
+                            "RandomFloatInRange(0.96, 1.06)"
                           ]
                         }
                       ]
@@ -120047,15 +120457,14 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 180,
+          "colorG": 120,
+          "colorR": 40,
+          "creationTime": 0,
+          "folded": true,
           "name": "2.6) Fuego del boton de habilidad",
           "source": "",
-          "creationTime": 0,
-          "colorR": 40,
-          "colorG": 120,
-          "colorB": 180,
-          "folded": true,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -120067,8 +120476,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Anillo de fuego (FuegoBoton, animacion Ardiendo, 8 cuadros de assets/vfx; generador Herramientas/generar_fuego_boton.py) alrededor del boton cuando la habilidad esta lista (misma condicion que el temblor 2.5). Aparece rapido y, al usar la habilidad o perder la carga, se apaga suavemente (~0.45 s) y se borra. Velocidades: 700 y 560 de opacidad por segundo.",
-              "comment2": ""
+              "comment": "Anillo de fuego (FuegoBoton, animacion Ardiendo, 8 cuadros de assets/vfx; generador Herramientas/generar_fuego_boton.py) alrededor del boton cuando la habilidad esta lista (misma condicion que el temblor 2.5). Aparece rapido y, al usar la habilidad o perder la carga, se apaga suavemente (~0.45 s) y se borra. Velocidades: 700 y 560 de opacidad por segundo."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -120180,8 +120588,7 @@
                     "0"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -120272,8 +120679,7 @@
                     "min(255, FuegoBoton.Opacity::Value() + 700 * TimeDelta())"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Else",
@@ -120302,8 +120708,7 @@
                     "max(0, FuegoBoton.Opacity::Value() - 560 * TimeDelta())"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -120329,10 +120734,10 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
           "colorB": 27,
@@ -172377,8 +172782,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "PAGINAS (base): cada escenario tiene Datos.Escenarios.DB[X].Pagina y OcultoBase; la pagina activa es Escenario.Mapa.Pagina y su fondo es la animacion Datos.Paginas.DB[Pagina].Fondo del objeto FondoPagina. Añadir pagina = entrada en Datos.Paginas.DB (+ Orden), animacion nueva en FondoPagina y asignar Pagina a sus escenarios. Oculto se recalcula al abrir el mapa (OcultoBase o pagina distinta). Al abrir sin desbloqueo pendiente se vuelve al ultimo nivel desbloqueado de Niveles (orden de progresion).",
-                  "comment2": ""
+                  "comment": "PAGINAS (base): cada escenario tiene Datos.Escenarios.DB[X].Pagina y OcultoBase; la pagina activa es Escenario.Mapa.Pagina y su fondo es la animacion Datos.Paginas.DB[Pagina].Fondo del objeto FondoPagina. Añadir pagina = entrada en Datos.Paginas.DB (+ Orden), animacion nueva en FondoPagina y asignar Pagina a sus escenarios. Oculto se recalcula al abrir el mapa (OcultoBase o pagina distinta). Al abrir sin desbloqueo pendiente se vuelve al ultimo nivel desbloqueado de Niveles (orden de progresion)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -172428,8 +172832,7 @@
                                 "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].OcultoBase"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -172456,8 +172859,7 @@
                                 "1"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         }
                       ]
                     }
@@ -172570,8 +172972,7 @@
                                 "Temporal.UI.Mapa.Iteracion.Destino"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         }
                       ]
                     }
@@ -172668,8 +173069,7 @@
                         "Datos.Paginas.DB[Escenario.Mapa.Pagina].Fondo"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -175714,6 +176114,39 @@
                         "=",
                         "Temporal.UI.Ventanas.Escenario.Escala"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "VistaPreviaNivel",
+                        "0",
+                        "0",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        "=",
+                        "10"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        "Animation",
+                        "=",
+                        "Temporal.UI.Escenarios.EscenarioSeleccionado"
+                      ]
                     }
                   ],
                   "events": [
@@ -175902,6 +176335,40 @@
                         "=",
                         "Temporal.UI.Ventanas.Escenario.Escala"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        "Resizable",
+                        "=",
+                        "Escenario.Mapa.Panel.VistaAncho * Temporal.UI.Ventanas.Escenario.Escala"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        "Resizable",
+                        "=",
+                        "Escenario.Mapa.Panel.VistaAlto * Temporal.UI.Ventanas.Escenario.Escala"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        "=",
+                        "Escenario.Mapa.Panel.X + (Escenario.Mapa.Panel.Ancho - VistaPreviaNivel.Width()) / 2",
+                        "=",
+                        "Escenario.Mapa.Panel.Y + Escenario.Mapa.Panel.Alto / 2 + (Escenario.Mapa.Panel.VistaY - Escenario.Mapa.Panel.Alto / 2) * Temporal.UI.Ventanas.Escenario.Escala"
+                      ]
                     }
                   ]
                 },
@@ -176014,6 +176481,15 @@
                         "Temporal.UI.Menu.Ventana.Pivote",
                         "=",
                         "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "VistaPreviaNivel",
+                        ""
                       ]
                     }
                   ]
@@ -201796,8 +202272,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "M6) Creditos: mientras se muestran, la pista Creditos debe sonar siempre (bucle, desde el inicio). Si el motor la detiene o termina, vigilar() la reinicia desde 0.",
-              "comment2": ""
+              "comment": "M6) Creditos: mientras se muestran, la pista Creditos debe sonar siempre (bucle, desde el inicio). Si el motor la detiene o termina, vigilar() la reinicia desde 0."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -205016,6 +205491,104 @@
                             "includeConfig": 0
                           },
                           "target": "Combate_DanoPeticion"
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Estados.Clave",
+                                "=",
+                                "\"Quemadura\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoQuemaTick",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.QuemaTick"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_quemadura_tick.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoQuemaTick",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Estados.Clave",
+                                "=",
+                                "\"Veneno\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoVenenoTick",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.VenenoTick"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_veneno_tick.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoVenenoTick",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -206436,6 +207009,104 @@
                             "includeConfig": 0
                           },
                           "target": "Combate_DanoPeticion"
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Estados.Clave",
+                                "=",
+                                "\"Quemadura\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoQuemaTick",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.QuemaTick"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_quemadura_tick.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoQuemaTick",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Estados.Clave",
+                                "=",
+                                "\"Veneno\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoVenenoTick",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.VenenoTick"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_veneno_tick.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoVenenoTick",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -209461,18 +210132,6 @@
                         "=",
                         "ConfigGame.Combate.Mejoras.DB.EsferasIgneas.Config.Escala"
                       ]
-                    },
-                    {
-                      "type": {
-                        "value": "PlaySound"
-                      },
-                      "parameters": [
-                        "",
-                        "sfx_llama_inicio.ogg",
-                        "no",
-                        "Perfil.Audio.SFX * 0.4",
-                        "1.3"
-                      ]
                     }
                   ]
                 },
@@ -211252,6 +211911,106 @@
                 "textR": 0
               },
               "comment": "Perforacion de proyectiles: cada impacto consume una carga; sin cargas se destruye."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "EsferaIgnea",
+                    "Golpe.Impacto",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoEsferaGolpe",
+                    ">=",
+                    "ConfigGame.AudioCamara.Sonido.Intervalos.EsferaGolpe"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_esfera_golpe.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.6",
+                    "RandomFloatInRange(0.95, 1.05)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Sonido.UltimoEsferaGolpe",
+                    "=",
+                    "Temporal.Partida.Tiempo.Reloj"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "EsferaIgneaProyectil",
+                    "Golpe.Impacto",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoEsferaGolpe",
+                    ">=",
+                    "ConfigGame.AudioCamara.Sonido.Intervalos.EsferaGolpe"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_esfera_golpe.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.6",
+                    "RandomFloatInRange(0.95, 1.05)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Sonido.UltimoEsferaGolpe",
+                    "=",
+                    "Temporal.Partida.Tiempo.Reloj"
+                  ]
+                }
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -213554,7 +214313,7 @@
                             "",
                             "sfx_hoja_desprende.wav",
                             "no",
-                            "Perfil.Audio.SFX * 0.7",
+                            "Perfil.Audio.SFX * 0.4",
                             "RandomFloatInRange(0.97, 1.05)"
                           ]
                         }
@@ -214658,6 +215417,66 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "StringVariable"
+              },
+              "parameters": [
+                "Temporal.Partida.Flujo.MenuEstado",
+                "=",
+                "\"Jugando\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SceneInstancesCount"
+              },
+              "parameters": [
+                "",
+                "HojaHades",
+                ">",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoHojasGiro",
+                ">=",
+                "ConfigGame.AudioCamara.Sonido.Intervalos.HojasGiro"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "sfx_hojas_giro.wav",
+                "no",
+                "Perfil.Audio.SFX * 0.5",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Temporal.Sonido.UltimoHojasGiro",
+                "=",
+                "Temporal.Partida.Tiempo.Reloj"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -217110,8 +217929,7 @@
                 "ConfigGame.UI.PausaMejoras.YMax"
               ]
             }
-          ],
-          "events": []
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -217158,8 +217976,7 @@
                 "ConfigGame.UI.PausaMejoras.FinYMax"
               ]
             }
-          ],
-          "events": []
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -217196,8 +218013,7 @@
                 "\"\""
               ]
             }
-          ],
-          "events": []
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -217758,8 +218574,7 @@
                 "PanelResultados.Opacity::Value()"
               ]
             }
-          ],
-          "events": []
+          ]
         }
       ]
     },
@@ -235478,7 +236293,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": true,
-        "zoomFactor": 0.5290357402156859,
+        "zoomFactor": 0.6244537826600015,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",

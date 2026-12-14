@@ -224,3 +224,6 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Versión:** `TextoVersion` ← `runtimeScene.getGame().getGameData().properties.version`.
 - **Música:** `gdjs.projectFireMusic.vigilar` (Sistema_Musica M5/M6) reinicia la pista objetivo si deja de sonar; solo se invoca en Créditos.
 - **VFX de habilidad:** `Hab_OndaFuego`=`Onda_Solar_*`, `Hab_QuemaFuego`=`Quema_Llama_*`; `FuegoBoton` (HUD 2.6) sigue al centro de `IconoHabilidadBoton`.
+
+### Vista previa de nivel y SFX por patrón (2026-12-13)
+`VistaPreviaNivel` se crea/destruye con el panel de ventana de escenario (`Menu_SelectorMapa` g.9); su animación es el nombre del escenario. Para un nivel nuevo: añadir animación al objeto + imagen. Los SFX de patrón de disparo se eligen por `Temporal.Jugador.Disparos.Salva.Patron`; los ticks de DoT por `Temporal.Combate.Estados.Clave` con throttle `Intervalos.*Tick`.
