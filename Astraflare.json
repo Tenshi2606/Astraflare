@@ -4286,6 +4286,30 @@
         "preloadAsSound": true,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "595 sin título_20261215163809.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "595 sin título_20261215163809.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Reacción en cadena .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Reacción en cadena .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Instinto letal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Instinto letal.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -20044,7 +20068,7 @@
                   "name": "EscalaHabilidad",
                   "persistentUuid": "952c803c-64d0-498e-ba99-684e3411b91d",
                   "type": "number",
-                  "value": 1
+                  "value": 1.8
                 },
                 {
                   "name": "EscalaMejora",
@@ -25625,6 +25649,9 @@
             },
             {
               "name": "TextoCostoHabilidad"
+            },
+            {
+              "name": "TextoOrbeHabilidad"
             }
           ]
         },
@@ -26059,6 +26086,64 @@
                           "persistentUuid": "f8dcbee6-65eb-4ddd-b3c3-b1cd2bf1bb08",
                           "type": "string",
                           "value": "Transicion"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "OrbesHabilidad",
+                  "persistentUuid": "3dc88240-adfe-4508-9579-4e23299ea6c8",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "TextoAnchoMax",
+                      "persistentUuid": "27f26c63-d6b0-4371-bd7a-d14e8ea4e8c9",
+                      "type": "number",
+                      "value": 96
+                    },
+                    {
+                      "name": "TextoOffsetY",
+                      "persistentUuid": "a6c4465c-800e-48f3-bc3a-d7853d85180c",
+                      "type": "number",
+                      "value": 16
+                    },
+                    {
+                      "name": "Bloqueada",
+                      "persistentUuid": "469ecdc7-7f9c-4376-baac-4b0409866f4e",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Color",
+                          "persistentUuid": "b712639b-be83-43ee-8efb-69ad6324bb26",
+                          "type": "string",
+                          "value": "85;85;105"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Desbloqueada",
+                      "persistentUuid": "05cd9624-2da0-4688-b718-f67550c5f8fd",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Color",
+                          "persistentUuid": "6d125c76-01b9-4de2-8272-5c962fc4cc11",
+                          "type": "string",
+                          "value": "170;170;180"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Equipada",
+                      "persistentUuid": "3fa8b9ff-5084-4840-88e3-43dd58c2d787",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Color",
+                          "persistentUuid": "691cd20e-b643-4af4-90ac-ed64e94149c2",
+                          "type": "string",
+                          "value": "255;255;255"
                         }
                       ]
                     }
@@ -32548,6 +32633,69 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TextoOrbeHabilidad",
+          "persistentUuid": "a1928b17-c950-44f3-b740-344046241fb7",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "Habilidad",
+              "persistentUuid": "7271d036-77d7-4223-a1b0-c814257d7d69",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "name": "CX",
+              "persistentUuid": "59a993fe-098d-4e00-b926-3dda2edc7c36",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "CY",
+              "persistentUuid": "71e1bcc9-800d-474e-8ee5-666151557de0",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Habilidad",
+          "font": "KiwiSoda.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "20;12;28",
+            "outlineThickness": 3,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "155;155;155",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Habilidad",
+            "font": "KiwiSoda.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "bottom",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "255;244;214"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -32680,6 +32828,9 @@
                 ]
               }
             ]
+          },
+          {
+            "objectName": "TextoOrbeHabilidad"
           }
         ]
       },
@@ -36755,6 +36906,9 @@
             },
             {
               "name": "IconoBossMarcador"
+            },
+            {
+              "name": "BarraProgresoLlena"
             }
           ]
         },
@@ -36830,6 +36984,9 @@
             },
             {
               "name": "VFX_DestruccionCanonEspinas"
+            },
+            {
+              "name": "VFX_DestruccionCanonGrandeNave"
             }
           ]
         },
@@ -41444,6 +41601,12 @@
                                       "value": "Canon"
                                     },
                                     {
+                                      "name": "VFXMuerte",
+                                      "persistentUuid": "8397b5ff-25e1-46b4-9ee7-85bffb3c9bc8",
+                                      "type": "string",
+                                      "value": "MuerteCanonGrandeNave"
+                                    },
+                                    {
                                       "name": "Vida",
                                       "persistentUuid": "f8c6c188-87e9-4cde-a649-e979964ca261",
                                       "type": "number",
@@ -41851,6 +42014,12 @@
                               "type": "structure",
                               "children": [
                                 {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "8e3791b1-4ce0-4c57-90ee-a7a59af8413a",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
                                   "name": "Adelante",
                                   "persistentUuid": "d9d51a9d-e368-4c9a-a90d-16c2e4a2b802",
                                   "type": "number",
@@ -41899,6 +42068,12 @@
                                   "value": "Boca"
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "136cd5ea-e415-4b9a-9547-fe15e0d3fe9f",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "ebe0de8d-0ccb-434a-9955-865a7ee9f6fd",
                                   "type": "number",
@@ -41936,6 +42111,12 @@
                               "persistentUuid": "15bf6192-f818-4cf2-a92e-56f19279ad33",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "dfe6af52-24e8-4e63-af73-1f5c5f20a3a7",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "885c4a9a-ad03-4faa-a00c-b0b3b3fb93a2",
@@ -41985,6 +42166,12 @@
                                   "value": "Brazo2"
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "ab4dad83-84d1-4e84-9b6f-7bc4f6f1857c",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "fca6b778-99bf-48d5-92a1-dd15c026a2ab",
                                   "type": "number",
@@ -42022,6 +42209,12 @@
                               "persistentUuid": "62ab31bf-fd19-4111-8206-fd288fda88e1",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "6460984a-4fe0-4f84-a3a4-e40dc58b70b5",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "0ed0148f-164d-49e8-9dcf-54abc47ef498",
@@ -42071,6 +42264,12 @@
                                   "value": ""
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "b4535cfc-aba4-4d19-9905-6f802e84dd42",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "42ff6141-2c49-44a7-af85-fdd70938df30",
                                   "type": "number",
@@ -42108,6 +42307,12 @@
                               "persistentUuid": "630c9dd4-d231-418e-bb1b-d8c8ed7f68f3",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "cd8e2883-5cd8-494a-9834-d0c6cfdf78e6",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "30bb8db1-f8e2-4967-b43a-79cad22117a9",
@@ -42157,6 +42362,12 @@
                                   "value": ""
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "fa6bced0-5a32-4639-8eb1-c961422c89c8",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "67d2057f-c676-4f48-8d46-46b73870d10f",
                                   "type": "number",
@@ -42194,6 +42405,12 @@
                               "persistentUuid": "77e14d3c-7c6e-44be-898e-800a02f5d042",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "1e52064a-0712-49e8-8327-5efeeb27862a",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "61395c0e-8c1a-4c77-9585-ee2af16f66fe",
@@ -42243,6 +42460,12 @@
                                   "value": "Brazo1"
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "8934a755-cff2-458d-bd47-e15484987f10",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "54818c6d-c766-4ab8-b539-50206ef721be",
                                   "type": "number",
@@ -42280,6 +42503,12 @@
                               "persistentUuid": "60fa466d-2e2d-4ee8-9cea-f6c2ba2eec67",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "a5738bad-ddf7-4d16-9d7b-2fda7d4b5b66",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "8fce99a4-033e-46b8-8c11-e517358387fd",
@@ -42329,6 +42558,12 @@
                                   "value": ""
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "46b4a44b-ff7a-4458-b679-2a3119a255ff",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "a0c5aeb5-4a37-4c5c-99e9-f613da5dff47",
                                   "type": "number",
@@ -42362,10 +42597,114 @@
                             },
                             {
                               "folded": true,
+                              "name": "MuerteCanonGrandeNave",
+                              "persistentUuid": "f8ff82b7-bccf-4f1f-9775-bee59d8eab29",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "4dce5727-b437-4c8d-b7e8-57eb84853e26",
+                                  "type": "string",
+                                  "value": "MuertePieza"
+                                },
+                                {
+                                  "name": "Adelante",
+                                  "persistentUuid": "ea817d9a-7fed-4a85-9ce9-1c78bbe8fbae",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "5ead0176-8a5e-477a-b898-41fe505a6c1c",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
+                                  "name": "Centrar",
+                                  "persistentUuid": "c71a44ef-6ffa-4e8a-8657-afc18a6e4930",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Duracion",
+                                  "persistentUuid": "5376612d-c42e-4dfa-8de8-43492f74b52c",
+                                  "type": "number",
+                                  "value": -1
+                                },
+                                {
+                                  "name": "Escala",
+                                  "persistentUuid": "d6621114-40e3-4e3f-a44b-27d9868d8ad8",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Objeto",
+                                  "persistentUuid": "0f9f40aa-d6b5-487f-8c05-1c1041d88a98",
+                                  "type": "string",
+                                  "value": "VFX_DestruccionCanonGrandeNave"
+                                },
+                                {
+                                  "name": "OffsetAng",
+                                  "persistentUuid": "8f33f1fd-26b5-4590-8735-cb7e84bab2d4",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Punto",
+                                  "persistentUuid": "cf5e457d-7630-4c90-8592-17c56220ad83",
+                                  "type": "string",
+                                  "value": "Canon3"
+                                },
+                                {
+                                  "name": "Restos",
+                                  "persistentUuid": "914aa2dc-1550-4838-9969-167c5ecae957",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Seguir",
+                                  "persistentUuid": "8f20839c-f524-4bf0-aaa7-89f4a9627b08",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Sonido",
+                                  "persistentUuid": "f5733977-5f17-48f6-a056-332657de5173",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
+                                  "name": "Velocidad",
+                                  "persistentUuid": "e847e1cb-8b70-4e31-a737-a999c78595f9",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Volumen",
+                                  "persistentUuid": "98d82310-1e86-4b19-a29f-5c31e20850ce",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Z",
+                                  "persistentUuid": "1fa857a9-cb60-4f40-b74d-a54964741b80",
+                                  "type": "number",
+                                  "value": 0
+                                }
+                              ]
+                            },
+                            {
+                              "folded": true,
                               "name": "MuerteCanonRoca",
                               "persistentUuid": "4a8601db-d8e5-4890-9c0c-dbf4c35a27ab",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "a8a10b90-de67-4f41-a86b-92a9f86c9f85",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "36a7d8c5-2458-440d-ae0a-ce7a10f25b4e",
@@ -42415,6 +42754,12 @@
                                   "value": ""
                                 },
                                 {
+                                  "name": "Restos",
+                                  "persistentUuid": "2ef25750-647a-4224-b21c-822b9709cfbb",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Seguir",
                                   "persistentUuid": "f380d1f3-9c8f-4c4c-9763-6fe09dff1e39",
                                   "type": "number",
@@ -42452,6 +42797,12 @@
                               "persistentUuid": "a9373f1c-42d1-40d4-b360-47d8bfcfd68a",
                               "type": "structure",
                               "children": [
+                                {
+                                  "name": "Acompanante",
+                                  "persistentUuid": "7eae5265-9885-46da-b4ff-c449e5957289",
+                                  "type": "string",
+                                  "value": ""
+                                },
                                 {
                                   "name": "Adelante",
                                   "persistentUuid": "78412dcc-0128-4dbd-90f1-832de89dad99",
@@ -42499,6 +42850,12 @@
                                   "persistentUuid": "0363233c-339f-4d9b-b7ef-fd06797b874c",
                                   "type": "string",
                                   "value": ""
+                                },
+                                {
+                                  "name": "Restos",
+                                  "persistentUuid": "fea2bc26-40aa-4c28-bbd6-e45028389736",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "Seguir",
@@ -67663,6 +68020,12 @@
                       "value": 0
                     },
                     {
+                      "name": "RecorridoVisual",
+                      "persistentUuid": "9697494a-d261-43ec-92ed-03cb0e1eeee1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Segundos",
                       "persistentUuid": "9634ecd9-bd51-4e34-a99a-9cd0315d0dfa",
                       "type": "number",
@@ -73605,6 +73968,72 @@
                 }
               ]
             },
+            {
+              "name": "Llena",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Inferior .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 337,
+                            "y": 0
+                          },
+                          {
+                            "x": 337,
+                            "y": 29
+                          },
+                          {
+                            "x": 0,
+                            "y": 29
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "BarraProgresoLlena",
+          "persistentUuid": "78fc5ed8-593f-4712-b2ef-310a0a282732",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
+          "animations": [
             {
               "name": "Llena",
               "useMultipleDirections": false,
@@ -90588,6 +91017,12 @@
                   "value": ""
                 },
                 {
+                  "name": "Restos",
+                  "persistentUuid": "d61cf3ef-60d8-4125-9908-9b017f485a03",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Seguir",
                   "persistentUuid": "fbe266f4-8c03-4a4b-b58c-cfe8a52fbb0b",
                   "type": "number",
@@ -94861,6 +95296,12 @@
                   "value": ""
                 },
                 {
+                  "name": "Restos",
+                  "persistentUuid": "a80a1f58-5ab7-4168-b06b-079bf862b9b2",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Seguir",
                   "persistentUuid": "c6e84783-54d5-4f48-889f-15cce3920489",
                   "type": "number",
@@ -95062,6 +95503,12 @@
                   "value": ""
                 },
                 {
+                  "name": "Restos",
+                  "persistentUuid": "974f475c-791e-4833-b087-542da3971aa1",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Seguir",
                   "persistentUuid": "6de646d4-0104-43a8-bc0c-6e998b08189a",
                   "type": "number",
@@ -95225,6 +95672,12 @@
                   "persistentUuid": "fb14423e-1c30-4ea5-9bbb-9f8ef9cf3c23",
                   "type": "string",
                   "value": ""
+                },
+                {
+                  "name": "Restos",
+                  "persistentUuid": "ed17fe4f-a3f2-43c1-bac9-14988c96823b",
+                  "type": "number",
+                  "value": 0
                 },
                 {
                   "name": "Seguir",
@@ -95411,6 +95864,142 @@
         {
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
+          "name": "VFX_DestruccionCanonGrandeNave",
+          "persistentUuid": "c02c196f-4553-4a18-82ff-365ddf998026",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "folded": true,
+              "name": "VFX",
+              "persistentUuid": "2d9e8ce9-dd20-4a9f-9810-42e9ffe002d0",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activo",
+                  "persistentUuid": "d445a098-c360-48f5-a439-68000f5d2cab",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Adelante",
+                  "persistentUuid": "735e7dee-79d5-4093-acd3-9374255090e3",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Dueno",
+                  "persistentUuid": "93836b1b-eadd-4e9b-acff-f2eac0035cbc",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Duracion",
+                  "persistentUuid": "f8157f5d-a672-464c-aaba-c365452c195d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "OffsetAng",
+                  "persistentUuid": "534c1a03-8faf-4886-addf-b5eed6fdfe47",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Preset",
+                  "persistentUuid": "01c263e7-59b7-405d-b0da-9d335e7b3163",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Punto",
+                  "persistentUuid": "fb14423e-1c30-4ea5-9bbb-9f8ef9cf3c23",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Restos",
+                  "persistentUuid": "102357dc-5752-4bb8-b222-07ae6256ba5b",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Seguir",
+                  "persistentUuid": "93170ab9-b714-46bd-aa6e-a50fa85a5dfc",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Slot",
+                  "persistentUuid": "32ab6f09-baf1-48c9-b726-1f0f579482ec",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Tiempo",
+                  "persistentUuid": "d154e605-0af6-4615-8a80-0aec653df0bc",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "595 sin título_20261215163809.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 128,
+                        "y": 50
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 128,
+                        "y": 50
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 35
+                          },
+                          {
+                            "x": 165,
+                            "y": 35
+                          },
+                          {
+                            "x": 165,
+                            "y": 143
+                          },
+                          {
+                            "x": 91,
+                            "y": 143
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
           "name": "VFX_DestruccionCanonEspinas",
           "persistentUuid": "1426778a-9768-41fe-9506-b4e399464968",
           "type": "Sprite",
@@ -95463,6 +96052,12 @@
                   "persistentUuid": "fcf7e395-68d3-4cc0-a3e2-e1e746344a41",
                   "type": "string",
                   "value": ""
+                },
+                {
+                  "name": "Restos",
+                  "persistentUuid": "5669200f-c441-4f40-b88a-2054ef897889",
+                  "type": "number",
+                  "value": 0
                 },
                 {
                   "name": "Seguir",
@@ -95702,6 +96297,12 @@
                   "persistentUuid": "259ec63a-50d1-4fba-8974-6d2dfa00fd1d",
                   "type": "string",
                   "value": ""
+                },
+                {
+                  "name": "Restos",
+                  "persistentUuid": "2610de54-f055-4995-8528-492d12a8094c",
+                  "type": "number",
+                  "value": 0
                 },
                 {
                   "name": "Seguir",
@@ -96968,7 +97569,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Reacción en cadena .png",
+                      "image": "Reacción en cadena .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -97016,7 +97617,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Dispersión nuclear1.png",
+                      "image": "Instinto letal.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -100720,6 +101321,12 @@
                 ]
               }
             ]
+          },
+          {
+            "objectName": "BarraProgresoLlena"
+          },
+          {
+            "objectName": "VFX_DestruccionCanonGrandeNave"
           }
         ]
       },
@@ -122319,6 +122926,69 @@
                         "=",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "BarraProgresoLlena",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "BarraProgresoLlena",
+                        "BarraProgreso.X()",
+                        "BarraProgreso.Y()",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "BarraProgresoLlena",
+                        "=",
+                        "BarraProgreso.ZOrder() + 1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "BarraProgresoLlena",
+                        "Resizable",
+                        "=",
+                        "BarraProgreso.Height()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "BarraProgresoLlena",
+                        "Resizable",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.RecorridoVisual",
+                        "=",
+                        "min(Temporal.Partida.Progreso.Distancia/max(Temporal.Generador.BarraBoss.DistanciaTotal, 1), 1)"
+                      ]
                     }
                   ],
                   "events": [
@@ -122382,6 +123052,30 @@
                         }
                       ],
                       "loopIndexVariable": "LoopIndex"
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "Visible",
+                            "inverted": true
+                          },
+                          "parameters": [
+                            "BarraProgreso"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Hide"
+                          },
+                          "parameters": [
+                            "BarraProgresoLlena"
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -122408,7 +123102,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Mover Icono Jugador en Barra"
+                  "comment": "Mover Icono Jugador en Barra + relleno (BarraProgresoLlena, anim Llena). Ambos siguen RecorridoVisual (suavizado hacia el progreso real)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -122437,15 +123131,37 @@
                     },
                     {
                       "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.RecorridoVisual",
+                        "+",
+                        "(Temporal.Generador.Boss.PorcentajeProgreso - Temporal.UI.HUD.RecorridoVisual) * min(1, 6 * TimeDelta())"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetX"
                       },
                       "parameters": [
                         "IconoJugadorBarra",
                         "=",
-                        "BarraProgreso.X()\n        + Temporal.Generador.Boss.PorcentajeProgreso * BarraProgreso.Width()"
+                        "BarraProgreso.X() + Temporal.UI.HUD.RecorridoVisual * BarraProgreso.Width()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "BarraProgresoLlena",
+                        "Resizable",
+                        "=",
+                        "Temporal.UI.HUD.RecorridoVisual * BarraProgreso.Width()"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -160378,6 +161094,85 @@
                                     "1"
                                   ]
                                 }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "ConfigGame.Combate.Bosses.VFX.Presets[PiezaBoss.Pieza.Muerte.VFX].Acompanante",
+                                        "!=",
+                                        "\"\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.ColaN",
+                                        "<",
+                                        "ConfigGame.Combate.Bosses.VFX.ColaMax"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetStringVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.Cola[Temporal.Combate.Boss.VFX.ColaN].Preset",
+                                        "=",
+                                        "ConfigGame.Combate.Bosses.VFX.Presets[PiezaBoss.Pieza.Muerte.VFX].Acompanante"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.Cola[Temporal.Combate.Boss.VFX.ColaN].X",
+                                        "=",
+                                        "PiezaBoss.X()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.Cola[Temporal.Combate.Boss.VFX.ColaN].Y",
+                                        "=",
+                                        "PiezaBoss.Y()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.Cola[Temporal.Combate.Boss.VFX.ColaN].Angulo",
+                                        "=",
+                                        "PiezaBoss.Angle()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Boss.VFX.ColaN",
+                                        "+",
+                                        "1"
+                                      ]
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -171958,6 +172753,93 @@
                         "TextoCostoHabilidad.Y()"
                       ]
                     }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEach",
+                      "object": "IconoHabilidad",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Scale",
+                            "=",
+                            "Datos.UI.Indicadores.EscalaHabilidad"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Animation",
+                            "=",
+                            "Datos.HabilidadesDB[IconoHabilidad.Estados.NombreHabilidad].Icono"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "TextoOrbeHabilidad",
+                            "IconoHabilidad.X()",
+                            "IconoHabilidad.Y()",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetZOrder"
+                          },
+                          "parameters": [
+                            "TextoOrbeHabilidad",
+                            "=",
+                            "IconoHabilidad.ZOrder() + 1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoOrbeHabilidad",
+                            "Habilidad",
+                            "=",
+                            "IconoHabilidad.Estados.NombreHabilidad"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoOrbeHabilidad",
+                            "CX",
+                            "=",
+                            "IconoHabilidad.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "TextoOrbeHabilidad",
+                            "CY",
+                            "=",
+                            "IconoHabilidad.Y() + ConfigGame.UI.OrbesHabilidad.TextoOffsetY"
+                          ]
+                        }
+                      ],
+                      "events": []
+                    }
                   ]
                 }
               ],
@@ -172014,7 +172896,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Si es la equipada (clave propia de la instancia):"
+                      "comment": "Equipada: color pleno. Tinte por estado (ConfigGame.UI.OrbesHabilidad); escala/opacidad/pulso los pone Interfaz_Indicadores (Datos.UI.Indicadores)."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -172033,13 +172915,11 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                            "value": "ChangeColor"
                           },
                           "parameters": [
                             "IconoHabilidad",
-                            "Animation",
-                            "=",
-                            "\"Lanzallamas\""
+                            "ConfigGame.UI.OrbesHabilidad.Equipada.Color"
                           ]
                         }
                       ]
@@ -172054,7 +172934,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Si esta desbloqueada pero NO equipada:"
+                      "comment": "Desbloqueada pero NO equipada: algo apagada."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -172083,13 +172963,11 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                            "value": "ChangeColor"
                           },
                           "parameters": [
                             "IconoHabilidad",
-                            "Animation",
-                            "=",
-                            "\"EsferaFuego\""
+                            "ConfigGame.UI.OrbesHabilidad.Desbloqueada.Color"
                           ]
                         }
                       ]
@@ -172104,7 +172982,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Si esta bloqueada"
+                      "comment": "Bloqueada: tinte oscuro (opaca); Indicadores baja la opacidad si no alcanza y pulsa si se puede desbloquear."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -172123,18 +173001,80 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                            "value": "ChangeColor"
                           },
                           "parameters": [
                             "IconoHabilidad",
-                            "Animation",
-                            "=",
-                            "\"Bloqueada\""
+                            "ConfigGame.UI.OrbesHabilidad.Bloqueada.Color"
                           ]
                         }
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "TextoOrbeHabilidad",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Habilidades\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoOrbeHabilidad",
+                        "Text",
+                        "=",
+                        "Textos.Activo[\"Habilidad_\" + TextoOrbeHabilidad.VariableString(Habilidad) + \"_Nombre\"]"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ScalableCapability::ScalableBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoOrbeHabilidad",
+                        "Scale",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ScalableCapability::ScalableBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoOrbeHabilidad",
+                        "Scale",
+                        "=",
+                        "min(1, ConfigGame.UI.OrbesHabilidad.TextoAnchoMax / max(1, TextoOrbeHabilidad.Width()))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "TextoOrbeHabilidad",
+                        "=",
+                        "TextoOrbeHabilidad.Variable(CX) - TextoOrbeHabilidad.Width() / 2",
+                        "=",
+                        "TextoOrbeHabilidad.Variable(CY) - TextoOrbeHabilidad.Height() / 2"
+                      ]
+                    }
+                  ],
+                  "events": []
                 }
               ],
               "parameters": []
@@ -187816,6 +188756,114 @@
                       },
                       "parameters": [
                         "Grp_VFXPiezas",
+                        "VFX.Restos",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Restos (pieza destruida que queda colgando del jefe, p. ej. canon de la Nave): sigue el punto del jefe con un leve balanceo; sin jefe se borra. Duracion -1 = sin caducidad.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Count(Grp_Bosses)",
+                            ">",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetXY"
+                          },
+                          "parameters": [
+                            "Grp_VFXPiezas",
+                            "=",
+                            "Grp_Bosses.PointX(Grp_VFXPiezas.VFX.Punto)",
+                            "=",
+                            "Grp_Bosses.PointY(Grp_VFXPiezas.VFX.Punto)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetAngle"
+                          },
+                          "parameters": [
+                            "Grp_VFXPiezas",
+                            "=",
+                            "Grp_VFXPiezas.Angle() + (18 + 5 * sin(Grp_VFXPiezas.VFX.Tiempo * 2.2) - Grp_VFXPiezas.Angle()) * min(1, 4 * Temporal.Combate.Tiempo.Delta)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "Grp_VFXPiezas",
+                            "Scale",
+                            "=",
+                            "Grp_Bosses.Visual.Escala"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Count(Grp_Bosses)",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "Grp_VFXPiezas",
+                            ""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_VFXPiezas",
                         "VFX.Seguir",
                         "=",
                         "1"
@@ -188567,6 +189615,17 @@
                         "Grp_VFXPiezas",
                         "=",
                         "Temporal.Combate.Boss.VFX.Cola[q].Angulo + ConfigGame.Combate.Bosses.VFX.Presets[Temporal.Combate.Boss.VFX.PresetTemp].OffsetAng"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_VFXPiezas",
+                        "VFX.Restos",
+                        "=",
+                        "ConfigGame.Combate.Bosses.VFX.Presets[Temporal.Combate.Boss.VFX.PresetTemp].Restos"
                       ]
                     },
                     {
@@ -192594,6 +193653,141 @@
                         "BaseH",
                         "=",
                         "CartaMejora.Height()"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Textos de la carta: OffX/OffY se capturan del layout \"Ability/Skill\" (antes se usaban los valores por defecto del objeto y se ignoraban los ajustes del layout). Solo la primera vez, antes de que 3.8.1 mueva nada.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaNombre",
+                            "Indice",
+                            "=",
+                            "CartaMejora.Variable(Indice)"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaNombre",
+                            "OffX",
+                            "=",
+                            "CartaNombre.X() - CartaMejora.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaNombre",
+                            "OffY",
+                            "=",
+                            "CartaNombre.Y() - CartaMejora.Y()"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaDescripcion",
+                            "Indice",
+                            "=",
+                            "CartaMejora.Variable(Indice)"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaDescripcion",
+                            "OffX",
+                            "=",
+                            "CartaDescripcion.X() - CartaMejora.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaDescripcion",
+                            "OffY",
+                            "=",
+                            "CartaDescripcion.Y() - CartaMejora.Y()"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaEvolucion",
+                            "Indice",
+                            "=",
+                            "CartaMejora.Variable(Indice)"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaEvolucion",
+                            "OffX",
+                            "=",
+                            "CartaEvolucion.X() - CartaMejora.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "CartaEvolucion",
+                            "OffY",
+                            "=",
+                            "CartaEvolucion.Y() - CartaMejora.Y()"
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -237751,7 +238945,7 @@
           "persistentUuid": "c882cc6d-20f8-45bd-9278-c74adf473dbf",
           "width": 0,
           "x": 96,
-          "y": 256,
+          "y": 232,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -237781,7 +238975,7 @@
           "persistentUuid": "abaf55e0-d8df-4ce6-90dd-5d39e5dc8fd7",
           "width": 0,
           "x": 224,
-          "y": 416,
+          "y": 398,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
