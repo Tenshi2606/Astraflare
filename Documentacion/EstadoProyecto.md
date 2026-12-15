@@ -197,3 +197,13 @@ Validación estática hecha (JSON, Links, sonidos, imágenes, variables nuevas, 
 - **Cartas (causa confirmada en el archivo):** los ajustes del layout no se veían porque `Interfaz_Ventanas` 3.8.1 colocaba los textos con los `OffX/OffY` por defecto del objeto. Ahora se capturan del layout. Arte nuevo provisional: `Reacción en cadena .png` (antes apuntaba a Descargas) e `Instinto letal.png` (antes repetía Dispersión Nuclear), generador `Herramientas/generar_cartas_faltantes.py`.
 - **Hadas y enemigo dorado:** nuevos (`Combate_Hadas`, `Combate_Dorado`; ver Arquitectura). Arte del hada provisional.
 - **Detectado, sin tocar:** recursos con ruta a Descargas sin usar (`Exploción nuclear.png`, `Lansa espinas.png` y el antiguo de Reacción en cadena); Victoria suena `sfx_victoria.ogg` y `winner.mp3` a la vez; `sfx_hoja_desprende` sin límite dentro de un ForEach.
+
+### Pulido, ronda 2 (2026-12-15) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi en GDevelop (sprite nuevo de Tronco, ajustes de cartas). Validación estática OK.
+- **Cartas:** el nivel sale del título a un texto propio `CartaNivel` (KiwiSoda 14 con contorno, abajo del panel del icono, Y = carta −160). `CartaNombre` queda solo con el nombre (15). Ver en juego: que el nivel no tape el dibujo del icono.
+- **Enemigo dorado:** independiente (`EnemigoDorado`, arte provisional `Herramientas/generar_dorado.py`). Cada golpe (máx. uno cada 0,35 s) suelta 4–6 monedas en explosión, tope 36; se va a los 8 s. Brillos en bucle (`sfx_dorado_brillo.wav`). **Valores de PRUEBA:** Probabilidad 1, intervalo 8–12 s, MaxPorPartida 5. Para juego: 0,15, 45–80 s, 2. Causa de "no suelta monedas" en la versión anterior: **no demostrada** (se sustituyó la detección por un contador en `Combate_Dano`).
+- **Hadas:** movidas a `Recompensas_Colectables`; campanitas en bucle mientras haya una (`sfx_hada_campanitas.wav`, cada 1,3 s).
+- **Raíz Dragón:** `Tronco` renombrado a `RaizDragon` en todo el proyecto; la cabeza apunta a la diagonal del movimiento.
+- **Eventos externos:** `Combate_Hadas` y `Combate_Dorado` eliminados (su lógica vive en Colectables/Enemigos).
+- **Recursos:** quitados 19 recursos sin uso (3 con ruta a Descargas) y sus 16 archivos.
+- **Música del Bosque v4** (`Herramientas/generar_musica_4.py`): swing de bosque mágico (clarinete, celesta, arpa, escobillas, puente con trompeta con sordina), 150 BPM, bucle de 51 s, mismo volumen que la v3.
