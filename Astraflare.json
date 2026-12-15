@@ -41587,6 +41587,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Carga",
                   "persistentUuid": "b0aa0b3e-dff8-42ca-8e71-1362849ef0d6",
                   "type": "structure",
@@ -41598,6 +41599,7 @@
                       "value": 1
                     },
                     {
+                      "folded": true,
                       "name": "PorHabilidad",
                       "persistentUuid": "d70ccb07-d836-41ec-bb54-a12352aad39c",
                       "type": "structure",
@@ -44308,7 +44310,7 @@
                                       "name": "VelocidadMin",
                                       "persistentUuid": "a658734e-1b79-4ea4-afe6-83640ecb4e7a",
                                       "type": "number",
-                                      "value": 60
+                                      "value": 80
                                     }
                                   ]
                                 },
@@ -45629,16 +45631,19 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Estados",
                   "persistentUuid": "1bf46acb-8ff4-43c8-978c-a38cee7f386c",
                   "type": "structure",
                   "children": [
                     {
+                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "14aa9d9d-c11c-427c-a6e3-2491392b52e4",
                       "type": "structure",
                       "children": [
                         {
+                          "folded": true,
                           "name": "Quemadura",
                           "persistentUuid": "c13bf02f-0f45-4c2c-a319-839c87969093",
                           "type": "structure",
@@ -126397,7 +126402,6 @@
             },
             {
               "aiGeneratedEventId": "01M7GK5FMTS1KV6VE18V46TDEX",
-              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "Grp_Enemigos",
               "conditions": [
@@ -126441,7 +126445,6 @@
                   "colorG": 182,
                   "colorR": 130,
                   "creationTime": 0,
-                  "folded": true,
                   "name": "Hexaptero_Esmeralda IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
@@ -126459,7 +126462,6 @@
                       "comment": "Hexaptero_Esmeralda Estados"
                     },
                     {
-                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
                       "object": "Hexaptero_Esmeralda",
                       "conditions": [],
