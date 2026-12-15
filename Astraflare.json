@@ -4316,42 +4316,42 @@
         "kind": "image",
         "metadata": "",
         "name": "Hada_0.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/Hada_1.png",
         "kind": "image",
         "metadata": "",
         "name": "Hada_1.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/Hada_2.png",
         "kind": "image",
         "metadata": "",
         "name": "Hada_2.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/Hada_3.png",
         "kind": "image",
         "metadata": "",
         "name": "Hada_3.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/sfx/sfx_hada.wav",
         "kind": "audio",
         "metadata": "",
         "name": "sfx_hada.wav",
-        "userAdded": false,
         "preloadAsMusic": false,
         "preloadAsSound": true,
-        "preloadInCache": false
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -4673,6 +4673,14 @@
         "folderName": "06_UI_y_HUD",
         "children": [
           {
+            "folderName": "Menus",
+            "children": [
+              {
+                "objectName": "TextoAudio"
+              }
+            ]
+          },
+          {
             "folderName": "Transiciones",
             "children": [
               {
@@ -4698,9 +4706,6 @@
             ]
           }
         ]
-      },
-      {
-        "objectName": "TextoAudio"
       }
     ]
   },
@@ -26139,18 +26144,6 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "TextoAnchoMax",
-                      "persistentUuid": "27f26c63-d6b0-4371-bd7a-d14e8ea4e8c9",
-                      "type": "number",
-                      "value": 96
-                    },
-                    {
-                      "name": "TextoOffsetY",
-                      "persistentUuid": "a6c4465c-800e-48f3-bc3a-d7853d85180c",
-                      "type": "number",
-                      "value": 16
-                    },
-                    {
                       "name": "Bloqueada",
                       "persistentUuid": "469ecdc7-7f9c-4376-baac-4b0409866f4e",
                       "type": "structure",
@@ -26188,6 +26181,18 @@
                           "value": "255;255;255"
                         }
                       ]
+                    },
+                    {
+                      "name": "TextoAnchoMax",
+                      "persistentUuid": "27f26c63-d6b0-4371-bd7a-d14e8ea4e8c9",
+                      "type": "number",
+                      "value": 96
+                    },
+                    {
+                      "name": "TextoOffsetY",
+                      "persistentUuid": "a6c4465c-800e-48f3-bc3a-d7853d85180c",
+                      "type": "number",
+                      "value": 16
                     }
                   ]
                 },
@@ -27459,7 +27464,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "Creditos",
               "persistentUuid": "e0ef89a8-8e5f-4ec5-83c4-8b9d7a942b6a",
               "type": "structure",
@@ -27468,7 +27472,7 @@
                   "name": "AnimacionFondo",
                   "persistentUuid": "23434c80-3dbb-4eb9-a4cd-be75faa6ef2a",
                   "type": "string",
-                  "value": "Jugar"
+                  "value": "Creditos"
                 },
                 {
                   "folded": true,
@@ -27528,6 +27532,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Crawl",
                   "persistentUuid": "f68f85c3-9ed1-4006-9c01-808fa4eb40f8",
                   "type": "structure",
@@ -28062,6 +28067,7 @@
               ]
             },
             {
+              "folded": true,
               "name": "General",
               "persistentUuid": "9a7c0907-1a10-41a0-94d6-be623e0dbfc2",
               "type": "structure",
@@ -29687,6 +29693,17 @@
                       ]
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "name": "Creditos",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": []
                 }
               ]
             }
@@ -32619,7 +32636,6 @@
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
           "name": "TituloJuego",
-          "preScale": 4,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [],
@@ -32712,8 +32728,8 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "b": 255,
-            "g": 255,
+            "b": 214,
+            "g": 244,
             "r": 255
           },
           "content": {
@@ -36366,13 +36382,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "F) TITULO DEL JUEGO",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -36384,8 +36400,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "TituloJuego centrado arriba solo en Inicio y Principal (aparece/desaparece con fundido). Config: ConfigGame.UI.Titulo.",
-              "comment2": ""
+              "comment": "TituloJuego centrado arriba solo en Inicio y Principal (aparece/desaparece con fundido). Config: ConfigGame.UI.Titulo."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -36791,7 +36806,7 @@
         "gridColor": 16777215,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.49508400737488867,
+        "zoomFactor": 0.8993607583666625,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -40971,6 +40986,7 @@
               ]
             },
             {
+              "folded": true,
               "name": "Combate",
               "persistentUuid": "351c565b-d456-4850-ab47-6376848ce390",
               "type": "structure",
@@ -44956,63 +44972,40 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Dorado",
                   "persistentUuid": "09648ab2-7060-44a3-895d-8fc86ef6c0a0",
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "d688c5d0-8fc2-4a60-aaf4-81649edbb5e4",
+                      "name": "AmplitudX",
+                      "persistentUuid": "66b87fda-376e-409e-92b2-0c1e79f0550c",
                       "type": "number",
-                      "value": 1
+                      "value": 140
                     },
                     {
-                      "name": "Objeto",
-                      "persistentUuid": "c643ff57-e352-41f8-9a75-b8b5ad199179",
+                      "name": "Color",
+                      "persistentUuid": "92061750-1264-4496-8750-f585653c4e42",
                       "type": "string",
-                      "value": "Hexaptero_Esmeralda"
+                      "value": "255;205;60"
                     },
                     {
-                      "name": "IntervaloMin",
-                      "persistentUuid": "e1988878-d417-4f5f-b1d1-022eb5c48792",
+                      "name": "DestinoYMax",
+                      "persistentUuid": "5f8de34d-0636-4202-a0ed-e3a53bb621ca",
                       "type": "number",
-                      "value": 45
+                      "value": 420
                     },
                     {
-                      "name": "IntervaloMax",
-                      "persistentUuid": "a9d1f028-6172-4967-b34a-6d757032b010",
+                      "name": "DestinoYMin",
+                      "persistentUuid": "ab21e352-6144-4e75-9af1-cdc3a711ac71",
+                      "type": "number",
+                      "value": 220
+                    },
+                    {
+                      "name": "Dispersion",
+                      "persistentUuid": "5d4814f6-104d-40a6-9c57-78a89eb71367",
                       "type": "number",
                       "value": 80
-                    },
-                    {
-                      "name": "Probabilidad",
-                      "persistentUuid": "95347ce1-a245-4777-9831-0386fbaf4f22",
-                      "type": "number",
-                      "value": 0.4
-                    },
-                    {
-                      "name": "MaxPorPartida",
-                      "persistentUuid": "44324209-1389-4bad-b703-ea9f86ac260f",
-                      "type": "number",
-                      "value": 3
-                    },
-                    {
-                      "name": "MaxMonedas",
-                      "persistentUuid": "d98748e3-820d-46ca-b4cf-edc497ecc5a1",
-                      "type": "number",
-                      "value": 12
-                    },
-                    {
-                      "name": "IntervaloMoneda",
-                      "persistentUuid": "44c155b1-5c35-4252-9734-708564d27706",
-                      "type": "number",
-                      "value": 0.12
-                    },
-                    {
-                      "name": "VidaBuffer",
-                      "persistentUuid": "73779e6d-e3e4-4f69-82ab-ae7bd7e2df2e",
-                      "type": "number",
-                      "value": 1000000
                     },
                     {
                       "name": "Duracion",
@@ -45027,22 +45020,52 @@
                       "value": 0.5
                     },
                     {
-                      "name": "DestinoYMin",
-                      "persistentUuid": "ab21e352-6144-4e75-9af1-cdc3a711ac71",
+                      "name": "Habilitado",
+                      "persistentUuid": "d688c5d0-8fc2-4a60-aaf4-81649edbb5e4",
                       "type": "number",
-                      "value": 220
+                      "value": 1
                     },
                     {
-                      "name": "DestinoYMax",
-                      "persistentUuid": "5f8de34d-0636-4202-a0ed-e3a53bb621ca",
+                      "name": "IntervaloMax",
+                      "persistentUuid": "a9d1f028-6172-4967-b34a-6d757032b010",
                       "type": "number",
-                      "value": 420
+                      "value": 80
                     },
                     {
-                      "name": "AmplitudX",
-                      "persistentUuid": "66b87fda-376e-409e-92b2-0c1e79f0550c",
+                      "name": "IntervaloMin",
+                      "persistentUuid": "e1988878-d417-4f5f-b1d1-022eb5c48792",
                       "type": "number",
-                      "value": 140
+                      "value": 45
+                    },
+                    {
+                      "name": "IntervaloMoneda",
+                      "persistentUuid": "44c155b1-5c35-4252-9734-708564d27706",
+                      "type": "number",
+                      "value": 0.12
+                    },
+                    {
+                      "name": "MaxMonedas",
+                      "persistentUuid": "d98748e3-820d-46ca-b4cf-edc497ecc5a1",
+                      "type": "number",
+                      "value": 12
+                    },
+                    {
+                      "name": "MaxPorPartida",
+                      "persistentUuid": "44324209-1389-4bad-b703-ea9f86ac260f",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "Objeto",
+                      "persistentUuid": "c643ff57-e352-41f8-9a75-b8b5ad199179",
+                      "type": "string",
+                      "value": "Hexaptero_Esmeralda"
+                    },
+                    {
+                      "name": "Probabilidad",
+                      "persistentUuid": "95347ce1-a245-4777-9831-0386fbaf4f22",
+                      "type": "number",
+                      "value": 0.4
                     },
                     {
                       "name": "VelocidadHuida",
@@ -45051,28 +45074,22 @@
                       "value": 520
                     },
                     {
-                      "name": "Color",
-                      "persistentUuid": "92061750-1264-4496-8750-f585653c4e42",
-                      "type": "string",
-                      "value": "255;205;60"
-                    },
-                    {
-                      "name": "Dispersion",
-                      "persistentUuid": "5d4814f6-104d-40a6-9c57-78a89eb71367",
+                      "name": "VidaBuffer",
+                      "persistentUuid": "73779e6d-e3e4-4f69-82ab-ae7bd7e2df2e",
                       "type": "number",
-                      "value": 80
-                    },
-                    {
-                      "name": "XMin",
-                      "persistentUuid": "fb1128a5-3212-4954-8a31-bb88680ad5c7",
-                      "type": "number",
-                      "value": 150
+                      "value": 1000000
                     },
                     {
                       "name": "XMax",
                       "persistentUuid": "77a5d692-f72a-4119-b8d2-88aecc8cff34",
                       "type": "number",
                       "value": 570
+                    },
+                    {
+                      "name": "XMin",
+                      "persistentUuid": "fb1128a5-3212-4954-8a31-bb88680ad5c7",
+                      "type": "number",
+                      "value": 150
                     }
                   ]
                 },
@@ -47406,62 +47423,8 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "a961d624-6938-486c-b5ba-9c6a8dc61f27",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "IntervaloMin",
-                      "persistentUuid": "bf8cd7ab-996b-45d0-88a0-bff603d1025c",
-                      "type": "number",
-                      "value": 35
-                    },
-                    {
-                      "name": "IntervaloMax",
-                      "persistentUuid": "c486c2a9-262f-4036-96b1-8d770260298a",
-                      "type": "number",
-                      "value": 60
-                    },
-                    {
-                      "name": "Max",
-                      "persistentUuid": "2d70d619-62a3-4623-8e48-c01c5a91a77f",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "Velocidad",
-                      "persistentUuid": "9d5073fb-8758-4f25-ab48-ed8af48ba8bd",
-                      "type": "number",
-                      "value": 110
-                    },
-                    {
                       "name": "Amplitud",
                       "persistentUuid": "c1186c68-2694-4559-83ac-55a68931fe57",
-                      "type": "number",
-                      "value": 40
-                    },
-                    {
-                      "name": "Frecuencia",
-                      "persistentUuid": "5848bb35-dbdc-45ea-b387-8929d33965f9",
-                      "type": "number",
-                      "value": 2.2
-                    },
-                    {
-                      "name": "YMin",
-                      "persistentUuid": "a356f99f-a5be-40fd-a595-50b37bb81985",
-                      "type": "number",
-                      "value": 300
-                    },
-                    {
-                      "name": "YMax",
-                      "persistentUuid": "bedf1c13-0013-47a4-bbbf-7539530f89d2",
-                      "type": "number",
-                      "value": 900
-                    },
-                    {
-                      "name": "Z",
-                      "persistentUuid": "91e1e415-5afe-4773-8a4d-734ec669febe",
                       "type": "number",
                       "value": 40
                     },
@@ -47478,6 +47441,36 @@
                       "value": 3
                     },
                     {
+                      "name": "Frecuencia",
+                      "persistentUuid": "5848bb35-dbdc-45ea-b387-8929d33965f9",
+                      "type": "number",
+                      "value": 2.2
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "a961d624-6938-486c-b5ba-9c6a8dc61f27",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "IntervaloMax",
+                      "persistentUuid": "c486c2a9-262f-4036-96b1-8d770260298a",
+                      "type": "number",
+                      "value": 60
+                    },
+                    {
+                      "name": "IntervaloMin",
+                      "persistentUuid": "bf8cd7ab-996b-45d0-88a0-bff603d1025c",
+                      "type": "number",
+                      "value": 35
+                    },
+                    {
+                      "name": "Max",
+                      "persistentUuid": "2d70d619-62a3-4623-8e48-c01c5a91a77f",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
                       "name": "RadioOrbita",
                       "persistentUuid": "def0fa92-04ca-40dc-ba0e-19eb2a9fbe89",
                       "type": "number",
@@ -47490,10 +47483,34 @@
                       "value": 300
                     },
                     {
+                      "name": "Velocidad",
+                      "persistentUuid": "9d5073fb-8758-4f25-ab48-ed8af48ba8bd",
+                      "type": "number",
+                      "value": 110
+                    },
+                    {
                       "name": "Volumen",
                       "persistentUuid": "c788ea27-e08c-420b-a34c-8b3261f609fe",
                       "type": "number",
                       "value": 0.8
+                    },
+                    {
+                      "name": "YMax",
+                      "persistentUuid": "bedf1c13-0013-47a4-bbbf-7539530f89d2",
+                      "type": "number",
+                      "value": 900
+                    },
+                    {
+                      "name": "YMin",
+                      "persistentUuid": "a356f99f-a5be-40fd-a595-50b37bb81985",
+                      "type": "number",
+                      "value": 300
+                    },
+                    {
+                      "name": "Z",
+                      "persistentUuid": "91e1e415-5afe-4773-8a4d-734ec669febe",
+                      "type": "number",
+                      "value": 40
                     }
                   ]
                 },
@@ -61362,14 +61379,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Proximo",
-                      "persistentUuid": "c60fd079-f87c-49b2-85ef-114b314f599e",
+                      "name": "Generados",
+                      "persistentUuid": "64053ea7-7627-4365-b6a1-a440e54cd77e",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "Generados",
-                      "persistentUuid": "64053ea7-7627-4365-b6a1-a440e54cd77e",
+                      "name": "Proximo",
+                      "persistentUuid": "c60fd079-f87c-49b2-85ef-114b314f599e",
                       "type": "number",
                       "value": 0
                     },
@@ -77326,8 +77343,14 @@
                   "value": 0
                 },
                 {
-                  "name": "T",
-                  "persistentUuid": "5e7a7687-be9e-40b3-9339-06a29b46291f",
+                  "name": "BaseX",
+                  "persistentUuid": "8ac692ce-f534-4ab5-a86c-16c0219f692d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DestinoY",
+                  "persistentUuid": "a0e9815d-7113-4bfa-ad2e-bc5eebd3a591",
                   "type": "number",
                   "value": 0
                 },
@@ -77338,20 +77361,14 @@
                   "value": 0
                 },
                 {
+                  "name": "T",
+                  "persistentUuid": "5e7a7687-be9e-40b3-9339-06a29b46291f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "UltimaMoneda",
                   "persistentUuid": "9e438d51-21ca-4d2e-9f9f-539da5b7362d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "BaseX",
-                  "persistentUuid": "8ac692ce-f534-4ab5-a86c-16c0219f692d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "DestinoY",
-                  "persistentUuid": "a0e9815d-7113-4bfa-ad2e-bc5eebd3a591",
                   "type": "number",
                   "value": 0
                 }
@@ -92805,7 +92822,7 @@
           "assetStoreId": "",
           "name": "Tronco",
           "persistentUuid": "0fe7599b-11a9-452d-99ca-f39a53334992",
-          "preScale": 3,
+          "preScale": 0.5,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -93419,14 +93436,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93467,14 +93484,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93503,14 +93520,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93539,14 +93556,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93575,14 +93592,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93611,14 +93628,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -93647,14 +93664,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 96,
+                        "y": 444
                       },
                       "customCollisionMask": [
                         [
@@ -98590,7 +98607,7 @@
           "string": "Test",
           "font": "KiwiSoda.ttf",
           "textAlignment": "center",
-          "characterSize": 15,
+          "characterSize": 10,
           "color": {
             "b": 255,
             "g": 255,
@@ -98614,7 +98631,7 @@
             "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
-            "characterSize": 15,
+            "characterSize": 10,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -101281,13 +101298,26 @@
           "updateIfNotVisible": false,
           "variables": [
             {
+              "folded": true,
               "name": "Hada",
               "persistentUuid": "145ab02a-e79c-4250-b9f3-2e9a2acf87cf",
               "type": "structure",
               "children": [
                 {
+                  "name": "BaseY",
+                  "persistentUuid": "45ff2534-1345-49af-8637-bc8aa57a8b8d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Estado",
                   "persistentUuid": "2676a9d9-ac41-489e-a908-d2bd59ade781",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Fase",
+                  "persistentUuid": "fbabccea-770d-4c24-ab65-8271d694e915",
                   "type": "number",
                   "value": 0
                 },
@@ -101300,18 +101330,6 @@
                 {
                   "name": "VelX",
                   "persistentUuid": "f3bb2b76-5bfc-4f77-b7c9-2c8e0580b114",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "BaseY",
-                  "persistentUuid": "45ff2534-1345-49af-8637-bc8aa57a8b8d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Fase",
-                  "persistentUuid": "fbabccea-770d-4c24-ab65-8271d694e915",
                   "type": "number",
                   "value": 0
                 }
@@ -101585,6 +101603,9 @@
                 "folderName": "Colectables",
                 "children": [
                   {
+                    "objectName": "Hada"
+                  },
+                  {
                     "objectName": "Moneda"
                   },
                   {
@@ -101654,6 +101675,9 @@
                 "folderName": "VFX Bosses",
                 "children": [
                   {
+                    "objectName": "VFX_DestruccionCanonGrandeNave"
+                  },
+                  {
                     "objectName": "VFX_NaveDisparoCanonEstaticos"
                   },
                   {
@@ -101692,6 +101716,9 @@
               {
                 "folderName": "HUD_Recorrido",
                 "children": [
+                  {
+                    "objectName": "BarraProgresoLlena"
+                  },
                   {
                     "objectName": "TextoCuentaRegresiva"
                   },
@@ -101818,15 +101845,6 @@
                 ]
               }
             ]
-          },
-          {
-            "objectName": "BarraProgresoLlena"
-          },
-          {
-            "objectName": "VFX_DestruccionCanonGrandeNave"
-          },
-          {
-            "objectName": "Hada"
           }
         ]
       },
@@ -113050,8 +113068,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Sonido de la salva (uno por disparo): propio del patron; patron sin sonido propio = disparo basico. Antes sonaba cada fotograma (eventos hermanos).",
-                          "comment2": ""
+                          "comment": "Sonido de la salva (uno por disparo): propio del patron; patron sin sonido propio = disparo basico. Antes sonaba cada fotograma (eventos hermanos)."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -123572,8 +123589,8 @@
                       "conditions": [
                         {
                           "type": {
-                            "value": "Visible",
-                            "inverted": true
+                            "inverted": true,
+                            "value": "Visible"
                           },
                           "parameters": [
                             "BarraProgreso"
@@ -123674,8 +123691,7 @@
                         "Temporal.UI.HUD.RecorridoVisual * BarraProgreso.Width()"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -171274,8 +171290,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Etiquetas Musica/Efectos (TextoAudio, en el layout del panel): texto por idioma (UI_<Tipo>) y centrado.",
-                  "comment2": ""
+                  "comment": "Etiquetas Musica/Efectos (TextoAudio, en el layout del panel): texto por idioma (UI_<Tipo>) y centrado."
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -171303,8 +171318,7 @@
                         "360 - TextoAudio.Width() / 2"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "folded": true,
@@ -171731,8 +171745,7 @@
                     "0"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
           ],
           "parameters": []
@@ -173362,8 +173375,7 @@
                             "IconoHabilidad.Y() + ConfigGame.UI.OrbesHabilidad.TextoOffsetY"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     }
                   ]
                 }
@@ -173598,8 +173610,7 @@
                         "TextoOrbeHabilidad.Variable(CY) - TextoOrbeHabilidad.Height() / 2"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ],
               "parameters": []
@@ -189299,8 +189310,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Restos (pieza destruida que queda colgando del jefe, p. ej. canon de la Nave): sigue el punto del jefe con un leve balanceo; sin jefe se borra. Duracion -1 = sin caducidad.",
-                      "comment2": ""
+                      "comment": "Restos (pieza destruida que queda colgando del jefe, p. ej. canon de la Nave): sigue el punto del jefe con un leve balanceo; sin jefe se borra. Duracion -1 = sin caducidad."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -194192,8 +194202,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Textos de la carta: OffX/OffY se capturan del layout \"Ability/Skill\" (antes se usaban los valores por defecto del objeto y se ignoraban los ajustes del layout). Solo la primera vez, antes de que 3.8.1 mueva nada.",
-                      "comment2": ""
+                      "comment": "Textos de la carta: OffX/OffY se capturan del layout \"Ability/Skill\" (antes se usaban los valores por defecto del objeto y se ignoraban los ajustes del layout). Solo la primera vez, antes de que 3.8.1 mueva nada."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -222277,13 +222286,14 @@
       "name": "Combate_Hadas",
       "events": [
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Hadas temporales",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -222295,10 +222305,10 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Hada: aparece rara vez (intervalo aleatorio, tope Max), cruza la pantalla ondulando. Al tocarla da +Cadencia durante Duracion (efecto Temporal.Jugador.Efectos.CadenciaHada, sumado a Mods.Cadencia) y orbita al jugador mientras dura (feedback tipo torreta). Datos: ConfigGame.Combate.Hadas.",
-              "comment2": ""
+              "comment": "Hada: aparece rara vez (intervalo aleatorio, tope Max), cruza la pantalla ondulando. Al tocarla da +Cadencia durante Duracion (efecto Temporal.Jugador.Efectos.CadenciaHada, sumado a Mods.Cadencia) y orbita al jugador mientras dura (feedback tipo torreta). Datos: ConfigGame.Combate.Hadas."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -222464,8 +222474,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Mitad de las veces entra por la derecha.",
-                      "comment2": ""
+                      "comment": "Mitad de las veces entra por la derecha."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -222686,8 +222695,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Recogida: orbita al jugador mientras dura el efecto y se desvanece al final.",
-                  "comment2": ""
+                  "comment": "Recogida: orbita al jugador mientras dura el efecto y se desvanece al final."
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -222782,8 +222790,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Limpieza: fin de partida.",
-              "comment2": ""
+              "comment": "Limpieza: fin de partida."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -222821,13 +222828,13 @@
       "name": "Combate_Dorado",
       "events": [
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "Enemigo dorado",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -222839,8 +222846,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Enemigo dorado (provisional: Hexaptero_Esmeralda con TipoIA \"Dorado\"). Raro (tirada cada intervalo, MaxPorPartida, 1 vivo). Vida \"colchon\": cada golpe se detecta como VidaBase < VidaBuffer, suelta una moneda (IntervaloMoneda) y se restaura, asi nunca muere (sin XP/drops/kill). Tras MaxMonedas, Duracion o si empieza un jefe, huye hacia arriba y Combate_Enemigos lo borra fuera de pantalla. Dano de contacto x FactorDano. Debe ir enlazado ANTES de Combate_Enemigos (comprobacion de muerte). Datos: ConfigGame.Combate.Dorado.",
-              "comment2": ""
+              "comment": "Enemigo dorado (provisional: Hexaptero_Esmeralda con TipoIA \"Dorado\"). Raro (tirada cada intervalo, MaxPorPartida, 1 vivo). Vida \"colchon\": cada golpe se detecta como VidaBase < VidaBuffer, suelta una moneda (IntervaloMoneda) y se restaura, asi nunca muere (sin XP/drops/kill). Tras MaxMonedas, Duracion o si empieza un jefe, huye hacia arriba y Combate_Enemigos lo borra fuera de pantalla. Dano de contacto x FactorDano. Debe ir enlazado ANTES de Combate_Enemigos (comprobacion de muerte). Datos: ConfigGame.Combate.Dorado."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -222944,8 +222950,7 @@
                         "1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -222957,8 +222962,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Tirada de aparicion (solo fuera de jefe).",
-                  "comment2": ""
+                  "comment": "Tirada de aparicion (solo fuera de jefe)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -223203,8 +223207,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Comportamiento por instancia.",
-                  "comment2": ""
+                  "comment": "Comportamiento por instancia."
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -223323,8 +223326,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Golpe detectado: moneda (con limite y ritmo) y vida restaurada.",
-                      "comment2": ""
+                      "comment": "Golpe detectado: moneda (con limite y ritmo) y vida restaurada."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -223483,8 +223485,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Huida: sin monedas, tiempo agotado o fase de jefe.",
-                      "comment2": ""
+                      "comment": "Huida: sin monedas, tiempo agotado o fase de jefe."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -223804,6 +223805,12 @@
             "itemName": "Sistema_Opciones"
           }
         ]
+      },
+      {
+        "itemName": "Combate_Hadas"
+      },
+      {
+        "itemName": "Combate_Dorado"
       }
     ]
   },
@@ -227895,9 +227902,9 @@
                   "textAlignment": "center",
                   "characterSize": 22,
                   "color": {
-                    "b": 221,
-                    "g": 221,
-                    "r": 221
+                    "b": 255,
+                    "g": 255,
+                    "r": 255
                   },
                   "content": {
                     "bold": false,
@@ -240295,7 +240302,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 35,
+          "height": 37,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaNombre",
@@ -240303,7 +240310,7 @@
           "persistentUuid": "084a7073-dfac-4fa6-af44-ccc2b6eacfc5",
           "width": 190,
           "x": 37,
-          "y": 569,
+          "y": 568,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240349,8 +240356,8 @@
           "name": "CartaNombre",
           "opacity": 0,
           "persistentUuid": "4cf57ec8-5622-4121-82cd-81093db561cd",
-          "width": 188,
-          "x": 479,
+          "width": 190,
+          "x": 477,
           "y": 568,
           "zOrder": 26,
           "numberProperties": [],
@@ -240367,15 +240374,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 187,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
           "opacity": 0,
           "persistentUuid": "f298bd75-317a-40fc-a695-15386cb9bc35",
-          "width": 179,
-          "x": 43,
-          "y": 693,
+          "width": 180,
+          "x": 42,
+          "y": 696,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240391,15 +240398,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 188,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
           "opacity": 0,
           "persistentUuid": "8171f34b-4428-41dd-871c-efc7797cd438",
-          "width": 178,
-          "x": 263,
-          "y": 693,
+          "width": 179,
+          "x": 262,
+          "y": 696,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240415,7 +240422,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 189,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
@@ -240423,7 +240430,7 @@
           "persistentUuid": "f069a3d3-b747-4658-890f-9b84ce4bf3b0",
           "width": 180,
           "x": 482,
-          "y": 696,
+          "y": 698,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240439,15 +240446,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 181,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
           "opacity": 0,
           "persistentUuid": "daf4a9bc-01f2-4dbc-b89b-6158c2233c1c",
-          "width": 180,
-          "x": 44,
-          "y": 896,
+          "width": 179,
+          "x": 43,
+          "y": 891,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240463,7 +240470,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 192,
+          "height": 190,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
@@ -240471,7 +240478,7 @@
           "persistentUuid": "235ad158-5590-4110-aa2c-818696054ee3",
           "width": 180,
           "x": 262,
-          "y": 888,
+          "y": 887,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -240487,14 +240494,14 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 182,
+          "height": 181,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
           "opacity": 0,
           "persistentUuid": "533a04ed-cc4a-4b4f-90f2-bcc859335b33",
-          "width": 180,
-          "x": 480,
+          "width": 178,
+          "x": 483,
           "y": 891,
           "zOrder": 26,
           "numberProperties": [],
@@ -240520,7 +240527,7 @@
         "gridColor": 16312092,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.8700232859857303,
+        "zoomFactor": 1.8655255482570172,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
