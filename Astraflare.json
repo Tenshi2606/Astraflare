@@ -4310,6 +4310,48 @@
         "name": "Instinto letal.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Hada_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hada_0.png",
+        "userAdded": false,
+        "smoothed": true
+      },
+      {
+        "file": "assets/vfx/Hada_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hada_1.png",
+        "userAdded": false,
+        "smoothed": true
+      },
+      {
+        "file": "assets/vfx/Hada_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hada_2.png",
+        "userAdded": false,
+        "smoothed": true
+      },
+      {
+        "file": "assets/vfx/Hada_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hada_3.png",
+        "userAdded": false,
+        "smoothed": true
+      },
+      {
+        "file": "assets/sfx/sfx_hada.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_hada.wav",
+        "userAdded": false,
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false
       }
     ]
   },
@@ -44914,6 +44956,127 @@
                   ]
                 },
                 {
+                  "name": "Dorado",
+                  "persistentUuid": "09648ab2-7060-44a3-895d-8fc86ef6c0a0",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "d688c5d0-8fc2-4a60-aaf4-81649edbb5e4",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Objeto",
+                      "persistentUuid": "c643ff57-e352-41f8-9a75-b8b5ad199179",
+                      "type": "string",
+                      "value": "Hexaptero_Esmeralda"
+                    },
+                    {
+                      "name": "IntervaloMin",
+                      "persistentUuid": "e1988878-d417-4f5f-b1d1-022eb5c48792",
+                      "type": "number",
+                      "value": 45
+                    },
+                    {
+                      "name": "IntervaloMax",
+                      "persistentUuid": "a9d1f028-6172-4967-b34a-6d757032b010",
+                      "type": "number",
+                      "value": 80
+                    },
+                    {
+                      "name": "Probabilidad",
+                      "persistentUuid": "95347ce1-a245-4777-9831-0386fbaf4f22",
+                      "type": "number",
+                      "value": 0.4
+                    },
+                    {
+                      "name": "MaxPorPartida",
+                      "persistentUuid": "44324209-1389-4bad-b703-ea9f86ac260f",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "MaxMonedas",
+                      "persistentUuid": "d98748e3-820d-46ca-b4cf-edc497ecc5a1",
+                      "type": "number",
+                      "value": 12
+                    },
+                    {
+                      "name": "IntervaloMoneda",
+                      "persistentUuid": "44c155b1-5c35-4252-9734-708564d27706",
+                      "type": "number",
+                      "value": 0.12
+                    },
+                    {
+                      "name": "VidaBuffer",
+                      "persistentUuid": "73779e6d-e3e4-4f69-82ab-ae7bd7e2df2e",
+                      "type": "number",
+                      "value": 1000000
+                    },
+                    {
+                      "name": "Duracion",
+                      "persistentUuid": "3b7eab49-ab81-45f6-ac78-fc53ef08a6ba",
+                      "type": "number",
+                      "value": 14
+                    },
+                    {
+                      "name": "FactorDano",
+                      "persistentUuid": "3e40be21-4515-4312-a08a-208c19427e21",
+                      "type": "number",
+                      "value": 0.5
+                    },
+                    {
+                      "name": "DestinoYMin",
+                      "persistentUuid": "ab21e352-6144-4e75-9af1-cdc3a711ac71",
+                      "type": "number",
+                      "value": 220
+                    },
+                    {
+                      "name": "DestinoYMax",
+                      "persistentUuid": "5f8de34d-0636-4202-a0ed-e3a53bb621ca",
+                      "type": "number",
+                      "value": 420
+                    },
+                    {
+                      "name": "AmplitudX",
+                      "persistentUuid": "66b87fda-376e-409e-92b2-0c1e79f0550c",
+                      "type": "number",
+                      "value": 140
+                    },
+                    {
+                      "name": "VelocidadHuida",
+                      "persistentUuid": "3aa6e6e5-9951-439d-98ac-9d7e60a2cf2e",
+                      "type": "number",
+                      "value": 520
+                    },
+                    {
+                      "name": "Color",
+                      "persistentUuid": "92061750-1264-4496-8750-f585653c4e42",
+                      "type": "string",
+                      "value": "255;205;60"
+                    },
+                    {
+                      "name": "Dispersion",
+                      "persistentUuid": "5d4814f6-104d-40a6-9c57-78a89eb71367",
+                      "type": "number",
+                      "value": 80
+                    },
+                    {
+                      "name": "XMin",
+                      "persistentUuid": "fb1128a5-3212-4954-8a31-bb88680ad5c7",
+                      "type": "number",
+                      "value": 150
+                    },
+                    {
+                      "name": "XMax",
+                      "persistentUuid": "77a5d692-f72a-4119-b8d2-88aecc8cff34",
+                      "type": "number",
+                      "value": 570
+                    }
+                  ]
+                },
+                {
                   "folded": true,
                   "name": "Enemigos",
                   "persistentUuid": "838a5be9-574a-406a-bb5b-4144ade71f95",
@@ -47234,6 +47397,103 @@
                           ]
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Hadas",
+                  "persistentUuid": "f7f9b855-0169-4c94-919c-4b4fad8daa4a",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "a961d624-6938-486c-b5ba-9c6a8dc61f27",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "IntervaloMin",
+                      "persistentUuid": "bf8cd7ab-996b-45d0-88a0-bff603d1025c",
+                      "type": "number",
+                      "value": 35
+                    },
+                    {
+                      "name": "IntervaloMax",
+                      "persistentUuid": "c486c2a9-262f-4036-96b1-8d770260298a",
+                      "type": "number",
+                      "value": 60
+                    },
+                    {
+                      "name": "Max",
+                      "persistentUuid": "2d70d619-62a3-4623-8e48-c01c5a91a77f",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Velocidad",
+                      "persistentUuid": "9d5073fb-8758-4f25-ab48-ed8af48ba8bd",
+                      "type": "number",
+                      "value": 110
+                    },
+                    {
+                      "name": "Amplitud",
+                      "persistentUuid": "c1186c68-2694-4559-83ac-55a68931fe57",
+                      "type": "number",
+                      "value": 40
+                    },
+                    {
+                      "name": "Frecuencia",
+                      "persistentUuid": "5848bb35-dbdc-45ea-b387-8929d33965f9",
+                      "type": "number",
+                      "value": 2.2
+                    },
+                    {
+                      "name": "YMin",
+                      "persistentUuid": "a356f99f-a5be-40fd-a595-50b37bb81985",
+                      "type": "number",
+                      "value": 300
+                    },
+                    {
+                      "name": "YMax",
+                      "persistentUuid": "bedf1c13-0013-47a4-bbbf-7539530f89d2",
+                      "type": "number",
+                      "value": 900
+                    },
+                    {
+                      "name": "Z",
+                      "persistentUuid": "91e1e415-5afe-4773-8a4d-734ec669febe",
+                      "type": "number",
+                      "value": 40
+                    },
+                    {
+                      "name": "Cadencia",
+                      "persistentUuid": "944240c1-5fd1-4af8-8d3f-4901557997f4",
+                      "type": "number",
+                      "value": 0.5
+                    },
+                    {
+                      "name": "Duracion",
+                      "persistentUuid": "b66d1a1c-f817-4b22-b6b8-ab78bae500ca",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "RadioOrbita",
+                      "persistentUuid": "def0fa92-04ca-40dc-ba0e-19eb2a9fbe89",
+                      "type": "number",
+                      "value": 52
+                    },
+                    {
+                      "name": "VelOrbita",
+                      "persistentUuid": "e03b80e6-b665-4f76-8323-97cd5b09dbe8",
+                      "type": "number",
+                      "value": 300
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "c788ea27-e08c-420b-a34c-8b3261f609fe",
+                      "type": "number",
+                      "value": 0.8
                     }
                   ]
                 },
@@ -61097,6 +61357,31 @@
                   ]
                 },
                 {
+                  "name": "Dorado",
+                  "persistentUuid": "b16dd53a-edc1-437c-a91f-a9a0b1daa346",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Proximo",
+                      "persistentUuid": "c60fd079-f87c-49b2-85ef-114b314f599e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Generados",
+                      "persistentUuid": "64053ea7-7627-4365-b6a1-a440e54cd77e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Vivos",
+                      "persistentUuid": "e22ca9c3-38a5-4b99-b33b-91016e63dcda",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
                   "folded": true,
                   "name": "Enemigos",
                   "persistentUuid": "9fc0c632-7e30-4f6b-a16c-4c6cb831ed08",
@@ -63293,6 +63578,19 @@
                           "value": 0
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Hadas",
+                  "persistentUuid": "7902877a-1e8f-4677-87b3-083dd0d7859f",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Proxima",
+                      "persistentUuid": "50f0df4b-73d2-4015-a5e5-b247026039af",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -66386,6 +66684,31 @@
                         {
                           "name": "Valor",
                           "persistentUuid": "ca23079e-3722-4682-b66c-40cfc73f2eac",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "CadenciaHada",
+                      "persistentUuid": "af13e1db-0d0a-4009-b802-520bbc6c744c",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Neutro",
+                          "persistentUuid": "15dbd162-2a34-40ff-8e6d-bfb2e27bde28",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Tiempo",
+                          "persistentUuid": "8d58cb1a-d97d-45e1-a362-6b946541faf5",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Valor",
+                          "persistentUuid": "f6acd9f1-6132-4d63-814f-503a40e4feba",
                           "type": "number",
                           "value": 0
                         }
@@ -76886,6 +77209,178 @@
           "variables": [
             {
               "folded": true,
+              "name": "Comportamientos",
+              "persistentUuid": "f40e0f6b-b829-4396-bb31-4086e363af4f",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Animaciones",
+                  "persistentUuid": "552e512a-9b2d-4f72-b77b-6dca33bc328a",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Anim",
+                      "persistentUuid": "b10c4a28-55c8-4374-8f42-e4c409a3fc69",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "AnimSiguiente",
+                      "persistentUuid": "4e8c0ccf-4d8c-4bda-b523-02d000b7a444",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "ContadorAccion",
+                  "persistentUuid": "d8679b68-709a-4fca-8620-15d33250c09e",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DBAplicada",
+                  "persistentUuid": "8dd0f772-9dff-4819-9dd8-b99181076156",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "EsElite",
+                  "persistentUuid": "3f439348-a7e2-4142-8f11-d29d7ad40a69",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "654f9aff-14f6-4db0-b85c-37ad8ea9d33b",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "GeneradoPorPatron",
+                  "persistentUuid": "82046c7d-ae6a-4684-9c1f-9df477498a8f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Invocado",
+                  "persistentUuid": "d73e9c4f-99cd-4616-97db-3b44de97c17d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "MarcaPedir",
+                  "persistentUuid": "d66e2754-5baa-4782-ad86-c296c2069cf3",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "ObjetivoY",
+                  "persistentUuid": "8a5ae8e7-a461-4ad1-b228-415222e1765e",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Peligro",
+                  "persistentUuid": "51b9664a-6a3a-43af-8c71-3253adbd6749",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "6bde804a-d5a6-444e-b43a-aa3e42a3178b",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Id",
+                      "persistentUuid": "f260df7e-1cd4-4793-b6d3-896370147e54",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "TierAplicado",
+                  "persistentUuid": "73e02b86-034e-4dc7-b5a1-7bbda1a94bce",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "TipoIA",
+                  "persistentUuid": "e24fd53a-c572-482d-aeb8-7c9c222f1e35",
+                  "type": "string",
+                  "value": ""
+                }
+              ]
+            },
+            {
+              "name": "Dorado",
+              "persistentUuid": "ad7e1eba-b5cc-4ffa-b712-6a3ba680721e",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activo",
+                  "persistentUuid": "0936f2f5-d10e-4ffb-8699-35dea3a02ecf",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "5e7a7687-be9e-40b3-9339-06a29b46291f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Monedas",
+                  "persistentUuid": "83bc891a-4e3a-45d4-a909-a0a3582acdfb",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UltimaMoneda",
+                  "persistentUuid": "9e438d51-21ca-4d2e-9f9f-539da5b7362d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "BaseX",
+                  "persistentUuid": "8ac692ce-f534-4ab5-a86c-16c0219f692d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DestinoY",
+                  "persistentUuid": "a0e9815d-7113-4bfa-ad2e-bc5eebd3a591",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Recompensas",
+              "persistentUuid": "70f37fe3-0caf-4946-b2e7-dd5ab1ac793f",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "TablaDrops",
+                  "persistentUuid": "3ee2783f-a016-46e4-9053-f4712656a1c9",
+                  "type": "array",
+                  "children": []
+                },
+                {
+                  "folded": true,
+                  "name": "TablaDropsElite",
+                  "persistentUuid": "cbfb09c5-7980-40ef-aa83-fdbe788006bd",
+                  "type": "array",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "folded": true,
               "name": "Stats",
               "persistentUuid": "aada07ae-68c3-41f5-ad5b-51f3e7fa9a1c",
               "type": "structure",
@@ -77233,135 +77728,6 @@
                       "value": 0
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "folded": true,
-              "name": "Comportamientos",
-              "persistentUuid": "f40e0f6b-b829-4396-bb31-4086e363af4f",
-              "type": "structure",
-              "children": [
-                {
-                  "folded": true,
-                  "name": "Animaciones",
-                  "persistentUuid": "552e512a-9b2d-4f72-b77b-6dca33bc328a",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Anim",
-                      "persistentUuid": "b10c4a28-55c8-4374-8f42-e4c409a3fc69",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "AnimSiguiente",
-                      "persistentUuid": "4e8c0ccf-4d8c-4bda-b523-02d000b7a444",
-                      "type": "string",
-                      "value": ""
-                    }
-                  ]
-                },
-                {
-                  "name": "ContadorAccion",
-                  "persistentUuid": "d8679b68-709a-4fca-8620-15d33250c09e",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "DBAplicada",
-                  "persistentUuid": "8dd0f772-9dff-4819-9dd8-b99181076156",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "EsElite",
-                  "persistentUuid": "3f439348-a7e2-4142-8f11-d29d7ad40a69",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Estado",
-                  "persistentUuid": "654f9aff-14f6-4db0-b85c-37ad8ea9d33b",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "GeneradoPorPatron",
-                  "persistentUuid": "82046c7d-ae6a-4684-9c1f-9df477498a8f",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Invocado",
-                  "persistentUuid": "d73e9c4f-99cd-4616-97db-3b44de97c17d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "MarcaPedir",
-                  "persistentUuid": "d66e2754-5baa-4782-ad86-c296c2069cf3",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "8a5ae8e7-a461-4ad1-b228-415222e1765e",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Peligro",
-                  "persistentUuid": "51b9664a-6a3a-43af-8c71-3253adbd6749",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Activo",
-                      "persistentUuid": "6bde804a-d5a6-444e-b43a-aa3e42a3178b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "f260df7e-1cd4-4793-b6d3-896370147e54",
-                      "type": "number",
-                      "value": 0
-                    }
-                  ]
-                },
-                {
-                  "name": "TierAplicado",
-                  "persistentUuid": "73e02b86-034e-4dc7-b5a1-7bbda1a94bce",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "TipoIA",
-                  "persistentUuid": "e24fd53a-c572-482d-aeb8-7c9c222f1e35",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            },
-            {
-              "folded": true,
-              "name": "Recompensas",
-              "persistentUuid": "70f37fe3-0caf-4946-b2e7-dd5ab1ac793f",
-              "type": "structure",
-              "children": [
-                {
-                  "folded": true,
-                  "name": "TablaDrops",
-                  "persistentUuid": "3ee2783f-a016-46e4-9053-f4712656a1c9",
-                  "type": "array",
-                  "children": []
-                },
-                {
-                  "folded": true,
-                  "name": "TablaDropsElite",
-                  "persistentUuid": "cbfb09c5-7980-40ef-aa83-fdbe788006bd",
-                  "type": "array",
-                  "children": []
                 }
               ]
             },
@@ -100905,6 +101271,137 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Hada",
+          "persistentUuid": "1aadcece-af3b-4aa4-983f-d04a434ba369",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Hada",
+              "persistentUuid": "145ab02a-e79c-4250-b9f3-2e9a2acf87cf",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Estado",
+                  "persistentUuid": "2676a9d9-ac41-489e-a908-d2bd59ade781",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "9ec0023d-fd81-47f5-b0b4-0c032e6bc577",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "VelX",
+                  "persistentUuid": "f3bb2b76-5bfc-4f77-b7c9-2c8e0580b114",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "BaseY",
+                  "persistentUuid": "45ff2534-1345-49af-8637-bc8aa57a8b8d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Fase",
+                  "persistentUuid": "fbabccea-770d-4c24-ab65-8271d694e915",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Volando",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.09,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Hada_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Hada_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Hada_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Hada_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -101327,6 +101824,9 @@
           },
           {
             "objectName": "VFX_DestruccionCanonGrandeNave"
+          },
+          {
+            "objectName": "Hada"
           }
         ]
       },
@@ -102159,6 +102659,20 @@
                         "includeConfig": 0
                       },
                       "target": "Recompensas_Colectables"
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Link",
+                      "include": {
+                        "includeConfig": 0
+                      },
+                      "target": "Combate_Dorado"
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Link",
+                      "include": {
+                        "includeConfig": 0
+                      },
+                      "target": "Combate_Hadas"
                     },
                     {
                       "type": "BuiltinCommonInstructions::Link",
@@ -139641,6 +140155,17 @@
                         "StatsFinales.Mods.Cadencia",
                         "=",
                         "Temporal.Jugador.Efectos.CadenciaTemporal.Valor"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Jugador",
+                        "StatsFinales.Mods.Cadencia",
+                        "+",
+                        "Temporal.Jugador.Efectos.CadenciaHada.Valor"
                       ]
                     }
                   ]
@@ -221744,6 +222269,1297 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Combate_Hadas",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Hadas temporales",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Hada: aparece rara vez (intervalo aleatorio, tope Max), cruza la pantalla ondulando. Al tocarla da +Cadencia durante Duracion (efecto Temporal.Jugador.Efectos.CadenciaHada, sumado a Mods.Cadencia) y orbita al jugador mientras dura (feedback tipo torreta). Datos: ConfigGame.Combate.Hadas.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Hadas.Habilitado",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Hadas.Proxima",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Hadas.Proxima",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Hadas.IntervaloMin, ConfigGame.Combate.Hadas.IntervaloMax)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Tiempo.Reloj",
+                        ">=",
+                        "Temporal.Combate.Hadas.Proxima"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Count(Hada)",
+                        "<",
+                        "ConfigGame.Combate.Hadas.Max"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Hadas.Proxima",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Hadas.IntervaloMin, ConfigGame.Combate.Hadas.IntervaloMax)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Hada",
+                        "-40",
+                        "RandomFloatInRange(ConfigGame.Combate.Hadas.YMin, ConfigGame.Combate.Hadas.YMax)",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "=",
+                        "ConfigGame.Combate.Hadas.Z"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.VelX",
+                        "=",
+                        "ConfigGame.Combate.Hadas.Velocidad"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.BaseY",
+                        "=",
+                        "Hada.Y()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.Fase",
+                        "=",
+                        "RandomFloatInRange(0, 6.28)"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Mitad de las veces entra por la derecha.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "RandomInRange(0, 1)",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "Hada",
+                            "=",
+                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 40"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hada",
+                            "Hada.VelX",
+                            "=",
+                            "-ConfigGame.Combate.Hadas.Velocidad"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hada",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.Estado",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.T",
+                        "+",
+                        "Temporal.Combate.Tiempo.Delta"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetX"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "+",
+                        "Hada.Hada.VelX * Temporal.Combate.Tiempo.Delta"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetY"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "=",
+                        "Hada.Hada.BaseY + ConfigGame.Combate.Hadas.Amplitud * sin(Hada.Hada.T * ConfigGame.Combate.Hadas.Frecuencia + Hada.Hada.Fase)"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "PosX"
+                              },
+                              "parameters": [
+                                "Hada",
+                                "<",
+                                "-80"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PosX"
+                              },
+                              "parameters": [
+                                "Hada",
+                                ">",
+                                "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 80"
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "Hada",
+                            ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "CollisionNP"
+                          },
+                          "parameters": [
+                            "Jugador_Hitbox",
+                            "Hada",
+                            "",
+                            "",
+                            ""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Efectos.CadenciaHada.Valor",
+                            "=",
+                            "ConfigGame.Combate.Hadas.Cadencia"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Efectos.CadenciaHada.Tiempo",
+                            "=",
+                            "ConfigGame.Combate.Hadas.Duracion"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hada",
+                            "Hada.Estado",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hada",
+                            "Hada.T",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_hada.wav",
+                            "no",
+                            "Perfil.Audio.SFX * ConfigGame.Combate.Hadas.Volumen",
+                            ""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Recogida: orbita al jugador mientras dura el efecto y se desvanece al final.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hada",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.Estado",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Hada.T",
+                        "+",
+                        "Temporal.Combate.Tiempo.Delta"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "=",
+                        "Jugador.PointX(\"Center\") + ConfigGame.Combate.Hadas.RadioOrbita * cos(ToRad(Hada.Hada.T * ConfigGame.Combate.Hadas.VelOrbita))",
+                        "=",
+                        "Jugador.PointY(\"Center\") + ConfigGame.Combate.Hadas.RadioOrbita * sin(ToRad(Hada.Hada.T * ConfigGame.Combate.Hadas.VelOrbita))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Hada",
+                        "Opacity",
+                        "=",
+                        "255 * clamp(Temporal.Jugador.Efectos.CadenciaHada.Tiempo / 0.5, 0, 1)"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Efectos.CadenciaHada.Tiempo",
+                            "<=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "Hada",
+                            ""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Limpieza: fin de partida.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Estado.Finalizada",
+                    "!=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Hada",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Combate_Dorado",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Enemigo dorado",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Enemigo dorado (provisional: Hexaptero_Esmeralda con TipoIA \"Dorado\"). Raro (tirada cada intervalo, MaxPorPartida, 1 vivo). Vida \"colchon\": cada golpe se detecta como VidaBase < VidaBuffer, suelta una moneda (IntervaloMoneda) y se restaura, asi nunca muere (sin XP/drops/kill). Tras MaxMonedas, Duracion o si empieza un jefe, huye hacia arriba y Combate_Enemigos lo borra fuera de pantalla. Dano de contacto x FactorDano. Debe ir enlazado ANTES de Combate_Enemigos (comprobacion de muerte). Datos: ConfigGame.Combate.Dorado.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Dorado.Habilitado",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Dorado.Vivos",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Dorado.Proximo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Dorado.Proximo",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Dorado.IntervaloMin, ConfigGame.Combate.Dorado.IntervaloMax)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hexaptero_Esmeralda",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Esmeralda",
+                        "Dorado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Dorado.Vivos",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Tirada de aparicion (solo fuera de jefe).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Tiempo.Reloj",
+                        ">=",
+                        "Temporal.Combate.Dorado.Proximo"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Estado.EstadoFase",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Dorado.Proximo",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Dorado.IntervaloMin, ConfigGame.Combate.Dorado.IntervaloMax)"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "RandomFloatInRange(0, 1)",
+                            "<=",
+                            "ConfigGame.Combate.Dorado.Probabilidad"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Dorado.Generados",
+                            "<",
+                            "ConfigGame.Combate.Dorado.MaxPorPartida"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Dorado.Vivos",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "Hexaptero_Esmeralda",
+                            "RandomFloatInRange(ConfigGame.Combate.Dorado.XMin, ConfigGame.Combate.Dorado.XMax)",
+                            "ConfigGame.Combate.Zona.SpawnY",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Dorado.Generados",
+                            "+",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Link",
+                          "include": {
+                            "includeConfig": 0
+                          },
+                          "target": "Combate_EnemigosInit"
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.Activo",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Comportamientos.TipoIA",
+                                "=",
+                                "\"Dorado\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Dorado\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Stats.Salud.VidaBase",
+                                "=",
+                                "ConfigGame.Combate.Dorado.VidaBuffer"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Stats.Salud.VidaMax",
+                                "=",
+                                "ConfigGame.Combate.Dorado.VidaBuffer"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Stats.Combate.Dano",
+                                "*",
+                                "ConfigGame.Combate.Dorado.FactorDano"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.BaseX",
+                                "=",
+                                "Hexaptero_Esmeralda.X()"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.DestinoY",
+                                "=",
+                                "RandomFloatInRange(ConfigGame.Combate.Dorado.DestinoYMin, ConfigGame.Combate.Dorado.DestinoYMax)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "ChangeColor"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "ConfigGame.Combate.Dorado.Color"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "EffectCapability::EffectBehavior::EnableEffect"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Effect",
+                                "\"ElitesBrillo\"",
+                                "yes"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_elite.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.7",
+                                "1.25"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Comportamiento por instancia.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hexaptero_Esmeralda",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Esmeralda",
+                        "Dorado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Esmeralda",
+                        "Stats.IA.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Esmeralda",
+                        "Dorado.T",
+                        "+",
+                        "Temporal.Combate.Tiempo.Delta"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "Comportamientos.Estado",
+                            "=",
+                            "\"Dorado\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "=",
+                            "Hexaptero_Esmeralda.Dorado.BaseX + ConfigGame.Combate.Dorado.AmplitudX * sin(Hexaptero_Esmeralda.Dorado.T * 1.3)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetY"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "+",
+                            "(Hexaptero_Esmeralda.Dorado.DestinoY - Hexaptero_Esmeralda.Y()) * min(1, 2 * Temporal.Combate.Tiempo.Delta)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "Comportamientos.Estado",
+                            "=",
+                            "\"Huyendo\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetY"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "-",
+                            "ConfigGame.Combate.Dorado.VelocidadHuida * Temporal.Combate.Tiempo.Delta"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Golpe detectado: moneda (con limite y ritmo) y vida restaurada.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "Stats.Salud.VidaBase",
+                            "<",
+                            "ConfigGame.Combate.Dorado.VidaBuffer"
+                          ]
+                        }
+                      ],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Dorado\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.Monedas",
+                                "<",
+                                "ConfigGame.Combate.Dorado.MaxMonedas"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Hexaptero_Esmeralda.Dorado.UltimaMoneda",
+                                ">=",
+                                "ConfigGame.Combate.Dorado.IntervaloMoneda"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.Monedas",
+                                "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.UltimaMoneda",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "Create"
+                              },
+                              "parameters": [
+                                "",
+                                "Moneda",
+                                "Hexaptero_Esmeralda.CenterX()",
+                                "Hexaptero_Esmeralda.CenterY()",
+                                "\"\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Moneda",
+                                "Colectable.Tipo",
+                                "=",
+                                "\"Moneda\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                              },
+                              "parameters": [
+                                "Moneda",
+                                "Tween",
+                                "\"Explosion\"",
+                                "Hexaptero_Esmeralda.CenterX() + RandomFloatInRange(-ConfigGame.Combate.Dorado.Dispersion, ConfigGame.Combate.Dorado.Dispersion)",
+                                "Hexaptero_Esmeralda.CenterY() + RandomFloatInRange(-ConfigGame.Combate.Dorado.Dispersion, ConfigGame.Combate.Dorado.Dispersion)",
+                                "\"easeOutCubic\"",
+                                "0.4",
+                                ""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "de880373f1471d9c0960e160c52e1ab6b0e50c737652c6d7d53490b4420c7089_coin.aac",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.95, 1.15)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Stats.Salud.VidaBase",
+                                "=",
+                                "ConfigGame.Combate.Dorado.VidaBuffer"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Huida: sin monedas, tiempo agotado o fase de jefe.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "Comportamientos.Estado",
+                            "=",
+                            "\"Dorado\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda",
+                                "Dorado.Monedas",
+                                ">=",
+                                "ConfigGame.Combate.Dorado.MaxMonedas"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Hexaptero_Esmeralda.Dorado.T",
+                                ">=",
+                                "ConfigGame.Combate.Dorado.Duracion"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Estado.EstadoFase",
+                                "!=",
+                                "0"
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Esmeralda",
+                            "Comportamientos.Estado",
+                            "=",
+                            "\"Huyendo\""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         }
       ]
     }

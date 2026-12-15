@@ -23,7 +23,7 @@ La escena solo contiene grupos de orquestación. La lógica vive en 44 eventos e
 - **C) Ambiente:** `Efectos_Parallax` e iluminación.
 - **D) Sistemas:**
   - 7.1: `Sistema_ReferenciasJs`, `Combate_Generador`.
-  - 7.2: `Jugador_Control`, `Jugador_Disparos`, `Recompensas_Colectables`, `Combate_Enemigos`, `Combate_Marcas`, `Combate_Bosses`, `Combate_ProyectilesEnemigos`.
+  - 7.2: `Jugador_Control`, `Jugador_Disparos`, `Recompensas_Colectables`, `Combate_Dorado`, `Combate_Hadas`, `Combate_Enemigos`, `Combate_Marcas`, `Combate_Bosses`, `Combate_ProyectilesEnemigos`.
   - 7.3: `Efectos_Luces`, `Jugador_HabilidadesMejoras`, `Efectos_NumerosFlotantes`, `Efectos_ComboMonedas`.
   - 7.4: `Sistema_EstadosGame`, `Efectos_Cinematicas`, `Interfaz_MotorMenus`, `Interfaz_DerrotaVictoria`, `Sistema_Transiciones`, `Sistema_MusicaJuego`, `Sistema_Musica`.
   - 7.5: `Interfaz_HUD`, `Efectos_Feedback`, `Interfaz_Ventanas`, `Efectos_RecompensasFin`.
@@ -227,3 +227,10 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ### Vista previa de nivel y SFX por patrón (2026-12-13)
 `VistaPreviaNivel` se crea/destruye con el panel de ventana de escenario (`Menu_SelectorMapa` g.9); su animación es el nombre del escenario. Para un nivel nuevo: añadir animación al objeto + imagen. Los SFX de patrón de disparo se eligen por `Temporal.Jugador.Disparos.Salva.Patron`; los ticks de DoT por `Temporal.Combate.Estados.Clave` con throttle `Intervalos.*Tick`.
+
+## Pulido 2026-12-15 (hilo de pulido; prueba en juego pendiente)
+- `Combate_Dorado` (enlazado ANTES de `Combate_Enemigos`, que hace la comprobación de muerte): enemigo dorado provisional = `Hexaptero_Esmeralda` con `TipoIA "Dorado"`, variable de objeto `Dorado.*` y datos en `ConfigGame.Combate.Dorado`. Vida colchón (`VidaBuffer`): cada golpe se detecta como `VidaBase < VidaBuffer`, suelta 1 `Moneda` y se restaura (nunca muere: sin XP, drops ni kill). Para usar otra entidad: darle la variable `Dorado` y sustituir el objeto en el evento.
+- `Combate_Hadas`: objeto `Hada` (arte provisional `assets/vfx/Hada_*.png`, `Herramientas/generar_hada.py`), datos `ConfigGame.Combate.Hadas`. El buff es un efecto temporal genérico más: `Temporal.Jugador.Efectos.CadenciaHada` se suma a `Jugador.StatsFinales.Mods.Cadencia` en `Jugador_HabilidadesMejoras` grupo 5.
+- VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Nave: `MuerteCanonGrandeNave` → `VFX_DestruccionCanonGrandeNave` + `MuertePieza`.
+- Cartas: `Interfaz_Ventanas` 1.8.3 captura `OffX/OffY` de los textos desde el layout `Ability/Skill` la primera vez (Y del texto = centro, porque su alineación vertical es "center").
+- Música: `gdjs.projectFireMusic` guarda la pista propia (`P.ref`) y para la huérfana tras `clearAll`; no reproduce a volumen 0 y arranca al subirlo (`volumen`).
