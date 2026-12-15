@@ -4276,6 +4276,16 @@
         "name": "Inferior .png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sfx/sfx_impacto_cristal.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sfx_impacto_cristal.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -4530,6 +4540,64 @@
           "type": "Tween::TweenBehavior"
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TextoAudio",
+      "persistentUuid": "1aeb231b-3ba3-49be-9321-fe88e7515a3c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [
+        {
+          "name": "Config",
+          "persistentUuid": "807ecaa2-150d-48b4-86a8-bb90c2299cc1",
+          "type": "structure",
+          "children": [
+            {
+              "name": "Tipo",
+              "persistentUuid": "ad7a2a8b-9c58-4558-8e68-2a797c0568f4",
+              "type": "string",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "string": "TextoAudio",
+      "font": "KiwiSoda.ttf",
+      "textAlignment": "center",
+      "characterSize": 34,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "36;22;48",
+        "outlineThickness": 3,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "155;155;155",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "TextoAudio",
+        "font": "KiwiSoda.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 34,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -4564,6 +4632,9 @@
             ]
           }
         ]
+      },
+      {
+        "objectName": "TextoAudio"
       }
     ]
   },
@@ -22705,6 +22776,12 @@
               "value": "Total Coins"
             },
             {
+              "name": "UI_Musica",
+              "persistentUuid": "1da83fdc-03b8-4e3d-b9d9-6e3425a554a6",
+              "type": "string",
+              "value": "Music"
+            },
+            {
               "name": "UI_Nivel",
               "persistentUuid": "53c5f18d-8855-4f6b-8546-3f6f9ba401ae",
               "type": "string",
@@ -22751,6 +22828,12 @@
               "persistentUuid": "e59fbc25-6101-47f9-995d-e82ab77f85e2",
               "type": "string",
               "value": "Total performance"
+            },
+            {
+              "name": "UI_SFX",
+              "persistentUuid": "88dcb107-293a-4792-ab8e-55f15e3f0fbf",
+              "type": "string",
+              "value": "Effects"
             },
             {
               "name": "UI_Siguiente",
@@ -24051,6 +24134,12 @@
               "value": "Monedas Totales"
             },
             {
+              "name": "UI_Musica",
+              "persistentUuid": "2ef0fc4d-1b13-482b-a5f6-1e5af0009660",
+              "type": "string",
+              "value": "Música"
+            },
+            {
               "name": "UI_Nivel",
               "persistentUuid": "88fe1775-2d63-41fc-807d-41f4b353003b",
               "type": "string",
@@ -24097,6 +24186,12 @@
               "persistentUuid": "dab11cdf-fefe-4873-8877-9102af1f788a",
               "type": "string",
               "value": "Rendimiento total"
+            },
+            {
+              "name": "UI_SFX",
+              "persistentUuid": "fbc5590f-9ca8-4c68-be1d-85a24933706f",
+              "type": "string",
+              "value": "Efectos"
             },
             {
               "name": "UI_Siguiente",
@@ -25397,6 +25492,12 @@
               "value": "Moedas Totais"
             },
             {
+              "name": "UI_Musica",
+              "persistentUuid": "fa613ccf-23df-4529-9547-6d3b7758a5ee",
+              "type": "string",
+              "value": "Música"
+            },
+            {
               "name": "UI_Nivel",
               "persistentUuid": "5052b4f6-65b9-4016-926f-6d32fb3513fd",
               "type": "string",
@@ -25443,6 +25544,12 @@
               "persistentUuid": "6d66bf79-d6d6-4842-b395-82ed209e4fba",
               "type": "string",
               "value": "Desempenho total"
+            },
+            {
+              "name": "UI_SFX",
+              "persistentUuid": "cdcbeea5-83a8-47c0-97c6-540328056688",
+              "type": "string",
+              "value": "Efeitos"
             },
             {
               "name": "UI_Siguiente",
@@ -25954,6 +26061,43 @@
                           "value": "Transicion"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Titulo",
+                  "persistentUuid": "8bc75c84-e854-4a8f-9444-5c9eecf49efc",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Escala",
+                      "persistentUuid": "631edbda-104f-4219-8c80-3251bcad7257",
+                      "type": "number",
+                      "value": 3.4
+                    },
+                    {
+                      "name": "Flotacion",
+                      "persistentUuid": "8cf611ba-5fb4-4edf-99f3-b9fbe96b9178",
+                      "type": "number",
+                      "value": 6
+                    },
+                    {
+                      "name": "X",
+                      "persistentUuid": "1f7158a7-584c-468d-b70f-62b4dcfb2012",
+                      "type": "number",
+                      "value": 360
+                    },
+                    {
+                      "name": "Y",
+                      "persistentUuid": "c4c30d4a-34c1-420a-9712-090746589352",
+                      "type": "number",
+                      "value": 215
+                    },
+                    {
+                      "name": "Z",
+                      "persistentUuid": "91992927-b6da-4e93-a499-fc266cc67c42",
+                      "type": "number",
+                      "value": 15
                     }
                   ]
                 }
@@ -26790,6 +26934,19 @@
                       "persistentUuid": "d152493b-dab7-4bf5-87bf-24521c178471",
                       "type": "string",
                       "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "Titulo",
+                  "persistentUuid": "c8c75425-20df-4728-86e9-042b8ece0a88",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Objetivo",
+                      "persistentUuid": "1d5ac469-5a01-439b-8d0e-3e862e45758b",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -36008,6 +36165,178 @@
                   "parameters": [
                     "TextoVersion",
                     ""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "F) TITULO DEL JUEGO",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "TituloJuego centrado arriba solo en Inicio y Principal (aparece/desaparece con fundido). Config: ConfigGame.UI.Titulo.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "TituloJuego",
+                    "0",
+                    "0",
+                    "\"UI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "TituloJuego",
+                    "=",
+                    "ConfigGame.UI.Titulo.Z"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TituloJuego",
+                    "Scale",
+                    "=",
+                    "ConfigGame.UI.Titulo.Escala"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TituloJuego",
+                    "Opacity",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Titulo.Objetivo",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Or"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Inicio\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Principal\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Titulo.Objetivo",
+                    "=",
+                    "255"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TituloJuego",
+                    "Opacity",
+                    "=",
+                    "TituloJuego.Opacity::Value() + (Temporal.UI.Titulo.Objetivo - TituloJuego.Opacity::Value()) * min(1, 8 * TimeDelta())"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "TituloJuego",
+                    "=",
+                    "ConfigGame.UI.Titulo.X - TituloJuego.Width() / 2",
+                    "=",
+                    "ConfigGame.UI.Titulo.Y - TituloJuego.Height() / 2 + ConfigGame.UI.Titulo.Flotacion * sin(TimeFromStart() * 1.6)"
                   ]
                 }
               ]
@@ -109138,6 +109467,17 @@
                                 ">=",
                                 "ConfigGame.AudioCamara.Sonido.Intervalos.Impacto"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "ProyectilesJugador",
+                                "Patron.Tipo",
+                                "!=",
+                                "\"Multiple\""
+                              ]
                             }
                           ],
                           "actions": [
@@ -109161,6 +109501,56 @@
                                 "no",
                                 "Perfil.Audio.SFX * 0.7",
                                 "RandomFloatInRange(0.88, 1.15)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoImpacto",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.Impacto"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "ProyectilesJugador",
+                                "Patron.Tipo",
+                                "=",
+                                "\"Multiple\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoImpacto",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_impacto_cristal.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.6",
+                                "RandomFloatInRange(0.94, 1.1)"
                               ]
                             }
                           ]
@@ -110839,18 +111229,6 @@
                             "=",
                             "VariableString(ConfigGame.Combate.Disparos.Patrones[VariableString(Temporal.Jugador.Disparos.Salva.Patron)].Emisor)"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "PlaySound"
-                          },
-                          "parameters": [
-                            "",
-                            "sfx_disparo.ogg",
-                            "no",
-                            "Perfil.Audio.SFX * 0.25",
-                            "RandomFloatInRange(0.95, 1.08)"
-                          ]
                         }
                       ],
                       "events": [
@@ -111540,92 +111918,123 @@
                               "loopIndexVariable": "c"
                             }
                           ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
+                        },
                         {
-                          "type": {
-                            "value": "StringVariable"
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
                           },
-                          "parameters": [
-                            "Temporal.Jugador.Disparos.Salva.Patron",
-                            "=",
-                            "\"Multiple\""
+                          "comment": "Sonido de la salva (uno por disparo): propio del patron; patron sin sonido propio = disparo basico. Antes sonaba cada fotograma (eventos hermanos).",
+                          "comment2": ""
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Disparos.Salva.Patron",
+                                "=",
+                                "\"Multiple\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_disparo_salva.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.96, 1.06)"
+                              ]
+                            }
                           ]
-                        }
-                      ],
-                      "actions": [
+                        },
                         {
-                          "type": {
-                            "value": "PlaySound"
-                          },
-                          "parameters": [
-                            "",
-                            "sfx_disparo_salva.wav",
-                            "no",
-                            "Perfil.Audio.SFX * 0.5",
-                            "RandomFloatInRange(0.96, 1.06)"
+                          "type": "BuiltinCommonInstructions::Else",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Disparos.Salva.Patron",
+                                "=",
+                                "\"Fragmentacion\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_disparo_dispersion.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.6",
+                                "RandomFloatInRange(0.96, 1.06)"
+                              ]
+                            }
                           ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
+                        },
                         {
-                          "type": {
-                            "value": "StringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Disparos.Salva.Patron",
-                            "=",
-                            "\"Fragmentacion\""
+                          "type": "BuiltinCommonInstructions::Else",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Disparos.Salva.Patron",
+                                "=",
+                                "\"Perseguidor\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_disparo_perseguidor.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.5",
+                                "RandomFloatInRange(0.96, 1.06)"
+                              ]
+                            }
                           ]
-                        }
-                      ],
-                      "actions": [
+                        },
                         {
-                          "type": {
-                            "value": "PlaySound"
-                          },
-                          "parameters": [
-                            "",
-                            "sfx_disparo_dispersion.wav",
-                            "no",
-                            "Perfil.Audio.SFX * 0.6",
-                            "RandomFloatInRange(0.96, 1.06)"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "StringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Disparos.Salva.Patron",
-                            "=",
-                            "\"Perseguidor\""
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "PlaySound"
-                          },
-                          "parameters": [
-                            "",
-                            "sfx_disparo_perseguidor.wav",
-                            "no",
-                            "Perfil.Audio.SFX * 0.5",
-                            "RandomFloatInRange(0.96, 1.06)"
+                          "type": "BuiltinCommonInstructions::Else",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_disparo.ogg",
+                                "no",
+                                "Perfil.Audio.SFX * 0.25",
+                                "RandomFloatInRange(0.95, 1.08)"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -169536,6 +169945,48 @@
               "actions": [],
               "events": [
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Etiquetas Musica/Efectos (TextoAudio, en el layout del panel): texto por idioma (UI_<Tipo>) y centrado.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "TextoAudio",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoAudio",
+                        "Text",
+                        "=",
+                        "Textos.Activo[\"UI_\" + TextoAudio.VariableString(Config.Tipo)]"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetX"
+                      },
+                      "parameters": [
+                        "TextoAudio",
+                        "=",
+                        "360 - TextoAudio.Width() / 2"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
                   "folded": true,
                   "type": "BuiltinCommonInstructions::ForEach",
                   "object": "SliderVolumen",
@@ -169923,6 +170374,15 @@
                 },
                 {
                   "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "TextoAudio",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
@@ -169951,7 +170411,8 @@
                     "0"
                   ]
                 }
-              ]
+              ],
+              "events": []
             }
           ],
           "parameters": []
@@ -202613,7 +203074,7 @@
                     "// Estado de reproduccion persistente entre escenas en gdjs.projectFireMusic (el Temporal se reinicia al cambiar de escena).",
                     "// Rutas de variables usadas desde JS: SOLO en este bloque (si renombras en GDevelop, cambia aqui).",
                     "const S = gdjs.evtTools.sound;",
-                    "const P = gdjs.projectFireMusic = gdjs.projectFireMusic || { actual: \"\", sonando: false, pos: {}, vol: 0, rampa: null };",
+                    "const P = gdjs.projectFireMusic = gdjs.projectFireMusic || { actual: \"\", sonando: false, pos: {}, vol: 0, rampa: null, ref: null };",
                     "const R = {",
                     "  musica: [\"Musica\"],                       // Datos.Musica",
                     "  opciones: [\"Musica\", \"Opciones\"],         // Datos.Musica.Opciones",
@@ -202667,18 +203128,26 @@
                     "",
                     "// Detiene la pista del canal aunque aun este cargando: el motor ignora stop() sobre un sonido sin cargar y sonaria",
                     "// al terminar (tipico en movil). Se silencia y se vuelve a detener en cuanto intente sonar.",
+                    "function detener(s) {",
+                    "  s.setVolume(0);",
+                    "  s.once(\"play\", () => s.stop());",
+                    "  s.stop();",
+                    "}",
                     "function silenciar(rs, ch) {",
                     "  const viejo = rs.getSoundManager().getMusicOnChannel(ch);",
-                    "  if (!viejo) return;",
-                    "  viejo.setVolume(0);",
-                    "  viejo.once(\"play\", () => viejo.stop());",
-                    "  viejo.stop();",
+                    "  if (viejo) detener(viejo);",
+                    "  if (P.ref && P.ref !== viejo) detener(P.ref);",
+                    "  P.ref = null;",
                     "}",
                     "",
                     "const M = {",
                     "  // Escena nueva: reconcilia el estado persistente con el motor y refleja en Temporal.Musica.",
                     "  sincronizar(rs) {",
                     "    P.pos = {}; P.rampa = null; setT(rs, R.tRampa, 0);",
+                    "    // Al cambiar de escena el motor (stopSoundsOnStartup -> clearAll) olvida la pista del canal. Si aun cargaba, sonaria despues",
+                    "    // sin control (musica del menu en partida en Android): se silencia la referencia propia.",
+                    "    const ch = canal(rs);",
+                    "    if (P.ref && P.ref !== rs.getSoundManager().getMusicOnChannel(ch)) { detener(P.ref); P.ref = null; }",
                     "    if (P.sonando && !reproduciendo(rs)) { P.sonando = false; P.actual = \"\"; }",
                     "    else if (P.sonando) rampa(rs, volFinal(rs, cfg(rs, P.actual)), 0);",
                     "    setT(rs, R.tActual, P.actual, true);",
@@ -202706,12 +203175,14 @@
                     "    silenciar(rs, ch);",
                     "    P.sonando = false; P.rampa = null; setT(rs, R.tRampa, 0);",
                     "    const c = cfg(rs, id);",
-                    "    if (id && c.recurso) {",
+                    "    // Volumen 0: no se reproduce (en HTML5/Android una pista muda podia no volver a sonar); volumen() la arranca al subirlo.",
+                    "    if (id && c.recurso && volFinal(rs, c) > 0) {",
                     "      const fin = volFinal(rs, c);",
                     "      P.vol = c.fadeEntrada > 0 ? 0 : fin;",
                     "      S.playMusicOnChannel(rs, c.recurso, ch, c.bucle, P.vol, 1);",
                     "      rampa(rs, fin, c.fadeEntrada);",
                     "      if (c.reanudar && P.pos[id] !== undefined) S.setMusicOnChannelPlayingOffset(rs, ch, P.pos[id]);",
+                    "      P.ref = rs.getSoundManager().getMusicOnChannel(ch);",
                     "      P.sonando = true;",
                     "    }",
                     "    P.actual = id;",
@@ -202730,9 +203201,17 @@
                     "  },",
                     "  // Aplica Perfil.Audio.Musica (slider) a la pista que suena.",
                     "  volumen(rs) {",
-                    "    if (reproduciendo(rs)) {",
-                    "      const vf = volFinal(rs, cfg(rs, P.actual));",
+                    "    const c = cfg(rs, P.actual);",
+                    "    const vf = volFinal(rs, c);",
+                    "    if (reproduciendo(rs) && vf <= 0) {",
+                    "      // Bajada a 0: se detiene (guarda la posicion si el contexto reanuda) y queda pendiente.",
+                    "      if (c.reanudar) P.pos[P.actual] = S.getMusicOnChannelPlayingOffset(rs, canal(rs));",
+                    "      silenciar(rs, canal(rs)); P.sonando = false; P.rampa = null; setT(rs, R.tRampa, 0); setT(rs, R.tSonando, 0);",
+                    "    } else if (reproduciendo(rs)) {",
                     "      if (P.rampa) P.rampa.hasta = vf; else rampa(rs, vf, 0);",
+                    "    } else if (vf > 0 && P.actual && c.recurso) {",
+                    "      M.iniciar(rs);  // pista pendiente por volumen 0: arranca ahora (iniciar refresca VolumenAplicado)",
+                    "      return;",
                     "    }",
                     "    const pm = perfil(rs, R.perfilMusica);",
                     "    setT(rs, R.tVolAplicado, pm ? pm.getAsNumber() : -1);",
@@ -202752,7 +203231,7 @@
                     "M.vigilar = function (rs) {",
                     "  const o = temporal(rs, R.tObjetivo);",
                     "  const id = o ? o.getAsString() : \"\";",
-                    "  if (!id || id !== P.actual || reproduciendo(rs)) return;",
+                    "  if (!id || id !== P.actual || reproduciendo(rs) || volFinal(rs, cfg(rs, id)) <= 0) return;",
                     "  const t = ahora();",
                     "  if (P.vigT && t - P.vigT < 1000) return;",
                     "  P.vigT = t;",
@@ -224402,9 +224881,9 @@
                   "effects": [],
                   "behaviors": [],
                   "string": "100",
-                  "font": "f40e19b338c5e8a66a3b1b572f135d9477ab53fcb34ec5ec3f989304d8f12dde_NotoSansJP-Thin.ttf",
+                  "font": "KiwiSoda.ttf",
                   "textAlignment": "center",
-                  "characterSize": 16,
+                  "characterSize": 22,
                   "color": {
                     "b": 221,
                     "g": 221,
@@ -224412,11 +224891,11 @@
                   },
                   "content": {
                     "bold": false,
-                    "isOutlineEnabled": false,
+                    "isOutlineEnabled": true,
                     "isShadowEnabled": false,
                     "italic": false,
-                    "outlineColor": "255;255;255",
-                    "outlineThickness": 2,
+                    "outlineColor": "36;22;48",
+                    "outlineThickness": 3,
                     "shadowAngle": 90,
                     "shadowBlurRadius": 2,
                     "shadowColor": "0;0;0",
@@ -224425,12 +224904,12 @@
                     "smoothed": true,
                     "underlined": false,
                     "text": "100",
-                    "font": "f40e19b338c5e8a66a3b1b572f135d9477ab53fcb34ec5ec3f989304d8f12dde_NotoSansJP-Thin.ttf",
+                    "font": "KiwiSoda.ttf",
                     "textAlignment": "center",
                     "verticalTextAlignment": "top",
-                    "characterSize": 16,
+                    "characterSize": 22,
                     "lineHeight": 0,
-                    "color": "221;221;221"
+                    "color": "255;255;255"
                   }
                 },
                 {
@@ -237766,16 +238245,71 @@
       "instances": [
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "height": 36,
           "keepRatio": true,
           "layer": "",
           "name": "SliderVolumen",
           "persistentUuid": "2367496f-4f07-4f60-bc0c-504fbd506714",
-          "width": 0,
-          "x": 224,
-          "y": 352,
+          "width": 430,
+          "x": 145,
+          "y": 520,
           "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Config",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Tipo",
+                  "type": "string",
+                  "value": "Musica"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 36,
+          "keepRatio": true,
+          "layer": "",
+          "name": "SliderVolumen",
+          "persistentUuid": "de8e110d-5e91-42a5-b50e-d7b15a455a5d",
+          "width": 430,
+          "x": 145,
+          "y": 700,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Config",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Tipo",
+                  "type": "string",
+                  "value": "SFX"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TextoAudio",
+          "persistentUuid": "bf1a15a7-f0c2-4776-931c-3d6112bebeea",
+          "width": 0,
+          "x": 360,
+          "y": 458,
+          "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [
@@ -237796,14 +238330,13 @@
           "angle": 0,
           "customSize": false,
           "height": 0,
-          "keepRatio": true,
           "layer": "",
-          "name": "SliderVolumen",
-          "persistentUuid": "de8e110d-5e91-42a5-b50e-d7b15a455a5d",
+          "name": "TextoAudio",
+          "persistentUuid": "d9c18b9d-2942-47fc-9d88-d9e0e2ce8386",
           "width": 0,
-          "x": 224,
-          "y": 480,
-          "zOrder": 2,
+          "x": 360,
+          "y": 638,
+          "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [
@@ -237846,16 +238379,71 @@
       "instances": [
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "height": 32,
           "keepRatio": true,
           "layer": "UI",
           "name": "SliderVolumen",
           "persistentUuid": "193b1640-ac02-4608-925a-e76e0a7edde2",
-          "width": 0,
-          "x": 256,
-          "y": 512,
+          "width": 387,
+          "x": 167,
+          "y": 520,
           "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Config",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Tipo",
+                  "type": "string",
+                  "value": "Musica"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "SliderVolumen",
+          "persistentUuid": "c413a95d-bd94-4ac0-b60a-6c798d59d3ba",
+          "width": 387,
+          "x": 167,
+          "y": 680,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Config",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Tipo",
+                  "type": "string",
+                  "value": "SFX"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "UI",
+          "name": "TextoAudio",
+          "persistentUuid": "9d181b3f-25f3-4888-8330-b2f6756fdf5f",
+          "width": 0,
+          "x": 360,
+          "y": 458,
+          "zOrder": 21,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [
@@ -237876,14 +238464,13 @@
           "angle": 0,
           "customSize": false,
           "height": 0,
-          "keepRatio": true,
           "layer": "UI",
-          "name": "SliderVolumen",
-          "persistentUuid": "c413a95d-bd94-4ac0-b60a-6c798d59d3ba",
+          "name": "TextoAudio",
+          "persistentUuid": "500c0188-f9d0-431c-aad6-d07bd40a06be",
           "width": 0,
-          "x": 256,
-          "y": 640,
-          "zOrder": 20,
+          "x": 360,
+          "y": 618,
+          "zOrder": 21,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": [
