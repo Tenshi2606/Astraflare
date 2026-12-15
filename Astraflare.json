@@ -3692,6 +3692,590 @@
         "preloadAsSound": true,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "Cadencia mejorada.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cadencia mejorada.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Adaptación biológica .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Adaptación biológica .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Congelación temporal .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Congelación temporal .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Cosecha de guerra.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cosecha de guerra.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Restauración .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Restauración .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Salva prismática.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Salva prismática.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Dispersión nuclear .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Dispersión nuclear .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Esferas igneas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Esferas igneas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Cazador adaptativo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cazador adaptativo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Enfriamiento ardiente .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Enfriamiento ardiente .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Exploción nuclear.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Exploción nuclear.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Fuego voras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fuego voras.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Reacción en cadena .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Reacción en cadena .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Perforación infernal .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Perforación infernal .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Atracción gravitatoria .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Atracción gravitatoria .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Recompensa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Recompensa.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Vengansa ingnea.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Vengansa ingnea.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Instinto de supervivencia .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Instinto de supervivencia .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Adaptación biológica1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Adaptación biológica1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Sobrecarga .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Sobrecarga .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Hoja de ades.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hoja de ades.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Quemadura radioactiva  (peste infernal).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Quemadura radioactiva  (peste infernal).png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Detonador abismal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Detonador abismal.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Núcleo de resonancia .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Núcleo de resonancia .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Hoja de  Tártaro .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hoja de  Tártaro .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Exploción nuclear.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Exploción nuclear.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Dispersión nuclear1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Dispersión nuclear1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161726.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161726.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161719.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161719.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161712.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161712.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161706.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161706.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161804.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161804.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161759.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161759.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161751.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161751.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161747.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161747.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161741.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161741.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título2_20261215161732.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título2_20261215161732.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215160924.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215160924.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215160920.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215160920.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215160916.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215160916.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161130.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161130.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161126.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161126.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161120.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161120.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161112.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161112.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161106.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161106.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215161003.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215161003.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215160957.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215160957.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "680 sin título_20261215160949.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "680 sin título_20261215160949.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160314.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160314.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160413.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160413.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160408.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160408.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160402.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160402.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160357.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160357.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160348.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160348.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "681 sin título_20261215160340.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "681 sin título_20261215160340.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Lansallamas .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Lansallamas .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Estela explosiva .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Estela explosiva .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "697 sin título_20261215155942.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "697 sin título_20261215155942.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "697 sin título_20261215155936.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "697 sin título_20261215155936.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "697 sin título_20261215155932.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "697 sin título_20261215155932.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "691 sin título_20261215160137.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "691 sin título_20261215160137.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "480 sin título2_20261215164017.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "480 sin título2_20261215164017.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "689 sin título_20261215164616.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "689 sin título_20261215164616.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "688 sin título_20261215164531.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "688 sin título_20261215164531.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "688 sin título_20261215164606.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "688 sin título_20261215164606.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "480 sin título9_20261215164804.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "480 sin título9_20261215164804.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Exterior1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Exterior1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Barra y simbolos de boss/Simbolo/Brote guardian/Lansa espinas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Barra y simbolos de boss/Simbolo/Brote guardian/Lansa espinas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Brote .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Brote .png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Nave.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nave.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Nave2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nave2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Brote1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Brote1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "Inferior .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Inferior .png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -3704,7 +4288,7 @@
       "name": "BotonFondo",
       "persistentUuid": "0a8173b0-f05e-4bdb-856e-1f4ef582c390",
       "rightMargin": 0,
-      "texture": "Fondo de boton de menú .png",
+      "texture": "480 sin título2_20261215164017.png",
       "tiled": false,
       "topMargin": 0,
       "type": "PanelSpriteObject::PanelSprite",
@@ -24913,7 +25497,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.35534345588169836,
+        "zoomFactor": 0.4789341884535245,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -24974,6 +25558,7 @@
       ],
       "variables": [
         {
+          "folded": true,
           "name": "ConfigGame",
           "persistentUuid": "56d023be-d775-4869-90a8-e9c21620a1fc",
           "type": "structure",
@@ -24989,6 +25574,7 @@
                   "type": "structure",
                   "children": [
                     {
+                      "folded": true,
                       "name": "Menus",
                       "persistentUuid": "7a81ade7-42f6-44db-a291-2e0b35084d22",
                       "type": "structure",
@@ -26432,7 +27018,6 @@
           ]
         },
         {
-          "folded": true,
           "name": "MenuData",
           "persistentUuid": "c07ecdc7-cf83-40f0-bb82-2667de6293b1",
           "type": "structure",
@@ -27193,7 +27778,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "General",
               "persistentUuid": "9a7c0907-1a10-41a0-94d6-be623e0dbfc2",
               "type": "structure",
@@ -27202,7 +27786,7 @@
                   "name": "AnimacionFondo",
                   "persistentUuid": "30dde2f5-3c89-4a0c-9dfe-2704240442fd",
                   "type": "string",
-                  "value": "Mejoras"
+                  "value": "Opciones"
                 },
                 {
                   "folded": true,
@@ -27964,7 +28548,7 @@
                   "name": "AnimacionFondo",
                   "persistentUuid": "1e81e1dd-35e3-4b52-92ec-82f3b9796738",
                   "type": "string",
-                  "value": "Mejoras"
+                  "value": "Opciones"
                 },
                 {
                   "folded": true,
@@ -28476,7 +29060,7 @@
                   "name": "AnimacionFondo",
                   "persistentUuid": "18475c96-fd91-4df2-b33b-b421cb7c8d87",
                   "type": "string",
-                  "value": "Tienda"
+                  "value": "Opciones"
                 },
                 {
                   "folded": true,
@@ -28775,13 +29359,50 @@
               ]
             },
             {
-              "name": "Jugar",
+              "name": "Opciones",
               "useMultipleDirections": false,
               "directions": [
                 {
                   "looping": false,
                   "timeBetweenFrames": 0.08,
-                  "sprites": []
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "480 sin título9_20261215164804.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 120,
+                            "y": 0
+                          },
+                          {
+                            "x": 120,
+                            "y": 212
+                          },
+                          {
+                            "x": 0,
+                            "y": 212
+                          }
+                        ]
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -28883,7 +29504,7 @@
           ],
           "animations": [
             {
-              "name": "Equipada",
+              "name": "Lanzallamas",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -28892,7 +29513,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas2.png",
+                      "image": "Lansallamas .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -28908,19 +29529,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 1,
+                            "y": 1
                           },
                           {
-                            "x": 64,
-                            "y": 0
+                            "x": 63,
+                            "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 64
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 64
                           }
                         ]
@@ -28931,7 +29552,7 @@
               ]
             },
             {
-              "name": "Desbloqueada",
+              "name": "EsferaFuego",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -28940,7 +29561,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas3.png",
+                      "image": "Estela explosiva .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -28956,67 +29577,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 1,
+                            "y": 1
                           },
                           {
-                            "x": 64,
-                            "y": 0
+                            "x": 63,
+                            "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 64
                           },
                           {
-                            "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Bloqueada",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas4.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
+                            "x": 1,
                             "y": 64
                           }
                         ]
@@ -31757,6 +32330,67 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "TituloJuego",
+          "preScale": 4,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "691 sin título_20261215160137.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 5
+                          },
+                          {
+                            "x": 138,
+                            "y": 5
+                          },
+                          {
+                            "x": 138,
+                            "y": 53
+                          },
+                          {
+                            "x": 2,
+                            "y": 53
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -31765,6 +32399,9 @@
           {
             "folderName": "04_Escenario_y_Entorno",
             "children": [
+              {
+                "objectName": "TituloJuego"
+              },
               {
                 "objectName": "Fondo"
               },
@@ -35632,7 +36269,7 @@
         "gridColor": 16777215,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.4633111824513976,
+        "zoomFactor": 0.49508400737488867,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -36026,7 +36663,6 @@
       ],
       "variables": [
         {
-          "folded": true,
           "name": "ConfigGame",
           "persistentUuid": "0a2418f6-b69a-4c6b-bb49-8bdd2e5af0fb",
           "type": "structure",
@@ -39807,7 +40443,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "Combate",
               "persistentUuid": "351c565b-d456-4850-ab47-6376848ce390",
               "type": "structure",
@@ -46653,13 +47288,11 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Mejoras",
                   "persistentUuid": "a49a31e4-a54f-44ca-8f32-b1f9fa4352ec",
                   "type": "structure",
                   "children": [
                     {
-                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "aba41123-e954-4a5b-831c-7fd5471e7d28",
                       "type": "structure",
@@ -47948,7 +48581,7 @@
                               "name": "Icono",
                               "persistentUuid": "ef9537d6-0177-4d57-8209-d151398b4872",
                               "type": "string",
-                              "value": "EsferaNucleoInestable"
+                              "value": "DetonadorAbisal"
                             },
                             {
                               "name": "MaxNivel",
@@ -48365,6 +48998,7 @@
                           ]
                         },
                         {
+                          "folded": true,
                           "name": "EsferasIgneas",
                           "persistentUuid": "251ba33d-23ee-4392-8459-e5aa9410c462",
                           "type": "structure",
@@ -49589,6 +50223,7 @@
                           ]
                         },
                         {
+                          "folded": true,
                           "name": "HojasHades",
                           "persistentUuid": "d63ef330-7af7-4959-abd2-1abe82c5acfb",
                           "type": "structure",
@@ -49600,6 +50235,7 @@
                               "value": "Habilidad"
                             },
                             {
+                              "folded": true,
                               "name": "Config",
                               "persistentUuid": "a37f4160-b0a4-4641-859a-b19c1e0e1b20",
                               "type": "structure",
@@ -49934,7 +50570,6 @@
                           ]
                         },
                         {
-                          "folded": true,
                           "name": "HojasTartaro",
                           "persistentUuid": "742b60cb-adb0-4fd6-a79c-92d00243958f",
                           "type": "structure",
@@ -49967,7 +50602,7 @@
                               "name": "Icono",
                               "persistentUuid": "db8c6143-055e-4cb4-871c-088ed2d0156c",
                               "type": "string",
-                              "value": "HojasHades"
+                              "value": "HojasTartaro"
                             },
                             {
                               "name": "MaxNivel",
@@ -50053,7 +50688,6 @@
                           ]
                         },
                         {
-                          "folded": true,
                           "name": "InstintoLetal",
                           "persistentUuid": "bc183b5f-55c6-4545-bca6-da6c8a724cba",
                           "type": "structure",
@@ -50451,11 +51085,13 @@
                               "value": 3
                             },
                             {
+                              "folded": true,
                               "name": "Niveles",
                               "persistentUuid": "eb484f17-e95b-4e78-924c-5a62951ac5ef",
                               "type": "array",
                               "children": [
                                 {
+                                  "folded": true,
                                   "persistentUuid": "123ff31b-b76e-4d50-b988-b4b6363d646e",
                                   "type": "structure",
                                   "children": [
@@ -50480,6 +51116,7 @@
                                   ]
                                 },
                                 {
+                                  "folded": true,
                                   "persistentUuid": "cecee957-b11a-42b2-843f-3cccf16daa12",
                                   "type": "structure",
                                   "children": [
@@ -50504,6 +51141,7 @@
                                   ]
                                 },
                                 {
+                                  "folded": true,
                                   "persistentUuid": "9af72405-c656-4990-807f-f810396ff3e1",
                                   "type": "structure",
                                   "children": [
@@ -50605,6 +51243,7 @@
                           ]
                         },
                         {
+                          "folded": true,
                           "name": "PlagaInfernal",
                           "persistentUuid": "3c61f6b4-79c1-436b-827b-0ae681df2ace",
                           "type": "structure",
@@ -51840,6 +52479,7 @@
                       ]
                     },
                     {
+                      "folded": true,
                       "name": "Slots",
                       "persistentUuid": "7843484b-136a-46ba-8a38-d2e7c118a9f4",
                       "type": "structure",
@@ -72588,7 +73228,7 @@
           ],
           "animations": [
             {
-              "name": "Barra de avance2",
+              "name": "Vacia",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -72598,7 +73238,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Barra de avance2",
+                      "image": "Exterior1.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -72614,20 +73254,68 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 4,
-                            "y": 4
+                            "x": 0,
+                            "y": 0
                           },
                           {
-                            "x": 596,
-                            "y": 4
+                            "x": 337,
+                            "y": 0
                           },
                           {
-                            "x": 596,
-                            "y": 12
+                            "x": 337,
+                            "y": 29
                           },
                           {
-                            "x": 4,
-                            "y": 12
+                            "x": 0,
+                            "y": 29
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Llena",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Inferior .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 337,
+                            "y": 0
+                          },
+                          {
+                            "x": 337,
+                            "y": 29
+                          },
+                          {
+                            "x": 0,
+                            "y": 29
                           }
                         ]
                       ]
@@ -72735,102 +73423,6 @@
           ],
           "animations": [
             {
-              "name": "",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Icono de boss.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 16,
-                        "y": 16
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 1,
-                            "y": 0
-                          },
-                          {
-                            "x": 31,
-                            "y": 0
-                          },
-                          {
-                            "x": 31,
-                            "y": 31
-                          },
-                          {
-                            "x": 1,
-                            "y": 31
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "FlorExplosiva",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Icono de boss.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 16,
-                        "y": 16
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 1,
-                            "y": 0
-                          },
-                          {
-                            "x": 31,
-                            "y": 0
-                          },
-                          {
-                            "x": 31,
-                            "y": 31
-                          },
-                          {
-                            "x": 1,
-                            "y": 31
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "name": "Nave",
               "useMultipleDirections": false,
               "directions": [
@@ -72840,7 +73432,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Icono de boss.png",
+                      "image": "Nave2.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -72856,20 +73448,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 1,
-                            "y": 0
+                            "x": 0,
+                            "y": 3
                           },
                           {
-                            "x": 31,
-                            "y": 0
+                            "x": 35,
+                            "y": 3
                           },
                           {
-                            "x": 31,
-                            "y": 31
+                            "x": 35,
+                            "y": 32
                           },
                           {
-                            "x": 1,
-                            "y": 31
+                            "x": 0,
+                            "y": 32
                           }
                         ]
                       ]
@@ -72888,7 +73480,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Icono de boss.png",
+                      "image": "Brote1.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -72904,20 +73496,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 1,
-                            "y": 0
+                            "x": 0,
+                            "y": 3
                           },
                           {
-                            "x": 31,
-                            "y": 0
+                            "x": 35,
+                            "y": 3
                           },
                           {
-                            "x": 31,
-                            "y": 31
+                            "x": 35,
+                            "y": 32
                           },
                           {
-                            "x": 1,
-                            "y": 31
+                            "x": 0,
+                            "y": 32
                           }
                         ]
                       ]
@@ -77009,12 +77601,12 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
+                  "looping": true,
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Roca de enemigo de las rocas2.png",
+                      "image": "697 sin título_20261215155942.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -77030,20 +77622,92 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 26,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 70,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 70,
+                            "y": 64
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 26,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "697 sin título_20261215155936.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 26,
+                            "y": 3
+                          },
+                          {
+                            "x": 70,
+                            "y": 3
+                          },
+                          {
+                            "x": 70,
+                            "y": 64
+                          },
+                          {
+                            "x": 26,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "697 sin título_20261215155932.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 26,
+                            "y": 3
+                          },
+                          {
+                            "x": 70,
+                            "y": 3
+                          },
+                          {
+                            "x": 70,
+                            "y": 64
+                          },
+                          {
+                            "x": 26,
+                            "y": 64
                           }
                         ]
                       ]
@@ -77078,20 +77742,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 26,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 70,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 70,
+                            "y": 64
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 26,
+                            "y": 64
                           }
                         ]
                       ]
@@ -77114,20 +77778,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 26,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 70,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 70,
+                            "y": 64
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 26,
+                            "y": 64
                           }
                         ]
                       ]
@@ -77150,20 +77814,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 26,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 70,
+                            "y": 3
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 70,
+                            "y": 64
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 26,
+                            "y": 64
                           }
                         ]
                       ]
@@ -90582,7 +91246,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260705093446.png",
+                      "image": "680 sin título_20261215160924.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -90598,20 +91262,92 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 12,
-                            "y": 12
+                            "x": 7,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 12
+                            "x": 57,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 52
+                            "x": 57,
+                            "y": 64
                           },
                           {
-                            "x": 12,
-                            "y": 52
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215160920.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215160916.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
                           }
                         ]
                       ]
@@ -90630,7 +91366,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175528.png",
+                      "image": "680 sin título_20261215161130.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -90646,27 +91382,27 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 12,
-                            "y": 12
+                            "x": 7,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 12
+                            "x": 57,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 52
+                            "x": 57,
+                            "y": 64
                           },
                           {
-                            "x": 12,
-                            "y": 52
+                            "x": 7,
+                            "y": 64
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175544.png",
+                      "image": "680 sin título_20261215161126.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -90682,27 +91418,27 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 12,
-                            "y": 12
+                            "x": 7,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 12
+                            "x": 57,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 52
+                            "x": 57,
+                            "y": 64
                           },
                           {
-                            "x": 12,
-                            "y": 52
+                            "x": 7,
+                            "y": 64
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175612.png",
+                      "image": "680 sin título_20261215161120.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -90718,27 +91454,27 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 12,
-                            "y": 12
+                            "x": 7,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 12
+                            "x": 57,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 52
+                            "x": 57,
+                            "y": 64
                           },
                           {
-                            "x": 12,
-                            "y": 52
+                            "x": 7,
+                            "y": 64
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175638.png",
+                      "image": "680 sin título_20261215161112.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -90754,20 +91490,176 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 12,
-                            "y": 12
+                            "x": 7,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 12
+                            "x": 57,
+                            "y": 13
                           },
                           {
-                            "x": 52,
-                            "y": 52
+                            "x": 57,
+                            "y": 64
                           },
                           {
-                            "x": 12,
-                            "y": 52
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215161106.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215160949.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215160957.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título_20261215161003.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 7,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 13
+                          },
+                          {
+                            "x": 57,
+                            "y": 64
+                          },
+                          {
+                            "x": 7,
+                            "y": 64
                           }
                         ]
                       ]
@@ -91388,12 +92280,12 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
+                  "looping": true,
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Roca de enemigo de las rocas2.png",
+                      "image": "681 sin título_20261215160314.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -91409,20 +92301,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 35,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 157,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 157,
+                            "y": 609
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 35,
+                            "y": 609
                           }
                         ]
                       ]
@@ -91441,7 +92333,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Roca de enemigo de las rocas4.png",
+                      "image": "681 sin título_20261215160340.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -91457,27 +92349,27 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 35,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 157,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 157,
+                            "y": 609
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 35,
+                            "y": 609
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623180117.png",
+                      "image": "681 sin título_20261215160348.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -91493,27 +92385,27 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 35,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 157,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 157,
+                            "y": 609
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 35,
+                            "y": 609
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623181301.png",
+                      "image": "681 sin título_20261215160357.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -91529,20 +92421,128 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 16,
-                            "y": 15
+                            "x": 35,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 15
+                            "x": 157,
+                            "y": 0
                           },
                           {
-                            "x": 48,
-                            "y": 47
+                            "x": 157,
+                            "y": 609
                           },
                           {
-                            "x": 16,
-                            "y": 47
+                            "x": 35,
+                            "y": 609
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "681 sin título_20261215160402.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 35,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 609
+                          },
+                          {
+                            "x": 35,
+                            "y": 609
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "681 sin título_20261215160408.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 35,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 609
+                          },
+                          {
+                            "x": 35,
+                            "y": 609
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "681 sin título_20261215160413.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 35,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 0
+                          },
+                          {
+                            "x": 157,
+                            "y": 609
+                          },
+                          {
+                            "x": 35,
+                            "y": 609
                           }
                         ]
                       ]
@@ -92342,12 +93342,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "471 sin título_20260607211113.png",
+                      "image": "680 sin título2_20261215161726.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 24,
-                        "y": 24
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -92359,31 +93359,31 @@
                         [
                           {
                             "x": 3,
-                            "y": 7
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 7
+                            "x": 61,
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 48
+                            "x": 61,
+                            "y": 41
                           },
                           {
                             "x": 3,
-                            "y": 48
+                            "y": 41
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "471 sin título_20260607211109.png",
+                      "image": "680 sin título2_20261215161719.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 24,
-                        "y": 24
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -92395,19 +93395,91 @@
                         [
                           {
                             "x": 3,
-                            "y": 7
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 7
+                            "x": 61,
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 48
+                            "x": 61,
+                            "y": 41
                           },
                           {
                             "x": 3,
-                            "y": 48
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161712.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161706.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
                           }
                         ]
                       ]
@@ -92426,12 +93498,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "471 sin título_20260607211130.png",
+                      "image": "680 sin título2_20261215161804.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 24,
-                        "y": 24
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -92443,31 +93515,31 @@
                         [
                           {
                             "x": 3,
-                            "y": 7
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 7
+                            "x": 61,
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 48
+                            "x": 61,
+                            "y": 41
                           },
                           {
                             "x": 3,
-                            "y": 48
+                            "y": 41
                           }
                         ]
                       ]
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "471 sin título_20260607211124.png",
+                      "image": "680 sin título2_20261215161759.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 24,
-                        "y": 24
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -92479,19 +93551,163 @@
                         [
                           {
                             "x": 3,
-                            "y": 7
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 7
+                            "x": 61,
+                            "y": 24
                           },
                           {
-                            "x": 45,
-                            "y": 48
+                            "x": 61,
+                            "y": 41
                           },
                           {
                             "x": 3,
-                            "y": 48
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161751.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161747.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161741.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "680 sin título2_20261215161732.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 24
+                          },
+                          {
+                            "x": 61,
+                            "y": 41
+                          },
+                          {
+                            "x": 3,
+                            "y": 41
                           }
                         ]
                       ]
@@ -94838,54 +96054,6 @@
           ],
           "animations": [
             {
-              "name": "Absorcion",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "name": "Cadencia",
               "useMultipleDirections": false,
               "directions": [
@@ -94895,12 +96063,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Cadencia mejorada.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -94915,64 +96083,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Lanzallamas",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -94991,12 +96111,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Congelación temporal .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95011,16 +96131,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95039,12 +96159,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Cosecha de guerra.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95059,16 +96179,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95087,12 +96207,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Restauración .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95107,64 +96227,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "NucleoEspectral",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95183,12 +96255,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Dispersión nuclear .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95203,16 +96275,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95231,12 +96303,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Salva prismática.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95251,16 +96323,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95279,12 +96351,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Esferas igneas.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95299,16 +96371,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95327,12 +96399,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Cazador adaptativo.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95347,16 +96419,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95375,12 +96447,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Enfriamiento ardiente .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95395,16 +96467,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95423,12 +96495,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Exploción nuclear.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95443,16 +96515,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95462,7 +96534,7 @@
               ]
             },
             {
-              "name": "EsferaNucleoInestable",
+              "name": "DetonadorAbisal",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -95471,12 +96543,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Detonador abismal.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95491,112 +96563,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "EsferaSobrecarga",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Frenesi",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95615,12 +96591,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Fuego voras.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95635,16 +96611,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95663,12 +96639,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "../../../../Downloads/A - otro pinshe paquete/A - otro pinshe paquete/Cartas/Reacción en cadena .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95683,16 +96659,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95711,12 +96687,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Dispersión nuclear1.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95731,16 +96707,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95759,12 +96735,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Perforación infernal .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95779,16 +96755,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95807,12 +96783,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Atracción gravitatoria .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95827,16 +96803,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95855,12 +96831,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Recompensa.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95875,16 +96851,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95903,12 +96879,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Vengansa ingnea.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95923,16 +96899,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95951,12 +96927,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Instinto de supervivencia .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -95971,16 +96947,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -95999,12 +96975,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Núcleo de resonancia .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -96019,16 +96995,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -96047,12 +97023,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Adaptación biológica1.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -96067,16 +97043,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -96095,12 +97071,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Sobrecarga .png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -96115,64 +97091,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "UltimoRecurso",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 0
-                          },
-                          {
-                            "x": 64,
-                            "y": 64
-                          },
-                          {
-                            "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -96191,12 +97119,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Hoja de ades.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -96211,16 +97139,64 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HojasTartaro",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hoja de  Tártaro .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 100,
+                        "y": 310
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 620
+                          },
+                          {
+                            "x": 0,
+                            "y": 620
                           }
                         ]
                       ]
@@ -96239,12 +97215,12 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Tarjetas.png",
+                      "image": "Quemadura radioactiva  (peste infernal).png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 100,
+                        "y": 310
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -96259,16 +97235,16 @@
                             "y": 0
                           },
                           {
-                            "x": 64,
+                            "x": 200,
                             "y": 0
                           },
                           {
-                            "x": 64,
-                            "y": 64
+                            "x": 200,
+                            "y": 620
                           },
                           {
                             "x": 0,
-                            "y": 64
+                            "y": 620
                           }
                         ]
                       ]
@@ -96318,7 +97294,7 @@
           "string": "Test",
           "font": "KiwiSoda.ttf",
           "textAlignment": "center",
-          "characterSize": 24,
+          "characterSize": 15,
           "color": {
             "b": 255,
             "g": 255,
@@ -96342,7 +97318,7 @@
             "font": "KiwiSoda.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "center",
-            "characterSize": 24,
+            "characterSize": 15,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -96409,7 +97385,7 @@
             "text": "Test",
             "font": "",
             "textAlignment": "center",
-            "verticalTextAlignment": "top",
+            "verticalTextAlignment": "center",
             "characterSize": 18,
             "lineHeight": 0,
             "color": "235;235;235"
@@ -96477,7 +97453,7 @@
             "text": "Test",
             "font": "",
             "textAlignment": "center",
-            "verticalTextAlignment": "top",
+            "verticalTextAlignment": "center",
             "characterSize": 18,
             "lineHeight": 0,
             "color": "110;225;120"
@@ -99109,7 +100085,7 @@
                 ]
               },
               {
-                "folderName": "Meteoros_y_Obstaculos",
+                "folderName": "Obstaculos",
                 "children": [
                   {
                     "objectName": "Meteoro"
@@ -131780,6 +132756,7 @@
             },
             {
               "aiGeneratedEventId": "01M7GK5FMTS1KV6VE18V46TDEX",
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "Grp_Enemigos",
               "conditions": [
@@ -131916,78 +132893,6 @@
                         "Comportamientos.Animaciones.AnimSiguiente",
                         "=",
                         "\"\""
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 42,
-                "g": 87,
-                "r": 139,
-                "textB": 255,
-                "textG": 255,
-                "textR": 255
-              },
-              "comment": "Animacion Roca"
-            },
-            {
-              "folded": true,
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "Grp_Caida",
-                    "Comportamientos.TipoIA",
-                    "=",
-                    "\"Caida\""
-                  ]
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Cayendo"
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Caida",
-                        "Comportamientos.Estado",
-                        "=",
-                        "\"Cayendo\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Rotate"
-                      },
-                      "parameters": [
-                        "Grp_Caida",
-                        "Grp_Caida.Stats.Movimiento.Giro",
-                        ""
                       ]
                     }
                   ]
@@ -170673,7 +171578,7 @@
                             "IconoHabilidad",
                             "Animation",
                             "=",
-                            "\"Equipada\""
+                            "\"Lanzallamas\""
                           ]
                         }
                       ]
@@ -170723,7 +171628,7 @@
                             "IconoHabilidad",
                             "Animation",
                             "=",
-                            "\"Desbloqueada\""
+                            "\"EsferaFuego\""
                           ]
                         }
                       ]
@@ -192188,6 +193093,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -192278,6 +193184,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -192924,6 +193831,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -192940,6 +193848,7 @@
               "actions": [],
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::ForEach",
                   "object": "CartaMejora",
                   "conditions": [
@@ -193193,6 +194102,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEachChildVariable",
               "iterableVariableName": "Temporal.UI.Ventanas",
               "valueIteratorVariableName": "Temporal.UI.AnimIt.Valor",
@@ -223530,7 +224440,7 @@
                   "leftMargin": 12,
                   "name": "Thumb",
                   "rightMargin": 12,
-                  "texture": "assets\\Blue Circle Ended Line Thumb.png",
+                  "texture": "689 sin título_20261215164616.png",
                   "tiled": false,
                   "topMargin": 14,
                   "type": "PanelSpriteObject::PanelSprite",
@@ -223562,7 +224472,7 @@
                   "leftMargin": 17,
                   "name": "FillBar",
                   "rightMargin": 5,
-                  "texture": "assets\\Blue Circle Ended Line FillBar.png",
+                  "texture": "688 sin título_20261215164531.png",
                   "tiled": false,
                   "topMargin": 8,
                   "type": "PanelSpriteObject::PanelSprite",
@@ -223597,7 +224507,7 @@
                   "leftMargin": 5,
                   "name": "Background",
                   "rightMargin": 17,
-                  "texture": "assets\\White Circle Ended Line Border.png",
+                  "texture": "688 sin título_20261215164606.png",
                   "tiled": false,
                   "topMargin": 8,
                   "type": "PanelSpriteObject::PanelSprite",
@@ -235831,8 +236741,8 @@
           "opacity": 0,
           "persistentUuid": "c95b6880-8c40-419d-8619-1da93cfd345e",
           "width": 200,
-          "x": 140,
-          "y": 690,
+          "x": 132,
+          "y": 682,
           "zOrder": 25,
           "numberProperties": [],
           "stringProperties": [],
@@ -235855,8 +236765,8 @@
           "opacity": 0,
           "persistentUuid": "bd897ea2-58b6-4bcb-9506-776f04f27224",
           "width": 200,
-          "x": 360,
-          "y": 690,
+          "x": 352,
+          "y": 682,
           "zOrder": 25,
           "numberProperties": [],
           "stringProperties": [],
@@ -235879,8 +236789,8 @@
           "opacity": 0,
           "persistentUuid": "972913d4-c46a-4669-9af6-34334907ee69",
           "width": 200,
-          "x": 580,
-          "y": 690,
+          "x": 572,
+          "y": 682,
           "zOrder": 25,
           "numberProperties": [],
           "stringProperties": [],
@@ -235896,15 +236806,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 100,
+          "height": 35,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaNombre",
           "opacity": 0,
           "persistentUuid": "084a7073-dfac-4fa6-af44-ccc2b6eacfc5",
-          "width": 180,
-          "x": 50,
-          "y": 400,
+          "width": 190,
+          "x": 37,
+          "y": 569,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -235920,15 +236830,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 100,
+          "height": 38,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaNombre",
           "opacity": 0,
           "persistentUuid": "279c85c7-498f-4117-8770-4ff890177c94",
-          "width": 180,
-          "x": 270,
-          "y": 400,
+          "width": 192,
+          "x": 256,
+          "y": 569,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -235944,15 +236854,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 100,
+          "height": 36,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaNombre",
           "opacity": 0,
           "persistentUuid": "4cf57ec8-5622-4121-82cd-81093db561cd",
-          "width": 180,
-          "x": 490,
-          "y": 400,
+          "width": 188,
+          "x": 479,
+          "y": 568,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -235968,15 +236878,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 220,
+          "height": 192,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
           "opacity": 0,
           "persistentUuid": "f298bd75-317a-40fc-a695-15386cb9bc35",
-          "width": 180,
-          "x": 50,
-          "y": 510,
+          "width": 179,
+          "x": 43,
+          "y": 693,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -235992,15 +236902,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 220,
+          "height": 192,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
           "opacity": 0,
           "persistentUuid": "8171f34b-4428-41dd-871c-efc7797cd438",
-          "width": 180,
-          "x": 270,
-          "y": 510,
+          "width": 178,
+          "x": 263,
+          "y": 693,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -236016,15 +236926,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 220,
+          "height": 192,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaDescripcion",
           "opacity": 0,
           "persistentUuid": "f069a3d3-b747-4658-890f-9b84ce4bf3b0",
           "width": 180,
-          "x": 490,
-          "y": 510,
+          "x": 482,
+          "y": 696,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -236040,15 +236950,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 210,
+          "height": 192,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
           "opacity": 0,
           "persistentUuid": "daf4a9bc-01f2-4dbc-b89b-6158c2233c1c",
           "width": 180,
-          "x": 50,
-          "y": 760,
+          "x": 44,
+          "y": 896,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -236064,15 +236974,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 210,
+          "height": 192,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
           "opacity": 0,
           "persistentUuid": "235ad158-5590-4110-aa2c-818696054ee3",
           "width": 180,
-          "x": 270,
-          "y": 760,
+          "x": 262,
+          "y": 888,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -236088,15 +236998,15 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 210,
+          "height": 182,
           "keepRatio": true,
           "layer": "UI",
           "name": "CartaEvolucion",
           "opacity": 0,
           "persistentUuid": "533a04ed-cc4a-4b4f-90f2-bcc859335b33",
           "width": 180,
-          "x": 490,
-          "y": 760,
+          "x": 480,
+          "y": 891,
           "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
@@ -236121,7 +237031,7 @@
         "gridColor": 16312092,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.41943397827590634,
+        "zoomFactor": 0.8700232859857303,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
