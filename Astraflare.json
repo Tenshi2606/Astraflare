@@ -4206,52 +4206,52 @@
         "kind": "image",
         "metadata": "",
         "name": "EnemigoDorado_0.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/EnemigoDorado_1.png",
         "kind": "image",
         "metadata": "",
         "name": "EnemigoDorado_1.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/EnemigoDorado_2.png",
         "kind": "image",
         "metadata": "",
         "name": "EnemigoDorado_2.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/vfx/EnemigoDorado_3.png",
         "kind": "image",
         "metadata": "",
         "name": "EnemigoDorado_3.png",
-        "userAdded": false,
-        "smoothed": true
+        "smoothed": true,
+        "userAdded": false
       },
       {
         "file": "assets/sfx/sfx_dorado_brillo.wav",
         "kind": "audio",
         "metadata": "",
         "name": "sfx_dorado_brillo.wav",
-        "userAdded": false,
         "preloadAsMusic": false,
         "preloadAsSound": true,
-        "preloadInCache": false
+        "preloadInCache": false,
+        "userAdded": false
       },
       {
         "file": "assets/sfx/sfx_hada_campanitas.wav",
         "kind": "audio",
         "metadata": "",
         "name": "sfx_hada_campanitas.wav",
-        "userAdded": false,
         "preloadAsMusic": false,
         "preloadAsSound": true,
-        "preloadInCache": false
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -25596,9 +25596,6 @@
             },
             {
               "name": "TextoCostoHabilidad"
-            },
-            {
-              "name": "TextoOrbeHabilidad"
             }
           ]
         },
@@ -32591,69 +32588,6 @@
               ]
             }
           ]
-        },
-        {
-          "assetStoreId": "",
-          "bold": false,
-          "italic": false,
-          "name": "TextoOrbeHabilidad",
-          "persistentUuid": "a1928b17-c950-44f3-b740-344046241fb7",
-          "smoothed": true,
-          "type": "TextObject::Text",
-          "underlined": false,
-          "variables": [
-            {
-              "name": "Habilidad",
-              "persistentUuid": "7271d036-77d7-4223-a1b0-c814257d7d69",
-              "type": "string",
-              "value": ""
-            },
-            {
-              "name": "CX",
-              "persistentUuid": "59a993fe-098d-4e00-b926-3dda2edc7c36",
-              "type": "number",
-              "value": 0
-            },
-            {
-              "name": "CY",
-              "persistentUuid": "71e1bcc9-800d-474e-8ee5-666151557de0",
-              "type": "number",
-              "value": 0
-            }
-          ],
-          "effects": [],
-          "behaviors": [],
-          "string": "Habilidad",
-          "font": "KiwiSoda.ttf",
-          "textAlignment": "center",
-          "characterSize": 16,
-          "color": {
-            "b": 214,
-            "g": 244,
-            "r": 255
-          },
-          "content": {
-            "bold": false,
-            "isOutlineEnabled": true,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "20;12;28",
-            "outlineThickness": 3,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "155;155;155",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "Habilidad",
-            "font": "KiwiSoda.ttf",
-            "textAlignment": "center",
-            "verticalTextAlignment": "bottom",
-            "characterSize": 16,
-            "lineHeight": 0,
-            "color": "255;244;214"
-          }
         }
       ],
       "objectsFolderStructure": {
@@ -32786,9 +32720,6 @@
                 ]
               }
             ]
-          },
-          {
-            "objectName": "TextoOrbeHabilidad"
           }
         ]
       },
@@ -40903,7 +40834,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "Combate",
               "persistentUuid": "351c565b-d456-4850-ab47-6376848ce390",
               "type": "structure",
@@ -44889,7 +44819,6 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Dorado",
                   "persistentUuid": "09648ab2-7060-44a3-895d-8fc86ef6c0a0",
                   "type": "structure",
@@ -47409,6 +47338,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Hadas",
                   "persistentUuid": "f7f9b855-0169-4c94-919c-4b4fad8daa4a",
                   "type": "structure",
@@ -48047,6 +47977,74 @@
                         },
                         {
                           "folded": true,
+                          "name": "RaizDragon",
+                          "persistentUuid": "90fe4446-4965-4273-bd3d-b33344ebe083",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AltoMult",
+                              "persistentUuid": "c6a98e7e-06d0-4e58-8620-60e31dc4f848",
+                              "type": "number",
+                              "value": 1.4
+                            },
+                            {
+                              "name": "Ancho",
+                              "persistentUuid": "8225593f-a2c1-4c36-9a53-8b7efbeb3e26",
+                              "type": "number",
+                              "value": 1400
+                            },
+                            {
+                              "name": "Animacion",
+                              "persistentUuid": "79409d06-c4e3-46f1-8f49-292b66e8aa8f",
+                              "type": "string",
+                              "value": "Rectangulo"
+                            },
+                            {
+                              "name": "DuracionMax",
+                              "persistentUuid": "39629b4b-cb79-4cef-9757-f3b3fbfb3f14",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "Flash",
+                              "persistentUuid": "44a2fc0d-9c3f-4738-b674-7d93255ed12c",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "OpacidadMax",
+                              "persistentUuid": "fd4d79e4-5939-42dc-b513-cfa7066b3fd3",
+                              "type": "number",
+                              "value": 255
+                            },
+                            {
+                              "name": "OpacidadMin",
+                              "persistentUuid": "00829cae-e95f-427d-8099-e5e86d4943dc",
+                              "type": "number",
+                              "value": 90
+                            },
+                            {
+                              "name": "Origen",
+                              "persistentUuid": "4ee3eacf-9d1c-4eec-a6ad-93f8306b081f",
+                              "type": "string",
+                              "value": "Carril"
+                            },
+                            {
+                              "name": "Pulso",
+                              "persistentUuid": "1b645bfc-2ce8-4f17-94c3-a39788416613",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "ZOrder",
+                              "persistentUuid": "4e6373e8-c317-49e9-894c-e2104b46e8ec",
+                              "type": "number",
+                              "value": 5
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
                           "name": "Rectangulo",
                           "persistentUuid": "ee15b2f3-cb34-4345-85c0-f656e88b0662",
                           "type": "structure",
@@ -48180,85 +48178,19 @@
                               "value": 5
                             }
                           ]
-                        },
-                        {
-                          "folded": true,
-                          "name": "RaizDragon",
-                          "persistentUuid": "90fe4446-4965-4273-bd3d-b33344ebe083",
-                          "type": "structure",
-                          "children": [
-                            {
-                              "name": "AltoMult",
-                              "persistentUuid": "c6a98e7e-06d0-4e58-8620-60e31dc4f848",
-                              "type": "number",
-                              "value": 1.4
-                            },
-                            {
-                              "name": "Ancho",
-                              "persistentUuid": "8225593f-a2c1-4c36-9a53-8b7efbeb3e26",
-                              "type": "number",
-                              "value": 1400
-                            },
-                            {
-                              "name": "Animacion",
-                              "persistentUuid": "79409d06-c4e3-46f1-8f49-292b66e8aa8f",
-                              "type": "string",
-                              "value": "Rectangulo"
-                            },
-                            {
-                              "name": "DuracionMax",
-                              "persistentUuid": "39629b4b-cb79-4cef-9757-f3b3fbfb3f14",
-                              "type": "number",
-                              "value": 6
-                            },
-                            {
-                              "name": "Flash",
-                              "persistentUuid": "44a2fc0d-9c3f-4738-b674-7d93255ed12c",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "OpacidadMax",
-                              "persistentUuid": "fd4d79e4-5939-42dc-b513-cfa7066b3fd3",
-                              "type": "number",
-                              "value": 255
-                            },
-                            {
-                              "name": "OpacidadMin",
-                              "persistentUuid": "00829cae-e95f-427d-8099-e5e86d4943dc",
-                              "type": "number",
-                              "value": 90
-                            },
-                            {
-                              "name": "Origen",
-                              "persistentUuid": "4ee3eacf-9d1c-4eec-a6ad-93f8306b081f",
-                              "type": "string",
-                              "value": "Carril"
-                            },
-                            {
-                              "name": "Pulso",
-                              "persistentUuid": "1b645bfc-2ce8-4f17-94c3-a39788416613",
-                              "type": "number",
-                              "value": 4
-                            },
-                            {
-                              "name": "ZOrder",
-                              "persistentUuid": "4e6373e8-c317-49e9-894c-e2104b46e8ec",
-                              "type": "number",
-                              "value": 5
-                            }
-                          ]
                         }
                       ]
                     }
                   ]
                 },
                 {
+                  "folded": true,
                   "name": "Mejoras",
                   "persistentUuid": "a49a31e4-a54f-44ca-8f32-b1f9fa4352ec",
                   "type": "structure",
                   "children": [
                     {
+                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "aba41123-e954-4a5b-831c-7fd5471e7d28",
                       "type": "structure",
@@ -78217,12 +78149,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "T",
-                  "persistentUuid": "127738d3-9ae2-4075-ae4a-5518f73f6084",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "BaseX",
                   "persistentUuid": "317d639e-91c9-4bc4-8592-460084f1ccc9",
                   "type": "number",
@@ -78237,6 +78163,12 @@
                 {
                   "name": "Monedas",
                   "persistentUuid": "a4d85761-7eab-4539-8007-5e85bb60ffd0",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "127738d3-9ae2-4075-ae4a-5518f73f6084",
                   "type": "number",
                   "value": 0
                 },
@@ -93576,7 +93508,6 @@
           "assetStoreId": "",
           "name": "RaizDragon",
           "persistentUuid": "0fe7599b-11a9-452d-99ca-f39a53334992",
-          "preScale": 0.5,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -129827,7 +129758,6 @@
           "colorG": 2,
           "colorR": 208,
           "creationTime": 0,
-          "folded": true,
           "name": "2) Maquinas de Estados de IA (POR TIPO) Enemigos",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -132711,13 +132641,11 @@
                   "colorG": 67,
                   "colorR": 119,
                   "creationTime": 0,
-                  "folded": true,
                   "name": "RaizDragon IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
-                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
                       "object": "RaizDragon",
                       "conditions": [
@@ -135382,13 +135310,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "4) Enemigo dorado",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -135400,8 +135328,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Enemigo dorado (objeto EnemigoDorado, TipoIA \"Dorado\", datos en Enemigos.DB.EnemigoDorado y ConfigGame.Combate.Dorado). Raro, cualquier tier, nunca con jefe, 1 vivo y MaxPorPartida. No pierde vida (Combate_Dano cuenta los golpes en ContadorAccion); cada golpe (como mucho uno cada IntervaloGolpe) suelta MonedasMin-MonedasMax monedas en explosion hasta MaxMonedas. Tras Duracion, sin monedas o con jefe, huye hacia arriba y 1) lo borra fuera de pantalla. PRUEBA: Probabilidad 1 e intervalo 8-12 s; valores de juego recomendados: Probabilidad 0.15, intervalo 45-80 s, MaxPorPartida 2.",
-              "comment2": ""
+              "comment": "Enemigo dorado (objeto EnemigoDorado, TipoIA \"Dorado\", datos en Enemigos.DB.EnemigoDorado y ConfigGame.Combate.Dorado). Raro, cualquier tier, nunca con jefe, 1 vivo y MaxPorPartida. No pierde vida (Combate_Dano cuenta los golpes en ContadorAccion); cada golpe (como mucho uno cada IntervaloGolpe) suelta MonedasMin-MonedasMax monedas en explosion hasta MaxMonedas. Tras Duracion, sin monedas o con jefe, huye hacia arriba y 1) lo borra fuera de pantalla. PRUEBA: Probabilidad 1 e intervalo 8-12 s; valores de juego recomendados: Probabilidad 0.15, intervalo 45-80 s, MaxPorPartida 2."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -135624,8 +135551,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Brillos: sonido en bucle mientras haya uno en pantalla.",
-                  "comment2": ""
+                  "comment": "Brillos: sonido en bucle mientras haya uno en pantalla."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -135782,8 +135708,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Golpe: explosion de monedas (limitada por IntervaloGolpe y MaxMonedas).",
-                      "comment2": ""
+                      "comment": "Golpe: explosion de monedas (limitada por IntervaloGolpe y MaxMonedas)."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -135878,6 +135803,7 @@
                           "events": [
                             {
                               "type": "BuiltinCommonInstructions::Repeat",
+                              "repeatExpression": "RandomInRange(ConfigGame.Combate.Dorado.MonedasMin, ConfigGame.Combate.Dorado.MonedasMax)",
                               "conditions": [],
                               "actions": [
                                 {
@@ -135929,8 +135855,7 @@
                                     "1"
                                   ]
                                 }
-                              ],
-                              "repeatExpression": "RandomInRange(ConfigGame.Combate.Dorado.MonedasMin, ConfigGame.Combate.Dorado.MonedasMax)"
+                              ]
                             }
                           ]
                         }
@@ -145934,8 +145859,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Campanitas: suenan mientras haya un hada en pantalla.",
-                  "comment2": ""
+                  "comment": "Campanitas: suenan mientras haya un hada en pantalla."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -175380,6 +175304,7 @@
               "type": "BuiltinCommonInstructions::Group",
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -175469,61 +175394,6 @@
                             "Animation",
                             "=",
                             "Datos.HabilidadesDB[IconoHabilidad.Estados.NombreHabilidad].Icono"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "Create"
-                          },
-                          "parameters": [
-                            "",
-                            "TextoOrbeHabilidad",
-                            "IconoHabilidad.X()",
-                            "IconoHabilidad.Y()",
-                            "\"\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetZOrder"
-                          },
-                          "parameters": [
-                            "TextoOrbeHabilidad",
-                            "=",
-                            "IconoHabilidad.ZOrder() + 1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringObjectVariable"
-                          },
-                          "parameters": [
-                            "TextoOrbeHabilidad",
-                            "Habilidad",
-                            "=",
-                            "IconoHabilidad.Estados.NombreHabilidad"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "TextoOrbeHabilidad",
-                            "CX",
-                            "=",
-                            "IconoHabilidad.X()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "TextoOrbeHabilidad",
-                            "CY",
-                            "=",
-                            "IconoHabilidad.Y() + ConfigGame.UI.OrbesHabilidad.TextoOffsetY"
                           ]
                         }
                       ]
@@ -175696,69 +175566,6 @@
                             "ConfigGame.UI.OrbesHabilidad.Bloqueada.Color"
                           ]
                         }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "TextoOrbeHabilidad",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Flujo.MenuEstado",
-                        "=",
-                        "\"Habilidades\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "TextoOrbeHabilidad",
-                        "Text",
-                        "=",
-                        "Textos.Activo[\"Habilidad_\" + TextoOrbeHabilidad.VariableString(Habilidad) + \"_Nombre\"]"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ScalableCapability::ScalableBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "TextoOrbeHabilidad",
-                        "Scale",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ScalableCapability::ScalableBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "TextoOrbeHabilidad",
-                        "Scale",
-                        "=",
-                        "min(1, ConfigGame.UI.OrbesHabilidad.TextoAnchoMax / max(1, TextoOrbeHabilidad.Width()))"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetXY"
-                      },
-                      "parameters": [
-                        "TextoOrbeHabilidad",
-                        "=",
-                        "TextoOrbeHabilidad.Variable(CX) - TextoOrbeHabilidad.Width() / 2",
-                        "=",
-                        "TextoOrbeHabilidad.Variable(CY) - TextoOrbeHabilidad.Height() / 2"
                       ]
                     }
                   ]
@@ -211170,8 +210977,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Enemigo dorado: no pierde vida; cada golpe cuenta en Comportamientos.ContadorAccion y Combate_Enemigos suelta las monedas.",
-                          "comment2": ""
+                          "comment": "Enemigo dorado: no pierde vida; cada golpe cuenta en Comportamientos.ContadorAccion y Combate_Enemigos suelta las monedas."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -241886,7 +241692,7 @@
         "gridColor": 4289797,
         "gridAlpha": 1,
         "snap": true,
-        "zoomFactor": 0.5653158055126315,
+        "zoomFactor": 0.47893418845352526,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
