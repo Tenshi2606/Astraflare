@@ -15176,7 +15176,7 @@
                               "name": "MultiplicadorVida",
                               "persistentUuid": "257ab500-b313-4885-aa92-941e05ed27d3",
                               "type": "number",
-                              "value": 1.0
+                              "value": 1
                             },
                             {
                               "name": "ProbabilidadElite",
@@ -77877,7 +77877,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "name": "",
                   "timeBetweenFrames": 0.12,
                   "sprites": [
                     {
@@ -77962,7 +77961,6 @@
               "directions": [
                 {
                   "looping": false,
-                  "name": "",
                   "timeBetweenFrames": 0.07,
                   "sprites": [
                     {
@@ -94701,7 +94699,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "name": "",
                   "timeBetweenFrames": 0.3,
                   "sprites": [
                     {
@@ -94822,7 +94819,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "name": "",
                   "timeBetweenFrames": 0.1,
                   "sprites": [
                     {
@@ -94871,7 +94867,6 @@
               "directions": [
                 {
                   "looping": false,
-                  "name": "",
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
@@ -94992,7 +94987,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "name": "",
                   "timeBetweenFrames": 0.3,
                   "sprites": [
                     {
@@ -95113,7 +95107,6 @@
               "directions": [
                 {
                   "looping": false,
-                  "name": "",
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
@@ -95306,7 +95299,6 @@
               "directions": [
                 {
                   "looping": false,
-                  "name": "",
                   "timeBetweenFrames": 0.08,
                   "sprites": [
                     {
@@ -131898,6 +131890,7 @@
                   "colorG": 182,
                   "colorR": 130,
                   "creationTime": 0,
+                  "folded": true,
                   "name": "Hexaptero_Esmeralda IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
@@ -131915,6 +131908,7 @@
                       "comment": "Hexaptero_Esmeralda Estados"
                     },
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
                       "object": "Hexaptero_Esmeralda",
                       "conditions": [],
@@ -132064,8 +132058,7 @@
                                 "\"Idle\""
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Comment",
@@ -132077,8 +132070,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Entrada lateral (patron con Lateral = 1): cruza en diagonal con la cabeza hacia donde va; se borra al salir por el lado contrario.",
-                          "comment2": ""
+                          "comment": "Entrada lateral (patron con Lateral = 1): cruza en diagonal con la cabeza hacia donde va; se borra al salir por el lado contrario."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -134864,11 +134856,13 @@
                   "colorG": 67,
                   "colorR": 119,
                   "creationTime": 0,
+                  "folded": true,
                   "name": "RaizDragon IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
                       "object": "RaizDragon",
                       "conditions": [
@@ -135574,8 +135568,7 @@
                                 "\"Aviso\""
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -135802,8 +135795,7 @@
                                   "value": 0
                                 }
                               ],
-                              "loopIndexVariable": "p",
-                              "events": []
+                              "loopIndexVariable": "p"
                             },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
@@ -137881,8 +137873,7 @@
                         "RandomFloatInRange(0.95, 1.05)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -137950,8 +137941,7 @@
                             "(EnemigoDorado.Dorado.DestinoY - EnemigoDorado.Y()) * min(1, 2 * Temporal.Combate.Tiempo.Delta)"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -138219,8 +138209,7 @@
                             "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     }
                   ]
                 }
@@ -138453,8 +138442,7 @@
                         "ConfigGame.Combate.Marcas.DB[Temporal.Combate.Marcas.Tipo].AltoMult * Grp_Enemigos.Width()"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Else",
@@ -197016,8 +197004,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Base del patron: arriba (PatronSpawnX, SpawnY) o, si Lateral = 1, un lado al azar (Lado -1 izq / 1 der) a una Y entre YMin-YMax. OffsetX lateral = distancia hacia atras (fuera de pantalla); se refleja en el lado derecho.",
-              "comment2": ""
+              "comment": "Base del patron: arriba (PatronSpawnX, SpawnY) o, si Lateral = 1, un lado al azar (Lado -1 izq / 1 der) a una Y entre YMin-YMax. OffsetX lateral = distancia hacia atras (fuera de pantalla); se refleja en el lado derecho."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
