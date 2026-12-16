@@ -37344,7 +37344,7 @@
         "gridColor": 16777215,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.8993607583666625,
+        "zoomFactor": 0.5653158055126313,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -44021,13 +44021,13 @@
                               "name": "Cadencia",
                               "persistentUuid": "944240c1-5fd1-4af8-8d3f-4901557997f4",
                               "type": "number",
-                              "value": 0.5
+                              "value": 0.8
                             },
                             {
                               "name": "Duracion",
                               "persistentUuid": "b66d1a1c-f817-4b22-b6b8-ab78bae500ca",
                               "type": "number",
-                              "value": 3
+                              "value": 5
                             },
                             {
                               "name": "Frecuencia",
@@ -45525,7 +45525,7 @@
                               "name": "Intervalo",
                               "persistentUuid": "af6d31d0-52bb-4711-831d-d3e26fcbe35c",
                               "type": "number",
-                              "value": 1.0
+                              "value": 1
                             },
                             {
                               "name": "IntervaloBusqueda",
@@ -45667,7 +45667,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "edc92fb8-5bab-4267-bf0a-6389de9fde0c",
                                       "type": "number",
-                                      "value": 1.0
+                                      "value": 1
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -45994,13 +45994,11 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Enemigos",
                   "persistentUuid": "838a5be9-574a-406a-bb5b-4144ade71f95",
                   "type": "structure",
                   "children": [
                     {
-                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "968d23b4-52e9-4e24-af34-0351cca1ef00",
                       "type": "structure",
@@ -47042,106 +47040,6 @@
                         },
                         {
                           "folded": true,
-                          "name": "Phantasma",
-                          "persistentUuid": "9987856b-d78e-4c38-89c4-7b143eba22d1",
-                          "type": "structure",
-                          "children": [
-                            {
-                              "name": "DropsPerfil",
-                              "persistentUuid": "74cca7d9-f545-486a-9ba1-2b5eb9b33584",
-                              "type": "string",
-                              "value": "Basico"
-                            },
-                            {
-                              "name": "EstadoInicial",
-                              "persistentUuid": "bbba64eb-9d63-44d8-9340-a520fba89b13",
-                              "type": "string",
-                              "value": "Marcar"
-                            },
-                            {
-                              "folded": true,
-                              "name": "Stats",
-                              "persistentUuid": "92a1152f-937c-4de1-b8f1-20eacd8233a7",
-                              "type": "structure",
-                              "children": [
-                                {
-                                  "folded": true,
-                                  "name": "Combate",
-                                  "persistentUuid": "c0c882e3-83db-4cf7-81a0-835781b7fe60",
-                                  "type": "structure",
-                                  "children": [
-                                    {
-                                      "name": "Dano",
-                                      "persistentUuid": "cf555e7a-1763-4fe2-a9ad-beae1557192b",
-                                      "type": "number",
-                                      "value": 100
-                                    }
-                                  ]
-                                },
-                                {
-                                  "folded": true,
-                                  "name": "ComportamientoEspecial",
-                                  "persistentUuid": "3b648cce-3d2f-4292-bdc8-86ed1f84f49e",
-                                  "type": "structure",
-                                  "children": [
-                                    {
-                                      "name": "RadioImpacto",
-                                      "persistentUuid": "bb8603a4-d9b9-4755-a40e-72224303e94c",
-                                      "type": "number",
-                                      "value": 100
-                                    },
-                                    {
-                                      "name": "TiempoApagado",
-                                      "persistentUuid": "5a6ad827-ec00-4f92-9bb8-c3a8ed238d24",
-                                      "type": "number",
-                                      "value": 5
-                                    },
-                                    {
-                                      "name": "TiempoMarca",
-                                      "persistentUuid": "3ccd48b3-0ca9-4b51-ac4c-540c371618ae",
-                                      "type": "number",
-                                      "value": 3
-                                    },
-                                    {
-                                      "name": "TiempoOculto",
-                                      "persistentUuid": "a442c30f-710a-4d61-b5e7-6a436f857530",
-                                      "type": "number",
-                                      "value": 1
-                                    }
-                                  ]
-                                },
-                                {
-                                  "folded": true,
-                                  "name": "Salud",
-                                  "persistentUuid": "bdb1b5eb-d67c-4e9b-8462-cbfb781f4d52",
-                                  "type": "structure",
-                                  "children": [
-                                    {
-                                      "name": "VidaBase",
-                                      "persistentUuid": "cd90d0ac-14f2-439a-977a-aa259a2b4910",
-                                      "type": "number",
-                                      "value": 300
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "name": "TipoIA",
-                              "persistentUuid": "c30df107-fa7a-49cc-af2f-79cc1487c5d5",
-                              "type": "string",
-                              "value": "Teleport"
-                            },
-                            {
-                              "name": "TipoProyectil",
-                              "persistentUuid": "a8facd4b-b38b-4e0c-accb-20c481f1d5f2",
-                              "type": "string",
-                              "value": ""
-                            }
-                          ]
-                        },
-                        {
-                          "folded": true,
                           "name": "OjoDelBosque",
                           "persistentUuid": "48f172b6-7fa3-49bc-918d-22a9df9c8fe4",
                           "type": "structure",
@@ -47372,6 +47270,105 @@
                         },
                         {
                           "folded": true,
+                          "name": "Phantasma",
+                          "persistentUuid": "9987856b-d78e-4c38-89c4-7b143eba22d1",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DropsPerfil",
+                              "persistentUuid": "74cca7d9-f545-486a-9ba1-2b5eb9b33584",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "EstadoInicial",
+                              "persistentUuid": "bbba64eb-9d63-44d8-9340-a520fba89b13",
+                              "type": "string",
+                              "value": "Marcar"
+                            },
+                            {
+                              "folded": true,
+                              "name": "Stats",
+                              "persistentUuid": "92a1152f-937c-4de1-b8f1-20eacd8233a7",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "folded": true,
+                                  "name": "Combate",
+                                  "persistentUuid": "c0c882e3-83db-4cf7-81a0-835781b7fe60",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Dano",
+                                      "persistentUuid": "cf555e7a-1763-4fe2-a9ad-beae1557192b",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "name": "ComportamientoEspecial",
+                                  "persistentUuid": "3b648cce-3d2f-4292-bdc8-86ed1f84f49e",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "RadioImpacto",
+                                      "persistentUuid": "bb8603a4-d9b9-4755-a40e-72224303e94c",
+                                      "type": "number",
+                                      "value": 100
+                                    },
+                                    {
+                                      "name": "TiempoApagado",
+                                      "persistentUuid": "5a6ad827-ec00-4f92-9bb8-c3a8ed238d24",
+                                      "type": "number",
+                                      "value": 5
+                                    },
+                                    {
+                                      "name": "TiempoMarca",
+                                      "persistentUuid": "3ccd48b3-0ca9-4b51-ac4c-540c371618ae",
+                                      "type": "number",
+                                      "value": 3
+                                    },
+                                    {
+                                      "name": "TiempoOculto",
+                                      "persistentUuid": "a442c30f-710a-4d61-b5e7-6a436f857530",
+                                      "type": "number",
+                                      "value": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "name": "Salud",
+                                  "persistentUuid": "bdb1b5eb-d67c-4e9b-8462-cbfb781f4d52",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "VidaBase",
+                                      "persistentUuid": "cd90d0ac-14f2-439a-977a-aa259a2b4910",
+                                      "type": "number",
+                                      "value": 300
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "TipoIA",
+                              "persistentUuid": "c30df107-fa7a-49cc-af2f-79cc1487c5d5",
+                              "type": "string",
+                              "value": "Teleport"
+                            },
+                            {
+                              "name": "TipoProyectil",
+                              "persistentUuid": "a8facd4b-b38b-4e0c-accb-20c481f1d5f2",
+                              "type": "string",
+                              "value": ""
+                            }
+                          ]
+                        },
+                        {
                           "name": "RaizDragon",
                           "persistentUuid": "626d7261-29b4-4dd5-8018-18c2e4cb39f6",
                           "type": "structure",
@@ -47389,7 +47386,6 @@
                               "value": "Espera"
                             },
                             {
-                              "folded": true,
                               "name": "Stats",
                               "persistentUuid": "6d97b1fb-f9be-471b-9388-2a0b9372985a",
                               "type": "structure",
@@ -47449,7 +47445,6 @@
                                   ]
                                 },
                                 {
-                                  "folded": true,
                                   "name": "Salud",
                                   "persistentUuid": "3982fcc1-ada7-4490-88af-8521eef36510",
                                   "type": "structure",
@@ -47464,7 +47459,7 @@
                                       "name": "VidaBase",
                                       "persistentUuid": "7e8c6ffd-2aa0-4a3e-abbe-bcb7b378318c",
                                       "type": "number",
-                                      "value": 200
+                                      "value": 400
                                     }
                                   ]
                                 }
@@ -179413,8 +179408,7 @@
                             "yes"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     },
                     {
                       "type": "BuiltinCommonInstructions::Comment",
@@ -179484,8 +179478,7 @@
                             "no"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     },
                     {
                       "type": "BuiltinCommonInstructions::Comment",
@@ -179545,8 +179538,7 @@
                             "no"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     }
                   ]
                 }
@@ -198642,8 +198634,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Lado del patron (-1 izq / 1 der) y altura de entrada lateral, una vez por patron. Cada miembro: Lateral 0 = arriba (PatronSpawnX + OffsetX), 1 = lado del patron, -1 = lado contrario; en lateral OffsetX = distancia hacia atras (fuera de pantalla).",
-              "comment2": ""
+              "comment": "Lado del patron (-1 izq / 1 der) y altura de entrada lateral, una vez por patron. Cada miembro: Lateral 0 = arriba (PatronSpawnX + OffsetX), 1 = lado del patron, -1 = lado contrario; en lateral OffsetX = distancia hacia atras (fuera de pantalla)."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -203465,8 +203456,7 @@
                     "255"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -203516,8 +203506,7 @@
                     "255"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -203567,8 +203556,7 @@
                     "Datos.UI.Indicadores.OpacidadApagada"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
           ],
           "parameters": []
@@ -224631,8 +224619,7 @@
                     "\"Destruir\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
           ],
           "parameters": []
