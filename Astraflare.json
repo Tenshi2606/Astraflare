@@ -4364,6 +4364,22 @@
         "name": "assets/vfx/PetaloImpacto_2.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Semilla_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/Semilla_0.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vfx/Semilla_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/vfx/Semilla_1.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -6317,7 +6333,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "6e94961d-9acd-4a88-9d5a-63f3e8145a06",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -6833,7 +6849,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "20d790aa-18b8-4086-8fc6-a40abbb880d9",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -7306,7 +7322,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "0fa3d018-0af1-4555-820a-c325fce3f8ed",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -9331,7 +9347,7 @@
                               "name": "TierMinimo",
                               "persistentUuid": "ae35fa9a-0a85-4372-a9c7-6cae80d6dd77",
                               "type": "number",
-                              "value": 1
+                              "value": 0
                             }
                           ]
                         },
@@ -9392,6 +9408,96 @@
                               "persistentUuid": "961ef69a-0cc2-4a5c-b9d6-dfe01f570f4a",
                               "type": "number",
                               "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "2c167020-821e-45eb-b609-df4cc1abb5bd",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "1a489dfb-1daa-4b6b-a5b5-d6c4056da72f",
+                              "type": "string",
+                              "value": "CruzHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "0b9ca855-edf5-4a47-a910-c5f03e12fa0b",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "67faeb80-5a1b-47e4-82b5-00df7f7deeb8",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "d2c42c8f-8a33-4d9f-9ba0-c8732e35c5ab",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "144e4363-9278-46e7-b736-e6f033d1dd35",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "3f3c4f46-a444-4b68-8000-3bc001597f3a",
+                              "type": "string",
+                              "value": "EmboscadaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "dd517274-8dfb-4afe-86f5-942f12864adc",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "0b81840b-9b2c-4923-be58-b5f42b45c245",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "3befcd9f-c3f5-45d8-bbc0-c61299d3c3e8",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "a40d6f44-e872-4757-8f35-5899dabd89ef",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "82f21af0-cee3-4145-88c1-0595d32fbdf7",
+                              "type": "string",
+                              "value": "TenazaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "4f638298-f70e-4c0f-a956-7262d5c441ac",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "8cc32587-4f69-4b35-a9fb-4d26e329cb6f",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "faad582a-b018-44c0-97d2-2ce65f0146a5",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         }
@@ -12016,7 +12122,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "db5e2506-6aff-4565-96dc-cd10533697f6",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -12532,7 +12638,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "d674f1e8-41fa-4f80-8202-c89cb4e059ea",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -13005,7 +13111,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "032a2641-093a-4733-8960-e19186848a45",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -15030,7 +15136,7 @@
                               "name": "TierMinimo",
                               "persistentUuid": "4394d9cd-311f-4885-a1b5-e492b9729eae",
                               "type": "number",
-                              "value": 1
+                              "value": 0
                             }
                           ]
                         },
@@ -15091,6 +15197,96 @@
                               "persistentUuid": "99fdedc2-6b9b-4f2d-b46b-372bdbc89e38",
                               "type": "number",
                               "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "8391ceaa-0d07-46fb-9001-815e5cb4b946",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "3202beca-32f4-40b4-b2f6-ac7c265228e1",
+                              "type": "string",
+                              "value": "CruzHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "af165412-8ec4-4f13-b463-f609a4a0357c",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "58d2d20f-b521-4cbb-9ca4-0acd0fcb2856",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "dec55971-e92f-45a8-a803-593137653658",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "8ced4b0e-6e81-44f2-b599-bba6c4a91e64",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "dd12e68f-8376-4a46-aa4f-4fc3fa65eff1",
+                              "type": "string",
+                              "value": "EmboscadaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "1ae8b440-c039-4f90-8ab0-12bceae34edc",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "3f96f11c-ee25-4f7a-bd0a-a5611f529c64",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "bd2d4f88-142e-47f1-b188-b704ebf3a42c",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "409186fd-e1d5-4bd4-adbc-ddd4d3342606",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "e6b6c7c9-da19-4b84-9097-a72e52224a6b",
+                              "type": "string",
+                              "value": "TenazaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "9e737d09-2b01-4654-b836-c1c244a36919",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "e69f0a87-c3c1-4e87-9e02-6c088ffe8716",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "79aa1e40-2a63-4269-a7d9-5af3cf99498f",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         }
@@ -16690,7 +16886,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "bdbb17d8-3431-410b-a0bc-b65b07621a0e",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -18382,7 +18578,7 @@
                               "name": "NombreObjeto",
                               "persistentUuid": "90f3f3b5-78fc-4a3f-94e8-86c58a910b81",
                               "type": "string",
-                              "value": "Polilla_Espiral"
+                              "value": "OjoDelBosque"
                             },
                             {
                               "name": "Peso",
@@ -18586,6 +18782,96 @@
                               "persistentUuid": "5e35a361-c7e5-42ff-9406-6a1c78a63643",
                               "type": "number",
                               "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "e8fafdef-d32f-4b87-b932-29cbd7224b9a",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "68090d43-d087-401c-bc69-b9b492441870",
+                              "type": "string",
+                              "value": "CruzHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "2ad47034-b64e-42af-b470-750e7ed33585",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "3ed31b11-c353-4894-9352-a2b06e39f4c8",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "54588073-5008-4354-bfa6-c82265be6f97",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "d344408f-7969-47a8-8ac8-85f1040b3c08",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "acb5fe50-f35d-4a0b-9627-f5b278e2d2cc",
+                              "type": "string",
+                              "value": "EmboscadaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "e09969ed-9bd9-45a9-a8ab-a1c015650d9c",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "e2eb9b16-5748-4977-960b-6e5e3284f0d2",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "052f6789-cc3f-4d23-99c4-f3f540987ebf",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "persistentUuid": "2b7a7820-39a5-42d3-839a-c7f812977a17",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "432e0f06-313b-4883-8b3d-7bc8f74fed57",
+                              "type": "string",
+                              "value": "TenazaHexapteros"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "eaf01546-71b3-4c0b-b253-1620e5d1ea08",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "a2a44b1c-293f-4abc-a59d-0f193702edfd",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "03ea1588-c255-4302-b980-cd776f0e8a0b",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         }
@@ -22472,19 +22758,19 @@
               "name": "Mejora_CazadorAdaptativo_Nivel1",
               "persistentUuid": "b08e27b1-5ad5-4f5b-8aa4-7788ab8d4355",
               "type": "string",
-              "value": "2 projectiles that chase enemies (120% damage)"
+              "value": "2 projectiles that chase enemies and pierce 1 (100% damage)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel2",
               "persistentUuid": "627d1d8c-cdb3-41d3-b35c-a8d8683c2718",
               "type": "string",
-              "value": "2 projectiles (135% damage); when they defeat their target they split into 2 and scatter (40% damage)"
+              "value": "2 projectiles (110% damage); when they defeat their target they split into 2 and scatter (40% damage)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel3",
               "persistentUuid": "b17201dc-0af5-4f7c-bceb-be58cc327f2e",
               "type": "string",
-              "value": "2 powerful projectiles (190% damage) that pierce 1 extra enemy (adds to Infernal Piercing); when they defeat their target they split into 3 (50% damage)"
+              "value": "3 projectiles (120% damage) that pierce 2 enemies (adds to Infernal Piercing); when they defeat their target they split into 3 (50% damage)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nombre",
@@ -22712,13 +22998,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "b25f0b68-8d8b-4188-b3f0-6af326856f12",
               "type": "string",
-              "value": "Energy blades that spin around you, damage on contact and destroy enemy bullets"
+              "value": "Energy blades that spin around you and damage on contact"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "8341988b-c803-4cb0-a909-6eae1d0497c0",
               "type": "string",
-              "value": "2 blades spin around you, damage enemies they touch (60% damage) and destroy enemy bullets"
+              "value": "2 blades spin around you and damage enemies they touch (60% damage)"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -22826,19 +23112,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "d5d8052f-ce74-4a91-999b-7264d0d0e6a9",
               "type": "string",
-              "value": "Your shots pierce 2 extra enemies. Each enemy pierced increases their damage by 25% (max +100%)"
+              "value": "Your shots pierce 1 extra enemy; +25% damage when piercing it"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "f17a6498-eb7a-4ba8-b4ca-387939b2d784",
               "type": "string",
-              "value": "Pierce 3 extra enemies; +30% damage per enemy pierced (max +120%)"
+              "value": "Pierce 2 extra enemies; +30% damage per enemy pierced (max +60%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "54a4261f-0b7d-4b29-bf26-5d2facb98867",
               "type": "string",
-              "value": "Pierce 4 extra enemies; +35% per enemy pierced (max +175%)"
+              "value": "Pierce 3 extra enemies; +35% per enemy pierced (max +105%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -23830,19 +24116,19 @@
               "name": "Mejora_CazadorAdaptativo_Nivel1",
               "persistentUuid": "cc9e388b-e8ff-4a8e-bafa-0c9fe4cc5039",
               "type": "string",
-              "value": "2 proyectiles que persiguen enemigos (120% de daño)"
+              "value": "2 proyectiles que persiguen enemigos y atraviesan 1 (100% de daño)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel2",
               "persistentUuid": "00c123e6-16b9-4815-9616-d57b9da863fd",
               "type": "string",
-              "value": "2 proyectiles (135% de daño); al eliminar a su objetivo se dividen en 2 y se dispersan (40% de daño)"
+              "value": "2 proyectiles (110% de daño); al eliminar a su objetivo se dividen en 2 y se dispersan (40% de daño)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel3",
               "persistentUuid": "5a8e60b3-05e7-436d-8a8d-e6167e56dcab",
               "type": "string",
-              "value": "2 proyectiles potentes (190% de daño) que atraviesan 1 enemigo adicional (se suma a Perforación Infernal); al eliminar a su objetivo se dividen en 3 (50% de daño)"
+              "value": "3 proyectiles (120% de daño) que atraviesan 2 enemigos (se suma a Perforación Infernal); al eliminar a su objetivo se dividen en 3 (50% de daño)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nombre",
@@ -24070,13 +24356,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "856d94b8-ae86-4007-9e0a-ba72fcc6c113",
               "type": "string",
-              "value": "Cuchillas de energía que giran a tu alrededor, dañan al contacto y destruyen balas enemigas"
+              "value": "Cuchillas de energía que giran a tu alrededor y dañan al contacto"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "c143b535-52fc-49ea-95ae-424e9b751ec7",
               "type": "string",
-              "value": "2 hojas giran a tu alrededor, dañan a los enemigos que tocan (60% de daño) y destruyen las balas enemigas"
+              "value": "2 hojas giran a tu alrededor y dañan a los enemigos que tocan (60% de daño)"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -24184,19 +24470,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "a8c1d0fc-6719-4616-8d4f-676a92878df8",
               "type": "string",
-              "value": "Tus disparos atraviesan 2 enemigos más. Cada enemigo atravesado aumenta su daño un 25% (máx. +100%)"
+              "value": "Tus disparos atraviesan 1 enemigo más; +25% de daño al atravesarlo"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "ba4f8215-7a83-4c5d-90cd-a2ec0bf094e1",
               "type": "string",
-              "value": "Atraviesan 3 enemigos más; +30% de daño por enemigo atravesado (máx. +120%)"
+              "value": "Atraviesan 2 enemigos más; +30% de daño por enemigo atravesado (máx. +60%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "5191a31b-f748-4af2-b187-af63c64c0e7d",
               "type": "string",
-              "value": "Atraviesan 4 enemigos más; +35% por enemigo atravesado (máx. +175%)"
+              "value": "Atraviesan 3 enemigos más; +35% por enemigo atravesado (máx. +105%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -25188,19 +25474,19 @@
               "name": "Mejora_CazadorAdaptativo_Nivel1",
               "persistentUuid": "af3f4e9d-16f6-4978-8c08-eb61fea041dc",
               "type": "string",
-              "value": "2 projéteis que perseguem inimigos (120% de dano)"
+              "value": "2 projéteis que perseguem inimigos e atravessam 1 (100% de dano)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel2",
               "persistentUuid": "6ca59894-63c7-4980-8f0b-0a0bbec66999",
               "type": "string",
-              "value": "2 projéteis (135% de dano); ao abater o alvo se dividem em 2 e se dispersam (40% de dano)"
+              "value": "2 projéteis (110% de dano); ao abater o alvo se dividem em 2 e se dispersam (40% de dano)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nivel3",
               "persistentUuid": "cb2e1414-62d1-4ced-8aff-c05d0ca9562e",
               "type": "string",
-              "value": "2 projéteis potentes (190% de dano) que atravessam 1 inimigo adicional (soma com Perfuração Infernal); ao abater o alvo se dividem em 3 (50% de dano)"
+              "value": "3 projéteis (120% de dano) que atravessam 2 inimigos (soma com Perfuração Infernal); ao abater o alvo se dividem em 3 (50% de dano)"
             },
             {
               "name": "Mejora_CazadorAdaptativo_Nombre",
@@ -25428,13 +25714,13 @@
               "name": "Mejora_HojasHades_Descripcion",
               "persistentUuid": "92bc008b-65ac-46fe-adc6-827b88c1fbcd",
               "type": "string",
-              "value": "Lâminas de energia que giram ao seu redor, causam dano ao contato e destroem balas inimigas"
+              "value": "Lâminas de energia que giram ao seu redor e causam dano ao contato"
             },
             {
               "name": "Mejora_HojasHades_Nivel1",
               "persistentUuid": "ae3fe1c3-896b-428a-b7a2-ea38b31bf33d",
               "type": "string",
-              "value": "2 lâminas giram ao seu redor, causam dano aos inimigos que tocam (60% de dano) e destroem balas inimigas"
+              "value": "2 lâminas giram ao seu redor e causam dano aos inimigos que tocam (60% de dano)"
             },
             {
               "name": "Mejora_HojasHades_Nivel2",
@@ -25542,19 +25828,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "97d31728-867b-48b5-8282-0b7d7c8d9f86",
               "type": "string",
-              "value": "Seus tiros atravessam mais 2 inimigos. Cada inimigo atravessado aumenta o dano em 25% (máx. +100%)"
+              "value": "Seus tiros atravessam mais 1 inimigo; +25% de dano ao atravessá-lo"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "f07dfd51-e792-49be-8494-a397310caa80",
               "type": "string",
-              "value": "Atravessam mais 3 inimigos; +30% de dano por inimigo atravessado (máx. +120%)"
+              "value": "Atravessam mais 2 inimigos; +30% de dano por inimigo atravessado (máx. +60%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "c293c9c6-85cb-4c03-8e94-ac6cbb20aea7",
               "type": "string",
-              "value": "Atravessam mais 4 inimigos; +35% por inimigo atravessado (máx. +175%)"
+              "value": "Atravessam mais 3 inimigos; +35% por inimigo atravessado (máx. +105%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -26431,7 +26717,13 @@
                           "name": "Color",
                           "persistentUuid": "b712639b-be83-43ee-8efb-69ad6324bb26",
                           "type": "string",
-                          "value": "85;85;105"
+                          "value": "60;60;78"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "0fd824d3-5579-4acb-9bc1-4338453d5ea2",
+                          "type": "number",
+                          "value": 0.9
                         }
                       ]
                     },
@@ -26444,7 +26736,13 @@
                           "name": "Color",
                           "persistentUuid": "6d125c76-01b9-4de2-8272-5c962fc4cc11",
                           "type": "string",
-                          "value": "170;170;180"
+                          "value": "215;215;225"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "6a8ad461-467b-44da-aef4-b5a6611dde51",
+                          "type": "number",
+                          "value": 1
                         }
                       ]
                     },
@@ -26458,6 +26756,12 @@
                           "persistentUuid": "691cd20e-b643-4af4-90ac-ed64e94149c2",
                           "type": "string",
                           "value": "255;255;255"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "51a28747-d34e-4002-a249-f389b467ebcf",
+                          "type": "number",
+                          "value": 1.15
                         }
                       ]
                     },
@@ -30061,6 +30365,12 @@
               "type": "structure",
               "children": [
                 {
+                  "name": "EscalaEstado",
+                  "persistentUuid": "6acf1055-998a-488a-bd77-205518305c00",
+                  "type": "number",
+                  "value": 1
+                },
+                {
                   "name": "Indicador",
                   "persistentUuid": "18589886-ce82-4995-8a75-a357bd4f8b81",
                   "type": "number",
@@ -30075,7 +30385,22 @@
               ]
             }
           ],
-          "effects": [],
+          "effects": [
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "EstadoBrillo",
+              "doubleParameters": {
+                "distance": 14,
+                "innerStrength": 0,
+                "outerStrength": 3.5
+              },
+              "stringParameters": {
+                "color": "255;205;90"
+              },
+              "booleanParameters": {}
+            }
+          ],
           "behaviors": [
             {
               "name": "Tween",
@@ -37054,7 +37379,7 @@
               "name": "RaizDragon"
             },
             {
-              "name": "Polilla_Espiral"
+              "name": "OjoDelBosque"
             },
             {
               "name": "EnemigoDorado"
@@ -37330,7 +37655,7 @@
               "name": "Flor_Explosiva"
             },
             {
-              "name": "Polilla_Espiral"
+              "name": "OjoDelBosque"
             }
           ]
         },
@@ -40985,6 +41310,74 @@
                                   "persistentUuid": "fbb7b23c-7390-4f5f-93b4-0568303dbeaa",
                                   "type": "number",
                                   "value": 55
+                                }
+                              ]
+                            },
+                            {
+                              "folded": true,
+                              "name": "Semilla",
+                              "persistentUuid": "4c22b1fb-6ab6-4e82-be63-fa2fc0a457eb",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Activa",
+                                  "persistentUuid": "f2a722e4-082e-48c9-9f02-73a282b152c8",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "ColorB",
+                                  "persistentUuid": "90122feb-0219-4778-9ff4-2c89ab1f4cf2",
+                                  "type": "number",
+                                  "value": 120
+                                },
+                                {
+                                  "name": "ColorG",
+                                  "persistentUuid": "547d882f-ebee-4941-83b6-120041777a62",
+                                  "type": "number",
+                                  "value": 230
+                                },
+                                {
+                                  "name": "ColorR",
+                                  "persistentUuid": "4897ef28-5546-4fea-bddf-cad46344df31",
+                                  "type": "number",
+                                  "value": 255
+                                },
+                                {
+                                  "name": "Intensidad",
+                                  "persistentUuid": "838e1ea1-3ba3-4c41-b43d-542492402318",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Limitable",
+                                  "persistentUuid": "3249474d-ad8c-490f-98f1-0891322c8644",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Parpadea",
+                                  "persistentUuid": "3e62e9f2-349a-47af-9c85-02d88a0d38be",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "ParpadeoAmplitud",
+                                  "persistentUuid": "ffad6856-2cd9-44e7-b945-285a0f341aed",
+                                  "type": "number",
+                                  "value": 12
+                                },
+                                {
+                                  "name": "ParpadeoVelocidad",
+                                  "persistentUuid": "c1931e89-c6b4-4e9a-9dfa-399061ffbcc9",
+                                  "type": "number",
+                                  "value": 7
+                                },
+                                {
+                                  "name": "Radio",
+                                  "persistentUuid": "aa50306a-001e-422d-8d9d-e6d4cbd35807",
+                                  "type": "number",
+                                  "value": 50
                                 }
                               ]
                             }
@@ -45132,7 +45525,7 @@
                               "name": "Intervalo",
                               "persistentUuid": "af6d31d0-52bb-4711-831d-d3e26fcbe35c",
                               "type": "number",
-                              "value": 1.2
+                              "value": 1.0
                             },
                             {
                               "name": "IntervaloBusqueda",
@@ -45274,13 +45667,13 @@
                                       "name": "MultDano",
                                       "persistentUuid": "edc92fb8-5bab-4267-bf0a-6389de9fde0c",
                                       "type": "number",
-                                      "value": 0.8
+                                      "value": 1.0
                                     },
                                     {
                                       "name": "PerforacionExtra",
                                       "persistentUuid": "36035aec-1066-4acf-a837-661edc1bb31e",
                                       "type": "number",
-                                      "value": 0
+                                      "value": 1
                                     },
                                     {
                                       "name": "ProbExplosion",
@@ -45406,19 +45799,19 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "d063e7f2-4d95-4edf-b54b-6ef9cac28e8e",
                                       "type": "number",
-                                      "value": 0.25
+                                      "value": 0.4
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "df99d9f7-f5d9-4a1a-991b-9ce6bdf2d21c",
                                       "type": "number",
-                                      "value": 0.9
+                                      "value": 1.1
                                     },
                                     {
                                       "name": "PerforacionExtra",
                                       "persistentUuid": "37c6f569-4f77-4a80-bccd-70688d85e334",
                                       "type": "number",
-                                      "value": 0
+                                      "value": 1
                                     },
                                     {
                                       "name": "ProbExplosion",
@@ -45448,7 +45841,7 @@
                                       "name": "Cantidad",
                                       "persistentUuid": "08bed156-f978-4c84-a3fe-735d0132a31c",
                                       "type": "number",
-                                      "value": 2
+                                      "value": 3
                                     },
                                     {
                                       "name": "CentralAlcance",
@@ -45544,19 +45937,19 @@
                                       "name": "DivisionMultDano",
                                       "persistentUuid": "423b706a-f7f3-4fa8-99a7-8f7ea23d728c",
                                       "type": "number",
-                                      "value": 0.3
+                                      "value": 0.5
                                     },
                                     {
                                       "name": "MultDano",
                                       "persistentUuid": "12bd2aae-1ef4-4693-8f9c-fd04fb866e45",
                                       "type": "number",
-                                      "value": 1.1
+                                      "value": 1.2
                                     },
                                     {
                                       "name": "PerforacionExtra",
                                       "persistentUuid": "61f592d6-00c8-4766-8624-d62efaec8324",
                                       "type": "number",
-                                      "value": 1
+                                      "value": 2
                                     },
                                     {
                                       "name": "ProbExplosion",
@@ -46749,7 +47142,7 @@
                         },
                         {
                           "folded": true,
-                          "name": "Polilla_Espiral",
+                          "name": "OjoDelBosque",
                           "persistentUuid": "48f172b6-7fa3-49bc-918d-22a9df9c8fe4",
                           "type": "structure",
                           "children": [
@@ -46973,7 +47366,7 @@
                               "name": "TipoProyectil",
                               "persistentUuid": "26c88706-7045-4c57-9a2c-edbad0154f0b",
                               "type": "string",
-                              "value": "PolvoLuminoso"
+                              "value": "Semilla"
                             }
                           ]
                         },
@@ -51931,6 +52324,12 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "Bloquea",
+                                      "persistentUuid": "b9d057ba-e8e3-4c31-b4f6-2feb9fcc7e8b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "Cantidad",
                                       "persistentUuid": "857c9f6a-5a0e-4711-8c51-0be468a9562d",
                                       "type": "number",
@@ -51966,6 +52365,12 @@
                                   "persistentUuid": "d7c2899d-1e36-4ba5-b914-dbc1f798438e",
                                   "type": "structure",
                                   "children": [
+                                    {
+                                      "name": "Bloquea",
+                                      "persistentUuid": "cc2a9e95-ca22-47e5-8048-9afcc43faad6",
+                                      "type": "number",
+                                      "value": 0
+                                    },
                                     {
                                       "name": "Cantidad",
                                       "persistentUuid": "c6d35f49-4ada-4e14-8342-539deb0f3055",
@@ -52003,6 +52408,12 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "Bloquea",
+                                      "persistentUuid": "75b5572f-835d-4028-8ba5-3d5de0d0b2d4",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "Cantidad",
                                       "persistentUuid": "2fec8d30-009e-4bcb-9dea-4128fd9bab4c",
                                       "type": "number",
@@ -52038,6 +52449,12 @@
                                   "persistentUuid": "81445935-b0f4-478e-b3f5-cd8b672beec6",
                                   "type": "structure",
                                   "children": [
+                                    {
+                                      "name": "Bloquea",
+                                      "persistentUuid": "b097b433-4b79-40f3-86d4-9a9f6889257f",
+                                      "type": "number",
+                                      "value": 1
+                                    },
                                     {
                                       "name": "Cantidad",
                                       "persistentUuid": "4c401d70-f6fc-401f-93fa-c27e590dde07",
@@ -52681,7 +53098,7 @@
                                       "name": "PotenciaMaxCargas",
                                       "persistentUuid": "5f34c0b9-8109-4c97-806d-d6e2aa5d209f",
                                       "type": "number",
-                                      "value": 4
+                                      "value": 1
                                     },
                                     {
                                       "name": "PotenciaPorPerforacion",
@@ -52693,7 +53110,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "43dfcb3a-833a-4e05-8257-ca3b02923e04",
                                       "type": "number",
-                                      "value": 2
+                                      "value": 1
                                     }
                                   ]
                                 },
@@ -52706,7 +53123,7 @@
                                       "name": "PotenciaMaxCargas",
                                       "persistentUuid": "f765cfe4-b0a8-4b23-8c51-11c39b20a334",
                                       "type": "number",
-                                      "value": 4
+                                      "value": 2
                                     },
                                     {
                                       "name": "PotenciaPorPerforacion",
@@ -52718,7 +53135,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "2006ee27-b932-44db-9dc6-956e201bbc77",
                                       "type": "number",
-                                      "value": 3
+                                      "value": 2
                                     }
                                   ]
                                 },
@@ -52731,7 +53148,7 @@
                                       "name": "PotenciaMaxCargas",
                                       "persistentUuid": "0459fc01-b257-4806-a5a5-c38bfc022760",
                                       "type": "number",
-                                      "value": 5
+                                      "value": 3
                                     },
                                     {
                                       "name": "PotenciaPorPerforacion",
@@ -52743,7 +53160,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "9f3bfb19-8a80-43dc-be39-fa058ca3aaa0",
                                       "type": "number",
-                                      "value": 4
+                                      "value": 3
                                     }
                                   ]
                                 }
@@ -52820,7 +53237,7 @@
                               "name": "Valor",
                               "persistentUuid": "cd848a0d-5b9c-4b4d-93b8-1ac586b0202b",
                               "type": "number",
-                              "value": 2
+                              "value": 1
                             }
                           ]
                         },
@@ -55064,7 +55481,7 @@
                               "name": "Aceleracion",
                               "persistentUuid": "16c4ee80-4bb1-4f48-b1df-5acf6a18b857",
                               "type": "number",
-                              "value": -480
+                              "value": 0
                             },
                             {
                               "name": "Animacion",
@@ -55168,7 +55585,7 @@
                               "name": "VidaUtil",
                               "persistentUuid": "8dc59c23-9142-4dd7-9ce3-c870f3fcefb7",
                               "type": "number",
-                              "value": 2
+                              "value": 0
                             }
                           ]
                         },
@@ -55758,6 +56175,124 @@
                               "value": 0
                             }
                           ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "Semilla",
+                          "persistentUuid": "ee2cc41f-90cb-4275-85ed-908bec681d9a",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Aceleracion",
+                              "persistentUuid": "1e93c230-ebb0-4c0b-bcef-c570ba3aa747",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Animacion",
+                              "persistentUuid": "35133930-d234-4c90-82bf-fcc5ee1e0b22",
+                              "type": "string",
+                              "value": "Semilla"
+                            },
+                            {
+                              "name": "AnimacionImpacto",
+                              "persistentUuid": "f65c136f-526d-4e4c-a984-65036223807b",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Atravesar",
+                              "persistentUuid": "90997e92-430b-4028-93d6-a7eabbd74b04",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Bloqueable",
+                              "persistentUuid": "427157e8-d7ae-4362-a067-ee3c9ebe0e6b",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Escala",
+                              "persistentUuid": "b91febd7-b6de-45d1-b3da-8a7c4c48c2ef",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Giro",
+                              "persistentUuid": "21e1e14c-634a-4d03-b452-f6b185067981",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Inofensivo",
+                              "persistentUuid": "670782d4-3217-40c7-8f2b-cd7f280bddda",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Margen",
+                              "persistentUuid": "10f69a97-71ae-4f89-8f40-634929213a4e",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MultDano",
+                              "persistentUuid": "2b1acb3d-b253-49b4-abbc-fad54acf6283",
+                              "type": "number",
+                              "value": 0.6
+                            },
+                            {
+                              "folded": true,
+                              "name": "Ruptura",
+                              "persistentUuid": "6e81be1f-e883-4d96-890d-0f6b3d8c33ef",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Apuntado",
+                                  "persistentUuid": "2d48532f-e2bf-454c-8a77-5ca44954f738",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Cantidad",
+                                  "persistentUuid": "21103f29-3df7-4826-b646-5e1e68282779",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Cono",
+                                  "persistentUuid": "44252eed-77d3-45e7-8666-c7d374850cf9",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Edad",
+                                  "persistentUuid": "8bd4ce6a-c27f-4132-804e-37cbcc7d01bd",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "TipoHijo",
+                                  "persistentUuid": "99fd1f53-f5d7-4226-9fdd-88c9ae1f21c0",
+                                  "type": "string",
+                                  "value": ""
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "97092638-af86-4350-ba6e-9b1381264e26",
+                              "type": "number",
+                              "value": 260
+                            },
+                            {
+                              "name": "VidaUtil",
+                              "persistentUuid": "01322c8f-0d37-451a-bcfb-fe8e95035a6b",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
                         }
                       ]
                     },
@@ -56007,6 +56542,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "e803769d-9162-492d-b149-205ae3624370",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "0661e135-ae2d-491b-b7d9-a8e9714dddac",
                                       "type": "number",
@@ -56030,6 +56571,12 @@
                                       "persistentUuid": "9ea4afec-bd1a-4a25-8dd7-9db9ac3135f3",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "074e924f-a4fd-4051-a08e-f2e4c73e786b",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56057,6 +56604,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "a7d58f06-4fe4-4390-8e08-4b7fceb5e5c0",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "cb22a825-4d6a-4fd6-9160-46a8638e8383",
                                       "type": "number",
@@ -56080,6 +56633,12 @@
                                       "persistentUuid": "23bd0e98-d9b6-4923-8eda-87b63f51cd7b",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "cb8bec98-8fc0-4906-9288-59cc1ebec810",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56118,6 +56677,242 @@
                           ]
                         },
                         {
+                          "name": "CruzHexapteros",
+                          "persistentUuid": "bcf80632-a9e0-4658-ab69-9cfe19724d0a",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "c0ad06f6-751f-4ca8-84f5-5c2684c386b1",
+                              "type": "number",
+                              "value": 200
+                            },
+                            {
+                              "name": "Miembros",
+                              "persistentUuid": "72adaf30-854f-4c6e-a9fa-0b72a4f4d709",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "persistentUuid": "7fdac8b3-4bf9-402c-ad92-60badae59e7e",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "8b618171-86b2-465d-b818-c77701be570f",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "7a4fb0c4-a2cd-40cc-869d-c83d5d6a49a8",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "dbf81678-3c11-42ba-b852-c747c35a9063",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "39d74251-2515-42e5-a1dd-7e8503826bb2",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "dc99cf11-5f0f-43b3-978d-57254a5dd75d",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "32452fbf-b3c4-4080-b44d-349548efd2b0",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "469cdb3a-2065-42bb-b056-f51294825f84",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "03c66de9-f81a-4bb0-a11b-01db1cee9fca",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "f2e739ae-2c47-4984-9ee8-fad7d2b03d6b",
+                                      "type": "number",
+                                      "value": -110
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "d17d199a-b7dc-4fac-8aab-e57cd0db44e0",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "0e590a14-f480-4792-8505-dfcc659dca67",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "633f1d76-3688-495c-b14e-f770de0ddc6d",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "e4fc051a-5bba-48e3-87df-a12dba930a74",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "d75c9105-bb8d-476e-9d8b-203555ab8de3",
+                                      "type": "number",
+                                      "value": -220
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "c620e573-6d0d-45de-93d7-16ba040e30c1",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "7fca335d-fa08-439b-b5f5-06aa5c41dbe8",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "338088ba-064a-47b6-be0b-1838b18c3170",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "81420582-b247-42f7-9c5c-c398f6218f59",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "78d691f6-6807-4cee-8d2a-8d477f834f7e",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "b516a63d-8548-42dc-a346-a5d8eab44db1",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "8ae006b9-a92a-476c-a516-5683bb0be3b3",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "39e72798-a365-4f37-bbf9-361a73ef1c24",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "829056da-5262-4efd-8a60-0c7fb8862345",
+                                      "type": "number",
+                                      "value": -150
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "bfe4b034-c8a8-4095-800b-86c469801b59",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "3d29a372-1b7a-4483-9703-c1f2acfacabc",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "5e5787ba-7203-4ad8-89a5-3c27d39dfa01",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "77c2bcf4-fec0-4fed-baee-415bd6f00e6e",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "fbca2a31-d06b-418d-95c3-2ee6de513aeb",
+                                      "type": "number",
+                                      "value": -300
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "2dad43f3-b5d0-435b-ba5e-8613077b7044",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "5b9d3623-70cb-4ae6-bf73-66a882fcfe75",
+                              "type": "number",
+                              "value": 70
+                            },
+                            {
+                              "name": "VelocidadX",
+                              "persistentUuid": "19b1f95a-bf29-4fdf-aafc-51103bb75f23",
+                              "type": "number",
+                              "value": 150
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "65690ec0-eae8-41a9-8927-f7a4994b9c54",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "0e325ad1-fa10-434a-9bd7-0d759146ff68",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "YMax",
+                              "persistentUuid": "21bfdd6b-b9ca-4d39-868e-8d050190fff2",
+                              "type": "number",
+                              "value": 320
+                            },
+                            {
+                              "name": "YMin",
+                              "persistentUuid": "9fdf1a8a-d083-4bb6-8b7b-9167b3e65748",
+                              "type": "number",
+                              "value": 200
+                            }
+                          ]
+                        },
+                        {
                           "folded": true,
                           "name": "CunaHexapteros",
                           "persistentUuid": "6dc2acf7-01cd-4ac2-a103-4bc133fe3cd2",
@@ -56147,6 +56942,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "d358931e-c4b8-496e-9b1f-efab024b2dd9",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "75762e0c-2bff-40f5-9245-ae637c095ea1",
                                       "type": "number",
@@ -56170,6 +56971,12 @@
                                       "persistentUuid": "0ecb258a-df67-4b6c-9620-8d478950c4d6",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "8cc504ce-c66e-49e7-9d14-9b95aae4e5db",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56197,6 +57004,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "68724be3-619a-4bd8-a759-557a35b49c7a",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "ccf55180-558c-46ef-998f-cb2c7784f4d9",
                                       "type": "number",
@@ -56222,6 +57035,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "728c49c7-0de8-417f-85f1-c0ac13dea376",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "5a7515ac-3971-45af-8808-8af67580a0dc",
                                       "type": "number",
@@ -56245,6 +57064,12 @@
                                       "persistentUuid": "f212e94b-4b09-4439-acec-6efd45aa597a",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "54919d80-7f87-4a72-8e05-26dc1ab2fd37",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56312,6 +57137,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "ee4a98db-30e2-45dc-9ef4-0f9c3f983e8b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "ebcec24e-8de5-45ff-a2e4-28a3f47ec5a7",
                                       "type": "number",
@@ -56335,6 +57166,12 @@
                                       "persistentUuid": "fddd6b5c-676e-4abc-a989-5278984f1172",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "57ba74da-54b1-4084-82e9-279e6ccae8fd",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56362,6 +57199,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "5d69eb7b-0077-4715-ba98-92f549066eab",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "7b0d1ed8-69d9-4c27-a212-52e55200b11b",
                                       "type": "number",
@@ -56385,6 +57228,12 @@
                                       "persistentUuid": "4af38d57-35f0-4bb2-896a-e7ea0e53e895",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "42ad1ecf-f323-4f88-a067-f1d4f8ee07cd",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56434,12 +57283,6 @@
                               "value": 0
                             },
                             {
-                              "name": "Lateral",
-                              "persistentUuid": "a584fe84-c346-4e00-95b5-73dc5da123e8",
-                              "type": "number",
-                              "value": 1
-                            },
-                            {
                               "name": "Miembros",
                               "persistentUuid": "002f8986-c947-4a1a-98a0-ef33444519de",
                               "type": "array",
@@ -56453,6 +57296,12 @@
                                       "persistentUuid": "3c45a814-dd0b-4389-8dfc-1bfa316c0c7e",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "30755ddf-f3f0-4e92-b16d-6aeaeb567c5b",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56479,6 +57328,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "7107ad4e-e728-471c-a792-b12e77e84d8d",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "d8fec92c-3338-479f-b045-3c57943f03a4",
                                       "type": "number",
@@ -56501,6 +57356,12 @@
                                       "persistentUuid": "11accab1-7528-47c6-aa72-7791cf306f5c",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "a4c2a9dd-1eb7-403d-9385-f415a1654798",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56527,6 +57388,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "4b5ff894-4a20-4447-895d-5b4a88d945dc",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "3bace15a-1c35-49a0-92d7-5c69c6f7baa1",
                                       "type": "number",
@@ -56549,6 +57416,12 @@
                                       "persistentUuid": "58399992-2caf-4188-b5cf-ce1773ae7e8b",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "ab7fee36-6da8-49fc-a711-1ae95dff6442",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56605,6 +57478,212 @@
                           ]
                         },
                         {
+                          "name": "EmboscadaHexapteros",
+                          "persistentUuid": "ffc40a3c-7568-47a7-baca-41d9998cb85b",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "9837f343-201c-4a5a-b89a-8ea2e01b1f6e",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "Miembros",
+                              "persistentUuid": "8eaba743-13c9-4f8f-862b-6feac61d941c",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "persistentUuid": "439a4700-4d69-4287-af3a-46eee489f07a",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "a540934d-fe3d-4131-b5bf-fec6e7a4775b",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "07087371-e623-442d-a18b-9293e1a8d277",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "55a1f6e9-7cf0-444a-9318-99dd3787aaf2",
+                                      "type": "number",
+                                      "value": -150
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "fe5247e2-270d-4205-8507-e501e9657549",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "308cdbcc-7fd6-4896-b211-024116227c0d",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "176d4628-cc88-416a-89cb-3976e76f1087",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "37d0752f-3672-49a5-a0a5-a23c737db84a",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "8850d74b-7374-4ab4-8fef-54aeff3f39c1",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "c04998d8-b7a8-4a79-8420-1c36bc1a4b54",
+                                      "type": "number",
+                                      "value": -60
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "19d75ff1-be67-4892-b72e-24e98b9e8fc0",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "fb74d6b2-53bd-46ac-a8ee-e626627c8631",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "b3588460-0781-4e57-93ab-e783334f0349",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "2e38813e-7c87-43f5-bd44-4bfa56a62216",
+                                      "type": "number",
+                                      "value": 150
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "64fe7ec3-a776-4d79-8e69-4be62c8ab05e",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "282d335e-d48a-483a-9600-901aa83cf2af",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "b923e2e4-a809-467c-a196-d2f64b8a20d6",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "9c8e3952-8b7e-4196-897b-b17e0df1a6ad",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "c6319a13-c8b7-496b-b878-e5cb3040faa1",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "32677957-3b0d-4d84-8071-129bbfd44877",
+                                      "type": "number",
+                                      "value": 200
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "8b425097-6227-40df-8e9b-f0eb5bc85f25",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "1ab14981-8185-4c78-8d2f-ad8c6797ff25",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "4a1e0326-303f-4ff5-9a06-71eab3829db2",
+                                      "type": "number",
+                                      "value": -1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "dea6351e-f20e-43d3-8c3b-6f26f16eed10",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "db8ee97c-ea32-461d-9d04-26944af09450",
+                                      "type": "number",
+                                      "value": 200
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "da795ea4-c5ea-44e8-808a-9f17a25a4665",
+                              "type": "number",
+                              "value": 65
+                            },
+                            {
+                              "name": "VelocidadX",
+                              "persistentUuid": "8d1ee2b5-3aef-4198-ad88-9ce35bea31d6",
+                              "type": "number",
+                              "value": 140
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "dbfd5f34-8ea9-463b-88ad-ba6bfc7c9c05",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "9e84db96-0b68-4480-8748-c8354b24e1af",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "YMax",
+                              "persistentUuid": "0c357f6e-1a64-41a1-8fae-7c82920a0e34",
+                              "type": "number",
+                              "value": 300
+                            },
+                            {
+                              "name": "YMin",
+                              "persistentUuid": "4e9946b6-d566-4a16-aac9-e696b020d0cf",
+                              "type": "number",
+                              "value": 180
+                            }
+                          ]
+                        },
+                        {
                           "name": "EscaleraLateral",
                           "persistentUuid": "19c12ae2-26b1-45fa-a8da-71ae48798271",
                           "type": "structure",
@@ -56614,12 +57693,6 @@
                               "persistentUuid": "b11fa3a6-a15d-4686-8b4d-05235d44533f",
                               "type": "number",
                               "value": 0
-                            },
-                            {
-                              "name": "Lateral",
-                              "persistentUuid": "bd219241-14c6-43c5-b870-90de8fc671a6",
-                              "type": "number",
-                              "value": 1
                             },
                             {
                               "name": "Miembros",
@@ -56635,6 +57708,12 @@
                                       "persistentUuid": "72beae58-446e-49b8-beb9-d53bc124f112",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "6c5dc6a5-5461-4e07-9c83-b71ab321f2ae",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56661,6 +57740,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "331d4210-c2c9-435e-9c75-b401892b20a1",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "91c4e98f-f3da-4112-8a11-d648c52bfb80",
                                       "type": "number",
@@ -56685,6 +57770,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "57c7adbd-c790-4eee-8339-5e1606f3e2b7",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "19ad5bce-4a05-4ccd-9695-ba8760e07da8",
                                       "type": "number",
@@ -56707,6 +57798,12 @@
                                       "persistentUuid": "b03f7078-5724-40bb-8742-70f68f395bce",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "aac07050-5e94-4ee0-8013-b0e5cefb711a",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56792,6 +57889,12 @@
                                       "value": "Abrojo_Alfa"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "c00fa438-2307-4fb2-8a94-ac54e95a9d9b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "8a1719c3-ba9f-44f0-b50b-795aab209d89",
                                       "type": "number",
@@ -56817,6 +57920,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "2131d1c1-9038-4f32-be2f-9e1a09c88b89",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "cdada962-9f03-4b77-be6d-49750eb53346",
                                       "type": "number",
@@ -56840,6 +57949,12 @@
                                       "persistentUuid": "1fdbfa2d-d422-4992-8168-2a4f466d82aa",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "e74b9614-db6e-4a5c-8bfc-052ba6e802f1",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56889,12 +58004,6 @@
                               "value": 0
                             },
                             {
-                              "name": "Lateral",
-                              "persistentUuid": "66406cc5-3440-4f72-9fa7-8989d8f53ff9",
-                              "type": "number",
-                              "value": 1
-                            },
-                            {
                               "name": "Miembros",
                               "persistentUuid": "374336ec-ba2f-466b-abfd-ce64a74f4c98",
                               "type": "array",
@@ -56908,6 +58017,12 @@
                                       "persistentUuid": "da4f4112-467c-43a0-964a-5e85dcda95d6",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "0377c402-f5c2-4461-9924-2454299ed581",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -56934,6 +58049,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "94700721-e7a5-4da6-9965-2ac29c1ee9c2",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "9feda09b-385e-4f6d-9008-ec49148e9be9",
                                       "type": "number",
@@ -56958,6 +58079,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "7fd68ea6-d8f4-4eb7-8994-0bf01ddb4203",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "df5c162f-dc9b-4c4d-b410-3f47df130d83",
                                       "type": "number",
@@ -56980,6 +58107,12 @@
                                       "persistentUuid": "6b9740f0-5262-47b3-b1a1-ac58d174ab41",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "5c767ddf-6406-4e72-8e72-57ea997ae5ec",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57065,6 +58198,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "3e921779-151b-4046-aaa2-cda98b3765f2",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "352d0302-0b58-4247-9151-623dbd80a30c",
                                       "type": "number",
@@ -57088,6 +58227,12 @@
                                       "persistentUuid": "a9fc4a60-6784-405d-8018-b10efec33825",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "cb293c88-73d5-4533-b3e9-576f1b69039d",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57115,6 +58260,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "abf7695c-b249-4d12-b2fe-9b3fc270639c",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "ea4072a6-9812-49de-8abb-bd6b1d41c6bc",
                                       "type": "number",
@@ -57138,6 +58289,12 @@
                                       "persistentUuid": "b4773d5c-9004-4b74-a8f8-551b80757508",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "8e0d59f7-1c20-4cd7-a482-4a7fb71fd080",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57205,6 +58362,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "335cab0c-6df4-4d61-86ee-9fb49ec6f073",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "e2ee7051-27df-4606-94d8-00363ee67348",
                                       "type": "number",
@@ -57228,6 +58391,12 @@
                                       "persistentUuid": "b3cd1162-22b7-42fd-a525-771432cba544",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "e9058a4e-683c-40a0-837d-7ed35355723a",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57255,6 +58424,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "cffe18c2-c3fd-4302-94f9-d9232f406764",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "b802e0aa-62de-4b3a-8eb0-6c554eba8c57",
                                       "type": "number",
@@ -57278,6 +58453,12 @@
                                       "persistentUuid": "690cb678-451b-4930-a4ca-cf34f498f07f",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "626f2b64-10be-484c-a85a-44c09a7d0870",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57345,6 +58526,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "257eeaad-fb69-46ee-b620-0dec6316ce1b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "d54f4c7b-46b6-49aa-96e1-86aaad767aeb",
                                       "type": "number",
@@ -57368,6 +58555,12 @@
                                       "persistentUuid": "3b20d935-b892-4e1d-abd5-c89cc79686ec",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "ee61aa82-fdd4-448d-8c8b-6c59f7d47a90",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -57406,6 +58599,242 @@
                           ]
                         },
                         {
+                          "name": "TenazaHexapteros",
+                          "persistentUuid": "59b67be6-6586-4503-9335-4b1d8f42b11e",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "b496afb2-72d6-4056-bd76-b300deaabde5",
+                              "type": "number",
+                              "value": 300
+                            },
+                            {
+                              "name": "Miembros",
+                              "persistentUuid": "94470105-ad71-4840-ace3-13dbe535e559",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "persistentUuid": "f34f32d7-62bc-491d-8bff-6663bc632996",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "cf751e34-3315-4fe1-8cea-d7b211e12d65",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "197899b5-a624-428e-9a7a-9802a3f6c1ae",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "c9575c30-b451-4433-a6fa-80efb7bbbd89",
+                                      "type": "number",
+                                      "value": -110
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "9d8e14a5-6e6f-4493-bed7-492107fab7d9",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "b2165661-f239-414c-bbf9-4318309f786b",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "c4d28e03-3cc0-45fd-9171-7a9b950dd85d",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "6d22f211-8191-414b-801b-23568961e332",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "b88fee4f-e153-4b52-99e0-6bad4b71218b",
+                                      "type": "number",
+                                      "value": 110
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "94f158f0-1fa9-4bd0-b3d4-4338240df7bc",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "cbfe0dc6-04f1-4bdc-8fd0-fad90e18cb6d",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "1b62b6b3-53ec-4f8d-a750-6d5304c72212",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "8e11e409-1901-4d03-a859-9e3cdc9d7937",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "e8c9b46d-e283-4ff7-b169-9637bd2e20eb",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "0ea77263-fd11-4525-b688-5378639bc44e",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "7c1bed54-980c-49f2-b495-3371df328961",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "0b821782-04fd-48f2-aac6-18819ee99b27",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "d9300fd4-0adc-43ed-970b-5a0e970eabbd",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "55852723-2410-4979-bb90-3b75ea67fb5b",
+                                      "type": "number",
+                                      "value": -140
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "018f40fc-4401-4f5c-b9e1-3af2b370ab62",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "69052177-6bc6-44b9-8e15-f4379116bf02",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "413fdfa4-a6b6-40b9-8cf9-d818063c5862",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "680cb8e2-2acd-443d-bbdb-e3894f728f6b",
+                                      "type": "number",
+                                      "value": -1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "7cd6f896-f95b-4973-9097-38ef5d257d4f",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "b82a7bdf-8eb7-4e44-8d99-18b00d2fbc6c",
+                                      "type": "number",
+                                      "value": 210
+                                    }
+                                  ]
+                                },
+                                {
+                                  "persistentUuid": "da61f07b-e5cb-4365-8341-b6ceb4463a47",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "71de9e9a-4513-405a-849b-a2def29f319c",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "0dfb8a15-b87b-49c7-822a-adea8fc76c69",
+                                      "type": "number",
+                                      "value": -1
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "d360c87b-4948-4b33-b23e-f86f6e0da39a",
+                                      "type": "number",
+                                      "value": -140
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "e99df7b5-2cc8-4256-b852-a2bfffbb09f7",
+                                      "type": "number",
+                                      "value": 210
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "8ca2d691-4a15-4ebd-9489-b3896abe92dc",
+                              "type": "number",
+                              "value": 60
+                            },
+                            {
+                              "name": "VelocidadX",
+                              "persistentUuid": "31c54c27-1a17-4839-8a9f-190234ce94ff",
+                              "type": "number",
+                              "value": 150
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "6be939ea-bc3e-4fdf-8d23-cac01df68df8",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "bad69648-b605-487b-b0c7-24847be330e7",
+                              "type": "number",
+                              "value": 360
+                            },
+                            {
+                              "name": "YMax",
+                              "persistentUuid": "113be48d-af54-4fb0-ae71-6d76914dff1b",
+                              "type": "number",
+                              "value": 260
+                            },
+                            {
+                              "name": "YMin",
+                              "persistentUuid": "69aeb2b6-ba8d-45ab-a284-fa5ab8785eb3",
+                              "type": "number",
+                              "value": 160
+                            }
+                          ]
+                        },
+                        {
                           "folded": true,
                           "name": "TrioHexapteros",
                           "persistentUuid": "0ee6096f-240b-49ac-98f5-1877a2a8a02c",
@@ -57435,6 +58864,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "8c6621d2-4a08-47d1-916b-c7e9a37aebdf",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "30a3215b-ff08-49fe-b7b8-b5f3ac7e8b79",
                                       "type": "number",
@@ -57460,6 +58895,12 @@
                                       "value": "Hexaptero_Esmeralda"
                                     },
                                     {
+                                      "name": "Lateral",
+                                      "persistentUuid": "8b90b96b-d2df-4dca-b653-dea18a55e9c8",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
                                       "name": "OffsetX",
                                       "persistentUuid": "c09f36fd-0d82-4daf-933c-316521fad295",
                                       "type": "number",
@@ -57483,6 +58924,12 @@
                                       "persistentUuid": "f0c8ece2-f6f6-40f2-824e-9848072a5077",
                                       "type": "string",
                                       "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "e33d18ee-6152-496f-b2af-ad45e8d6a148",
+                                      "type": "number",
+                                      "value": 0
                                     },
                                     {
                                       "name": "OffsetX",
@@ -67485,6 +68932,12 @@
                       "value": 0
                     },
                     {
+                      "name": "LateralY",
+                      "persistentUuid": "834d8185-f49e-4056-986c-21029ac1bca0",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "LimitesOk",
                       "persistentUuid": "8a0939d7-343a-4501-bde8-1ef5f8f9d37f",
                       "type": "number",
@@ -67493,6 +68946,12 @@
                     {
                       "name": "Listo",
                       "persistentUuid": "89e72b70-f0de-4564-a55c-f696fcbf1596",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MiembroLado",
+                      "persistentUuid": "4b6a4ba1-a958-4f97-a135-e0265a3b1b90",
                       "type": "number",
                       "value": 0
                     },
@@ -78067,6 +79526,90 @@
                           {
                             "x": 11,
                             "y": 25
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Semilla",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/vfx/Semilla_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 11,
+                            "y": 9
+                          },
+                          {
+                            "x": 21,
+                            "y": 9
+                          },
+                          {
+                            "x": 21,
+                            "y": 23
+                          },
+                          {
+                            "x": 11,
+                            "y": 23
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/vfx/Semilla_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 16,
+                        "y": 16
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 11,
+                            "y": 9
+                          },
+                          {
+                            "x": 21,
+                            "y": 9
+                          },
+                          {
+                            "x": 21,
+                            "y": 23
+                          },
+                          {
+                            "x": 11,
+                            "y": 23
                           }
                         ]
                       ]
@@ -96378,7 +97921,7 @@
         {
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "Polilla_Espiral",
+          "name": "OjoDelBosque",
           "persistentUuid": "8a463467-3d4d-4680-b8ca-fe42bf5f27c5",
           "preScale": 2.5,
           "type": "Sprite",
@@ -104339,7 +105882,7 @@
                     "objectName": "Flor_Explosiva"
                   },
                   {
-                    "objectName": "Polilla_Espiral"
+                    "objectName": "OjoDelBosque"
                   },
                   {
                     "objectName": "Gravitator"
@@ -130442,30 +131985,9 @@
                           },
                           "parameters": [
                             "Grp_Enemigos",
-                            "Comportamientos.Peligro.Activo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
                             "Comportamientos.Peligro.Id",
                             "=",
                             "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Peligros.Activos",
-                            "=",
-                            "max(0, Temporal.Combate.Peligros.Activos - 1)"
                           ]
                         },
                         {
@@ -130477,6 +131999,53 @@
                             "Comportamientos.MarcaPedir",
                             "=",
                             "\"\""
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Comportamientos.Peligro.Activo",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Peligros.Activos",
+                                "=",
+                                "max(0, Temporal.Combate.Peligros.Activos - Count(Grp_Enemigos))"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Comportamientos.Peligro.Activo",
+                                "=",
+                                "0"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -136122,14 +137691,14 @@
                   "colorR": 240,
                   "creationTime": 0,
                   "folded": true,
-                  "name": "Polilla_Espiral IA Completa",
+                  "name": "OjoDelBosque IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
                       "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
-                      "object": "Polilla_Espiral",
+                      "object": "OjoDelBosque",
                       "conditions": [
                         {
                           "type": {
@@ -136146,7 +137715,7 @@
                             "value": "NumberObjectVariable"
                           },
                           "parameters": [
-                            "Polilla_Espiral",
+                            "OjoDelBosque",
                             "Stats.IA.Muriendo",
                             "=",
                             "0"
@@ -136176,7 +137745,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Preparando\""
@@ -136199,7 +137768,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Lado",
                                 "=",
                                 "2 * RandomInRange(0, 1) - 1"
@@ -136215,7 +137784,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Preparando\""
@@ -136238,7 +137807,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Lado",
                                 "=",
                                 "-Temporal.Combate.Polilla.UltimoLado"
@@ -136254,7 +137823,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Preparando\""
@@ -136267,7 +137836,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Sentido",
                                 "=",
                                 "1 - 2 * mod(floor(Temporal.Combate.Polilla.Indice / 2), 2)"
@@ -136278,10 +137847,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.ComportamientoEspecial.Patrulla.CentroX",
                                 "+",
-                                "RandomInRange(-Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Variacion, Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Variacion)"
+                                "RandomInRange(-OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Variacion, OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Variacion)"
                               ]
                             },
                             {
@@ -136289,10 +137858,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.ComportamientoEspecial.Patrulla.CentroY",
                                 "+",
-                                "(mod(Temporal.Combate.Polilla.Indice, 4) - 1.5) * Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Variacion"
+                                "(mod(Temporal.Combate.Polilla.Indice, 4) - 1.5) * OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Variacion"
                               ]
                             },
                             {
@@ -136300,10 +137869,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Fase",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.Lado * 1.5708 + RandomInRange(-50, 50) / 100"
+                                "OjoDelBosque.Stats.IA.Lado * 1.5708 + RandomInRange(-50, 50) / 100"
                               ]
                             },
                             {
@@ -136311,10 +137880,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.TargetX",
                                 "=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.CentroX + Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Radio * sin(Polilla_Espiral.Stats.IA.Fase)"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.CentroX + OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Radio * sin(OjoDelBosque.Stats.IA.Fase)"
                               ]
                             },
                             {
@@ -136322,10 +137891,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.TargetY",
                                 "=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.CentroY + Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.RadioY * sin(2 * Polilla_Espiral.Stats.IA.Fase)"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.CentroY + OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.RadioY * sin(2 * OjoDelBosque.Stats.IA.Fase)"
                               ]
                             },
                             {
@@ -136333,10 +137902,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.InicioX",
                                 "=",
-                                "(Polilla_Espiral.Stats.IA.Lado + 1) / 2 * (ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 40 + Polilla_Espiral.Width()) - Polilla_Espiral.Width() - 20"
+                                "(OjoDelBosque.Stats.IA.Lado + 1) / 2 * (ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 40 + OjoDelBosque.Width()) - OjoDelBosque.Width() - 20"
                               ]
                             },
                             {
@@ -136344,7 +137913,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.InicioY",
                                 "=",
                                 "ConfigGame.Combate.Zona.SpawnY"
@@ -136355,9 +137924,9 @@
                                 "value": "SetX"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.InicioX"
+                                "OjoDelBosque.Stats.IA.InicioX"
                               ]
                             },
                             {
@@ -136365,9 +137934,9 @@
                                 "value": "SetY"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.InicioY"
+                                "OjoDelBosque.Stats.IA.InicioY"
                               ]
                             },
                             {
@@ -136375,7 +137944,7 @@
                                 "value": "SetAngle"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
                                 "0"
                               ]
@@ -136385,7 +137954,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Timer",
                                 "=",
                                 "0"
@@ -136396,7 +137965,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Factor",
                                 "=",
                                 "0"
@@ -136407,7 +137976,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.CiclosHechos",
                                 "=",
                                 "0"
@@ -136418,7 +137987,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.Movimiento.VelocidadX",
                                 "=",
                                 "0"
@@ -136429,7 +137998,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.Movimiento.VelocidadY",
                                 "=",
                                 "0"
@@ -136442,7 +138011,7 @@
                               "parameters": [
                                 "Temporal.Combate.Polilla.UltimoLado",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.Lado"
+                                "OjoDelBosque.Stats.IA.Lado"
                               ]
                             },
                             {
@@ -136460,7 +138029,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Animaciones.Anim",
                                 "=",
                                 "\"Idle\""
@@ -136471,7 +138040,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Entrando\""
@@ -136487,7 +138056,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Entrando\""
@@ -136498,9 +138067,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.Timer",
+                                "OjoDelBosque.Stats.IA.Timer",
                                 "<",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Entrada.Tiempo"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Entrada.Tiempo"
                               ]
                             }
                           ],
@@ -136510,10 +138079,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Factor",
                                 "=",
-                                "min(Polilla_Espiral.Stats.IA.Timer / max(Polilla_Espiral.Stats.ComportamientoEspecial.Entrada.Tiempo, 0.1), 1)"
+                                "min(OjoDelBosque.Stats.IA.Timer / max(OjoDelBosque.Stats.ComportamientoEspecial.Entrada.Tiempo, 0.1), 1)"
                               ]
                             },
                             {
@@ -136521,9 +138090,9 @@
                                 "value": "SetX"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "lerp(Polilla_Espiral.Stats.IA.InicioX, Polilla_Espiral.Stats.IA.TargetX, Polilla_Espiral.Stats.IA.Factor * Polilla_Espiral.Stats.IA.Factor * (3 - 2 * Polilla_Espiral.Stats.IA.Factor))"
+                                "lerp(OjoDelBosque.Stats.IA.InicioX, OjoDelBosque.Stats.IA.TargetX, OjoDelBosque.Stats.IA.Factor * OjoDelBosque.Stats.IA.Factor * (3 - 2 * OjoDelBosque.Stats.IA.Factor))"
                               ]
                             },
                             {
@@ -136531,9 +138100,9 @@
                                 "value": "SetY"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "lerp(Polilla_Espiral.Stats.IA.InicioY, Polilla_Espiral.Stats.IA.TargetY, 1 - (1 - Polilla_Espiral.Stats.IA.Factor) * (1 - Polilla_Espiral.Stats.IA.Factor))"
+                                "lerp(OjoDelBosque.Stats.IA.InicioY, OjoDelBosque.Stats.IA.TargetY, 1 - (1 - OjoDelBosque.Stats.IA.Factor) * (1 - OjoDelBosque.Stats.IA.Factor))"
                               ]
                             }
                           ]
@@ -136546,7 +138115,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Entrando\""
@@ -136557,9 +138126,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.Timer",
+                                "OjoDelBosque.Stats.IA.Timer",
                                 ">=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Entrada.Tiempo"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Entrada.Tiempo"
                               ]
                             }
                           ],
@@ -136569,9 +138138,9 @@
                                 "value": "SetX"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.TargetX"
+                                "OjoDelBosque.Stats.IA.TargetX"
                               ]
                             },
                             {
@@ -136579,9 +138148,9 @@
                                 "value": "SetY"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.TargetY"
+                                "OjoDelBosque.Stats.IA.TargetY"
                               ]
                             },
                             {
@@ -136589,7 +138158,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Timer",
                                 "=",
                                 "0"
@@ -136600,7 +138169,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Factor",
                                 "=",
                                 "1"
@@ -136611,10 +138180,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.EsperaAtaque",
                                 "=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.TiempoEspera + RandomInRange(0, Polilla_Espiral.Stats.ComportamientoEspecial.VariacionTiempo * 100) / 100"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.TiempoEspera + RandomInRange(0, OjoDelBosque.Stats.ComportamientoEspecial.VariacionTiempo * 100) / 100"
                               ]
                             },
                             {
@@ -136622,7 +138191,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Patrullando\""
@@ -136638,7 +138207,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Patrullando\""
@@ -136651,10 +138220,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Factor",
                                 "=",
-                                "lerp(Polilla_Espiral.Stats.IA.Factor, 1, min(Temporal.Combate.Tiempo.Delta * 3, 1))"
+                                "lerp(OjoDelBosque.Stats.IA.Factor, 1, min(Temporal.Combate.Tiempo.Delta * 3, 1))"
                               ]
                             }
                           ]
@@ -136667,7 +138236,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Aviso\""
@@ -136680,10 +138249,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Factor",
                                 "=",
-                                "lerp(Polilla_Espiral.Stats.IA.Factor, 0, min(Temporal.Combate.Tiempo.Delta * 6, 1))"
+                                "lerp(OjoDelBosque.Stats.IA.Factor, 0, min(Temporal.Combate.Tiempo.Delta * 6, 1))"
                               ]
                             }
                           ]
@@ -136696,7 +138265,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "!=",
                                 "\"Preparando\""
@@ -136707,7 +138276,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "!=",
                                 "\"Entrando\""
@@ -136718,7 +138287,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "!=",
                                 "\"Retirando\""
@@ -136731,10 +138300,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.Movimiento.VelocidadX",
                                 "=",
-                                "cos(Polilla_Espiral.Stats.IA.Fase) * Polilla_Espiral.Stats.Movimiento.VelocidadBase * Polilla_Espiral.Stats.IA.Sentido * Polilla_Espiral.Stats.IA.Factor"
+                                "cos(OjoDelBosque.Stats.IA.Fase) * OjoDelBosque.Stats.Movimiento.VelocidadBase * OjoDelBosque.Stats.IA.Sentido * OjoDelBosque.Stats.IA.Factor"
                               ]
                             },
                             {
@@ -136742,10 +138311,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.Movimiento.VelocidadY",
                                 "=",
-                                "2 * Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.RadioY * cos(2 * Polilla_Espiral.Stats.IA.Fase) * Polilla_Espiral.Stats.Movimiento.VelocidadBase / max(Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Radio, 1) * Polilla_Espiral.Stats.IA.Sentido * Polilla_Espiral.Stats.IA.Factor"
+                                "2 * OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.RadioY * cos(2 * OjoDelBosque.Stats.IA.Fase) * OjoDelBosque.Stats.Movimiento.VelocidadBase / max(OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Radio, 1) * OjoDelBosque.Stats.IA.Sentido * OjoDelBosque.Stats.IA.Factor"
                               ]
                             },
                             {
@@ -136753,9 +138322,9 @@
                                 "value": "SetX"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "+",
-                                "Polilla_Espiral.Stats.Movimiento.VelocidadX * Temporal.Combate.Tiempo.Delta"
+                                "OjoDelBosque.Stats.Movimiento.VelocidadX * Temporal.Combate.Tiempo.Delta"
                               ]
                             },
                             {
@@ -136763,9 +138332,9 @@
                                 "value": "SetY"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "+",
-                                "Polilla_Espiral.Stats.Movimiento.VelocidadY * Temporal.Combate.Tiempo.Delta"
+                                "OjoDelBosque.Stats.Movimiento.VelocidadY * Temporal.Combate.Tiempo.Delta"
                               ]
                             },
                             {
@@ -136773,10 +138342,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Fase",
                                 "+",
-                                "Polilla_Espiral.Stats.IA.Sentido * Polilla_Espiral.Stats.IA.Factor * Polilla_Espiral.Stats.Movimiento.VelocidadBase / max(Polilla_Espiral.Stats.ComportamientoEspecial.Patrulla.Radio, 1) * Temporal.Combate.Tiempo.Delta"
+                                "OjoDelBosque.Stats.IA.Sentido * OjoDelBosque.Stats.IA.Factor * OjoDelBosque.Stats.Movimiento.VelocidadBase / max(OjoDelBosque.Stats.ComportamientoEspecial.Patrulla.Radio, 1) * Temporal.Combate.Tiempo.Delta"
                               ]
                             },
                             {
@@ -136784,9 +138353,9 @@
                                 "value": "SetAngle"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
-                                "clamp(Polilla_Espiral.Stats.Movimiento.VelocidadX * 0.05, -8, 8)"
+                                "clamp(OjoDelBosque.Stats.Movimiento.VelocidadX * 0.05, -8, 8)"
                               ]
                             }
                           ]
@@ -136799,7 +138368,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Patrullando\""
@@ -136810,9 +138379,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.Timer",
+                                "OjoDelBosque.Stats.IA.Timer",
                                 ">=",
-                                "Polilla_Espiral.Stats.IA.EsperaAtaque"
+                                "OjoDelBosque.Stats.IA.EsperaAtaque"
                               ]
                             },
                             {
@@ -136820,9 +138389,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.CiclosHechos",
+                                "OjoDelBosque.Stats.IA.CiclosHechos",
                                 "<",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Ciclos"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Ciclos"
                               ]
                             },
                             {
@@ -136844,7 +138413,7 @@
                               "parameters": [
                                 "Temporal.Combate.Polilla.ProximoAtaque",
                                 "=",
-                                "Temporal.Partida.Tiempo.Reloj + Polilla_Espiral.Stats.ComportamientoEspecial.Escalonado"
+                                "Temporal.Partida.Tiempo.Reloj + OjoDelBosque.Stats.ComportamientoEspecial.Escalonado"
                               ]
                             },
                             {
@@ -136852,7 +138421,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.TargetX",
                                 "=",
                                 "Jugador_Hitbox.PointX(\"Center\")"
@@ -136863,7 +138432,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.TargetY",
                                 "=",
                                 "Jugador_Hitbox.PointY(\"Center\")"
@@ -136874,10 +138443,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.AnguloAtaque",
                                 "=",
-                                "AngleBetweenPositions(Polilla_Espiral.CenterX(), Polilla_Espiral.CenterY(), Polilla_Espiral.Stats.IA.TargetX, Polilla_Espiral.Stats.IA.TargetY)"
+                                "AngleBetweenPositions(OjoDelBosque.CenterX(), OjoDelBosque.CenterY(), OjoDelBosque.Stats.IA.TargetX, OjoDelBosque.Stats.IA.TargetY)"
                               ]
                             },
                             {
@@ -136885,7 +138454,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Timer",
                                 "=",
                                 "0"
@@ -136896,7 +138465,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Aviso\""
@@ -136907,7 +138476,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.MarcaPedir",
                                 "=",
                                 "\"PolvoPolilla\""
@@ -136918,9 +138487,9 @@
                                 "value": "Flash::FlashEffect::Flash"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "FlashEffect",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Aviso.Tiempo",
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Aviso.Tiempo",
                                 "\"DañoFeel\"",
                                 ""
                               ]
@@ -136935,7 +138504,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Aviso\""
@@ -136948,10 +138517,10 @@
                                 "value": "OpacityCapability::OpacityBehavior::SetValue"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Opacity",
                                 "=",
-                                "255 - 120 * mod(floor(Polilla_Espiral.Stats.IA.Timer * 16), 2)"
+                                "255 - 120 * mod(floor(OjoDelBosque.Stats.IA.Timer * 16), 2)"
                               ]
                             }
                           ]
@@ -136964,7 +138533,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Aviso\""
@@ -136975,9 +138544,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.Timer",
+                                "OjoDelBosque.Stats.IA.Timer",
                                 ">=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Aviso.Tiempo"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Aviso.Tiempo"
                               ]
                             },
                             {
@@ -136999,7 +138568,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Tipo",
                                 "=",
-                                "Polilla_Espiral.Stats.Disparo.TipoProyectil"
+                                "OjoDelBosque.Stats.Disparo.TipoProyectil"
                               ]
                             },
                             {
@@ -137009,7 +138578,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].X",
                                 "=",
-                                "Polilla_Espiral.CenterX()"
+                                "OjoDelBosque.CenterX()"
                               ]
                             },
                             {
@@ -137019,7 +138588,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Y",
                                 "=",
-                                "Polilla_Espiral.CenterY()"
+                                "OjoDelBosque.CenterY()"
                               ]
                             },
                             {
@@ -137029,7 +138598,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Angulo",
                                 "=",
-                                "Polilla_Espiral.Stats.IA.AnguloAtaque"
+                                "OjoDelBosque.Stats.IA.AnguloAtaque"
                               ]
                             },
                             {
@@ -137039,7 +138608,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Cantidad",
                                 "=",
-                                "Polilla_Espiral.Stats.Disparo.ProyectilesPorRafaga"
+                                "OjoDelBosque.Stats.Disparo.ProyectilesPorRafaga"
                               ]
                             },
                             {
@@ -137049,7 +138618,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Cono",
                                 "=",
-                                "Polilla_Espiral.Stats.Disparo.AnguloCono"
+                                "OjoDelBosque.Stats.Disparo.AnguloCono"
                               ]
                             },
                             {
@@ -137069,7 +138638,7 @@
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                                 "=",
-                                "Polilla_Espiral.Stats.Combate.Dano"
+                                "OjoDelBosque.Stats.Combate.Dano"
                               ]
                             },
                             {
@@ -137087,7 +138656,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.CiclosHechos",
                                 "+",
                                 "1"
@@ -137098,7 +138667,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Timer",
                                 "=",
                                 "0"
@@ -137109,10 +138678,10 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.EsperaAtaque",
                                 "=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.TiempoEnfriamiento + RandomInRange(0, Polilla_Espiral.Stats.ComportamientoEspecial.VariacionTiempo * 100) / 100"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.TiempoEnfriamiento + RandomInRange(0, OjoDelBosque.Stats.ComportamientoEspecial.VariacionTiempo * 100) / 100"
                               ]
                             },
                             {
@@ -137120,7 +138689,7 @@
                                 "value": "OpacityCapability::OpacityBehavior::SetValue"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Opacity",
                                 "=",
                                 "255"
@@ -137131,7 +138700,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Patrullando\""
@@ -137147,7 +138716,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Patrullando\""
@@ -137158,9 +138727,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.CiclosHechos",
+                                "OjoDelBosque.Stats.IA.CiclosHechos",
                                 ">=",
-                                "Polilla_Espiral.Stats.ComportamientoEspecial.Ciclos"
+                                "OjoDelBosque.Stats.ComportamientoEspecial.Ciclos"
                               ]
                             },
                             {
@@ -137168,9 +138737,9 @@
                                 "value": "BuiltinCommonInstructions::CompareNumbers"
                               },
                               "parameters": [
-                                "Polilla_Espiral.Stats.IA.Timer",
+                                "OjoDelBosque.Stats.IA.Timer",
                                 ">=",
-                                "Polilla_Espiral.Stats.IA.EsperaAtaque"
+                                "OjoDelBosque.Stats.IA.EsperaAtaque"
                               ]
                             }
                           ],
@@ -137180,7 +138749,7 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Stats.IA.Timer",
                                 "=",
                                 "0"
@@ -137191,7 +138760,7 @@
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Retirando\""
@@ -137207,7 +138776,7 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "Comportamientos.Estado",
                                 "=",
                                 "\"Retirando\""
@@ -137220,9 +138789,9 @@
                                 "value": "SetY"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "-",
-                                "Polilla_Espiral.Stats.Movimiento.VelocidadBase * (1.5 + Polilla_Espiral.Stats.IA.Timer * 2) * Temporal.Combate.Tiempo.Delta"
+                                "OjoDelBosque.Stats.Movimiento.VelocidadBase * (1.5 + OjoDelBosque.Stats.IA.Timer * 2) * Temporal.Combate.Tiempo.Delta"
                               ]
                             },
                             {
@@ -137230,7 +138799,7 @@
                                 "value": "SetAngle"
                               },
                               "parameters": [
-                                "Polilla_Espiral",
+                                "OjoDelBosque",
                                 "=",
                                 "0"
                               ]
@@ -177796,7 +179365,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Equipada: color pleno. Tinte por estado (ConfigGame.UI.OrbesHabilidad); escala/opacidad/pulso los pone Interfaz_Indicadores (Datos.UI.Indicadores)."
+                      "comment": "Estado por ConfigGame.UI.OrbesHabilidad (Color, Escala) + efecto EstadoBrillo solo en la equipada; Interfaz_Indicadores aplica escala (x Estados.EscalaEstado), opacidad y pulso."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -177821,8 +179390,31 @@
                             "IconoHabilidad",
                             "ConfigGame.UI.OrbesHabilidad.Equipada.Color"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Estados.EscalaEstado",
+                            "=",
+                            "ConfigGame.UI.OrbesHabilidad.Equipada.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "EffectCapability::EffectBehavior::EnableEffect"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Effect",
+                            "\"EstadoBrillo\"",
+                            "yes"
+                          ]
                         }
-                      ]
+                      ],
+                      "events": []
                     },
                     {
                       "type": "BuiltinCommonInstructions::Comment",
@@ -177869,8 +179461,31 @@
                             "IconoHabilidad",
                             "ConfigGame.UI.OrbesHabilidad.Desbloqueada.Color"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Estados.EscalaEstado",
+                            "=",
+                            "ConfigGame.UI.OrbesHabilidad.Desbloqueada.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "EffectCapability::EffectBehavior::EnableEffect"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Effect",
+                            "\"EstadoBrillo\"",
+                            "no"
+                          ]
                         }
-                      ]
+                      ],
+                      "events": []
                     },
                     {
                       "type": "BuiltinCommonInstructions::Comment",
@@ -177907,8 +179522,31 @@
                             "IconoHabilidad",
                             "ConfigGame.UI.OrbesHabilidad.Bloqueada.Color"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Estados.EscalaEstado",
+                            "=",
+                            "ConfigGame.UI.OrbesHabilidad.Bloqueada.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "EffectCapability::EffectBehavior::EnableEffect"
+                          },
+                          "parameters": [
+                            "IconoHabilidad",
+                            "Effect",
+                            "\"EstadoBrillo\"",
+                            "no"
+                          ]
                         }
-                      ]
+                      ],
+                      "events": []
                     }
                   ]
                 }
@@ -197004,68 +198642,12 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Base del patron: arriba (PatronSpawnX, SpawnY) o, si Lateral = 1, un lado al azar (Lado -1 izq / 1 der) a una Y entre YMin-YMax. OffsetX lateral = distancia hacia atras (fuera de pantalla); se refleja en el lado derecho."
+              "comment": "Lado del patron (-1 izq / 1 der) y altura de entrada lateral, una vez por patron. Cada miembro: Lateral 0 = arriba (PatronSpawnX + OffsetX), 1 = lado del patron, -1 = lado contrario; en lateral OffsetX = distancia hacia atras (fuera de pantalla).",
+              "comment2": ""
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.BaseX",
-                    "=",
-                    "Temporal.Generador.Patron.PatronSpawnX"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.BaseY",
-                    "=",
-                    "ConfigGame.Combate.Zona.SpawnY"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.SignoX",
-                    "=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.Lado",
-                    "=",
-                    "0"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].Lateral",
-                    "=",
-                    "1"
-                  ]
-                }
-              ],
               "actions": [
                 {
                   "type": {
@@ -197082,29 +198664,9 @@
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "Temporal.Generador.Patron.BaseX",
-                    "=",
-                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho / 2 + Variable(Temporal.Generador.Patron.Lado) * (ConfigGame.AudioCamara.Camara.Encuadre.Ancho / 2 + 60)"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.BaseY",
+                    "Temporal.Generador.Patron.LateralY",
                     "=",
                     "RandomInRange(ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].YMin, ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].YMax)"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Generador.Patron.SignoX",
-                    "=",
-                    "-Variable(Temporal.Generador.Patron.Lado)"
                   ]
                 }
               ]
@@ -197117,6 +198679,46 @@
               "keyIteratorVariableName": "",
               "conditions": [],
               "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Patron.MiembroLado",
+                    "=",
+                    "Variable(Temporal.Generador.Patron.Lado) * Temporal.Generador.Patron.PatronesDB.Miembro.Lateral"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Patron.BaseX",
+                    "=",
+                    "(1 - abs(Variable(Temporal.Generador.Patron.MiembroLado))) * Variable(Temporal.Generador.Patron.PatronSpawnX) + abs(Variable(Temporal.Generador.Patron.MiembroLado)) * (ConfigGame.AudioCamara.Camara.Encuadre.Ancho / 2 + Variable(Temporal.Generador.Patron.MiembroLado) * (ConfigGame.AudioCamara.Camara.Encuadre.Ancho / 2 + 60))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Patron.BaseY",
+                    "=",
+                    "(1 - abs(Variable(Temporal.Generador.Patron.MiembroLado))) * ConfigGame.Combate.Zona.SpawnY + abs(Variable(Temporal.Generador.Patron.MiembroLado)) * Variable(Temporal.Generador.Patron.LateralY)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Patron.SignoX",
+                    "=",
+                    "1 - abs(Variable(Temporal.Generador.Patron.MiembroLado)) - Variable(Temporal.Generador.Patron.MiembroLado)"
+                  ]
+                },
                 {
                   "type": {
                     "value": "CreateByName"
@@ -197279,18 +198881,7 @@
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Generador.Patron.Lado",
-                            "!=",
-                            "0"
-                          ]
-                        }
-                      ],
+                      "conditions": [],
                       "actions": [
                         {
                           "type": {
@@ -197300,7 +198891,7 @@
                             "Grp_Enemigos",
                             "Stats.Movimiento.VelocidadX",
                             "=",
-                            "-Variable(Temporal.Generador.Patron.Lado) * ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].VelocidadX"
+                            "-Variable(Temporal.Generador.Patron.MiembroLado) * ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].VelocidadX"
                           ]
                         }
                       ]
@@ -201860,7 +203451,7 @@
                     "IconoHabilidad",
                     "Scale",
                     "=",
-                    "Datos.UI.Indicadores.EscalaHabilidad"
+                    "Datos.UI.Indicadores.EscalaHabilidad * IconoHabilidad.Estados.EscalaEstado"
                   ]
                 },
                 {
@@ -201874,7 +203465,8 @@
                     "255"
                   ]
                 }
-              ]
+              ],
+              "events": []
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -201910,7 +203502,7 @@
                     "IconoHabilidad",
                     "Scale",
                     "=",
-                    "Datos.UI.Indicadores.EscalaHabilidad + Datos.UI.Indicadores.PulsoAmp * (0.5 + 0.5 * sin(TimeFromStart() * Datos.UI.Indicadores.PulsoVel))"
+                    "Datos.UI.Indicadores.EscalaHabilidad * IconoHabilidad.Estados.EscalaEstado + Datos.UI.Indicadores.PulsoAmp * (0.5 + 0.5 * sin(TimeFromStart() * Datos.UI.Indicadores.PulsoVel))"
                   ]
                 },
                 {
@@ -201924,7 +203516,8 @@
                     "255"
                   ]
                 }
-              ]
+              ],
+              "events": []
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -201960,7 +203553,7 @@
                     "IconoHabilidad",
                     "Scale",
                     "=",
-                    "Datos.UI.Indicadores.EscalaHabilidad"
+                    "Datos.UI.Indicadores.EscalaHabilidad * IconoHabilidad.Estados.EscalaEstado"
                   ]
                 },
                 {
@@ -201974,7 +203567,8 @@
                     "Datos.UI.Indicadores.OpacidadApagada"
                   ]
                 }
-              ]
+              ],
+              "events": []
             }
           ],
           "parameters": []
@@ -222964,7 +224558,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Bloqueo: las hojas destruyen proyectiles enemigos con Extra.Combate.Bloqueable = 1 (por tipo en Proyectiles.DB.Bloqueable). Pasan al estado Destruir (animacion de impacto y luz)."
+              "comment": "Bloqueo: solo niveles con Niveles[].Bloquea = 1 (la fusion Hojas del Tartaro) destruyen proyectiles enemigos con Extra.Combate.Bloqueable = 1. Pasan al estado Destruir (animacion de impacto y luz)."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -223013,6 +224607,16 @@
                     "=",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.Combate.Mejoras.DB.HojasHades.Niveles[Temporal.Combate.HojasHades.IdxNivel].Bloquea",
+                    "=",
+                    "1"
+                  ]
                 }
               ],
               "actions": [
@@ -223027,7 +224631,8 @@
                     "\"Destruir\""
                   ]
                 }
-              ]
+              ],
+              "events": []
             }
           ],
           "parameters": []

@@ -218,3 +218,16 @@ Base: el `Astraflare.json` guardado por Tenshi (quitó `TextoOrbeHabilidad`, sin
 - **Flor explosiva:** animaciones Idle, Aviso, Ataque, IdleSinPetalos, Dead (orden corregido: antes iba al revés) y DeadSinPetalos. Al atacar explota en 16 pétalos (8 direcciones × 2, velocidad alterna con `VariacionVelocidad` 0,3) que frenan (`Aceleracion` −480) y se apagan a los 2 s; luego se retira sin pétalos. Pétalo provisional `assets/vfx/Petalo_*.png` (`Herramientas/generar_petalo.py`). Muerte genérica: `"Dead" + Comportamientos.Animaciones.SufijoMuerte`.
 - **Vida por tier (Bosque y Abismo):** multiplicadores de los tiers 1–6 subidos ×1,25/1,3/1,25/1,2/1,15/1,1 (tier 0 y 7+ igual). Bosque: 1 · 1,62 · 2,21 · 2,88 · 3,48 · 2,76 · 3,3 · 4,2… El daño real del jugador por tier **no está medido**: ajustar tras probar.
 - **Hexápteros laterales:** patrones `FilaLateral`, `EscaleraLateral`, `DobleFilaLateral` (`Lateral` = 1): entran por un lado al azar a una Y aleatoria, cruzan en diagonal dejando huecos y se borran al salir por el otro lado. En las pools de Bosque/Abismo (tiers 1–11, peso 1) y Test (0–2).
+
+### Pulido, ronda 4 (2026-12-16) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi (solo normalizó estructuras de la ronda 3).
+- **Pétalos de la Flor:** `Proyectiles.DB.Petalo` con Aceleracion 0 y VidaUtil 0: cruzan la pantalla y los borra el límite común de proyectiles (X −100/820, Y −200/1400).
+- **Patrones mixtos:** `Lateral` pasa a cada miembro (0 arriba, 1 lado del patrón, −1 lado contrario). Nuevos `CruzHexapteros`, `EmboscadaHexapteros`, `TenazaHexapteros` (arriba + laterales a la vez, huecos de 200–360 px) en todos los tiers de Bosque/Abismo y en Test; `FilaLateral` desde el tier 0. `Combate_SpawnPatron` calcula la posición sin ramas (`MiembroLado`).
+- **Cazador adaptativo:** perfora desde el nivel 1 (Perforación 1/1/2, Cantidad 2/2/3, MultDaño 1/1,1/1,2, división 0/0,4/0,5, intervalo 1 s). Bug de diseño corregido: el texto decía 120–190 % y la DB tenía 0,8–1,1.
+- **Perforación infernal:** +1 enemigo por nivel (Valor 1/2/3; PotenciaMaxCargas 1/2/3).
+- **Hojas de Hades:** ya no destruyen balas; solo Hoja de Tártaro (`Niveles[].Bloquea` = 0,0,0,1; condición en `Habilidad_HojasHades` 6.4). Textos es/en/pt.
+- **Ojo del Bosque:** objeto `Polilla_Espiral` renombrado `OjoDelBosque` (TipoIA "Polilla" y `Temporal.Combate.Polilla.*` sin cambiar). Proyectil nuevo `Semilla` (animación de `ProyectilesEnemigos`, `assets/vfx/Semilla_*.png` por `Herramientas/generar_semilla.py`) con luz amarilla parpadeante (`Luces...Semilla`). `PolvoLuminoso` queda sin uso (no borrado).
+- **Orbes de Habilidades:** efecto Glow `EstadoBrillo` en `IconoHabilidad` (solo equipada) y escala por estado `ConfigGame.UI.OrbesHabilidad.*.Escala` (1,15/1/0,9) vía `Estados.EscalaEstado`; bloqueada más oscura (60;60;78).
+- **Vista previa Bosque:** `assets/vistas/Vista_Bosque.png` recompuesta con capas del fondo y sprites (`Herramientas/generar_vista_bosque.py`). Abismo y Test siguen usando esta imagen.
+- **Bug potencial corregido:** `Combate_Enemigos` 1.2.9.2 restaba `Peligros.Activos` al borrar cualquier enemigo fuera de pantalla; ahora solo si `Peligro.Activo` = 1.
+- **Pendiente detectado (sin tocar):** Victoria reproduce 2 sonidos a la vez; `sfx_hoja_desprende` sin límite de intervalo.
