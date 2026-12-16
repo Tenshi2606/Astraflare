@@ -184,3 +184,69 @@ Notas:
 
 ### Alfa — Bloque 4b, ajuste de SFX (2026-12-13) — prueba pendiente
 SFX de disparo/DoT/hojas regenerados más suaves (senos redondeados, sin ruido agudo; generador `Herramientas/generar_sfx_disparos.py`) y volúmenes bajados (disparo base 0.25, patrones 0.5–0.6, hoja_desprende 0.4, giro 0.5, ticks 0.5; `Intervalos.HojasGiro` 2.0). Esfera Ígnea: quitado el sonido de alta; nuevo `sfx_esfera_golpe.wav` solo al golpear (`Habilidad_EsferasIgneas` grupo 6, esfera y proyectil Nv3 con `Golpe.Impacto>0`; throttle `Intervalos.EsferaGolpe` 0.12, `Temporal.Sonido.UltimoEsferaGolpe`).
+
+## Pulido de calidad (2026-12-15) — prueba en GDevelop/Android PENDIENTE
+Validación estática hecha (JSON, Links, sonidos, imágenes, variables nuevas, paridad es/en/pt). Nada probado en el juego.
+- **Salva Prismática (causa confirmada en el archivo):** los 3 sonidos de patrón eran hermanos del evento "salva lista" (`Jugador_Disparos` 3.2.2) y sonaban cada fotograma desde que se elegía la mejora. Ahora son subeventos del disparo (3.2.2.2.4–7). Impacto propio cristalino `sfx_impacto_cristal.wav` (`Herramientas/generar_sfx_cristal.py`) para `Patron.Tipo = "Multiple"`, con el mismo límite que el impacto base.
+- **Música Android (bug potencial, falta APK):** `Sistema_Musica` JS: la pista del menú que el motor deja huérfana al cambiar de escena se para (`P.ref`); a volumen 0 no se reproduce (antes quedaba "sonando" muda y no volvía) y al subir el volumen arranca la del contexto. Probado con un simulacro en Node, no en el dispositivo.
+- **Menú Sonidos:** etiquetas "Música/Efectos" (`TextoAudio`, claves `UI_Musica`/`UI_SFX`) y sliders 2× (menú) / 1,8× (pausa) centrados. Ver en juego: grosor del pulgar del slider al escalar.
+- **Título:** `TituloJuego` centrado arriba (Y 215, escala 3,4, flotación suave) solo en Inicio/Principal, con fundido (`ConfigGame.UI.Titulo`).
+- **Barra de recorrido:** `BarraProgresoLlena` (anim Llena) crece con el progreso suavizado (`Temporal.UI.HUD.RecorridoVisual`); el icono del jugador usa el mismo valor.
+- **Cañón de la Nave:** al destruirse queda `VFX_DestruccionCanonGrandeNave` colgando de `Canon3` con balanceo, más explosión. El slot ya quedaba desactivado (no vuelve a disparar). Si el tope `MaxActivos` de VFX está lleno en ese instante, no aparece el resto.
+- **Habilidades:** el icono sale de `Datos.HabilidadesDB[...].Icono` (antes forzaba Lanzallamas/EsferaFuego por estado y una anim "Bloqueada" inexistente). Tinte por estado (`ConfigGame.UI.OrbesHabilidad`), escala 1,8 (`Datos.UI.Indicadores.EscalaHabilidad`), nombre dentro del orbe (`TextoOrbeHabilidad`). Orbes bajados a los estantes (Y 232/398).
+- **Cartas (causa confirmada en el archivo):** los ajustes del layout no se veían porque `Interfaz_Ventanas` 3.8.1 colocaba los textos con los `OffX/OffY` por defecto del objeto. Ahora se capturan del layout. Arte nuevo provisional: `Reacción en cadena .png` (antes apuntaba a Descargas) e `Instinto letal.png` (antes repetía Dispersión Nuclear), generador `Herramientas/generar_cartas_faltantes.py`.
+- **Hadas y enemigo dorado:** nuevos (`Combate_Hadas`, `Combate_Dorado`; ver Arquitectura). Arte del hada provisional.
+- **Detectado, sin tocar:** recursos con ruta a Descargas sin usar (`Exploción nuclear.png`, `Lansa espinas.png` y el antiguo de Reacción en cadena); Victoria suena `sfx_victoria.ogg` y `winner.mp3` a la vez; `sfx_hoja_desprende` sin límite dentro de un ForEach.
+
+### Pulido, ronda 2 (2026-12-15) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi en GDevelop (sprite nuevo de Tronco, ajustes de cartas). Validación estática OK.
+- **Cartas:** el nivel sale del título a un texto propio `CartaNivel` (KiwiSoda 14 con contorno, abajo del panel del icono, Y = carta −160). `CartaNombre` queda solo con el nombre (15). Ver en juego: que el nivel no tape el dibujo del icono.
+- **Enemigo dorado:** independiente (`EnemigoDorado`, arte provisional `Herramientas/generar_dorado.py`). Cada golpe (máx. uno cada 0,35 s) suelta 4–6 monedas en explosión, tope 36; se va a los 8 s. Brillos en bucle (`sfx_dorado_brillo.wav`). **Valores de PRUEBA:** Probabilidad 1, intervalo 8–12 s, MaxPorPartida 5. Para juego: 0,15, 45–80 s, 2. Causa de "no suelta monedas" en la versión anterior: **no demostrada** (se sustituyó la detección por un contador en `Combate_Dano`).
+- **Hadas:** movidas a `Recompensas_Colectables`; campanitas en bucle mientras haya una (`sfx_hada_campanitas.wav`, cada 1,3 s).
+- **Raíz Dragón:** `Tronco` renombrado a `RaizDragon` en todo el proyecto; la cabeza apunta a la diagonal del movimiento.
+- **Eventos externos:** `Combate_Hadas` y `Combate_Dorado` eliminados (su lógica vive en Colectables/Enemigos).
+- **Recursos:** quitados 19 recursos sin uso (3 con ruta a Descargas) y sus 16 archivos.
+- **Música del Bosque v4** (`Herramientas/generar_musica_4.py`): swing de bosque mágico (clarinete, celesta, arpa, escobillas, puente con trompeta con sordina), 150 BPM, bucle de 51 s, mismo volumen que la v3.
+
+### Pulido, ronda 3 (2026-12-16) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi (quitó `TextoOrbeHabilidad`, sin referencias restantes; importó los sprites de `assets/Flor explosiva/`). Validación estática OK (rutas de variables, grupos, recursos, textos).
+- **Dorado, rareza de juego:** Probabilidad 0,05 por chequeo, cada 45–75 s, máx. 1 por partida (≈1 de cada 3 partidas de 10 min). Datos movidos a `Enemigos.DB.EnemigoDorado.Dorado`.
+- **Dorado, sonido:** los brillos podían seguir ~1,5 s tras irse (sonaban mientras huía fuera de pantalla hasta borrarse en Y<−400). Causa leída en el archivo, **no reproducida**. Ahora suenan en su canal (`CanalBrillo` 7) solo en estado "Dorado" y el canal se corta al empezar a huir.
+- **Hada:** datos en `Colectables.DB.Hada`; luz dorada por el sistema de luces (perfil `Luces.Colectables.Hada`, en `Grp_ConLuz`/`Grp_PerfilLuzColectable`); la luz se borra con el hada.
+- **Proyectiles enemigos:** todos los perfiles de luz activos con color de peligro rosa (255;70;170; la EsferaEnergia conserva su violeta); perfiles nuevos PolvoLuminoso, EsferaCanonGrande, Petalo. `MaxLucesActivas` 40 → 60. Riesgo: rendimiento en móvil con muchas balas; con el tope lleno, las balas nuevas salen sin luz.
+- **Raíz Dragón, marca:** el grosor de la marca usaba el alto del sprite (622 px × 1,4 ≈ 870 px). Ahora `AltoMult` multiplica el ANCHO del emisor (`Combate_Marcas` 1.3.4) y `AltoMult` = 0,7 (≈134 px). Solo la Raíz usa `AltoMult` desde enemigos.
+- **Flor explosiva:** animaciones Idle, Aviso, Ataque, IdleSinPetalos, Dead (orden corregido: antes iba al revés) y DeadSinPetalos. Al atacar explota en 16 pétalos (8 direcciones × 2, velocidad alterna con `VariacionVelocidad` 0,3) que frenan (`Aceleracion` −480) y se apagan a los 2 s; luego se retira sin pétalos. Pétalo provisional `assets/vfx/Petalo_*.png` (`Herramientas/generar_petalo.py`). Muerte genérica: `"Dead" + Comportamientos.Animaciones.SufijoMuerte`.
+- **Vida por tier (Bosque y Abismo):** multiplicadores de los tiers 1–6 subidos ×1,25/1,3/1,25/1,2/1,15/1,1 (tier 0 y 7+ igual). Bosque: 1 · 1,62 · 2,21 · 2,88 · 3,48 · 2,76 · 3,3 · 4,2… El daño real del jugador por tier **no está medido**: ajustar tras probar.
+- **Hexápteros laterales:** patrones `FilaLateral`, `EscaleraLateral`, `DobleFilaLateral` (`Lateral` = 1): entran por un lado al azar a una Y aleatoria, cruzan en diagonal dejando huecos y se borran al salir por el otro lado. En las pools de Bosque/Abismo (tiers 1–11, peso 1) y Test (0–2).
+
+### Pulido, ronda 4 (2026-12-16) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi (solo normalizó estructuras de la ronda 3).
+- **Pétalos de la Flor:** `Proyectiles.DB.Petalo` con Aceleracion 0 y VidaUtil 0: cruzan la pantalla y los borra el límite común de proyectiles (X −100/820, Y −200/1400).
+- **Patrones mixtos:** `Lateral` pasa a cada miembro (0 arriba, 1 lado del patrón, −1 lado contrario). Nuevos `CruzHexapteros`, `EmboscadaHexapteros`, `TenazaHexapteros` (arriba + laterales a la vez, huecos de 200–360 px) en todos los tiers de Bosque/Abismo y en Test; `FilaLateral` desde el tier 0. `Combate_SpawnPatron` calcula la posición sin ramas (`MiembroLado`).
+- **Cazador adaptativo:** perfora desde el nivel 1 (Perforación 1/1/2, Cantidad 2/2/3, MultDaño 1/1,1/1,2, división 0/0,4/0,5, intervalo 1 s). Bug de diseño corregido: el texto decía 120–190 % y la DB tenía 0,8–1,1.
+- **Perforación infernal:** +1 enemigo por nivel (Valor 1/2/3; PotenciaMaxCargas 1/2/3).
+- **Hojas de Hades:** ya no destruyen balas; solo Hoja de Tártaro (`Niveles[].Bloquea` = 0,0,0,1; condición en `Habilidad_HojasHades` 6.4). Textos es/en/pt.
+- **Ojo del Bosque:** objeto `Polilla_Espiral` renombrado `OjoDelBosque` (TipoIA "Polilla" y `Temporal.Combate.Polilla.*` sin cambiar). Proyectil nuevo `Semilla` (animación de `ProyectilesEnemigos`, `assets/vfx/Semilla_*.png` por `Herramientas/generar_semilla.py`) con luz amarilla parpadeante (`Luces...Semilla`). `PolvoLuminoso` queda sin uso (no borrado).
+- **Orbes de Habilidades:** efecto Glow `EstadoBrillo` en `IconoHabilidad` (solo equipada) y escala por estado `ConfigGame.UI.OrbesHabilidad.*.Escala` (1,15/1/0,9) vía `Estados.EscalaEstado`; bloqueada más oscura (60;60;78).
+- **Vista previa Bosque:** `assets/vistas/Vista_Bosque.png` recompuesta con capas del fondo y sprites (`Herramientas/generar_vista_bosque.py`). Abismo y Test siguen usando esta imagen.
+- **Bug potencial corregido:** `Combate_Enemigos` 1.2.9.2 restaba `Peligros.Activos` al borrar cualquier enemigo fuera de pantalla; ahora solo si `Peligro.Activo` = 1.
+- **Pendiente detectado (sin tocar):** Victoria reproduce 2 sonidos a la vez; `sfx_hoja_desprende` sin límite de intervalo.
+
+### Pulido, ronda 5 (2026-12-16) — prueba en GDevelop/Android PENDIENTE
+Base: el `Astraflare.json` guardado por Tenshi (Hada Cadencia 0,8 / Duración 5; RaizDragon VidaBase 400).
+- **Victoria:** sonaban `sfx_victoria.ogg` y `winner.mp3` a la vez; queda solo `winner.mp3` (recurso original) + el golpe al aterrizar el título. `sfx_victoria.ogg` borrado.
+- **Hoja que se desprende:** ya salía como máximo 1 cada `DesprendeIntervalo` (4 s); se añade además el tope común `Sonido.Intervalos.HojaDesprende` (0,5 s). Lo anotado en la ronda 4 ("sin límite") era inexacto.
+- **PolvoLuminoso borrado:** entrada de `Proyectiles.DB`, perfil de luz, animación `Polvo` de `ProyectilesEnemigos` y 2 PNG.
+- **Fondo oscuro de fin de partida:** objeto `OverlayFin` (Drawer, capa UI) creado en la fase 1 de `Interfaz_DerrotaVictoria` grupo 4; datos en `Datos.UI.FinPresentacion.Fondo` (Color, Opacidad 190, Fade 0,5 s, ZOrder 0).
+- **Raíz Dragón en X:** patrón `RaizEnX` (2 raíces, `Lateral` 1 y −1, `VelocidadX` 1, fuera de pantalla). La IA de la Raíz toma el lado de `VelocidadX` (±1) y la altura de creación cuando viene de patrón; la segunda espera a que la primera salga (`Peligros.Activos`) y cruza en sentido contrario. En todos los tiers con Raíz (3–11) y en Test; `LimitePantalla` de la Raíz = 2 (el patrón necesita 2).
+- **Ojo del Bosque Espiral:** objeto `OjoDelBosqueEspiral` (sprites con tono girado, `Herramientas/generar_ojo_espiral.py`), DB propia y grupo `Grp_OjoDelBosque` que ahora usa la IA. Nuevo estado "Espiral" por datos: `Stats.Disparo.EspiralDisparos/Brazos/Giro/Intervalo` (16 ráfagas de 2 semillas opuestas, giro 14°/0,09 s). El Ojo normal tiene `EspiralDisparos` 0 (abanico como antes).
+- **Sonidos de equipar:** `sfx_equipar.wav` (arpegio) y `sfx_ya_equipada.wav` (doble nota suave) en `Menu_SelectorHabilidades` 1.5.2.2 (`Herramientas/generar_sfx_equipar.py`).
+- **Música al salir de la app:** GDevelop ya pausa los sonidos con los eventos pause/resume de Cordova (verificado en el código de GDJS); se añade `Howler.mute(document.hidden)` en el listener de `visibilitychange` (`Sistema_ReferenciasJs`) como respaldo (navegador/PWA). Prueba en Android pendiente.
+- **Parallax:** factores Cielo 0,02 / Árbol 0,1 / Nubes 0,2 / Laterales 0,32 (antes la capa cercana iba más lenta que la lejana) y velocidad de fondo suavizada (`Temporal.Ambiente.VelFondo`, `Ambiente.Scroll.Suavizado` 1,2): sin saltos al entrar/salir un jefe o cambiar de tier.
+- **Límites del jugador:** la fórmula restaba `Width()/Height()` aunque el origen está en el centro (asimétrico: 60 px a la izquierda y 82 px de hueco a la derecha). Ahora se limita el centro: X 36–684, Y 72–1222 (solo asoman las alas).
+- **VFX_RastroFuego:** sin instancia en el editor; se crea al iniciar la escena (`Jugador_Control` grupo 3).
+- **Tiers:** enemigos y patrones de Bosque y Abismo rehechos de fácil a difícil (enemigos nuevos de uno en uno; patrones arriba → laterales → mixtos → Raíz en X). Parámetros numéricos de los tiers (vida, densidad, picos antes de los jefes) sin cambios.
+- **Luces:** opción "Luces" en General (Menú y pausa): Bajas 0 / Medias 45 / Altas 90 / Ultra 150 luces limitables (`Datos.Graficos.Luces.Calidades`, `Perfil.Opciones.Luces`, por defecto Altas; antes el tope fijo era 60). Las luces esenciales (jugador, colectables) se mantienen siempre. Se guarda y se carga con clamp.
+- **Textos de cartas:** el texto con ajuste de línea se centra en su ancho sin escalar (código de GDJS), así que al escalar la carta se desplazaba. `OffX` ahora es el centro del texto y la X se recalcula restando `Width()/2`.
+- **Organización:** 305 imágenes/sonidos sueltos de la raíz movidos a `assets/sprites/<Objeto>/`, `assets/sprites/{Fondos,VFX,_UI_Otros}`, `assets/sfx` y `assets/fuentes`; 11 PNG de la Flor duplicados en la raíz borrados (los recursos apuntan a `assets/Flor explosiva/`).
+- **Traducciones:** 229 claves en es/en/pt, mismos números en los tres idiomas. Iguales al español solo palabras que coinciden en portugués y los nombres de prueba "Test …" de Cueva/Abismo/Test.
