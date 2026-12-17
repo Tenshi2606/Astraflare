@@ -40652,7 +40652,7 @@
                                       "name": "Vida",
                                       "persistentUuid": "a2223af6-834e-4680-a359-fbeae8cf8ea5",
                                       "type": "number",
-                                      "value": 1200
+                                      "value": 1680
                                     }
                                   ]
                                 },
@@ -40774,7 +40774,7 @@
                                       "name": "Vida",
                                       "persistentUuid": "0a5b3275-bad9-4f3b-abed-09ceb2ccc9e8",
                                       "type": "number",
-                                      "value": 1200
+                                      "value": 1680
                                     }
                                   ]
                                 }
@@ -57798,6 +57798,542 @@
                               "persistentUuid": "2f9820ba-93d9-41e7-96e7-650d66b0c69e",
                               "type": "number",
                               "value": 140
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "ColumnaCentral",
+                          "persistentUuid": "6f4cbc9d-b590-408e-9a2c-ed4de7cd205b",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "5ae8a9a3-3376-4026-b6f6-a8a579be1c01",
+                              "type": "number",
+                              "value": 240
+                            },
+                            {
+                              "folded": true,
+                              "name": "Miembros",
+                              "persistentUuid": "19b840d1-04ff-430e-b339-837e80cd44b1",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "f4fcf61b-d26e-45c8-a09c-5d838b71232a",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "2d088d7a-fbd0-4b4a-b4cc-748176390525",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "632701e7-aeac-4e68-a46b-eaafabb4c4f7",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "5d063e3a-d327-410f-b5c6-861d118f01a1",
+                                      "type": "number",
+                                      "value": -30
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "434bff49-b24f-414a-9e27-037c4d1b98f9",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "6eb5efce-5a9a-423a-935a-bcdbe47d11a4",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "a1cb53e7-0496-4053-aa4f-489a90f54291",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "62d01a97-e8a3-4ed1-8498-a0a301297e44",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "8dba536d-8ad8-46fd-836a-6631389c4df6",
+                                      "type": "number",
+                                      "value": 30
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "63a9464e-309a-466d-b9d9-0b5e503b46c3",
+                                      "type": "number",
+                                      "value": -100
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "8f2080d9-fccb-48cf-97b1-c737192a6a91",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "3c0d2ea8-1c0f-4729-9f7a-f1c9ffc4d5c6",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "0a12da06-a5b7-4b5c-9cfe-7419e55c84ad",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "c7e9392c-e5ba-4664-8141-8136afa77007",
+                                      "type": "number",
+                                      "value": -30
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "7ca8ad99-5e08-4fc3-ad2f-7bf0691dc5fc",
+                                      "type": "number",
+                                      "value": -200
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "add72a21-80e8-404d-a690-e90363b4da7c",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "fae5c55d-a52f-48bb-bbfa-daf440b1203b",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "1718c701-640b-4ea4-b247-151bad687e02",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "197d9fe1-110d-4478-b61b-75db80ec6b47",
+                                      "type": "number",
+                                      "value": 30
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "bee312fe-00a9-49ec-b682-63864656b369",
+                                      "type": "number",
+                                      "value": -300
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "afd296ee-ad4c-4425-961c-cf208609155c",
+                              "type": "number",
+                              "value": 95
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "abc96dc6-d25a-4951-9ee0-204a27bb5bbb",
+                              "type": "number",
+                              "value": 400
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "53b45b32-b9a9-4b61-a358-af4938e7fe0c",
+                              "type": "number",
+                              "value": 320
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "LineaCentral",
+                          "persistentUuid": "4fce3c11-82c7-45a6-8d8b-8d2432e2aae2",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "49d10e9b-7719-409a-bb7e-465f21c3dd85",
+                              "type": "number",
+                              "value": 440
+                            },
+                            {
+                              "folded": true,
+                              "name": "Miembros",
+                              "persistentUuid": "936940a8-72b8-43d5-b1b4-a5c1c8dd91e2",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "dc899120-705a-433a-a8f2-bd639580884c",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "b7f3de2d-71fd-4e42-a727-fccfe667f8d5",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "778dde93-6480-43e5-a62d-b88999bdf528",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "40f4c058-adf9-4489-bef4-b423e3c3016c",
+                                      "type": "number",
+                                      "value": -180
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "8e7770d6-ced2-4d26-9e1c-34342747684a",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "e128efed-6720-4551-a19b-06bc245cea64",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "da68a523-fe51-41ff-b756-d7ebaee9c818",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "aa26d5aa-92bf-4c76-baa9-0afed30fc5f6",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "9bce95df-85bf-4ca1-a8b3-3db9d817a0f0",
+                                      "type": "number",
+                                      "value": -60
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "cf29feab-ba03-481f-8ec3-bb2b7740e1bc",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "6ef7b11c-4b6a-48b5-bcb5-6c2f2c8d0080",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "2353d405-fb03-4118-9841-f7f868b6111b",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "9a9e943e-fcdb-4caa-9cf2-b2a48c09ef0b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "7bed7c34-6bb8-4bc6-810b-12799b05b0b3",
+                                      "type": "number",
+                                      "value": 60
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "4059234e-8500-4743-abb2-415927c5118d",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "6407baf6-b327-4d1f-9205-40bb7893d43b",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "a126d89f-aeaf-4910-81b6-d04b792b7823",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "512462a0-90c0-4d57-9590-3b487970e1d0",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "a2fb3592-94d4-42ab-bfaf-7b2ca4ffc937",
+                                      "type": "number",
+                                      "value": 180
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "845a5047-f379-4d48-b9f0-e4fbfb01b89e",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "6b5f13d6-f707-4194-9a31-291b5d150f43",
+                              "type": "number",
+                              "value": 85
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "f5efd886-26eb-498d-bece-3f32cbb0e210",
+                              "type": "number",
+                              "value": 400
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "d1934e13-993d-4b1e-9471-2eeefbb41674",
+                              "type": "number",
+                              "value": 320
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "DiagonalCentral",
+                          "persistentUuid": "0e8764a6-29e3-4205-908b-1b8e96bfec28",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "AnchoLibre",
+                              "persistentUuid": "1fa5ce17-7045-451a-9a6c-4d26a5680d7a",
+                              "type": "number",
+                              "value": 340
+                            },
+                            {
+                              "folded": true,
+                              "name": "Miembros",
+                              "persistentUuid": "816f48a4-9d17-4e56-9165-38893154b5cd",
+                              "type": "array",
+                              "children": [
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "94719bde-ae17-443a-811f-e93dc0ad045c",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "bb962a43-780c-4922-8f96-e7a94e6da56b",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "6961af24-d0f8-44a9-bf06-25755488f6f7",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "0f860ea3-9edf-4930-954e-3fa2c72637b9",
+                                      "type": "number",
+                                      "value": -150
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "731b516e-e33c-419c-8d22-2736eb550a7d",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "af5a073f-7b01-431a-9e61-b806f9d90f11",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "3438f357-b0ef-4634-b7b7-058a0320d971",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "7a161b24-1b9f-42a5-97ab-1cba2206a897",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "5c76875e-4a8e-41f0-bf65-48b20a8c72cb",
+                                      "type": "number",
+                                      "value": -50
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "50827bda-bbb9-402b-a414-e79b12ea8fa5",
+                                      "type": "number",
+                                      "value": -90
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "5ac7b839-8c57-48e9-9023-ebc56b76ecd1",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "95a93638-a113-4fdc-9954-1b06c6b34894",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "eebdb6ec-5e45-485e-81cb-8d8e69dfca9b",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "9bb386da-ce9a-451f-8514-3c1dccb6a65c",
+                                      "type": "number",
+                                      "value": 50
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "23be3d1a-62ae-4038-a7eb-5a2a6b7ee8fc",
+                                      "type": "number",
+                                      "value": -180
+                                    }
+                                  ]
+                                },
+                                {
+                                  "folded": true,
+                                  "persistentUuid": "39ae86cd-c674-42bf-a712-31d76bb12efc",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Enemigo",
+                                      "persistentUuid": "f8153a21-fadd-464b-a221-bf75cc3fa047",
+                                      "type": "string",
+                                      "value": "Hexaptero_Esmeralda"
+                                    },
+                                    {
+                                      "name": "Lateral",
+                                      "persistentUuid": "c3a61425-6a90-48a3-84c5-b6ebeba9f31c",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "OffsetX",
+                                      "persistentUuid": "2ba45eca-289a-4615-a263-e800d7edcf57",
+                                      "type": "number",
+                                      "value": 150
+                                    },
+                                    {
+                                      "name": "OffsetY",
+                                      "persistentUuid": "03316c2c-94ec-430c-82d9-a061b04c230c",
+                                      "type": "number",
+                                      "value": -270
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Velocidad",
+                              "persistentUuid": "b2823a91-1662-454b-ae1e-9437376743b7",
+                              "type": "number",
+                              "value": 90
+                            },
+                            {
+                              "name": "XMax",
+                              "persistentUuid": "bd783860-aa8a-439f-af0e-96f6149e1a5f",
+                              "type": "number",
+                              "value": 400
+                            },
+                            {
+                              "name": "XMin",
+                              "persistentUuid": "53b3a5e0-3792-46e5-9475-9547ba3fd644",
+                              "type": "number",
+                              "value": 320
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Pools",
+                      "persistentUuid": "fe0e680f-5dd6-4661-a834-b8365a959baa",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "BroteCentral",
+                          "persistentUuid": "9b742857-b59c-4cc9-b6bf-3cbf844ca0aa",
+                          "type": "array",
+                          "children": [
+                            {
+                              "name": "",
+                              "persistentUuid": "a99a48e1-d097-4d07-8abb-a8d82597de6c",
+                              "type": "string",
+                              "value": "CunaHexapteros"
+                            },
+                            {
+                              "name": "",
+                              "persistentUuid": "73531676-1737-4a06-af8a-094992ce9181",
+                              "type": "string",
+                              "value": "MuroConHueco"
+                            },
+                            {
+                              "name": "",
+                              "persistentUuid": "2945bbd4-15c5-4520-a847-c325d814de0b",
+                              "type": "string",
+                              "value": "ColumnaCentral"
+                            },
+                            {
+                              "name": "",
+                              "persistentUuid": "384acc1e-8123-4b45-bafd-fbe312d3c83c",
+                              "type": "string",
+                              "value": "LineaCentral"
+                            },
+                            {
+                              "name": "",
+                              "persistentUuid": "8e41a590-f7dc-451e-918b-f8dc60e39f85",
+                              "type": "string",
+                              "value": "DiagonalCentral"
                             }
                           ]
                         }
@@ -88261,13 +88797,13 @@
                           "name": "Cadencia",
                           "persistentUuid": "e43d6843-561a-499e-8c0f-6d4bc68d1401",
                           "type": "number",
-                          "value": 0.8
+                          "value": 1.0
                         },
                         {
                           "name": "Duracion",
                           "persistentUuid": "3da3aab3-2809-4814-804f-ff9c9d6c0389",
                           "type": "number",
-                          "value": 6
+                          "value": 8
                         },
                         {
                           "name": "FaseMin",
@@ -88279,19 +88815,19 @@
                           "name": "MaxVivos",
                           "persistentUuid": "ce750f0f-46c2-48ea-bcb8-372ae10224f8",
                           "type": "number",
-                          "value": 3
+                          "value": 10
                         },
                         {
                           "name": "Oleadas",
                           "persistentUuid": "b7888da3-0cb4-404a-911d-5e6b4d2b13ae",
                           "type": "number",
-                          "value": 1
+                          "value": 3
                         },
                         {
-                          "name": "Patron",
+                          "name": "Pool",
                           "persistentUuid": "5b45be10-7984-435a-918c-af05bc69c90f",
                           "type": "string",
-                          "value": "TrioLateral"
+                          "value": "BroteCentral"
                         },
                         {
                           "name": "Peso",
@@ -160081,7 +160617,7 @@
                               "parameters": [
                                 "Temporal.Generador.Patron.PatronElegido",
                                 "=",
-                                "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.AtaqueActual)].Patron"
+                                "VariableString(ConfigGame.Generador.Patrones.Pools[Grp_Bosses.VariableString(Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.AtaqueActual)].Pool)][RandomInRange(0, VariableChildCount(ConfigGame.Generador.Patrones.Pools[Grp_Bosses.VariableString(Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.AtaqueActual)].Pool)]) - 1)])"
                               ]
                             },
                             {
@@ -160134,7 +160670,8 @@
                                 "ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].Velocidad"
                               ]
                             }
-                          ]
+                          ],
+                          "events": []
                         },
                         {
                           "type": "BuiltinCommonInstructions::Comment",

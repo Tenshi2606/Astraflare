@@ -269,3 +269,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Brote Guardián:** vida +20 % en Bosque (13800), Abismo (20700) y Test (6000); `VelocidadBase` 200 → 230 y `VelocidadMovimiento` 300 → 345 en AbanicoEspinas, CanonRoca e Invocar (+15 %).
 - **Hexápteros del Brote:** `Invocar.Patron` = `TrioLateral` (nuevo, 3 miembros `Lateral` 1 como `FilaLateral`); `TrioHexapteros` queda para los tiers.
 - **Pendiente / sin hacer:** "Iconos: mostrar el nombre" (ambiguo; ver la pregunta entregada), alineación fina de las cartas (necesita captura del juego).
+
+### Brote Guardián — invocación multi-patrón (2026-12-17) — prueba en GDevelop PENDIENTE
+- `Invocar.Patron` → `Invocar.Pool` (nombre de lista en `ConfigGame.Generador.Patrones.Pools`). `Combate_Bosses` 1.2.5.5.12 elige un patrón aleatorio del pool en cada oleada. Pool `BroteCentral`: Cuna, MuroConHueco, ColumnaCentral, LineaCentral, DiagonalCentral (las tres últimas, nuevas, copias con XMin/XMax 320–400).
+- `Invocar`: Oleadas 3, MaxVivos 10, Cadencia 1.0, Duracion 8. `TrioLateral` queda en la DB sin uso.
+- Cañones del Brote (`Piezas.BroteGuardian.Lista[0|1].Vida`): 1200 → 1680 (+40 %, menor que la vida mínima del jefe, 6000 en Test).
+- Verificado en archivo (no reproducido): con `Regen` → `Curacion.Pendiente` × `CuracionMult` (Jugador_HabilidadesMejoras 6.5.9), el +20 % de Instinto de Supervivencia SÍ multiplica también la regeneración permanente.
