@@ -275,3 +275,4 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - `Invocar`: Oleadas 3, MaxVivos 10, Cadencia 1.0, Duracion 8. `TrioLateral` queda en la DB sin uso.
 - Cañones del Brote (`Piezas.BroteGuardian.Lista[0|1].Vida`): 1200 → 1680 (+40 %, menor que la vida mínima del jefe, 6000 en Test).
 - Verificado en archivo (no reproducido): con `Regen` → `Curacion.Pendiente` × `CuracionMult` (Jugador_HabilidadesMejoras 6.5.9), el +20 % de Instinto de Supervivencia SÍ multiplica también la regeneración permanente.
+- (2026-12-17) Invocar acortado para que el Brote no se quede parado invocando: Cadencia 0.3, Duracion 3, MaxVivos 14 (las 3 oleadas salen seguidas tras el aviso de 0.8 s y vuelve a Descanso; el resto de ataques continúa). Prueba pendiente.
