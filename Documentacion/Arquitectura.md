@@ -245,3 +245,4 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Patrones (2026-12-18): `ConfigGame.Generador.Patrones.DB.<Familia>.<Patron>` + índice `Temporal.Generador.Patron.Familias` (Combate_Generador, inicio). Leer siempre `DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido]`.
 
 - (2026-12-18) `Combate_PatronPreparar`: helper vía Link que carga familia y datos del patrón elegido (`PatronesDB.*`) antes de `Combate_SpawnPatron`; lo usan `Combate_Generador` y `Combate_Bosses`. Ataques del Brote: solo `BarridoBrazos` es propio; `CanonRoca` usa la primitiva `Disparo`.
+- (2026-12-18) Ambiente: emisores por datos en `Efectos_Parallax` 1.7 (`Ambiente.Emisores` → `Grp_AmbienteParticulas`, objetos `Amb_*` con variable `Amb`). Objeto nuevo de ambiente = añadir al grupo y declarar la estructura `Amb`. `Rafagas` acepta `Aviso`, `Cantidad`, `Cono`, `DesvioPorRafaga`.
