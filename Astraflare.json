@@ -4654,6 +4654,14 @@
         "name": "Amb_Luciernaga.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Amb_Raiz/Amb_Raiz.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Amb_Raiz.png",
+        "smoothed": true,
+        "userAdded": true
       }
     ]
   },
@@ -5014,19 +5022,16 @@
   "objectsGroups": [],
   "variables": [
     {
-      "folded": true,
       "name": "Datos",
       "persistentUuid": "1812025f-b9e3-4fc7-87af-ce1c18efe88e",
       "type": "structure",
       "children": [
         {
-          "folded": true,
           "name": "Escenarios",
           "persistentUuid": "0742ec6d-9c75-403f-b64b-5292885b6791",
           "type": "structure",
           "children": [
             {
-              "folded": true,
               "name": "DB",
               "persistentUuid": "a61c6b59-87f9-4c17-91c5-0d6602767620",
               "type": "structure",
@@ -9655,13 +9660,11 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Bosque",
                   "persistentUuid": "9cdc7346-03c8-48fd-9ecc-283309c3dc0e",
                   "type": "structure",
                   "children": [
                     {
-                      "folded": true,
                       "name": "Ambiente",
                       "persistentUuid": "c41789b7-fd09-48fb-b033-9b88891235bb",
                       "type": "structure",
@@ -9867,13 +9870,11 @@
                           ]
                         },
                         {
-                          "folded": true,
                           "name": "Emisores",
                           "persistentUuid": "def0ae02-1143-4679-b1fd-73d35db06883",
                           "type": "structure",
                           "children": [
                             {
-                              "folded": true,
                               "name": "HexBorroso",
                               "persistentUuid": "f60ec6f0-9919-4380-8d52-94055d8f0011",
                               "type": "structure",
@@ -9885,16 +9886,34 @@
                                   "value": 1
                                 },
                                 {
+                                  "name": "Alterna",
+                                  "persistentUuid": "e1533839-f163-4291-843f-ea9ae9d36e11",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Angulo",
                                   "persistentUuid": "cab50dec-6a4a-4f12-bbee-2aa3222d462f",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
+                                  "name": "Animacion",
+                                  "persistentUuid": "5c8d0f7d-7f7a-4034-8c99-bf6b7b20ddaa",
+                                  "type": "string",
+                                  "value": "Borroso"
+                                },
+                                {
+                                  "name": "Borde",
+                                  "persistentUuid": "52dcc2fd-3e47-43ed-9136-83b514d0f84e",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Capa",
                                   "persistentUuid": "5768279a-e295-4a15-90e5-12ecb8cd1488",
                                   "type": "string",
-                                  "value": "Fondo_Lejano"
+                                  "value": "Fondo_Medio"
                                 },
                                 {
                                   "name": "ClaveDensidad",
@@ -9936,13 +9955,13 @@
                                   "name": "Intervalo",
                                   "persistentUuid": "84bc70ff-27f5-49c3-a7f3-7330106f62ec",
                                   "type": "number",
-                                  "value": 7
+                                  "value": 9
                                 },
                                 {
                                   "name": "Max",
                                   "persistentUuid": "1d262bc1-8f83-48b9-917f-0a9bc63a141b",
                                   "type": "number",
-                                  "value": 3
+                                  "value": 12
                                 },
                                 {
                                   "name": "Objeto",
@@ -9957,10 +9976,22 @@
                                   "value": 170
                                 },
                                 {
+                                  "name": "Orientar",
+                                  "persistentUuid": "6a87aa90-8af4-4ff4-a25c-4e0b3108d875",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Oscilacion",
                                   "persistentUuid": "4a8aa13a-ee42-4b5c-8ed0-5dfed431f4ea",
                                   "type": "number",
-                                  "value": 12
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Parpadeo",
+                                  "persistentUuid": "4fcb18e7-a9f4-4256-beec-ad8a42f67549",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "Prioridad",
@@ -9973,6 +10004,12 @@
                                   "persistentUuid": "33aabf98-8624-44da-8223-4479783b6b03",
                                   "type": "number",
                                   "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "8c7a5b67-eaba-4e7a-aff0-dcfb94f7eddf",
+                                  "type": "number",
+                                  "value": 0.4
                                 },
                                 {
                                   "name": "VelX",
@@ -9993,46 +10030,59 @@
                                   "value": 14
                                 },
                                 {
-                                  "name": "Animacion",
-                                  "persistentUuid": "5c8d0f7d-7f7a-4034-8c99-bf6b7b20ddaa",
-                                  "type": "string",
-                                  "value": "Borroso"
-                                },
-                                {
-                                  "name": "Borde",
-                                  "persistentUuid": "52dcc2fd-3e47-43ed-9136-83b514d0f84e",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Alterna",
-                                  "persistentUuid": "e1533839-f163-4291-843f-ea9ae9d36e11",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Variacion",
-                                  "persistentUuid": "8c7a5b67-eaba-4e7a-aff0-dcfb94f7eddf",
-                                  "type": "number",
-                                  "value": 0.4
-                                },
-                                {
-                                  "name": "Orientar",
-                                  "persistentUuid": "6a87aa90-8af4-4ff4-a25c-4e0b3108d875",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Parpadeo",
-                                  "persistentUuid": "4fcb18e7-a9f4-4256-beec-ad8a42f67549",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "Z",
                                   "persistentUuid": "3209586d-cda8-4a0e-b4f3-b97cb98a7cb8",
                                   "type": "number",
                                   "value": 160
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "ab2e6f9f-6d23-4fa1-adc4-2dd03f1af282",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "1a63cd56-0b27-489d-93ad-b16834856456",
+                                      "type": "string",
+                                      "value": "TrioHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "e4207765-d741-4c03-9718-2002e1c8e9a9",
+                                      "type": "string",
+                                      "value": "CunaHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "363009c9-2e5f-4d87-bed8-8ce18d300582",
+                                      "type": "string",
+                                      "value": "DiagonalHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "a95931b8-39f0-411f-a050-825fdedff675",
+                                      "type": "string",
+                                      "value": "ColumnaHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "6f82be8c-8fd7-4a3e-9d94-914c9e223e29",
+                                      "type": "string",
+                                      "value": "ParejaHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "776784c0-4152-4f52-84d9-2aebeab4d845",
+                                      "type": "string",
+                                      "value": "LineaHexapteros"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "de9718ca-076e-4f17-abfb-1c288a4c4d18",
+                                  "type": "number",
+                                  "value": 0.4
                                 }
                               ]
                             },
@@ -10049,10 +10099,28 @@
                                   "value": 1
                                 },
                                 {
+                                  "name": "Alterna",
+                                  "persistentUuid": "50359954-302e-4ca2-bade-ddf4b65c1300",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Angulo",
                                   "persistentUuid": "37676f6f-09dc-4b9f-afe1-521e0e652d4c",
                                   "type": "number",
                                   "value": 0
+                                },
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "a0f37a7d-4b2c-4ad2-ba4c-ecc7ebe74d2c",
+                                  "type": "string",
+                                  "value": "Sombra"
+                                },
+                                {
+                                  "name": "Borde",
+                                  "persistentUuid": "11b43ccd-9020-437d-b234-a8dc0b951a73",
+                                  "type": "number",
+                                  "value": 1
                                 },
                                 {
                                   "name": "Capa",
@@ -10106,7 +10174,7 @@
                                   "name": "Max",
                                   "persistentUuid": "883b7911-e2c7-4a71-9988-727251bdb9e0",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 6
                                 },
                                 {
                                   "name": "Objeto",
@@ -10121,8 +10189,20 @@
                                   "value": 210
                                 },
                                 {
+                                  "name": "Orientar",
+                                  "persistentUuid": "6f06aa92-cfb3-4e3e-8dbd-0fa1a2f8427b",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Oscilacion",
                                   "persistentUuid": "f83c0c39-162e-49ee-8ddc-e16f4f9ec3c4",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Parpadeo",
+                                  "persistentUuid": "3af21272-1620-4367-82c6-96898a13f711",
                                   "type": "number",
                                   "value": 0
                                 },
@@ -10137,6 +10217,12 @@
                                   "persistentUuid": "301a8b9c-6904-4b84-9e29-b5eaca41ce1c",
                                   "type": "number",
                                   "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "c2ca013e-4f41-4eac-a235-1083803a2887",
+                                  "type": "number",
+                                  "value": 0.3
                                 },
                                 {
                                   "name": "VelX",
@@ -10157,46 +10243,35 @@
                                   "value": 4
                                 },
                                 {
-                                  "name": "Animacion",
-                                  "persistentUuid": "a0f37a7d-4b2c-4ad2-ba4c-ecc7ebe74d2c",
-                                  "type": "string",
-                                  "value": "Sombra"
-                                },
-                                {
-                                  "name": "Borde",
-                                  "persistentUuid": "11b43ccd-9020-437d-b234-a8dc0b951a73",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Alterna",
-                                  "persistentUuid": "50359954-302e-4ca2-bade-ddf4b65c1300",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Variacion",
-                                  "persistentUuid": "c2ca013e-4f41-4eac-a235-1083803a2887",
-                                  "type": "number",
-                                  "value": 0.3
-                                },
-                                {
-                                  "name": "Orientar",
-                                  "persistentUuid": "6f06aa92-cfb3-4e3e-8dbd-0fa1a2f8427b",
-                                  "type": "number",
-                                  "value": 1
-                                },
-                                {
-                                  "name": "Parpadeo",
-                                  "persistentUuid": "3af21272-1620-4367-82c6-96898a13f711",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "Z",
                                   "persistentUuid": "0ecd4a11-a5a8-4b9f-87df-5367754e2a4c",
                                   "type": "number",
                                   "value": 300
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "7cbc3ce2-b512-4e15-a8ce-f10d7e10a85e",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "a47e40e4-96ee-4714-a528-e0edb4f7d2cf",
+                                      "type": "string",
+                                      "value": "ParejaHexapteros"
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "932cbf1c-a843-4741-9cda-d4f63e51f50d",
+                                      "type": "string",
+                                      "value": "TrioHexapteros"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "f7d2e791-77a1-4b55-9fe6-75660364a62b",
+                                  "type": "number",
+                                  "value": 0.35
                                 }
                               ]
                             },
@@ -10213,8 +10288,26 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "Alterna",
+                                  "persistentUuid": "d9b71ef4-b8b8-4747-af37-d8558d64f83f",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Angulo",
                                   "persistentUuid": "76575b0b-6736-4537-9d80-02751c972c84",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "e0527338-035e-4d40-9da3-791ed0785a1e",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
+                                  "name": "Borde",
+                                  "persistentUuid": "d18137d5-8af0-4834-9bb4-16283390b290",
                                   "type": "number",
                                   "value": 0
                                 },
@@ -10285,10 +10378,22 @@
                                   "value": 200
                                 },
                                 {
+                                  "name": "Orientar",
+                                  "persistentUuid": "3ff02cc8-9573-42ff-9f9c-fedd21a2f3a1",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Oscilacion",
                                   "persistentUuid": "bbd8a1c8-e0ed-4ec7-9889-9cceeb1ff680",
                                   "type": "number",
                                   "value": 25
+                                },
+                                {
+                                  "name": "Parpadeo",
+                                  "persistentUuid": "34c26a68-10e2-4f68-9192-effe4ae86116",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "Prioridad",
@@ -10301,6 +10406,12 @@
                                   "persistentUuid": "b7c2727d-8289-47de-a12b-680cedb947e2",
                                   "type": "number",
                                   "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "c6b4c818-ff23-4b8b-b06a-0ccf84b7d33b",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "VelX",
@@ -10321,46 +10432,22 @@
                                   "value": 9
                                 },
                                 {
-                                  "name": "Animacion",
-                                  "persistentUuid": "e0527338-035e-4d40-9da3-791ed0785a1e",
-                                  "type": "string",
-                                  "value": ""
-                                },
-                                {
-                                  "name": "Borde",
-                                  "persistentUuid": "d18137d5-8af0-4834-9bb4-16283390b290",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Alterna",
-                                  "persistentUuid": "d9b71ef4-b8b8-4747-af37-d8558d64f83f",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Variacion",
-                                  "persistentUuid": "c6b4c818-ff23-4b8b-b06a-0ccf84b7d33b",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Orientar",
-                                  "persistentUuid": "3ff02cc8-9573-42ff-9f9c-fedd21a2f3a1",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Parpadeo",
-                                  "persistentUuid": "34c26a68-10e2-4f68-9192-effe4ae86116",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "Z",
                                   "persistentUuid": "b54cbbc3-1a36-4731-b125-13036c5c2690",
                                   "type": "number",
                                   "value": 150
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "2d8d46dd-6629-4d66-822b-5138e7447026",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "58930fa4-602e-4f29-98ed-29774bd00dd1",
+                                  "type": "number",
+                                  "value": 1
                                 }
                               ]
                             },
@@ -10377,8 +10464,26 @@
                                   "value": 1
                                 },
                                 {
+                                  "name": "Alterna",
+                                  "persistentUuid": "bb393e08-4997-40b3-ab6d-1a5a254e8fb2",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
                                   "name": "Angulo",
                                   "persistentUuid": "8f7318ed-679d-4c13-abde-a04ff835531a",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "2a4d7da9-d13d-40a6-a1f4-5e01a228a388",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
+                                  "name": "Borde",
+                                  "persistentUuid": "158f592f-b84c-4064-a676-fceabb4fad35",
                                   "type": "number",
                                   "value": 0
                                 },
@@ -10449,10 +10554,22 @@
                                   "value": 230
                                 },
                                 {
+                                  "name": "Orientar",
+                                  "persistentUuid": "d7f03a1a-b236-480b-9ca3-93b9360bf668",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Oscilacion",
                                   "persistentUuid": "233fa300-9c6a-4420-b9e3-dda0ebdbe243",
                                   "type": "number",
                                   "value": 30
+                                },
+                                {
+                                  "name": "Parpadeo",
+                                  "persistentUuid": "d0a97c69-5af7-466b-88ba-50cc87e12cc4",
+                                  "type": "number",
+                                  "value": 0.6
                                 },
                                 {
                                   "name": "Prioridad",
@@ -10465,6 +10582,12 @@
                                   "persistentUuid": "c426837b-7ff3-4ae4-bae9-a19d12632345",
                                   "type": "number",
                                   "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "e8da5c03-b508-4d36-8f60-48a5dbc2f52b",
+                                  "type": "number",
+                                  "value": 0.6
                                 },
                                 {
                                   "name": "VelX",
@@ -10485,46 +10608,198 @@
                                   "value": 8
                                 },
                                 {
+                                  "name": "Z",
+                                  "persistentUuid": "04c6c4f2-3bad-4b58-96e2-070ec6f57d77",
+                                  "type": "number",
+                                  "value": 200
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "89aef209-e99a-47bc-a45c-afc4068a636e",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "33266e97-fe0b-4458-94f6-49019870f241",
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              ]
+                            },
+                            {
+                              "folded": true,
+                              "name": "RaizSombra",
+                              "persistentUuid": "d2ae8d06-90b6-4dd3-8bfe-eaa8a49f4f3a",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Activo",
+                                  "persistentUuid": "f3c25fb5-f49d-475f-a2f5-1d7ec0d0c8bf",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Alterna",
+                                  "persistentUuid": "5b6350d9-f753-441c-ae1f-d606d4f51c08",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Angulo",
+                                  "persistentUuid": "e4510c12-ac8b-4256-9b7f-b6ea42701d3f",
+                                  "type": "number",
+                                  "value": 180
+                                },
+                                {
                                   "name": "Animacion",
-                                  "persistentUuid": "2a4d7da9-d13d-40a6-a1f4-5e01a228a388",
+                                  "persistentUuid": "b0e5eb53-75fd-4db7-bd3e-9c93a5606d4a",
                                   "type": "string",
                                   "value": ""
                                 },
                                 {
                                   "name": "Borde",
-                                  "persistentUuid": "158f592f-b84c-4064-a676-fceabb4fad35",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Alterna",
-                                  "persistentUuid": "bb393e08-4997-40b3-ab6d-1a5a254e8fb2",
+                                  "persistentUuid": "e0ef4d2d-a1ff-4e51-bc16-8930649d043a",
                                   "type": "number",
                                   "value": 1
                                 },
                                 {
-                                  "name": "Variacion",
-                                  "persistentUuid": "e8da5c03-b508-4d36-8f60-48a5dbc2f52b",
+                                  "name": "Capa",
+                                  "persistentUuid": "880868f8-8e67-47d1-aca1-412b7b2af2ab",
+                                  "type": "string",
+                                  "value": "Fondo_Medio"
+                                },
+                                {
+                                  "name": "ClaveDensidad",
+                                  "persistentUuid": "88c2735a-1837-4e39-8c30-fdf05d56b6da",
+                                  "type": "string",
+                                  "value": "DensRaiz"
+                                },
+                                {
+                                  "name": "Desvanecimiento",
+                                  "persistentUuid": "985437d3-c6c4-49fe-ba08-cb173664fb7e",
                                   "type": "number",
-                                  "value": 0.6
+                                  "value": 0.05
+                                },
+                                {
+                                  "name": "EscalaMax",
+                                  "persistentUuid": "643217cd-6eb3-4271-9b73-5b856fab3f32",
+                                  "type": "number",
+                                  "value": 0.65
+                                },
+                                {
+                                  "name": "EscalaMin",
+                                  "persistentUuid": "69c63fd8-f5af-4e0f-9f5d-44d0b04e63fb",
+                                  "type": "number",
+                                  "value": 0.45
+                                },
+                                {
+                                  "name": "EscalaX",
+                                  "persistentUuid": "befb2677-63ff-43f6-b9ec-47d24dad3f71",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "EscalaY",
+                                  "persistentUuid": "047daf5c-9bc2-421c-80a0-60de1cba2479",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Intervalo",
+                                  "persistentUuid": "b5183601-662a-4bdb-ad81-fb3ad285d3ba",
+                                  "type": "number",
+                                  "value": 28
+                                },
+                                {
+                                  "name": "Max",
+                                  "persistentUuid": "6e005549-3a00-4788-a514-30f24a9b093a",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Objeto",
+                                  "persistentUuid": "2b009ec5-350e-4a33-b404-50d1af01c50d",
+                                  "type": "string",
+                                  "value": "Amb_Raiz"
+                                },
+                                {
+                                  "name": "Opacidad",
+                                  "persistentUuid": "0262390e-d9ac-4ce8-8dba-65b87ae1adec",
+                                  "type": "number",
+                                  "value": 200
                                 },
                                 {
                                   "name": "Orientar",
-                                  "persistentUuid": "d7f03a1a-b236-480b-9ca3-93b9360bf668",
+                                  "persistentUuid": "4132ae8e-0dfd-498a-82a8-9a2773f973ab",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Oscilacion",
+                                  "persistentUuid": "c8989a6c-2615-4977-b76e-34f5c0e6d709",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
                                   "name": "Parpadeo",
-                                  "persistentUuid": "d0a97c69-5af7-466b-88ba-50cc87e12cc4",
+                                  "persistentUuid": "3dc06225-6fd9-4884-97b9-0f8162ea746d",
                                   "type": "number",
-                                  "value": 0.6
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Prioridad",
+                                  "persistentUuid": "c36ae7c6-5b04-4871-98a4-956ea5ed9fe5",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Suprimible",
+                                  "persistentUuid": "1de92f1a-71e8-40b4-a5c0-36791da92b6a",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "ed44ec32-7a3f-44ed-a179-a6ebece26365",
+                                  "type": "number",
+                                  "value": 0.3
+                                },
+                                {
+                                  "name": "VelX",
+                                  "persistentUuid": "feda3f61-b115-447b-a073-4262378f0d6b",
+                                  "type": "number",
+                                  "value": 1400
+                                },
+                                {
+                                  "name": "VelY",
+                                  "persistentUuid": "d0a8a928-690f-45d2-a514-e5c6d3662d6e",
+                                  "type": "number",
+                                  "value": 60
+                                },
+                                {
+                                  "name": "Vida",
+                                  "persistentUuid": "e6640879-6055-4a95-89ca-15aa8e4eac7d",
+                                  "type": "number",
+                                  "value": 4
                                 },
                                 {
                                   "name": "Z",
-                                  "persistentUuid": "04c6c4f2-3bad-4b58-96e2-070ec6f57d77",
+                                  "persistentUuid": "4f243229-6c54-4415-addd-375152709005",
                                   "type": "number",
-                                  "value": 200
+                                  "value": 320
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "e3a81bda-b07c-4690-936d-30e46d215e86",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "38a53371-f016-47f8-af76-a337e7264b67",
+                                  "type": "number",
+                                  "value": 1
                                 }
                               ]
                             },
@@ -10541,10 +10816,28 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "Alterna",
+                                  "persistentUuid": "7f98f99e-003a-4656-a64f-16525dc94486",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Angulo",
                                   "persistentUuid": "5b2d0214-2e54-4426-bf12-2ed0853e8406",
                                   "type": "number",
                                   "value": 25
+                                },
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "29b3692a-81d5-48bd-8ddf-6700ee96c0f9",
+                                  "type": "string",
+                                  "value": ""
+                                },
+                                {
+                                  "name": "Borde",
+                                  "persistentUuid": "bda7c8fe-9856-469e-9749-f4ec5c6c6e4a",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "Capa",
@@ -10613,8 +10906,20 @@
                                   "value": 45
                                 },
                                 {
+                                  "name": "Orientar",
+                                  "persistentUuid": "74bc428b-b2b7-4902-8d40-8bdb4c704982",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "Oscilacion",
                                   "persistentUuid": "f2386a98-335c-42be-af60-a11ffb6f5724",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Parpadeo",
+                                  "persistentUuid": "229f4074-6844-4d10-8241-21641775e9fc",
                                   "type": "number",
                                   "value": 0
                                 },
@@ -10629,6 +10934,12 @@
                                   "persistentUuid": "d2ba941f-d4f5-4279-8ef2-3c507f3ecc9d",
                                   "type": "number",
                                   "value": 1
+                                },
+                                {
+                                  "name": "Variacion",
+                                  "persistentUuid": "d5269a3b-e00d-4504-a2c6-3c950090a6b0",
+                                  "type": "number",
+                                  "value": 0
                                 },
                                 {
                                   "name": "VelX",
@@ -10649,46 +10960,22 @@
                                   "value": 12
                                 },
                                 {
-                                  "name": "Animacion",
-                                  "persistentUuid": "29b3692a-81d5-48bd-8ddf-6700ee96c0f9",
-                                  "type": "string",
-                                  "value": ""
-                                },
-                                {
-                                  "name": "Borde",
-                                  "persistentUuid": "bda7c8fe-9856-469e-9749-f4ec5c6c6e4a",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Alterna",
-                                  "persistentUuid": "7f98f99e-003a-4656-a64f-16525dc94486",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Variacion",
-                                  "persistentUuid": "d5269a3b-e00d-4504-a2c6-3c950090a6b0",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Orientar",
-                                  "persistentUuid": "74bc428b-b2b7-4902-8d40-8bdb4c704982",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
-                                  "name": "Parpadeo",
-                                  "persistentUuid": "229f4074-6844-4d10-8241-21641775e9fc",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "Z",
                                   "persistentUuid": "daced005-a14c-421c-9e75-dc968600427c",
                                   "type": "number",
                                   "value": 150
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "0833408e-06ad-4ef3-ac2c-025101988782",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "ae3b4a0e-2153-46ad-a71d-a593106b6048",
+                                  "type": "number",
+                                  "value": 1
                                 }
                               ]
                             }
@@ -10807,6 +11094,12 @@
                                       "persistentUuid": "86e9d457-9fa0-4501-a821-0385c1e22abf",
                                       "type": "number",
                                       "value": 0
+                                    },
+                                    {
+                                      "name": "DensRaiz",
+                                      "persistentUuid": "224ea5ee-290d-489e-9a59-71ac7f1730cd",
+                                      "type": "number",
+                                      "value": 1
                                     },
                                     {
                                       "name": "DensRayos",
@@ -10939,6 +11232,12 @@
                                       "value": 0
                                     },
                                     {
+                                      "name": "DensRaiz",
+                                      "persistentUuid": "d1fe5f09-6606-461f-8483-0d7fee0e8618",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "DensRayos",
                                       "persistentUuid": "eb020861-e3c4-445c-9ea6-abb67d6cdec1",
                                       "type": "number",
@@ -11069,6 +11368,12 @@
                                       "value": 0
                                     },
                                     {
+                                      "name": "DensRaiz",
+                                      "persistentUuid": "968c92b5-334d-4e12-84bc-88997ace7a03",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "DensRayos",
                                       "persistentUuid": "91eb83a3-13da-46b0-8e63-22299c05994e",
                                       "type": "number",
@@ -11195,6 +11500,12 @@
                                     {
                                       "name": "DensPolvo",
                                       "persistentUuid": "b802367a-f39a-4acc-9fe3-252b272b4a51",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "DensRaiz",
+                                      "persistentUuid": "ffec9b6e-2647-4b57-824b-eaf98fd25293",
                                       "type": "number",
                                       "value": 0
                                     },
@@ -11564,7 +11875,7 @@
                               "name": "Vida",
                               "persistentUuid": "f456eefb-f874-4a9b-be75-79e9c7f347d2",
                               "type": "number",
-                              "value": 13800
+                              "value": 20000
                             }
                           ]
                         }
@@ -21104,6 +21415,18 @@
               "persistentUuid": "b96f2e3d-c7ff-492d-944a-bca88a95c4fe",
               "type": "number",
               "value": 0
+            },
+            {
+              "name": "ZoomMin",
+              "persistentUuid": "5e8ae1fa-4d2d-4caa-8a28-2bba590b7027",
+              "type": "number",
+              "value": 0.5
+            },
+            {
+              "name": "ZoomMax",
+              "persistentUuid": "ab4d63a4-0941-4918-9e2a-c1a352ccd226",
+              "type": "number",
+              "value": 1.8
             }
           ]
         },
@@ -27254,6 +27577,49 @@
                           "persistentUuid": "173b2ce8-9e7f-4bcc-8b78-22c723394808",
                           "type": "number",
                           "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Zoom",
+                      "persistentUuid": "2e7bf0a4-68cf-4d5c-8815-1669df925486",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Actual",
+                          "persistentUuid": "fad06cd4-4108-4f7f-929e-d25d1c9e6a30",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Activo",
+                          "persistentUuid": "7cb83007-1067-417d-a319-3903531b72b0",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Dist",
+                          "persistentUuid": "6fe2193f-f6c7-4d3c-a838-6e98a63e5594",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Dist0",
+                          "persistentUuid": "22a0ea46-7ef6-42e3-9984-74ea5352d47c",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Toques",
+                          "persistentUuid": "63a077c2-ee6b-461e-b345-dd03d658edd9",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Zoom0",
+                          "persistentUuid": "d972e449-23f1-4406-8f56-4370bc7eb798",
+                          "type": "number",
+                          "value": 1
                         }
                       ]
                     }
@@ -37939,7 +38305,7 @@
         "gridColor": 16777215,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.6672773998329976,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -38387,29 +38753,55 @@
             },
             {
               "name": "Amb_Luciernaga"
+            },
+            {
+              "name": "Amb_Raiz"
             }
           ]
         }
       ],
       "variables": [
         {
-          "folded": true,
           "name": "ConfigGame",
           "persistentUuid": "0a2418f6-b69a-4c6b-bb49-8bdd2e5af0fb",
           "type": "structure",
           "children": [
             {
-              "folded": true,
               "name": "AudioCamara",
               "persistentUuid": "4aed3d70-26d1-403d-a0d3-eb855edaf667",
               "type": "structure",
               "children": [
                 {
-                  "folded": true,
                   "name": "Ambiente",
                   "persistentUuid": "b3953fca-6036-48da-8c7c-a49653c6044e",
                   "type": "structure",
                   "children": [
+                    {
+                      "folded": true,
+                      "name": "Area",
+                      "persistentUuid": "e871b0b6-ed84-4bc9-bb4e-0ec913aff061",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Alto",
+                          "persistentUuid": "54adcadc-73ec-4aaa-ac4a-aa342752d951",
+                          "type": "number",
+                          "value": 1280
+                        },
+                        {
+                          "name": "Ancho",
+                          "persistentUuid": "49c3f0d7-2202-4290-92ec-dc03c1855209",
+                          "type": "number",
+                          "value": 720
+                        },
+                        {
+                          "name": "Margen",
+                          "persistentUuid": "e6c195a7-2e50-48a6-98e1-bf441bc2a025",
+                          "type": "number",
+                          "value": 80
+                        }
+                      ]
+                    },
                     {
                       "folded": true,
                       "name": "Carga",
@@ -38505,13 +38897,11 @@
                       "value": 0.1
                     },
                     {
-                      "folded": true,
                       "name": "Efectos",
                       "persistentUuid": "6083f754-54df-4dae-91fc-22db58ac983a",
                       "type": "structure",
                       "children": [
                         {
-                          "folded": true,
                           "name": "Blur",
                           "persistentUuid": "a650d0c6-8c80-4dd8-8b20-5c51059993a6",
                           "type": "structure",
@@ -38538,7 +38928,7 @@
                               "name": "Umbral",
                               "persistentUuid": "ee1e92b2-5a5d-44a4-b6e6-51efba5db93e",
                               "type": "number",
-                              "value": 0.05
+                              "value": 2
                             }
                           ]
                         },
@@ -38597,56 +38987,7 @@
                       ]
                     },
                     {
-                      "name": "IntervaloReglas",
-                      "persistentUuid": "1df09edd-3d2e-4188-aa04-59941899de00",
-                      "type": "number",
-                      "value": 0.25
-                    },
-                    {
-                      "name": "Scroll",
-                      "persistentUuid": "1ca270ab-0c0b-4873-bb8d-e5b2752c8082",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Suavizado",
-                          "persistentUuid": "fab061c7-5499-4f6f-b294-fe85df88c026",
-                          "type": "number",
-                          "value": 1.2
-                        }
-                      ]
-                    },
-                    {
-                      "name": "ZEntrante",
-                      "persistentUuid": "7a8d1f08-0136-47f8-b49c-ae9e0ef98707",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "Area",
-                      "persistentUuid": "e871b0b6-ed84-4bc9-bb4e-0ec913aff061",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Alto",
-                          "persistentUuid": "54adcadc-73ec-4aaa-ac4a-aa342752d951",
-                          "type": "number",
-                          "value": 1280
-                        },
-                        {
-                          "name": "Ancho",
-                          "persistentUuid": "49c3f0d7-2202-4290-92ec-dc03c1855209",
-                          "type": "number",
-                          "value": 720
-                        },
-                        {
-                          "name": "Margen",
-                          "persistentUuid": "e6c195a7-2e50-48a6-98e1-bf441bc2a025",
-                          "type": "number",
-                          "value": 80
-                        }
-                      ]
-                    },
-                    {
+                      "folded": true,
                       "name": "Emisor",
                       "persistentUuid": "7d575832-b91c-40dc-9b9f-8e30c60511c2",
                       "type": "structure",
@@ -38667,7 +39008,7 @@
                           "name": "MaxTotal",
                           "persistentUuid": "a9789355-26f8-4c13-8472-91deb47f47ae",
                           "type": "number",
-                          "value": 20
+                          "value": 30
                         },
                         {
                           "name": "ParpadeoFrecuencia",
@@ -38682,6 +39023,32 @@
                           "value": 1.3
                         }
                       ]
+                    },
+                    {
+                      "name": "IntervaloReglas",
+                      "persistentUuid": "1df09edd-3d2e-4188-aa04-59941899de00",
+                      "type": "number",
+                      "value": 0.25
+                    },
+                    {
+                      "folded": true,
+                      "name": "Scroll",
+                      "persistentUuid": "1ca270ab-0c0b-4873-bb8d-e5b2752c8082",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Suavizado",
+                          "persistentUuid": "fab061c7-5499-4f6f-b294-fe85df88c026",
+                          "type": "number",
+                          "value": 1.2
+                        }
+                      ]
+                    },
+                    {
+                      "name": "ZEntrante",
+                      "persistentUuid": "7a8d1f08-0136-47f8-b49c-ae9e0ef98707",
+                      "type": "number",
+                      "value": 1
                     }
                   ]
                 },
@@ -44841,11 +45208,13 @@
                               "value": "Cadencia"
                             },
                             {
+                              "folded": true,
                               "name": "Variantes",
                               "persistentUuid": "9dd79389-0587-48f8-9875-6aaad3dac3b6",
                               "type": "structure",
                               "children": [
                                 {
+                                  "folded": true,
                                   "name": "Cadencia",
                                   "persistentUuid": "65eda6b7-0a36-4466-ac34-ff80158808fa",
                                   "type": "structure",
@@ -44889,6 +45258,7 @@
                                   ]
                                 },
                                 {
+                                  "folded": true,
                                   "name": "Regeneracion",
                                   "persistentUuid": "0c6e26a2-875d-4e20-b220-03e589004f72",
                                   "type": "structure",
@@ -44927,7 +45297,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "5bb7a8db-d2c1-450e-bef1-71277b3d5b2c",
                                       "type": "number",
-                                      "value": 30
+                                      "value": 50
                                     }
                                   ]
                                 }
@@ -57663,6 +58033,12 @@
                                   "value": 90
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "2cb9574c-93fd-4364-b384-7b0989a99db4",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "a8f429a0-4e14-4c63-940f-6f859141f9a8",
                                   "type": "number",
@@ -57675,20 +58051,14 @@
                                   "value": 190
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "10e2d44d-cfd9-447b-ab59-a8a174faf9d6",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "556094f4-f2b7-4c58-ae57-22f5fd86e4ad",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "2cb9574c-93fd-4364-b384-7b0989a99db4",
+                                  "name": "YMin",
+                                  "persistentUuid": "10e2d44d-cfd9-447b-ab59-a8a174faf9d6",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -59377,6 +59747,12 @@
                                   "value": 95
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "705d47ed-3f6a-429c-9df3-a517f85395dc",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "d318ad0e-5464-4f7f-9291-60f4e78da761",
                                   "type": "number",
@@ -59389,20 +59765,14 @@
                                   "value": 320
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "daf949fe-7fbd-4bb9-82d2-c8f99b047cc3",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "b963b86e-4bb6-4bed-86cc-cbdb70a77701",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "705d47ed-3f6a-429c-9df3-a517f85395dc",
+                                  "name": "YMin",
+                                  "persistentUuid": "daf949fe-7fbd-4bb9-82d2-c8f99b047cc3",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -59559,6 +59929,12 @@
                                   "value": 95
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "84ba6d87-92a8-4ea7-a785-72c9e6beb055",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "18358cd8-50cd-4cf3-9924-3d7450cd7808",
                                   "type": "number",
@@ -59571,20 +59947,14 @@
                                   "value": 150
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "91501920-280a-47f0-be25-cfd629d95bd0",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "765e50de-9063-4494-823c-f651d8519ab3",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "84ba6d87-92a8-4ea7-a785-72c9e6beb055",
+                                  "name": "YMin",
+                                  "persistentUuid": "91501920-280a-47f0-be25-cfd629d95bd0",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -59772,6 +60142,12 @@
                                   "value": 90
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "d995c613-ed57-4d25-ba3d-267e4fe57cd2",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "6fcc62d2-74f0-44cb-b573-39f64cb4f85d",
                                   "type": "number",
@@ -59784,20 +60160,14 @@
                                   "value": 260
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "af7c6e48-c388-4ad9-91f2-a4d1df8d396e",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "7ea39866-d3c4-46e5-9cea-88a4a4618d7c",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "d995c613-ed57-4d25-ba3d-267e4fe57cd2",
+                                  "name": "YMin",
+                                  "persistentUuid": "af7c6e48-c388-4ad9-91f2-a4d1df8d396e",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -59954,6 +60324,12 @@
                                   "value": 90
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "b9094237-0551-4576-b418-464d40e3ddd7",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "c6fe2c3b-b670-4dea-8546-a4fd8db8df43",
                                   "type": "number",
@@ -59966,20 +60342,14 @@
                                   "value": 320
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "9f1e62b6-4997-44a5-a3b0-6d63379ff16d",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "2e5a2df3-80c6-40b0-b11f-3b1c514d20de",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "b9094237-0551-4576-b418-464d40e3ddd7",
+                                  "name": "YMin",
+                                  "persistentUuid": "9f1e62b6-4997-44a5-a3b0-6d63379ff16d",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60136,6 +60506,12 @@
                                   "value": 90
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "d0d5c4a8-47fd-4835-96c4-505522e8c3f5",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "79d4c1a2-349f-4df2-ac8a-e5a72c38d82f",
                                   "type": "number",
@@ -60148,20 +60524,14 @@
                                   "value": 190
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "6be53b3b-dff4-4435-91e4-2c60b77203b9",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "0690b564-434c-4017-99ce-abdd5b52e4a7",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "d0d5c4a8-47fd-4835-96c4-505522e8c3f5",
+                                  "name": "YMin",
+                                  "persistentUuid": "6be53b3b-dff4-4435-91e4-2c60b77203b9",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60318,6 +60688,12 @@
                                   "value": 85
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "f5e7e441-59dc-4002-a03b-77b009da693b",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "2bc315f0-0d0c-4821-a1a2-f2e210995bc1",
                                   "type": "number",
@@ -60330,20 +60706,14 @@
                                   "value": 320
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "45a2931c-7c1a-4f54-ad74-6cb3f5a664e9",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "4e80d96d-57c3-4426-a086-507ca8e6caaa",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "f5e7e441-59dc-4002-a03b-77b009da693b",
+                                  "name": "YMin",
+                                  "persistentUuid": "45a2931c-7c1a-4f54-ad74-6cb3f5a664e9",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60500,6 +60870,12 @@
                                   "value": 85
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "867ac1b5-b0a8-406d-9384-36e8fbd2d4ff",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "ef494a29-13f9-41ca-979b-e51ae4bfab16",
                                   "type": "number",
@@ -60512,20 +60888,14 @@
                                   "value": 220
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "d6fc2455-a1d4-4a7f-b12d-0a8a035d83b1",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "2e592ec0-6d55-4fc2-b195-27f599758e32",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "867ac1b5-b0a8-406d-9384-36e8fbd2d4ff",
+                                  "name": "YMin",
+                                  "persistentUuid": "d6fc2455-a1d4-4a7f-b12d-0a8a035d83b1",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60682,6 +61052,12 @@
                                   "value": 85
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "6d06019f-65d6-467f-ba90-d7c962e71ae5",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "97980edd-4498-43d4-a464-de791c72b363",
                                   "type": "number",
@@ -60694,20 +61070,14 @@
                                   "value": 290
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "fc77e0c0-2d63-4bb1-b5d6-e746ef1c3d88",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "ed746548-7564-424e-9d4b-4eda3c5b79eb",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "6d06019f-65d6-467f-ba90-d7c962e71ae5",
+                                  "name": "YMin",
+                                  "persistentUuid": "fc77e0c0-2d63-4bb1-b5d6-e746ef1c3d88",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60802,6 +61172,12 @@
                                   "value": 95
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "34b073b1-6572-4a1d-9c62-11779210f3c3",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "b922dc49-5599-4ca0-89e7-e6fc945dfcb7",
                                   "type": "number",
@@ -60814,20 +61190,14 @@
                                   "value": 130
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "7386eb7c-450c-4088-8376-65c9d61a095b",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "46f15e1b-5472-45fb-af30-0ba5b18ec289",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "34b073b1-6572-4a1d-9c62-11779210f3c3",
+                                  "name": "YMin",
+                                  "persistentUuid": "7386eb7c-450c-4088-8376-65c9d61a095b",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -60953,6 +61323,12 @@
                                   "value": 90
                                 },
                                 {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "b1c39edb-a9b2-4667-a065-9b2d67bdb736",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
                                   "name": "XMax",
                                   "persistentUuid": "1ebf7ee1-3290-400d-8b01-a1f3a150a502",
                                   "type": "number",
@@ -60965,20 +61341,14 @@
                                   "value": 140
                                 },
                                 {
-                                  "name": "YMin",
-                                  "persistentUuid": "cae1471b-52fa-4e45-99e6-a39201864c4f",
-                                  "type": "number",
-                                  "value": 0
-                                },
-                                {
                                   "name": "YMax",
                                   "persistentUuid": "66e2a1d4-2949-42df-99fe-ed3bfc00db40",
                                   "type": "number",
                                   "value": 0
                                 },
                                 {
-                                  "name": "VelocidadX",
-                                  "persistentUuid": "b1c39edb-a9b2-4667-a065-9b2d67bdb736",
+                                  "name": "YMin",
+                                  "persistentUuid": "cae1471b-52fa-4e45-99e6-a39201864c4f",
                                   "type": "number",
                                   "value": 0
                                 }
@@ -61048,6 +61418,12 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Reintento",
+                      "persistentUuid": "80ba61fa-0838-48ea-914c-2f40f46bfc36",
+                      "type": "number",
+                      "value": 0.6
                     }
                   ]
                 },
@@ -64393,6 +64769,67 @@
                   "children": []
                 },
                 {
+                  "name": "Emisor",
+                  "persistentUuid": "096acd68-b3d0-4151-ab3b-484c9a11ba34",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Cuenta",
+                      "persistentUuid": "2cde0df8-c014-450d-8a6b-ddaed193f90f",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "CuentaTotal",
+                      "persistentUuid": "9220a354-c346-4c09-a3d2-b830b48bf8d1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Mult",
+                      "persistentUuid": "acaa4359-88c1-4026-91d0-46fa72aca871",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Signo",
+                      "persistentUuid": "3cc0729b-ba0c-41b5-800f-8481235ce6bf",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "BaseX",
+                      "persistentUuid": "ec2ae06d-51a4-488f-87b3-f0da923e793a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "BaseY",
+                      "persistentUuid": "e718ba1f-5204-41e8-bde5-5ff3d95a2a57",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Patron",
+                      "persistentUuid": "481ade70-a555-4ffc-a6d2-29fd0e65ace5",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Familia",
+                      "persistentUuid": "95138af4-3925-4e2c-b30c-39d42620f8bc",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "EmisorTimer",
+                  "persistentUuid": "2b5cb20f-811b-4f80-be6b-a42027dc5ce7",
+                  "type": "structure",
+                  "children": []
+                },
+                {
                   "folded": true,
                   "name": "Origen",
                   "persistentUuid": "d4d70099-a671-43c4-bbe5-b47fef691fce",
@@ -64490,6 +64927,18 @@
                       "value": ""
                     },
                     {
+                      "name": "Emisor",
+                      "persistentUuid": "44f8687e-d2fd-4273-b051-e8328a001225",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "EmisorNombre",
+                      "persistentUuid": "0f8bd517-d3e5-4cd2-bac7-f7aa03adc4b8",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
                       "name": "Slot",
                       "persistentUuid": "ba5485e8-327e-4503-a095-b132b567d68c",
                       "type": "string",
@@ -64502,14 +64951,14 @@
                       "value": 0
                     },
                     {
-                      "name": "EmisorNombre",
-                      "persistentUuid": "0f8bd517-d3e5-4cd2-bac7-f7aa03adc4b8",
+                      "name": "MiembroIdx",
+                      "persistentUuid": "eb70a51b-5d4d-4c23-a9f8-368ddd009e4b",
                       "type": "string",
                       "value": ""
                     },
                     {
-                      "name": "Emisor",
-                      "persistentUuid": "44f8687e-d2fd-4273-b051-e8328a001225",
+                      "name": "Miembro",
+                      "persistentUuid": "2fe4d9ee-10e2-4498-9d60-96d444838ed1",
                       "type": "structure",
                       "children": []
                     }
@@ -64558,43 +65007,6 @@
                   "persistentUuid": "92851a24-116f-42c2-8b6e-af1c7635199f",
                   "type": "number",
                   "value": 0
-                },
-                {
-                  "name": "Emisor",
-                  "persistentUuid": "096acd68-b3d0-4151-ab3b-484c9a11ba34",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Cuenta",
-                      "persistentUuid": "2cde0df8-c014-450d-8a6b-ddaed193f90f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "CuentaTotal",
-                      "persistentUuid": "9220a354-c346-4c09-a3d2-b830b48bf8d1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Mult",
-                      "persistentUuid": "acaa4359-88c1-4026-91d0-46fa72aca871",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "Signo",
-                      "persistentUuid": "3cc0729b-ba0c-41b5-800f-8481235ce6bf",
-                      "type": "number",
-                      "value": 1
-                    }
-                  ]
-                },
-                {
-                  "name": "EmisorTimer",
-                  "persistentUuid": "2b5cb20f-811b-4f80-be6b-a42027dc5ce7",
-                  "type": "structure",
-                  "children": []
                 }
               ]
             },
@@ -84630,14 +85042,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 48,
+                        "y": 47
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 48,
+                        "y": 47
                       },
                       "customCollisionMask": [
                         [
@@ -84666,14 +85078,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 48,
+                        "y": 47
                       },
                       "centerPoint": {
                         "automatic": false,
                         "name": "centre",
-                        "x": 32,
-                        "y": 32
+                        "x": 48,
+                        "y": 47
                       },
                       "customCollisionMask": [
                         [
@@ -109317,7 +109729,6 @@
           "assetStoreId": "",
           "name": "Amb_Hexaptero",
           "persistentUuid": "bc032a49-2b8d-4a89-955b-ade0014db1a9",
-          "preScale": 1,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -109404,7 +109815,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "metadata": "",
                   "timeBetweenFrames": 0.1,
                   "sprites": [
                     {
@@ -109468,7 +109878,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "metadata": "",
                   "timeBetweenFrames": 0.12,
                   "sprites": [
                     {
@@ -109533,7 +109942,6 @@
           "assetStoreId": "",
           "name": "Amb_Luciernaga",
           "persistentUuid": "e8c13b1a-d9e9-4817-800b-7f106dcb5862",
-          "preScale": 1,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -109620,7 +110028,6 @@
               "directions": [
                 {
                   "looping": true,
-                  "metadata": "",
                   "timeBetweenFrames": 0.1,
                   "sprites": [
                     {
@@ -109631,6 +110038,122 @@
                         "name": "origine",
                         "x": 16,
                         "y": 16
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Amb_Raiz",
+          "persistentUuid": "d0b40ccb-3c67-425c-b428-0bbe050cf41d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Amb",
+              "persistentUuid": "a440a141-63f9-4608-8a4f-c236e8fabdce",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Desv",
+                  "persistentUuid": "1992d419-6992-4f54-842f-67df576b84d2",
+                  "type": "number",
+                  "value": 1
+                },
+                {
+                  "name": "Edad",
+                  "persistentUuid": "bda89816-36d3-420b-bad3-2d30caa1bf1d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Emisor",
+                  "persistentUuid": "3d37a0d7-6c12-4d4c-8c8e-40f8e12f7058",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Fase",
+                  "persistentUuid": "a0ad417c-30f8-4905-9e09-257dd2431a9d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Listo",
+                  "persistentUuid": "21eb33d7-0af7-4c6b-8037-3c642ddcecac",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "OpBase",
+                  "persistentUuid": "e18cc86a-cf71-4fb4-9a23-57f8d54db038",
+                  "type": "number",
+                  "value": 255
+                },
+                {
+                  "name": "Osc",
+                  "persistentUuid": "662984da-872f-4389-a319-c784b688a388",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Parp",
+                  "persistentUuid": "cc32653d-4d2f-45f0-adf8-99457ff40d45",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "VelX",
+                  "persistentUuid": "e1c11ff6-86e6-4d83-a8df-d369c0278dee",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "VelY",
+                  "persistentUuid": "11f87cc8-4411-4c22-86a5-551df3ac04ef",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Vida",
+                  "persistentUuid": "7812f3f7-a8d1-4e4c-9b2a-107350cbe7f2",
+                  "type": "number",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Raiz",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Amb_Raiz.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 155
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -109833,6 +110356,9 @@
                   },
                   {
                     "objectName": "Amb_Luciernaga"
+                  },
+                  {
+                    "objectName": "Amb_Raiz"
                   }
                 ]
               },
@@ -124364,6 +124890,7 @@
           "comment": "Patrones por familia: ConfigGame.Generador.Patrones.DB.<Familia>.<Patron>. Al iniciar se indexa Familias[Patron] = Familia; las listas de cada nivel y los Pools solo nombran el patron (nombre unico en todas las familias). Familia nueva = solo datos."
         },
         {
+          "folded": true,
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -124385,6 +124912,7 @@
           ],
           "events": [
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEachChildVariable",
               "iterableVariableName": "ConfigGame.Generador.Patrones.DB",
               "valueIteratorVariableName": "Temporal.Generador.Patron.IterFamiliaV",
@@ -126448,74 +126976,6 @@
                       ],
                       "events": [
                         {
-                          "type": "BuiltinCommonInstructions::Link",
-                          "include": {
-                            "includeConfig": 0
-                          },
-                          "target": "Combate_PatronPreparar"
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Comment",
-                          "color": {
-                            "b": 254,
-                            "g": 19,
-                            "r": 144,
-                            "textB": 255,
-                            "textG": 255,
-                            "textR": 255
-                          },
-                          "comment": "Contar patrones en pantalla"
-                        },
-                        {
-                          "folded": true,
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Generador.Patron.PatronesEnPantalla",
-                                "=",
-                                "0"
-                              ]
-                            }
-                          ],
-                          "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::ForEach",
-                              "object": "Grp_Enemigos",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Grp_Enemigos",
-                                    "Comportamientos.GeneradoPorPatron",
-                                    "=",
-                                    "1"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Patron.PatronesEnPantalla",
-                                    "+",
-                                    "1"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "aiGeneratedEventId": "01M8B5S3ANYATA9R94EHSSQ8T4",
                           "type": "BuiltinCommonInstructions::Comment",
                           "color": {
                             "b": 109,
@@ -126525,156 +126985,99 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "LIMITE POR TIPO (patrones): si un tipo superaria su limite, el patron se rechaza este ciclo."
+                          "comment": "Intento de patron: elegir y preparar -> validar limites -> ubicar y crear. Si el intento se rechaza (limite, tope en pantalla o sin X libre) se reintenta tras ConfigGame.Generador.Patrones.Reintento en vez de esperar un TimerSpawnPatron completo.",
+                          "comment2": ""
                         },
                         {
-                          "folded": true,
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [],
-                          "actions": [],
+                          "type": "BuiltinCommonInstructions::Group",
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "2.2.1) Elegir y preparar patron",
+                          "source": "",
                           "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::JsCode",
-                              "inlineCode": [
-                                "// LIMITE POR TIPO para patrones: valida TODOS los miembros del patron elegido antes de crearlo.",
-                                "// Resultado en Temporal.Generador.Patron.LimitesOk (1 = se puede crear, 0 = rechazar el patron este ciclo).",
-                                "// Limite de cada tipo = primer limite del pool actual con ese nombre (0 / tipo fuera del pool = sin limite).",
-                                "// Rutas centralizadas en gdjs.projectFireRefs (Sistema_ReferenciasJs).",
-                                "const R = gdjs.projectFireRefs;",
-                                "if (!R) { console.error(\"[ProjectFire] gdjs.projectFireRefs no inicializado (evento externo Sistema_ReferenciasJs).\"); return; }",
-                                "const vars = runtimeScene.getVariables();",
-                                "const miembros = R.resolver(vars, R.escena.PatronesDB).getChild(R.resolver(vars, R.escena.GenPatronFamilia).getAsString()).getChild(R.resolver(vars, R.escena.GenPatronElegido).getAsString()).getChild(R.campos.PatronMiembros);",
-                                "const nombres = R.resolver(vars, R.escena.GenPoolEnemigos);",
-                                "const limites = R.resolver(vars, R.escena.GenPoolEnemigosLimite);",
-                                "const nuevos = {};",
-                                "for (let i = 0; i < miembros.getChildrenCount(); i++) {",
-                                "  const tipo = miembros.getChildAt(i).getChild(R.campos.MiembroEnemigo).getAsString();",
-                                "  nuevos[tipo] = (nuevos[tipo] || 0) + 1;",
-                                "}",
-                                "let ok = 1;",
-                                "for (const tipo in nuevos) {",
-                                "  let limite = 0;",
-                                "  for (let j = 0; j < nombres.getChildrenCount(); j++) {",
-                                "    if (nombres.getChildAt(j).getAsString() === tipo) { limite = limites.getChildAt(j).getAsNumber(); break; }",
-                                "  }",
-                                "  if (limite > 0 && runtimeScene.getObjects(tipo).length + nuevos[tipo] > limite) { ok = 0; break; }",
-                                "}",
-                                "R.resolver(vars, R.escena.GenPatronLimitesOk).setNumber(ok);"
-                              ],
-                              "parameterObjects": "",
-                              "useStrict": true,
-                              "eventsSheetExpanded": false
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Comment",
-                          "color": {
-                            "b": 254,
-                            "g": 19,
-                            "r": 144,
-                            "textB": 0,
-                            "textG": 0,
-                            "textR": 0
-                          },
-                          "comment": "Contenedor padre"
-                        },
-                        {
-                          "folded": true,
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "NumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Generador.Patron.LimitesOk",
-                                "=",
-                                "1"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Temporal.Generador.Patron.PatronesEnPantalla + Temporal.Generador.Patron.PatronesDB.Tamano",
-                                "<=",
-                                "Temporal.Generador.Limites.MaxPatronesPantalla"
-                              ]
-                            }
-                          ],
-                          "actions": [],
-                          "events": [
-                            {
-                              "aiGeneratedEventId": "01M9C2GC5H2Z48FPYKHMK7BSNX",
-                              "type": "BuiltinCommonInstructions::Comment",
-                              "color": {
-                                "b": 109,
-                                "g": 230,
-                                "r": 255,
-                                "textB": 0,
-                                "textG": 0,
-                                "textR": 0
-                              },
-                              "comment": "Spawn libre del patron: rango y distancia del patron elegido (helper)."
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Spawn.XMin",
-                                    "=",
-                                    "Temporal.Generador.Patron.PatronesDB.XMin"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Spawn.XMax",
-                                    "=",
-                                    "Temporal.Generador.Patron.PatronesDB.XMax"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Spawn.AnchoLibre",
-                                    "=",
-                                    "Temporal.Generador.Patron.PatronesDB.AnchoLibre"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Comment",
-                              "color": {
-                                "b": 109,
-                                "g": 230,
-                                "r": 255,
-                                "textB": 0,
-                                "textG": 0,
-                                "textR": 0
-                              },
-                              "comment": "Busqueda de X libre (helper compartido Combate_SpawnLibre)"
-                            },
                             {
                               "type": "BuiltinCommonInstructions::Link",
                               "include": {
                                 "includeConfig": 0
                               },
-                              "target": "Combate_SpawnLibre"
+                              "target": "Combate_PatronPreparar"
+                            }
+                          ],
+                          "parameters": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Group",
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "2.2.2) Validar limites (en pantalla y por tipo)",
+                          "source": "",
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 254,
+                                "g": 19,
+                                "r": 144,
+                                "textB": 255,
+                                "textG": 255,
+                                "textR": 255
+                              },
+                              "comment": "Contar patrones en pantalla"
                             },
                             {
+                              "folded": true,
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Generador.Patron.PatronesEnPantalla",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::ForEach",
+                                  "object": "Grp_Enemigos",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "Grp_Enemigos",
+                                        "Comportamientos.GeneradoPorPatron",
+                                        "=",
+                                        "1"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Patron.PatronesEnPantalla",
+                                        "+",
+                                        "1"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "aiGeneratedEventId": "01M8B5S3ANYATA9R94EHSSQ8T4",
                               "type": "BuiltinCommonInstructions::Comment",
                               "color": {
                                 "b": 109,
@@ -126684,34 +127087,60 @@
                                 "textG": 0,
                                 "textR": 0
                               },
-                              "comment": "Resultado del helper hacia las variables del patron (PatronSpawnX / Listo)"
+                              "comment": "LIMITE POR TIPO (patrones): si un tipo superaria su limite, el patron se rechaza este ciclo."
                             },
                             {
+                              "folded": true,
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [],
-                              "actions": [
+                              "actions": [],
+                              "events": [
                                 {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Patron.PatronSpawnX",
-                                    "=",
-                                    "Temporal.Generador.Spawn.X"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Generador.Patron.Listo",
-                                    "=",
-                                    "Temporal.Generador.Spawn.Listo"
-                                  ]
+                                  "type": "BuiltinCommonInstructions::JsCode",
+                                  "inlineCode": [
+                                    "// LIMITE POR TIPO para patrones: valida TODOS los miembros del patron elegido antes de crearlo.",
+                                    "// Resultado en Temporal.Generador.Patron.LimitesOk (1 = se puede crear, 0 = rechazar el patron este ciclo).",
+                                    "// Limite de cada tipo = primer limite del pool actual con ese nombre (0 / tipo fuera del pool = sin limite).",
+                                    "// Rutas centralizadas en gdjs.projectFireRefs (Sistema_ReferenciasJs).",
+                                    "const R = gdjs.projectFireRefs;",
+                                    "if (!R) { console.error(\"[ProjectFire] gdjs.projectFireRefs no inicializado (evento externo Sistema_ReferenciasJs).\"); return; }",
+                                    "const vars = runtimeScene.getVariables();",
+                                    "const miembros = R.resolver(vars, R.escena.PatronesDB).getChild(R.resolver(vars, R.escena.GenPatronFamilia).getAsString()).getChild(R.resolver(vars, R.escena.GenPatronElegido).getAsString()).getChild(R.campos.PatronMiembros);",
+                                    "const nombres = R.resolver(vars, R.escena.GenPoolEnemigos);",
+                                    "const limites = R.resolver(vars, R.escena.GenPoolEnemigosLimite);",
+                                    "const nuevos = {};",
+                                    "for (let i = 0; i < miembros.getChildrenCount(); i++) {",
+                                    "  const tipo = miembros.getChildAt(i).getChild(R.campos.MiembroEnemigo).getAsString();",
+                                    "  nuevos[tipo] = (nuevos[tipo] || 0) + 1;",
+                                    "}",
+                                    "let ok = 1;",
+                                    "for (const tipo in nuevos) {",
+                                    "  let limite = 0;",
+                                    "  for (let j = 0; j < nombres.getChildrenCount(); j++) {",
+                                    "    if (nombres.getChildAt(j).getAsString() === tipo) { limite = limites.getChildAt(j).getAsNumber(); break; }",
+                                    "  }",
+                                    "  if (limite > 0 && runtimeScene.getObjects(tipo).length + nuevos[tipo] > limite) { ok = 0; break; }",
+                                    "}",
+                                    "R.resolver(vars, R.escena.GenPatronLimitesOk).setNumber(ok);"
+                                  ],
+                                  "parameterObjects": "",
+                                  "useStrict": true,
+                                  "eventsSheetExpanded": false
                                 }
                               ]
-                            },
+                            }
+                          ],
+                          "parameters": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Group",
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "2.2.3) Ubicar (X libre) y crear",
+                          "source": "",
+                          "events": [
                             {
                               "type": "BuiltinCommonInstructions::Comment",
                               "color": {
@@ -126722,7 +127151,7 @@
                                 "textG": 0,
                                 "textR": 0
                               },
-                              "comment": "Si esta Listo = 1"
+                              "comment": "Contenedor padre"
                             },
                             {
                               "folded": true,
@@ -126733,16 +127162,26 @@
                                     "value": "NumberVariable"
                                   },
                                   "parameters": [
-                                    "Temporal.Generador.Patron.Listo",
+                                    "Temporal.Generador.Patron.LimitesOk",
                                     "=",
                                     "1"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Generador.Patron.PatronesEnPantalla + Temporal.Generador.Patron.PatronesDB.Tamano",
+                                    "<=",
+                                    "Temporal.Generador.Limites.MaxPatronesPantalla"
                                   ]
                                 }
                               ],
                               "actions": [],
                               "events": [
                                 {
-                                  "aiGeneratedEventId": "01M9C2H4NVRXJW6QEWQG4MWF09",
+                                  "aiGeneratedEventId": "01M9C2GC5H2Z48FPYKHMK7BSNX",
                                   "type": "BuiltinCommonInstructions::Comment",
                                   "color": {
                                     "b": 109,
@@ -126752,7 +127191,7 @@
                                     "textG": 0,
                                     "textR": 0
                                   },
-                                  "comment": "Creacion de miembros del patron (helper); EsInvocacion=0 mantiene el marcado del generador."
+                                  "comment": "Spawn libre del patron: rango y distancia del patron elegido (helper)."
                                 },
                                 {
                                   "type": "BuiltinCommonInstructions::Standard",
@@ -126763,23 +127202,213 @@
                                         "value": "SetNumberVariable"
                                       },
                                       "parameters": [
-                                        "Temporal.Generador.Patron.EsInvocacion",
+                                        "Temporal.Generador.Spawn.XMin",
                                         "=",
-                                        "0"
+                                        "Temporal.Generador.Patron.PatronesDB.XMin"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Spawn.XMax",
+                                        "=",
+                                        "Temporal.Generador.Patron.PatronesDB.XMax"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Spawn.AnchoLibre",
+                                        "=",
+                                        "Temporal.Generador.Patron.PatronesDB.AnchoLibre"
                                       ]
                                     }
                                   ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Comment",
+                                  "color": {
+                                    "b": 109,
+                                    "g": 230,
+                                    "r": 255,
+                                    "textB": 0,
+                                    "textG": 0,
+                                    "textR": 0
+                                  },
+                                  "comment": "Busqueda de X libre (helper compartido Combate_SpawnLibre)"
                                 },
                                 {
                                   "type": "BuiltinCommonInstructions::Link",
                                   "include": {
                                     "includeConfig": 0
                                   },
-                                  "target": "Combate_SpawnPatron"
+                                  "target": "Combate_SpawnLibre"
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Comment",
+                                  "color": {
+                                    "b": 109,
+                                    "g": 230,
+                                    "r": 255,
+                                    "textB": 0,
+                                    "textG": 0,
+                                    "textR": 0
+                                  },
+                                  "comment": "Resultado del helper hacia las variables del patron (PatronSpawnX / Listo)"
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Patron.PatronSpawnX",
+                                        "=",
+                                        "Temporal.Generador.Spawn.X"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Patron.Listo",
+                                        "=",
+                                        "Temporal.Generador.Spawn.Listo"
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Comment",
+                                  "color": {
+                                    "b": 254,
+                                    "g": 19,
+                                    "r": 144,
+                                    "textB": 0,
+                                    "textG": 0,
+                                    "textR": 0
+                                  },
+                                  "comment": "Si esta Listo = 1"
+                                },
+                                {
+                                  "folded": true,
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Patron.Listo",
+                                        "=",
+                                        "1"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [],
+                                  "events": [
+                                    {
+                                      "aiGeneratedEventId": "01M9C2H4NVRXJW6QEWQG4MWF09",
+                                      "type": "BuiltinCommonInstructions::Comment",
+                                      "color": {
+                                        "b": 109,
+                                        "g": 230,
+                                        "r": 255,
+                                        "textB": 0,
+                                        "textG": 0,
+                                        "textR": 0
+                                      },
+                                      "comment": "Creacion de miembros del patron (helper); EsInvocacion=0 mantiene el marcado del generador."
+                                    },
+                                    {
+                                      "type": "BuiltinCommonInstructions::Standard",
+                                      "conditions": [],
+                                      "actions": [
+                                        {
+                                          "type": {
+                                            "value": "SetNumberVariable"
+                                          },
+                                          "parameters": [
+                                            "Temporal.Generador.Patron.EsInvocacion",
+                                            "=",
+                                            "0"
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "BuiltinCommonInstructions::Link",
+                                      "include": {
+                                        "includeConfig": 0
+                                      },
+                                      "target": "Combate_SpawnPatron"
+                                    }
+                                  ]
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "parameters": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Group",
+                          "colorB": 228,
+                          "colorG": 176,
+                          "colorR": 74,
+                          "creationTime": 0,
+                          "name": "2.2.4) Reintento si se rechazo",
+                          "source": "",
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "Patron.Listo = 0 aqui = no se creo (Listo solo pasa a 1 al ubicar). El temporizador vuelve a casi cumplirse.",
+                              "comment2": ""
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Generador.Patron.Listo",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Partida.Marcas.SpawnPatron",
+                                    "=",
+                                    "Temporal.Partida.Tiempo.Reloj - Temporal.Generador.Enemigos.Normales.TimerSpawnPatron + ConfigGame.Generador.Patrones.Reintento"
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": []
                         }
                       ]
                     }
@@ -165373,8 +166002,7 @@
                                 "0"
                               ]
                             }
-                          ],
-                          "events": []
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Comment",
@@ -165530,8 +166158,7 @@
                                         "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.AtaqueActual)].Cono"
                                       ]
                                     }
-                                  ],
-                                  "events": []
+                                  ]
                                 }
                               ],
                               "variables": [
@@ -185407,6 +186034,7 @@
               "type": "BuiltinCommonInstructions::Group",
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -185748,6 +186376,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "1.5) Universos: navegacion",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -185878,6 +186507,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "1.6) Universos: selector horizontal",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -185895,6 +186525,7 @@
                   "comment": "Tarjetas en la capa Mapa, una por Datos.Paginas.Orden (separadas Config.Separacion); la camara X de la capa hace el carrusel. Universo nuevo = entrada en Paginas.DB + Orden."
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -185972,6 +186603,7 @@
                   ],
                   "events": [
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEachChildVariable",
                       "iterableVariableName": "Datos.Paginas.Orden",
                       "valueIteratorVariableName": "Temporal.UI.Universos.Iter.V",
@@ -186555,6 +187187,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -186968,6 +187601,7 @@
                   "comment": "Presentacion: la camara se acerca suave al universo elegido; escala/opacidad segun la distancia al centro (el central queda claramente marcado)."
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -189584,6 +190218,395 @@
               "parameters": []
             },
             {
+              "type": "BuiltinCommonInstructions::Group",
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "3b) Zoom con pellizco (ZoomMin/ZoomMax en Escenario.Mapa; centrado en la vista)",
+              "source": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Dos toques: la distancia relativa escala Zoom.Actual; mientras dura se cancela el arrastre y el toque de nodos. Zoom alrededor del centro de la vista (shortcut: no sigue el punto medio de los dedos).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Jugar\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Desbloqueo.Activo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": [
+                        "// Pellizco: cuenta de toques y distancia entre los dos primeros (coordenadas de pantalla). El zoom se aplica en eventos.",
+                        "const inp = runtimeScene.getGame().getInputManager();",
+                        "const z = runtimeScene.getVariables().get(\"Temporal\").getChild(\"UI\").getChild(\"Mapa\").getChild(\"Zoom\");",
+                        "const ids = inp.getAllTouchIdentifiers();",
+                        "z.getChild(\"Toques\").setNumber(ids.length);",
+                        "if (ids.length >= 2) z.getChild(\"Dist\").setNumber(Math.hypot(inp.getTouchX(ids[0]) - inp.getTouchX(ids[1]), inp.getTouchY(ids[0]) - inp.getTouchY(ids[1])));"
+                      ],
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Jugar\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Desbloqueo.Activo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Toques",
+                        ">=",
+                        "2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Dist0",
+                        "=",
+                        "max(Temporal.UI.Mapa.Zoom.Dist, 1)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Zoom0",
+                        "=",
+                        "Temporal.UI.Mapa.Zoom.Actual"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Presionado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Jugar\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Desbloqueo.Activo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Toques",
+                        ">=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Actual",
+                        "=",
+                        "clamp(Temporal.UI.Mapa.Zoom.Zoom0 * Temporal.UI.Mapa.Zoom.Dist / Temporal.UI.Mapa.Zoom.Dist0, max(max(Escenario.Mapa.ZoomMin, Escenario.Mapa.VistaAncho / Escenario.Mapa.Ancho), Escenario.Mapa.VistaAlto / (Escenario.Mapa.Alto + Escenario.Mapa.MargenSuperior + Escenario.Mapa.MargenInferior)), Escenario.Mapa.ZoomMax)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Presionado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Toques",
+                        "<",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Al salir del mapa (volver a Universos, que comparte la capa Mapa) el zoom vuelve a 1.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Actual",
+                        "!=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Actual",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ZoomCamera"
+                      },
+                      "parameters": [
+                        "",
+                        "1",
+                        "\"Mapa\"",
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            },
+            {
               "colorB": 224,
               "colorG": 16,
               "colorR": 189,
@@ -189734,6 +190757,106 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Limites de camara segun el zoom (el visible es Vista/Zoom); recorta Actual/ActualX tras el tween de desbloqueo y el arrastre.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.Min",
+                        "=",
+                        "0 - Escenario.Mapa.MargenSuperior + Escenario.Mapa.VistaAlto / (2 * Temporal.UI.Mapa.Zoom.Actual)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.Max",
+                        "=",
+                        "max(Temporal.UI.Mapa.Camara.Min, Escenario.Mapa.Alto + Escenario.Mapa.MargenInferior - Escenario.Mapa.VistaAlto / (2 * Temporal.UI.Mapa.Zoom.Actual))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.MinX",
+                        "=",
+                        "Escenario.Mapa.VistaAncho / (2 * Temporal.UI.Mapa.Zoom.Actual)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.MaxX",
+                        "=",
+                        "max(Temporal.UI.Mapa.Camara.MinX, Escenario.Mapa.Ancho - Escenario.Mapa.VistaAncho / (2 * Temporal.UI.Mapa.Zoom.Actual))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.Actual",
+                        "=",
+                        "clamp(Temporal.UI.Mapa.Camara.Actual, Temporal.UI.Mapa.Camara.Min, Temporal.UI.Mapa.Camara.Max)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.ActualX",
+                        "=",
+                        "clamp(Temporal.UI.Mapa.Camara.ActualX, Temporal.UI.Mapa.Camara.MinX, Temporal.UI.Mapa.Camara.MaxX)"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -189809,8 +190932,20 @@
                         "Perfil.Audio.SFX",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ZoomCamera"
+                      },
+                      "parameters": [
+                        "",
+                        "Temporal.UI.Mapa.Zoom.Actual",
+                        "\"Mapa\"",
+                        "0"
+                      ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190732,7 +191867,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Flecha: ultimo nivel accesible = nivel desbloqueado, visible y jugable mas alto del mapa (Mapa.Y menor; la constelacion avanza hacia arriba). Durante la animacion de desbloqueo se ignora el destino."
+                  "comment": "Flecha: ultimo nivel accesible = nivel desbloqueado y visible mas alto (incluye los SoloAviso, p. ej. Proximamente) del mapa (Mapa.Y menor; la constelacion avanza hacia arriba). Durante la animacion de desbloqueo se ignora el destino."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190793,16 +191928,6 @@
                           },
                           "parameters": [
                             "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Oculto",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].SoloAviso",
                             "=",
                             "0"
                           ]
@@ -190877,7 +192002,8 @@
                             "Temporal.UI.Mapa.Iteracion.Nombre"
                           ]
                         }
-                      ]
+                      ],
+                      "events": []
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -215734,8 +216860,7 @@
                         "Temporal.Ambiente.VelFondo * Grp_FondoAmbiente.Fondo.Factor * Temporal.Ambiente.Actual.VelMult * Temporal.Combate.Tiempo.Delta"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ],
               "parameters": []
@@ -217427,8 +218552,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Emisores data-driven: Datos.Escenarios.DB[X].Ambiente.Emisores[Nombre] (Objeto, Capa, Z, ClaveDensidad, Intervalo, Max, Vida, VelX/VelY, Oscilacion, Opacidad, Desvanecimiento, EscalaMin/Max/X/Y, Angulo, Parpadeo, Borde, Alterna, Variacion, Orientar, Animacion, Suprimible). Objeto vacio = emisor inactivo. Cadencia = Intervalo / (densidad del perfil * Carga.Factor si Suprimible). Borde 1 = entra por el lado opuesto a su velocidad; Alterna 1 = lado aleatorio. Topes: Max por emisor y Emisor.MaxTotal. Emisor nuevo = hijo nuevo + objeto en Grp_AmbienteParticulas. EscalaX/EscalaY multiplican el tamano tras la escala uniforme. Prioridad no se usa.",
-                  "comment2": ""
+                  "comment": "Emisores data-driven: Datos.Escenarios.DB[X].Ambiente.Emisores[Nombre] (Objeto, Capa, Z, ClaveDensidad, Intervalo, Max, Vida, VelX/VelY, Oscilacion, Opacidad, Desvanecimiento, EscalaMin/Max/X/Y, Angulo, Parpadeo, Borde, Alterna, Variacion, Orientar, Animacion, Suprimible). Objeto vacio = emisor inactivo. Cadencia = Intervalo / (densidad del perfil * Carga.Factor si Suprimible). Borde 1 = entra por el lado opuesto a su velocidad; Alterna 1 = lado aleatorio. Topes: Max por emisor y Emisor.MaxTotal. Emisor nuevo = hijo nuevo + objeto en Grp_AmbienteParticulas. EscalaX/EscalaY multiplican el tamano tras la escala uniforme. Prioridad no se usa."
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEachChildVariable",
@@ -217605,8 +218729,7 @@
                                     "1"
                                   ]
                                 }
-                              ],
-                              "events": []
+                              ]
                             },
                             {
                               "type": "BuiltinCommonInstructions::ForEach",
@@ -217635,8 +218758,7 @@
                                     "1"
                                   ]
                                 }
-                              ],
-                              "events": []
+                              ]
                             },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
@@ -217685,19 +218807,123 @@
                                 },
                                 {
                                   "type": {
-                                    "value": "CreateByName"
+                                    "value": "SetNumberVariable"
                                   },
                                   "parameters": [
-                                    "",
-                                    "Grp_AmbienteParticulas",
-                                    "Temporal.Ambiente.Tmp.Emisor.Objeto",
-                                    "Temporal.Ambiente.Tmp.Emisor.Borde * (ConfigGame.AudioCamara.Ambiente.Area.Ancho / 2 - Temporal.Ambiente.Emisor.Signo * ((ConfigGame.AudioCamara.Ambiente.Area.Ancho / 2) + ConfigGame.AudioCamara.Ambiente.Area.Margen)) + (1 - Temporal.Ambiente.Tmp.Emisor.Borde) * RandomFloat(ConfigGame.AudioCamara.Ambiente.Area.Ancho)",
-                                    "RandomFloat(ConfigGame.AudioCamara.Ambiente.Area.Alto)",
-                                    "Temporal.Ambiente.Tmp.Emisor.Capa"
+                                    "Temporal.Ambiente.Emisor.BaseX",
+                                    "=",
+                                    "Temporal.Ambiente.Tmp.Emisor.Borde * (ConfigGame.AudioCamara.Ambiente.Area.Ancho / 2 - Temporal.Ambiente.Emisor.Signo * ((ConfigGame.AudioCamara.Ambiente.Area.Ancho / 2) + ConfigGame.AudioCamara.Ambiente.Area.Margen)) + (1 - Temporal.Ambiente.Tmp.Emisor.Borde) * RandomFloat(ConfigGame.AudioCamara.Ambiente.Area.Ancho)"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Ambiente.Emisor.BaseY",
+                                    "=",
+                                    "RandomFloat(ConfigGame.AudioCamara.Ambiente.Area.Alto)"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Ambiente.Emisor.Patron",
+                                    "=",
+                                    "Temporal.Ambiente.Tmp.Emisor.Patrones[RandomInRange(0, max(0, VariableChildCount(Temporal.Ambiente.Tmp.Emisor.Patrones) - 1))]"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Ambiente.Emisor.Familia",
+                                    "=",
+                                    "Temporal.Generador.Patron.Familias[Temporal.Ambiente.Emisor.Patron]"
                                   ]
                                 }
                               ],
                               "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Comment",
+                                  "color": {
+                                    "b": 109,
+                                    "g": 230,
+                                    "r": 255,
+                                    "textB": 0,
+                                    "textG": 0,
+                                    "textR": 0
+                                  },
+                                  "comment": "Manada: si el emisor tiene Patrones, elige uno al azar de ConfigGame.Generador.Patrones.DB y coloca sus Miembros (OffsetY = a lo largo del vuelo, detras; OffsetX = transversal) escalados por PatronEscala; solo valen patrones verticales (Lateral = 0). Sin Patrones: una instancia.",
+                                  "comment2": ""
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                                  "iterableVariableName": "ConfigGame.Generador.Patrones.DB[Temporal.Ambiente.Emisor.Familia][Temporal.Ambiente.Emisor.Patron].Miembros",
+                                  "valueIteratorVariableName": "Temporal.Ambiente.Tmp.Miembro",
+                                  "keyIteratorVariableName": "Temporal.Ambiente.Tmp.MiembroIdx",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Ambiente.Emisor.Patron",
+                                        "!=",
+                                        "\"\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "CreateByName"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "Grp_AmbienteParticulas",
+                                        "Temporal.Ambiente.Tmp.Emisor.Objeto",
+                                        "Temporal.Ambiente.Emisor.BaseX + Temporal.Ambiente.Emisor.Signo * Temporal.Ambiente.Tmp.Miembro.OffsetY * Temporal.Ambiente.Tmp.Emisor.PatronEscala",
+                                        "Temporal.Ambiente.Emisor.BaseY + Temporal.Ambiente.Tmp.Miembro.OffsetX * Temporal.Ambiente.Tmp.Emisor.PatronEscala",
+                                        "Temporal.Ambiente.Tmp.Emisor.Capa"
+                                      ]
+                                    }
+                                  ],
+                                  "events": []
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Ambiente.Emisor.Patron",
+                                        "=",
+                                        "\"\""
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "CreateByName"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "Grp_AmbienteParticulas",
+                                        "Temporal.Ambiente.Tmp.Emisor.Objeto",
+                                        "Temporal.Ambiente.Emisor.BaseX",
+                                        "Temporal.Ambiente.Emisor.BaseY",
+                                        "Temporal.Ambiente.Tmp.Emisor.Capa"
+                                      ]
+                                    }
+                                  ]
+                                },
                                 {
                                   "type": "BuiltinCommonInstructions::Standard",
                                   "conditions": [
@@ -217976,8 +219202,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Mover, desvanecer (Vida/Desvanecimiento/Parpadeo) y borrar al salir o al acabar Vida.",
-                  "comment2": ""
+                  "comment": "Mover, desvanecer (Vida/Desvanecimiento/Parpadeo) y borrar al salir o al acabar Vida."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -218087,7 +219312,7 @@
                       ]
                     }
                   ],
-                  "events": []
+                  "comment": "Mover, desvanecer y borrar: al acabar Vida o al salir de pantalla alejandose (los miembros de una manada nacen fuera y entran)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -218122,42 +219347,114 @@
                         },
                         {
                           "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                            "value": "BuiltinCommonInstructions::And"
                           },
-                          "parameters": [
-                            "Grp_AmbienteParticulas.X()",
-                            "<",
-                            "0 - (ConfigGame.AudioCamara.Ambiente.Area.Margen * 2)"
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.X()",
+                                "<",
+                                "0 - (ConfigGame.AudioCamara.Ambiente.Area.Margen * 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Amb.VelX",
+                                "<=",
+                                "0"
+                              ]
+                            }
                           ]
                         },
                         {
                           "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                            "value": "BuiltinCommonInstructions::And"
                           },
-                          "parameters": [
-                            "Grp_AmbienteParticulas.X()",
-                            ">",
-                            "ConfigGame.AudioCamara.Ambiente.Area.Ancho + ConfigGame.AudioCamara.Ambiente.Area.Margen * 2"
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.X()",
+                                ">",
+                                "ConfigGame.AudioCamara.Ambiente.Area.Ancho + ConfigGame.AudioCamara.Ambiente.Area.Margen * 2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Amb.VelX",
+                                ">=",
+                                "0"
+                              ]
+                            }
                           ]
                         },
                         {
                           "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                            "value": "BuiltinCommonInstructions::And"
                           },
-                          "parameters": [
-                            "Grp_AmbienteParticulas.Y()",
-                            "<",
-                            "0 - (ConfigGame.AudioCamara.Ambiente.Area.Margen * 2)"
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Y()",
+                                "<",
+                                "0 - (ConfigGame.AudioCamara.Ambiente.Area.Margen * 2)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Amb.VelY",
+                                "<=",
+                                "0"
+                              ]
+                            }
                           ]
                         },
                         {
                           "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                            "value": "BuiltinCommonInstructions::And"
                           },
-                          "parameters": [
-                            "Grp_AmbienteParticulas.Y()",
-                            ">",
-                            "ConfigGame.AudioCamara.Ambiente.Area.Alto + ConfigGame.AudioCamara.Ambiente.Area.Margen * 2"
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Y()",
+                                ">",
+                                "ConfigGame.AudioCamara.Ambiente.Area.Alto + ConfigGame.AudioCamara.Ambiente.Area.Margen * 2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_AmbienteParticulas.Amb.VelY",
+                                ">=",
+                                "0"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -218173,8 +219470,7 @@
                         ""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ],
               "parameters": []
@@ -233533,6 +234829,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "1) Alternar opciones (Solicitud del motor de menus)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -233728,6 +235025,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "2) Aplicar filtro CRT",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -233745,6 +235043,7 @@
               "comment": "Solo al cambiar (CRTAplicado = -1 al iniciar la escena): activa/desactiva el efecto \"CRT\" en las capas de ConfigGame.UI.Opciones.CRTCapas (\"\" = capa base)."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -233761,6 +235060,7 @@
               "actions": [],
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -233777,6 +235077,7 @@
                   "actions": [],
                   "events": [
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEachChildVariable",
                       "iterableVariableName": "ConfigGame.UI.Opciones.CRTCapas",
                       "valueIteratorVariableName": "Temporal.UI.Opciones.Capa",
@@ -233806,6 +235107,7 @@
                   ]
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -233822,6 +235124,7 @@
                   "actions": [],
                   "events": [
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEachChildVariable",
                       "iterableVariableName": "ConfigGame.UI.Opciones.CRTCapas",
                       "valueIteratorVariableName": "Temporal.UI.Opciones.Capa",
@@ -233876,6 +235179,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "3) Texto del boton Filtro CRT",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -233893,6 +235197,7 @@
               "comment": "El boton se crea con la clave _1; aqui su texto sigue al estado (_1 = SI, _0 = NO). Un ForEach por opcion."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "BotonFondo",
               "conditions": [
@@ -233942,6 +235247,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "BotonFondo",
               "conditions": [
@@ -233991,6 +235297,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "BotonFondo",
               "conditions": [
@@ -236239,13 +237546,13 @@
       "name": "Combate_PatronPreparar",
       "events": [
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "Helper) Preparar datos del patron elegido",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -236257,8 +237564,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Helper: entrada Temporal.Generador.Patron.PatronElegido. Salida: Familia y PatronesDB.{Tamano, XMin, XMax, AnchoLibre, Velocidad}. Via Link desde Combate_Generador y Combate_Bosses (Invocacion); despues Combate_SpawnLibre y Combate_SpawnPatron.",
-              "comment2": ""
+              "comment": "Helper: entrada Temporal.Generador.Patron.PatronElegido. Salida: Familia y PatronesDB.{Tamano, XMin, XMax, AnchoLibre, Velocidad}. Via Link desde Combate_Generador y Combate_Bosses (Invocacion); despues Combate_SpawnLibre y Combate_SpawnPatron."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -236412,6 +237718,9 @@
             "folderName": "Bosses",
             "children": [
               {
+                "itemName": "Combate_PatronPreparar"
+              },
+              {
                 "itemName": "Combate_Bosses"
               }
             ]
@@ -236558,6 +237867,9 @@
             "itemName": "Sistema_Idioma"
           },
           {
+            "itemName": "Sistema_Opciones"
+          },
+          {
             "folderName": "Musica",
             "children": [
               {
@@ -236567,9 +237879,6 @@
                 "itemName": "Sistema_Musica"
               }
             ]
-          },
-          {
-            "itemName": "Sistema_Opciones"
           }
         ]
       }

@@ -7,7 +7,8 @@ SRC = "assets/sprites/Hexaptero_Esmeralda/"
 FRAMES = ["Dash5.png", "Dash7.png", "Estático1.png"]
 OUT_H = "assets/sprites/Amb_Hexaptero/"
 OUT_L = "assets/sprites/Amb_Luciernaga/"
-os.makedirs(OUT_H, exist_ok=True); os.makedirs(OUT_L, exist_ok=True)
+OUT_R = "assets/sprites/Amb_Raiz/"
+os.makedirs(OUT_H, exist_ok=True); os.makedirs(OUT_L, exist_ok=True); os.makedirs(OUT_R, exist_ok=True)
 
 for i, f in enumerate(FRAMES):
     im = Image.open(SRC + f).convert("RGBA")
@@ -30,3 +31,8 @@ for y in range(N):
         core = max(0.0, 1 - t * 3.2)
         lu.putpixel((x, y), (int(190 + 65 * core), 255, int(90 + 110 * core), int(255 * a)))
 lu.save(OUT_L + "Amb_Luciernaga.png")
+
+# Raiz Dragon: silueta negra a media resolucion (96x311) para cruzar el fondo
+r = Image.open("assets/sprites/RaizDragon/681 sin título_20261215160314.png").convert("RGBA")
+r = r.resize((r.width // 2, r.height // 2), Image.LANCZOS)
+Image.merge("RGBA", (Image.new("L", r.size, 0),) * 3 + (r.getchannel("A"),)).save(OUT_R + "Amb_Raiz.png")
