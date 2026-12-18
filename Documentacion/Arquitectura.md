@@ -243,3 +243,5 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Invocación de jefes (2026-12-17): `Stats.Ataques[id].Pool` apunta a `ConfigGame.Generador.Patrones.Pools[Pool]` (lista de nombres de patrón); una oleada = un patrón aleatorio del pool.
 - Universos (2026-12-18): `Datos.Paginas` es la DB de universos (ver EstadoProyecto "Selector de escenarios: universos"). Añadir uno: entrada en `Datos.Paginas.DB.<Id>` + id en `Paginas.Orden` + animación `<Id>` en `TarjetaUniverso` y `FondoPagina` + textos `Universo_<Id>_Nombre/_Descripcion`; niveles con `Pagina = <Id>`. Sin eventos nuevos.
 - Patrones (2026-12-18): `ConfigGame.Generador.Patrones.DB.<Familia>.<Patron>` + índice `Temporal.Generador.Patron.Familias` (Combate_Generador, inicio). Leer siempre `DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido]`.
+
+- (2026-12-18) `Combate_PatronPreparar`: helper vía Link que carga familia y datos del patrón elegido (`PatronesDB.*`) antes de `Combate_SpawnPatron`; lo usan `Combate_Generador` y `Combate_Bosses`. Ataques del Brote: solo `BarridoBrazos` es propio; `CanonRoca` usa la primitiva `Disparo`.

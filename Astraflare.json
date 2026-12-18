@@ -25865,18 +25865,6 @@
                           "value": 1.15
                         }
                       ]
-                    },
-                    {
-                      "name": "TextoAnchoMax",
-                      "persistentUuid": "27f26c63-d6b0-4371-bd7a-d14e8ea4e8c9",
-                      "type": "number",
-                      "value": 96
-                    },
-                    {
-                      "name": "TextoOffsetY",
-                      "persistentUuid": "a6c4465c-800e-48f3-bc3a-d7853d85180c",
-                      "type": "number",
-                      "value": 16
                     }
                   ]
                 },
@@ -38044,12 +38032,6 @@
                       "persistentUuid": "1df09edd-3d2e-4188-aa04-59941899de00",
                       "type": "number",
                       "value": 0.25
-                    },
-                    {
-                      "name": "MaxParticulasGlobal",
-                      "persistentUuid": "b738cbe6-6aa6-4225-8896-e91234a011df",
-                      "type": "number",
-                      "value": 40
                     },
                     {
                       "name": "Scroll",
@@ -204528,7 +204510,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Helper: crea los miembros de un patron en formacion fuera de pantalla. Entrada: PatronElegido, Velocidad, PatronSpawnX y EsInvocacion. Via Link desde Combate_Generador y BroteGuardian."
+              "comment": "Helper: crea los miembros de un patron en formacion fuera de pantalla. Entrada: PatronElegido, Velocidad, PatronSpawnX y EsInvocacion. Via Link desde Combate_Generador y Combate_Bosses, tras Combate_PatronPreparar (que fija Familia y PatronesDB)."
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
