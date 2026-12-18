@@ -4588,6 +4588,16 @@
         "name": "Flecha_Nivel.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/musica/MusicaAstral.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "MusicaAstral.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -7429,7 +7439,7 @@
                           "name": "Y",
                           "persistentUuid": "2b0fc95d-f1b4-43e0-9666-e4d7df1f84d4",
                           "type": "number",
-                          "value": 1950
+                          "value": 1085
                         }
                       ]
                     },
@@ -12076,7 +12086,7 @@
                           "name": "Y",
                           "persistentUuid": "1c37efac-0eac-40f3-9192-692091736135",
                           "type": "number",
-                          "value": 2780
+                          "value": 1915
                         }
                       ]
                     },
@@ -14874,7 +14884,7 @@
                           "name": "Y",
                           "persistentUuid": "3601f213-191f-4453-9e29-69e2a69afe18",
                           "type": "number",
-                          "value": 2380
+                          "value": 1515
                         }
                       ]
                     },
@@ -15187,7 +15197,7 @@
                           "name": "Y",
                           "persistentUuid": "e0b8c0a3-9556-496d-aff9-3c53bc92efa4",
                           "type": "number",
-                          "value": 2230
+                          "value": 1365
                         }
                       ]
                     },
@@ -16608,7 +16618,7 @@
                           "name": "Y",
                           "persistentUuid": "9e54f410-ea58-4257-aac3-34069446db90",
                           "type": "number",
-                          "value": 2380
+                          "value": 1515
                         }
                       ]
                     },
@@ -18422,6 +18432,50 @@
                       "value": 100
                     }
                   ]
+                },
+                {
+                  "folded": true,
+                  "name": "MenuAstral",
+                  "persistentUuid": "8577184b-4217-49d5-8266-e92bc7de9e38",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Bucle",
+                      "persistentUuid": "b909d02a-e1ac-4a43-b0a9-e5786af29ec9",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "FadeEntrada",
+                      "persistentUuid": "3c802905-1915-42b1-8f1e-90ae8dae8e06",
+                      "type": "number",
+                      "value": -1
+                    },
+                    {
+                      "name": "FadeSalida",
+                      "persistentUuid": "d1db9448-d556-4553-8a2e-6f781cbddf66",
+                      "type": "number",
+                      "value": -1
+                    },
+                    {
+                      "name": "Reanudar",
+                      "persistentUuid": "bc908a42-2fb0-4a75-bb16-97e78cdbb30d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Recurso",
+                      "persistentUuid": "a70963ef-9710-409f-844e-0c5966d09ecd",
+                      "type": "string",
+                      "value": "MusicaAstral.ogg"
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "25eb45f2-c5bd-4aea-b251-91a8010bd882",
+                      "type": "number",
+                      "value": 60
+                    }
+                  ]
                 }
               ]
             },
@@ -18474,6 +18528,24 @@
                   "persistentUuid": "51ba8980-92c6-4d1d-8455-71c8589c1b6b",
                   "type": "string",
                   "value": "MenuMejoras"
+                },
+                {
+                  "name": "Universos",
+                  "persistentUuid": "39c4e6e3-54d9-42f7-b598-1e5bb15edce8",
+                  "type": "string",
+                  "value": "MenuAstral"
+                },
+                {
+                  "name": "Jugar",
+                  "persistentUuid": "ab5aa575-1fc7-4b8e-a319-2b1070df5d4c",
+                  "type": "string",
+                  "value": "MenuAstral"
+                },
+                {
+                  "name": "Confirmar",
+                  "persistentUuid": "5283a5f0-85f6-40f4-b7a1-508163ca7a2e",
+                  "type": "string",
+                  "value": "MenuAstral"
                 }
               ]
             },
@@ -26638,6 +26710,12 @@
                         {
                           "name": "MinY",
                           "persistentUuid": "06ff7027-e1cb-4319-9892-bcb4d0780126",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Centrado",
+                          "persistentUuid": "5a8a3955-6a30-4f90-9f4a-cae7ba70c98d",
                           "type": "number",
                           "value": 0
                         }
@@ -173126,6 +173204,80 @@
                       ]
                     },
                     {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Universo seleccionado (Perfil.Universos): solo si el universo existe en Datos.Paginas.DB; EnMapa 0/1.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Guardado.Carga.Universos",
+                            "\"Actual\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Datos.Paginas.DB",
+                            "Guardado.Carga.Universos.Actual"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Universos.Actual",
+                            "=",
+                            "Guardado.Carga.Universos.Actual"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Guardado.Carga.Universos",
+                            "\"EnMapa\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Universos.EnMapa",
+                            "=",
+                            "max(0, min(1, floor(Guardado.Carga.Universos.EnMapa)))"
+                          ]
+                        }
+                      ]
+                    },
+                    {
                       "folded": true,
                       "type": "BuiltinCommonInstructions::ForEachChildVariable",
                       "iterableVariableName": "Guardado.Carga.Progreso.Escenarios",
@@ -186067,46 +186219,6 @@
                                   "parameters": [
                                     "TarjetaUniverso",
                                     "Universo.Indice",
-                                    "!=",
-                                    "Temporal.UI.Universos.Indice"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.UI.Universos.Indice",
-                                    "=",
-                                    "TarjetaUniverso.Universo.Indice"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PlaySound"
-                                  },
-                                  "parameters": [
-                                    "",
-                                    "sfx_ui_mapa.wav",
-                                    "no",
-                                    "Perfil.Audio.SFX * 0.6",
-                                    ""
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "TarjetaUniverso",
-                                    "Universo.Indice",
                                     "=",
                                     "Temporal.UI.Universos.Indice"
                                   ]
@@ -186222,6 +186334,46 @@
                                     "sfx_error.ogg",
                                     "no",
                                     "Perfil.Audio.SFX",
+                                    ""
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "TarjetaUniverso",
+                                    "Universo.Indice",
+                                    "!=",
+                                    "Temporal.UI.Universos.Indice"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Universos.Indice",
+                                    "=",
+                                    "TarjetaUniverso.Universo.Indice"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PlaySound"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "sfx_ui_mapa.wav",
+                                    "no",
+                                    "Perfil.Audio.SFX * 0.6",
                                     ""
                                   ]
                                 }
@@ -186448,7 +186600,7 @@
                             "TextoUniverso",
                             "Opacity",
                             "=",
-                            "lerp(255, Datos.Paginas.Config.OpacidadLateral, clamp(abs(TextoUniverso.Universo.Indice * Datos.Paginas.Config.Separacion + 360 - Temporal.UI.Universos.CamX) / Datos.Paginas.Config.Separacion, 0, 1))"
+                            "255 * (1 - clamp(abs(TextoUniverso.Universo.Indice * Datos.Paginas.Config.Separacion + 360 - Temporal.UI.Universos.CamX) / (Datos.Paginas.Config.Separacion * 0.5), 0, 1))"
                           ]
                         },
                         {
@@ -187008,6 +187160,16 @@
                       },
                       "parameters": [
                         "Temporal.UI.Mapa.Desbloqueo.Linea",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Flecha.Centrado",
                         "=",
                         "0"
                       ]
@@ -190300,6 +190462,90 @@
                           "parameters": [
                             "FlechaNivel",
                             ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Flecha.Nodo",
+                            "!=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Flecha.Centrado",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Desbloqueo.Activo",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Camara.Actual",
+                            "=",
+                            "clamp(Datos.Escenarios.DB[Temporal.UI.Mapa.Flecha.Nodo].Mapa.Y, Temporal.UI.Mapa.Camara.Min, Temporal.UI.Mapa.Camara.Max)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Camara.ActualX",
+                            "=",
+                            "clamp(Datos.Escenarios.DB[Temporal.UI.Mapa.Flecha.Nodo].Mapa.X, Temporal.UI.Mapa.Camara.MinX, Temporal.UI.Mapa.Camara.MaxX)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Flecha.Centrado",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Flecha.Centrado",
+                            "=",
+                            "1"
                           ]
                         }
                       ]
@@ -205083,11 +205329,12 @@
                           "parameters": [
                             "Grp_Enemigos",
                             "Stats.Movimiento.VelocidadBase",
-                            "Temporal.Generador.Patron.PatronesDB.Velocidad * Temporal.Generador.Patron.MultVel",
-                            "Temporal.Generador.Patron.PatronesDB.Velocidad"
+                            "=",
+                            "Temporal.Generador.Patron.PatronesDB.Velocidad * Temporal.Generador.Patron.MultVel"
                           ]
                         }
-                      ]
+                      ],
+                      "events": []
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -205100,11 +205347,12 @@
                           "parameters": [
                             "Grp_Enemigos",
                             "Stats.Movimiento.VelocidadX",
-                            "= * Temporal.Generador.Patron.MultVel",
-                            "-Variable(Temporal.Generador.Patron.MiembroLado) * ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].VelocidadX"
+                            "=",
+                            "-Variable(Temporal.Generador.Patron.MiembroLado) * ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.PatronElegido].VelocidadX * Temporal.Generador.Patron.MultVel"
                           ]
                         }
-                      ]
+                      ],
+                      "events": []
                     }
                   ]
                 }
