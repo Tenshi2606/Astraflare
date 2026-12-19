@@ -19,7 +19,7 @@
     "sizeOnStartupMode": "",
     "templateSlug": "",
     "version": "0.0.1",
-    "name": "AstraFlare",
+    "name": "ASTRAFLARE",
     "description": "¡Conviértete en una bola de fuego con pelos y prepárate para arrasar con todo!\n\nVuela a través de escenarios llenos de enemigos, esquiva sus ataques y consigue experiencia y orbes para hacerte cada vez más poderoso. Sube de nivel, descubre mejoras y combina habilidades para crear sinergias devastadoras.\n\nCada partida es diferente: experimenta con distintas combinaciones, desarrolla tu propio estilo de combate y lleva tu poder al límite. Enfréntate a enemigos cada vez más peligrosos y desafía a poderosos jefes que pondrán a prueba todo lo que has conseguido.\n\nDesbloquea y cambia tus habilidades desde el menú, encuentra tus combinaciones favoritas y descubre hasta dónde puedes llegar.\n\n¡Hazte más fuerte, crea tu propia build y conviértete en una fuerza imparable!",
     "author": "Solarin Studios",
     "windowWidth": 720,
@@ -4662,6 +4662,70 @@
         "name": "Amb_Raiz.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "503 sin título_20261206173116.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173116.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173120.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173120.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173124.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173124.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173130.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173130.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173137.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173137.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173145.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173145.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173150.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173150.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "503 sin título_20261206173156.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "503 sin título_20261206173156.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -9895,7 +9959,7 @@
                                   "name": "Angulo",
                                   "persistentUuid": "cab50dec-6a4a-4f12-bbee-2aa3222d462f",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 180
                                 },
                                 {
                                   "name": "Animacion",
@@ -9994,6 +10058,49 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "de9718ca-076e-4f17-abfb-1c288a4c4d18",
+                                  "type": "number",
+                                  "value": 0.4
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "ab2e6f9f-6d23-4fa1-adc4-2dd03f1af282",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "persistentUuid": "1a63cd56-0b27-489d-93ad-b16834856456",
+                                      "type": "string",
+                                      "value": "TrioHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "e4207765-d741-4c03-9718-2002e1c8e9a9",
+                                      "type": "string",
+                                      "value": "CunaHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "363009c9-2e5f-4d87-bed8-8ce18d300582",
+                                      "type": "string",
+                                      "value": "DiagonalHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "a95931b8-39f0-411f-a050-825fdedff675",
+                                      "type": "string",
+                                      "value": "ColumnaHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "6f82be8c-8fd7-4a3e-9d94-914c9e223e29",
+                                      "type": "string",
+                                      "value": "ParejaHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "776784c0-4152-4f52-84d9-2aebeab4d845",
+                                      "type": "string",
+                                      "value": "LineaHexapteros"
+                                    }
+                                  ]
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "f336c4c4-6b7e-428a-b7df-fe4b3bd7bc64",
                                   "type": "number",
@@ -10034,55 +10141,6 @@
                                   "persistentUuid": "3209586d-cda8-4a0e-b4f3-b97cb98a7cb8",
                                   "type": "number",
                                   "value": 160
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "ab2e6f9f-6d23-4fa1-adc4-2dd03f1af282",
-                                  "type": "array",
-                                  "children": [
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "1a63cd56-0b27-489d-93ad-b16834856456",
-                                      "type": "string",
-                                      "value": "TrioHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "e4207765-d741-4c03-9718-2002e1c8e9a9",
-                                      "type": "string",
-                                      "value": "CunaHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "363009c9-2e5f-4d87-bed8-8ce18d300582",
-                                      "type": "string",
-                                      "value": "DiagonalHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "a95931b8-39f0-411f-a050-825fdedff675",
-                                      "type": "string",
-                                      "value": "ColumnaHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "6f82be8c-8fd7-4a3e-9d94-914c9e223e29",
-                                      "type": "string",
-                                      "value": "ParejaHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "776784c0-4152-4f52-84d9-2aebeab4d845",
-                                      "type": "string",
-                                      "value": "LineaHexapteros"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "de9718ca-076e-4f17-abfb-1c288a4c4d18",
-                                  "type": "number",
-                                  "value": 0.4
                                 }
                               ]
                             },
@@ -10108,7 +10166,7 @@
                                   "name": "Angulo",
                                   "persistentUuid": "37676f6f-09dc-4b9f-afe1-521e0e652d4c",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 180
                                 },
                                 {
                                   "name": "Animacion",
@@ -10207,6 +10265,29 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "f7d2e791-77a1-4b55-9fe6-75660364a62b",
+                                  "type": "number",
+                                  "value": 0.35
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "7cbc3ce2-b512-4e15-a8ce-f10d7e10a85e",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "persistentUuid": "a47e40e4-96ee-4714-a528-e0edb4f7d2cf",
+                                      "type": "string",
+                                      "value": "ParejaHexapteros"
+                                    },
+                                    {
+                                      "persistentUuid": "932cbf1c-a843-4741-9cda-d4f63e51f50d",
+                                      "type": "string",
+                                      "value": "TrioHexapteros"
+                                    }
+                                  ]
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "1d134e2f-062a-46db-8f72-b27feec9aae7",
                                   "type": "number",
@@ -10247,31 +10328,6 @@
                                   "persistentUuid": "0ecd4a11-a5a8-4b9f-87df-5367754e2a4c",
                                   "type": "number",
                                   "value": 300
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "7cbc3ce2-b512-4e15-a8ce-f10d7e10a85e",
-                                  "type": "array",
-                                  "children": [
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "a47e40e4-96ee-4714-a528-e0edb4f7d2cf",
-                                      "type": "string",
-                                      "value": "ParejaHexapteros"
-                                    },
-                                    {
-                                      "name": "",
-                                      "persistentUuid": "932cbf1c-a843-4741-9cda-d4f63e51f50d",
-                                      "type": "string",
-                                      "value": "TrioHexapteros"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "f7d2e791-77a1-4b55-9fe6-75660364a62b",
-                                  "type": "number",
-                                  "value": 0.35
                                 }
                               ]
                             },
@@ -10396,6 +10452,18 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "58930fa4-602e-4f29-98ed-29774bd00dd1",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "2d8d46dd-6629-4d66-822b-5138e7447026",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "bb4fa863-070c-4196-81a4-bd54966728ab",
                                   "type": "number",
@@ -10436,18 +10504,6 @@
                                   "persistentUuid": "b54cbbc3-1a36-4731-b125-13036c5c2690",
                                   "type": "number",
                                   "value": 150
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "2d8d46dd-6629-4d66-822b-5138e7447026",
-                                  "type": "array",
-                                  "children": []
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "58930fa4-602e-4f29-98ed-29774bd00dd1",
-                                  "type": "number",
-                                  "value": 1
                                 }
                               ]
                             },
@@ -10572,6 +10628,18 @@
                                   "value": 0.6
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "33266e97-fe0b-4458-94f6-49019870f241",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "89aef209-e99a-47bc-a45c-afc4068a636e",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "6b795c6d-d32a-4607-a62d-e1ee319c4854",
                                   "type": "number",
@@ -10612,18 +10680,6 @@
                                   "persistentUuid": "04c6c4f2-3bad-4b58-96e2-070ec6f57d77",
                                   "type": "number",
                                   "value": 200
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "89aef209-e99a-47bc-a45c-afc4068a636e",
-                                  "type": "array",
-                                  "children": []
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "33266e97-fe0b-4458-94f6-49019870f241",
-                                  "type": "number",
-                                  "value": 1
                                 }
                               ]
                             },
@@ -10748,6 +10804,18 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "38a53371-f016-47f8-af76-a337e7264b67",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "e3a81bda-b07c-4690-936d-30e46d215e86",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "c36ae7c6-5b04-4871-98a4-956ea5ed9fe5",
                                   "type": "number",
@@ -10788,18 +10856,6 @@
                                   "persistentUuid": "4f243229-6c54-4415-addd-375152709005",
                                   "type": "number",
                                   "value": 320
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "e3a81bda-b07c-4690-936d-30e46d215e86",
-                                  "type": "array",
-                                  "children": []
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "38a53371-f016-47f8-af76-a337e7264b67",
-                                  "type": "number",
-                                  "value": 1
                                 }
                               ]
                             },
@@ -10924,6 +10980,18 @@
                                   "value": 0
                                 },
                                 {
+                                  "name": "PatronEscala",
+                                  "persistentUuid": "ae3b4a0e-2153-46ad-a71d-a593106b6048",
+                                  "type": "number",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "Patrones",
+                                  "persistentUuid": "0833408e-06ad-4ef3-ac2c-025101988782",
+                                  "type": "array",
+                                  "children": []
+                                },
+                                {
                                   "name": "Prioridad",
                                   "persistentUuid": "0705b117-cecd-4a40-b182-58665d4c0fbe",
                                   "type": "number",
@@ -10964,18 +11032,6 @@
                                   "persistentUuid": "daced005-a14c-421c-9e75-dc968600427c",
                                   "type": "number",
                                   "value": 150
-                                },
-                                {
-                                  "name": "Patrones",
-                                  "persistentUuid": "0833408e-06ad-4ef3-ac2c-025101988782",
-                                  "type": "array",
-                                  "children": []
-                                },
-                                {
-                                  "name": "PatronEscala",
-                                  "persistentUuid": "ae3b4a0e-2153-46ad-a71d-a593106b6048",
-                                  "type": "number",
-                                  "value": 1
                                 }
                               ]
                             }
@@ -21417,16 +21473,16 @@
               "value": 0
             },
             {
-              "name": "ZoomMin",
-              "persistentUuid": "5e8ae1fa-4d2d-4caa-8a28-2bba590b7027",
-              "type": "number",
-              "value": 0.5
-            },
-            {
               "name": "ZoomMax",
               "persistentUuid": "ab4d63a4-0941-4918-9e2a-c1a352ccd226",
               "type": "number",
               "value": 1.8
+            },
+            {
+              "name": "ZoomMin",
+              "persistentUuid": "5e8ae1fa-4d2d-4caa-8a28-2bba590b7027",
+              "type": "number",
+              "value": 0.5
             }
           ]
         },
@@ -27586,16 +27642,16 @@
                       "type": "structure",
                       "children": [
                         {
-                          "name": "Actual",
-                          "persistentUuid": "fad06cd4-4108-4f7f-929e-d25d1c9e6a30",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
                           "name": "Activo",
                           "persistentUuid": "7cb83007-1067-417d-a319-3903531b72b0",
                           "type": "number",
                           "value": 0
+                        },
+                        {
+                          "name": "Actual",
+                          "persistentUuid": "fad06cd4-4108-4f7f-929e-d25d1c9e6a30",
+                          "type": "number",
+                          "value": 1
                         },
                         {
                           "name": "Dist",
@@ -38305,7 +38361,7 @@
         "gridColor": 16777215,
         "gridAlpha": 1,
         "snap": false,
-        "zoomFactor": 0.6672773998329976,
+        "zoomFactor": 0.584378441074093,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -38767,11 +38823,13 @@
           "type": "structure",
           "children": [
             {
+              "folded": true,
               "name": "AudioCamara",
               "persistentUuid": "4aed3d70-26d1-403d-a0d3-eb855edaf667",
               "type": "structure",
               "children": [
                 {
+                  "folded": true,
                   "name": "Ambiente",
                   "persistentUuid": "b3953fca-6036-48da-8c7c-a49653c6044e",
                   "type": "structure",
@@ -38897,11 +38955,13 @@
                       "value": 0.1
                     },
                     {
+                      "folded": true,
                       "name": "Efectos",
                       "persistentUuid": "6083f754-54df-4dae-91fc-22db58ac983a",
                       "type": "structure",
                       "children": [
                         {
+                          "folded": true,
                           "name": "Blur",
                           "persistentUuid": "a650d0c6-8c80-4dd8-8b20-5c51059993a6",
                           "type": "structure",
@@ -43022,7 +43082,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "Combate",
               "persistentUuid": "351c565b-d456-4850-ab47-6376848ce390",
               "type": "structure",
@@ -43462,7 +43521,7 @@
                                       "name": "Vida",
                                       "persistentUuid": "a2223af6-834e-4680-a359-fbeae8cf8ea5",
                                       "type": "number",
-                                      "value": 1680
+                                      "value": 3500
                                     }
                                   ]
                                 },
@@ -43584,7 +43643,7 @@
                                       "name": "Vida",
                                       "persistentUuid": "0a5b3275-bad9-4f3b-abed-09ceb2ccc9e8",
                                       "type": "number",
-                                      "value": 1680
+                                      "value": 5000
                                     }
                                   ]
                                 }
@@ -43704,7 +43763,7 @@
                                       "name": "Vida",
                                       "persistentUuid": "f8c6c188-87e9-4cde-a649-e979964ca261",
                                       "type": "number",
-                                      "value": 1500
+                                      "value": 1700
                                     }
                                   ]
                                 }
@@ -45060,13 +45119,11 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Colectables",
                   "persistentUuid": "c3c85e6f-f4e4-40f0-b726-779fbddf6660",
                   "type": "structure",
                   "children": [
                     {
-                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "0a4fb097-7993-4a3b-b085-5490a0a8b24c",
                       "type": "structure",
@@ -53328,6 +53385,12 @@
                                       "value": 0.5
                                     },
                                     {
+                                      "name": "OndaPuntaRel",
+                                      "persistentUuid": "3507d713-8143-432e-9bb1-eede385feddb",
+                                      "type": "number",
+                                      "value": 0.65
+                                    },
+                                    {
                                       "name": "OndaVelocidad",
                                       "persistentUuid": "d80c5de1-af23-45c4-bad2-185042192370",
                                       "type": "number",
@@ -53449,6 +53512,12 @@
                                       "value": 0.5
                                     },
                                     {
+                                      "name": "OndaPuntaRel",
+                                      "persistentUuid": "9d288df3-6e8b-4d4f-958e-8d0a44141eef",
+                                      "type": "number",
+                                      "value": 0.65
+                                    },
+                                    {
                                       "name": "OndaVelocidad",
                                       "persistentUuid": "6f557d14-67cc-4dbe-8681-c7897cae14e1",
                                       "type": "number",
@@ -53568,6 +53637,12 @@
                                       "persistentUuid": "73f146ee-96bf-47c5-90a7-621846e56a28",
                                       "type": "number",
                                       "value": 0.5
+                                    },
+                                    {
+                                      "name": "OndaPuntaRel",
+                                      "persistentUuid": "88d6ad7a-816a-4d0d-bb99-9c30185dad53",
+                                      "type": "number",
+                                      "value": 0.65
                                     },
                                     {
                                       "name": "OndaVelocidad",
@@ -53737,6 +53812,12 @@
                                   "persistentUuid": "8f73c88d-2bd0-4b5b-a3df-6c339a98b4f3",
                                   "type": "number",
                                   "value": 700
+                                },
+                                {
+                                  "name": "DistBusquedaJefe",
+                                  "persistentUuid": "15845055-a467-4ae8-9cf2-2aad5bbb3b70",
+                                  "type": "number",
+                                  "value": 1400
                                 },
                                 {
                                   "name": "Escala",
@@ -55984,7 +56065,7 @@
                               "name": "NivelCatalizador",
                               "persistentUuid": "c2792ec7-454e-435f-881e-efdb46268d5d",
                               "type": "number",
-                              "value": 1
+                              "value": 3
                             }
                           ]
                         }
@@ -64774,30 +64855,6 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Cuenta",
-                      "persistentUuid": "2cde0df8-c014-450d-8a6b-ddaed193f90f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "CuentaTotal",
-                      "persistentUuid": "9220a354-c346-4c09-a3d2-b830b48bf8d1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Mult",
-                      "persistentUuid": "acaa4359-88c1-4026-91d0-46fa72aca871",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "Signo",
-                      "persistentUuid": "3cc0729b-ba0c-41b5-800f-8481235ce6bf",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
                       "name": "BaseX",
                       "persistentUuid": "ec2ae06d-51a4-488f-87b3-f0da923e793a",
                       "type": "number",
@@ -64810,16 +64867,40 @@
                       "value": 0
                     },
                     {
-                      "name": "Patron",
-                      "persistentUuid": "481ade70-a555-4ffc-a6d2-29fd0e65ace5",
-                      "type": "string",
-                      "value": ""
+                      "name": "Cuenta",
+                      "persistentUuid": "2cde0df8-c014-450d-8a6b-ddaed193f90f",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "CuentaTotal",
+                      "persistentUuid": "9220a354-c346-4c09-a3d2-b830b48bf8d1",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "Familia",
                       "persistentUuid": "95138af4-3925-4e2c-b30c-39d42620f8bc",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "Mult",
+                      "persistentUuid": "acaa4359-88c1-4026-91d0-46fa72aca871",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Patron",
+                      "persistentUuid": "481ade70-a555-4ffc-a6d2-29fd0e65ace5",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Signo",
+                      "persistentUuid": "3cc0729b-ba0c-41b5-800f-8481235ce6bf",
+                      "type": "number",
+                      "value": 1
                     }
                   ]
                 },
@@ -64939,6 +65020,18 @@
                       "value": ""
                     },
                     {
+                      "name": "Miembro",
+                      "persistentUuid": "2fe4d9ee-10e2-4498-9d60-96d444838ed1",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "MiembroIdx",
+                      "persistentUuid": "eb70a51b-5d4d-4c23-a9f8-368ddd009e4b",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
                       "name": "Slot",
                       "persistentUuid": "ba5485e8-327e-4503-a095-b132b567d68c",
                       "type": "string",
@@ -64949,18 +65042,6 @@
                       "persistentUuid": "dff865b2-d32e-4291-9e04-bbc31b199e6c",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "MiembroIdx",
-                      "persistentUuid": "eb70a51b-5d4d-4c23-a9f8-368ddd009e4b",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "Miembro",
-                      "persistentUuid": "2fe4d9ee-10e2-4498-9d60-96d444838ed1",
-                      "type": "structure",
-                      "children": []
                     }
                   ]
                 },
@@ -83310,7 +83391,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Dash5.png",
+                      "image": "503 sin título_20261206173116.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83326,19 +83407,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83346,7 +83427,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Dash7.png",
+                      "image": "503 sin título_20261206173120.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83362,19 +83443,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83382,7 +83463,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Estático1.png",
+                      "image": "503 sin título_20261206173124.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83398,19 +83479,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83430,7 +83511,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175317.png",
+                      "image": "503 sin título_20261206173130.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83446,19 +83527,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83466,7 +83547,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175340.png",
+                      "image": "503 sin título_20261206173137.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83482,19 +83563,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83502,7 +83583,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175419.png",
+                      "image": "503 sin título_20261206173145.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83518,19 +83599,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -83538,7 +83619,7 @@
                     },
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "503 sin título_20260623175438.png",
+                      "image": "503 sin título_20261206173150.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -83554,19 +83635,55 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
+                            "x": 1,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 1
                           },
                           {
-                            "x": 64,
+                            "x": 63,
                             "y": 45
                           },
                           {
-                            "x": 0,
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "503 sin título_20261206173156.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
                             "y": 45
                           }
                         ]
@@ -85018,19 +85135,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 38,
-                            "y": 34
+                            "x": 35,
+                            "y": 33
                           },
                           {
-                            "x": 59,
-                            "y": 34
+                            "x": 63,
+                            "y": 33
                           },
                           {
-                            "x": 59,
+                            "x": 63,
                             "y": 62
                           },
                           {
-                            "x": 38,
+                            "x": 35,
                             "y": 62
                           }
                         ]
@@ -85054,20 +85171,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 20,
-                            "y": 20
+                            "x": 35,
+                            "y": 33
                           },
                           {
-                            "x": 43,
-                            "y": 20
+                            "x": 63,
+                            "y": 33
                           },
                           {
-                            "x": 43,
-                            "y": 44
+                            "x": 63,
+                            "y": 62
                           },
                           {
-                            "x": 20,
-                            "y": 44
+                            "x": 35,
+                            "y": 62
                           }
                         ]
                       ]
@@ -85090,20 +85207,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 20,
-                            "y": 20
+                            "x": 35,
+                            "y": 33
                           },
                           {
-                            "x": 43,
-                            "y": 20
+                            "x": 63,
+                            "y": 33
                           },
                           {
-                            "x": 43,
-                            "y": 44
+                            "x": 63,
+                            "y": 62
                           },
                           {
-                            "x": 20,
-                            "y": 44
+                            "x": 35,
+                            "y": 62
                           }
                         ]
                       ]
@@ -126985,17 +127102,16 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Intento de patron: elegir y preparar -> validar limites -> ubicar y crear. Si el intento se rechaza (limite, tope en pantalla o sin X libre) se reintenta tras ConfigGame.Generador.Patrones.Reintento en vez de esperar un TimerSpawnPatron completo.",
-                          "comment2": ""
+                          "comment": "Intento de patron: elegir y preparar -> validar limites -> ubicar y crear. Si el intento se rechaza (limite, tope en pantalla o sin X libre) se reintenta tras ConfigGame.Generador.Patrones.Reintento en vez de esperar un TimerSpawnPatron completo."
                         },
                         {
-                          "type": "BuiltinCommonInstructions::Group",
                           "colorB": 228,
                           "colorG": 176,
                           "colorR": 74,
                           "creationTime": 0,
                           "name": "2.2.1) Elegir y preparar patron",
                           "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
                           "events": [
                             {
                               "type": "BuiltinCommonInstructions::Link",
@@ -127008,13 +127124,13 @@
                           "parameters": []
                         },
                         {
-                          "type": "BuiltinCommonInstructions::Group",
                           "colorB": 228,
                           "colorG": 176,
                           "colorR": 74,
                           "creationTime": 0,
                           "name": "2.2.2) Validar limites (en pantalla y por tipo)",
                           "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
                           "events": [
                             {
                               "type": "BuiltinCommonInstructions::Comment",
@@ -127133,13 +127249,13 @@
                           "parameters": []
                         },
                         {
-                          "type": "BuiltinCommonInstructions::Group",
                           "colorB": 228,
                           "colorG": 176,
                           "colorR": 74,
                           "creationTime": 0,
                           "name": "2.2.3) Ubicar (X libre) y crear",
                           "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
                           "events": [
                             {
                               "type": "BuiltinCommonInstructions::Comment",
@@ -127359,13 +127475,13 @@
                           "parameters": []
                         },
                         {
-                          "type": "BuiltinCommonInstructions::Group",
                           "colorB": 228,
                           "colorG": 176,
                           "colorR": 74,
                           "creationTime": 0,
                           "name": "2.2.4) Reintento si se rechazo",
                           "source": "",
+                          "type": "BuiltinCommonInstructions::Group",
                           "events": [
                             {
                               "type": "BuiltinCommonInstructions::Comment",
@@ -127377,8 +127493,7 @@
                                 "textG": 0,
                                 "textR": 0
                               },
-                              "comment": "Patron.Listo = 0 aqui = no se creo (Listo solo pasa a 1 al ubicar). El temporizador vuelve a casi cumplirse.",
-                              "comment2": ""
+                              "comment": "Patron.Listo = 0 aqui = no se creo (Listo solo pasa a 1 al ubicar). El temporizador vuelve a casi cumplirse."
                             },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
@@ -150361,7 +150476,6 @@
           "colorG": 233,
           "colorR": 134,
           "creationTime": 0,
-          "folded": true,
           "name": "5) Efectos de Mejoras (MejorasRun)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -150937,7 +151051,6 @@
               "colorG": 233,
               "colorR": 184,
               "creationTime": 0,
-              "folded": true,
               "name": "5.4) Curacion Centralizada",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -151140,6 +151253,7 @@
                   "comment": "Aplicar curacion"
                 },
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -152396,6 +152510,7 @@
                       "comment": "Moneda: suma monedas y alimenta la racha del combo visual (Efectos_ComboMonedas); el sonido sale del sub-evento"
                     },
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -152518,6 +152633,7 @@
                       "comment": "XP: suma XP (x XPMult), acumula el combo, suena y cuenta el orbe (Cosecha energetica)"
                     },
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
                         {
@@ -154049,6 +154165,7 @@
           "colorG": 166,
           "colorR": 245,
           "creationTime": 0,
+          "folded": true,
           "name": "4) Recompensa instantanea: monedas con iman",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -154080,6 +154197,7 @@
               "comment": "Generacion escalonada: lote = ceil(PorGenerar/Restantes); la suma es exacta."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -190218,13 +190336,13 @@
               "parameters": []
             },
             {
-              "type": "BuiltinCommonInstructions::Group",
               "colorB": 228,
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
               "name": "3b) Zoom con pellizco (ZoomMin/ZoomMax en Escenario.Mapa; centrado en la vista)",
               "source": "",
+              "type": "BuiltinCommonInstructions::Group",
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -190236,8 +190354,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Dos toques: la distancia relativa escala Zoom.Actual; mientras dura se cancela el arrastre y el toque de nodos. Zoom alrededor del centro de la vista (shortcut: no sigue el punto medio de los dedos).",
-                  "comment2": ""
+                  "comment": "Dos toques: la distancia relativa escala Zoom.Actual; mientras dura se cancela el arrastre y el toque de nodos. Zoom alrededor del centro de la vista (shortcut: no sigue el punto medio de los dedos)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190542,8 +190659,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Al salir del mapa (volver a Universos, que comparte la capa Mapa) el zoom vuelve a 1.",
-                  "comment2": ""
+                  "comment": "Al salir del mapa (volver a Universos, que comparte la capa Mapa) el zoom vuelve a 1."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190766,8 +190882,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Limites de camara segun el zoom (el visible es Vista/Zoom); recorta Actual/ActualX tras el tween de desbloqueo y el arrastre.",
-                  "comment2": ""
+                  "comment": "Limites de camara segun el zoom (el visible es Vista/Zoom); recorta Actual/ActualX tras el tween de desbloqueo y el arrastre."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190944,8 +191059,7 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -192002,8 +192116,7 @@
                             "Temporal.UI.Mapa.Iteracion.Nombre"
                           ]
                         }
-                      ],
-                      "events": []
+                      ]
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -218857,8 +218970,7 @@
                                     "textG": 0,
                                     "textR": 0
                                   },
-                                  "comment": "Manada: si el emisor tiene Patrones, elige uno al azar de ConfigGame.Generador.Patrones.DB y coloca sus Miembros (OffsetY = a lo largo del vuelo, detras; OffsetX = transversal) escalados por PatronEscala; solo valen patrones verticales (Lateral = 0). Sin Patrones: una instancia.",
-                                  "comment2": ""
+                                  "comment": "Manada: si el emisor tiene Patrones, elige uno al azar de ConfigGame.Generador.Patrones.DB y coloca sus Miembros (OffsetY = a lo largo del vuelo, detras; OffsetX = transversal) escalados por PatronEscala; solo valen patrones verticales (Lateral = 0). Sin Patrones: una instancia."
                                 },
                                 {
                                   "type": "BuiltinCommonInstructions::ForEachChildVariable",
@@ -218891,8 +219003,7 @@
                                         "Temporal.Ambiente.Tmp.Emisor.Capa"
                                       ]
                                     }
-                                  ],
-                                  "events": []
+                                  ]
                                 },
                                 {
                                   "type": "BuiltinCommonInstructions::Standard",
@@ -219311,8 +219422,7 @@
                         "Grp_AmbienteParticulas.Amb.OpBase * clamp(min(Grp_AmbienteParticulas.Amb.Edad, Grp_AmbienteParticulas.Amb.Vida - Grp_AmbienteParticulas.Amb.Edad) / Grp_AmbienteParticulas.Amb.Desv, 0, 1) * (1 - Grp_AmbienteParticulas.Amb.Parp * (0.5 + 0.5 * sin(Grp_AmbienteParticulas.Amb.Edad * ConfigGame.AudioCamara.Ambiente.Emisor.ParpadeoFrecuencia + Grp_AmbienteParticulas.Amb.Fase)))"
                       ]
                     }
-                  ],
-                  "comment": "Mover, desvanecer y borrar: al acabar Vida o al salir de pantalla alejandose (los miembros de una manada nacen fuera y entran)."
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::ForEach",
@@ -220949,7 +221059,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Cada OndaIntervalo: onda en el punto \"Punta\" del cono, direccion OndaAngulo (270 = arriba). Ancho, alto y velocidad (alcance) escalan con Hab_Lanzallamas.Extra.Escala. Placeholder: cuadrado tintado."
+              "comment": "Cada OndaIntervalo: onda en el punto \"Punta\" del cono, direccion OndaAngulo (270 = arriba). Ancho = ancho del cono (Hab_Lanzallamas.Width(), ya con su Escala) x OndaPuntaRel (anchura relativa del cono en su punta); alto = ancho x OndaAlto / OndaAncho; la velocidad escala con Extra.Escala. Placeholder: cuadrado tintado."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -221055,7 +221165,7 @@
                             "Hab_OndaFuego",
                             "Resizable",
                             "=",
-                            "ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaAncho * Hab_Lanzallamas.Extra.Escala"
+                            "Hab_Lanzallamas.Width() * ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaPuntaRel"
                           ]
                         },
                         {
@@ -221066,7 +221176,7 @@
                             "Hab_OndaFuego",
                             "Resizable",
                             "=",
-                            "ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaAlto * Hab_Lanzallamas.Extra.Escala"
+                            "Hab_Lanzallamas.Width() * ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaPuntaRel * ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaAlto / ConfigGame.Combate.Mejoras.DB.FuegoVoraz.Niveles[Jugador.MejorasRun.Bonos.FuegoVorazNivel - 1].OndaAncho"
                           ]
                         },
                         {
@@ -221155,7 +221265,8 @@
                             "0.7"
                           ]
                         }
-                      ]
+                      ],
+                      "events": []
                     }
                   ]
                 }
@@ -232550,6 +232661,316 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Sin enemigos cerca: la hoja se desprende hacia una pieza de jefe (prioridad) y, si no hay, hacia el jefe; alcance DistBusquedaJefe.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.HojasHades.Desprender",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "PiezaBoss",
+                            "Pieza.Combate.VidaMax",
+                            ">",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "PiezaBoss",
+                            "Pieza.Combate.Vida",
+                            ">",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "PiezaBoss",
+                            "Pieza.Combate.Golpeable",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosY"
+                          },
+                          "parameters": [
+                            "PiezaBoss",
+                            ">",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PickNearest"
+                          },
+                          "parameters": [
+                            "PiezaBoss",
+                            "Jugador.CenterX()",
+                            "Jugador.CenterY()",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "DistanceBetweenPositions(Jugador.CenterX(), Jugador.CenterY(), PiezaBoss.CenterX(), PiezaBoss.CenterY())",
+                            "<=",
+                            "ConfigGame.Combate.Mejoras.DB.HojasHades.Config.DistBusquedaJefe"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "HojaHades",
+                            "Esfera.Estado",
+                            "=",
+                            "\"Persiguiendo\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "HojaHades",
+                            "Esfera.Timer",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.HojasHades.Desprender",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoHojaDesprende",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.HojaDesprende"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_hoja_desprende.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.4",
+                                "RandomFloatInRange(0.97, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoHojaDesprende",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.HojasHades.Desprender",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.IA.Flags.Muriendo",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.Salud.Intangible",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosY"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            ">",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PickNearest"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Jugador.CenterX()",
+                            "Jugador.CenterY()",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "DistanceBetweenPositions(Jugador.CenterX(), Jugador.CenterY(), Grp_Bosses.CenterX(), Grp_Bosses.CenterY())",
+                            "<=",
+                            "ConfigGame.Combate.Mejoras.DB.HojasHades.Config.DistBusquedaJefe"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "HojaHades",
+                            "Esfera.Estado",
+                            "=",
+                            "\"Persiguiendo\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "HojaHades",
+                            "Esfera.Timer",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.HojasHades.Desprender",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoHojaDesprende",
+                                ">=",
+                                "ConfigGame.AudioCamara.Sonido.Intervalos.HojaDesprende"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "PlaySound"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_hoja_desprende.wav",
+                                "no",
+                                "Perfil.Audio.SFX * 0.4",
+                                "RandomFloatInRange(0.97, 1.05)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Sonido.UltimoHojaDesprende",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -232781,6 +233202,134 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Prioridad de jefe: primero una pieza golpeable, luego el jefe (ambos con alcance DistBusquedaJefe).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "HojaHades",
+                        "Esfera.ObjVivo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "Pieza.Combate.VidaMax",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "Pieza.Combate.Vida",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "Pieza.Combate.Golpeable",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PickNearest"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "HojaHades.X()",
+                        "HojaHades.Y()",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "DistanceBetweenPositions(HojaHades.X(), HojaHades.Y(), PiezaBoss.CenterX(), PiezaBoss.CenterY())",
+                        "<=",
+                        "ConfigGame.Combate.Mejoras.DB.HojasHades.Config.DistBusquedaJefe"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "HojaHades",
+                        "Esfera.ObjVivo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "HojaHades",
+                        "Esfera.ObjX",
+                        "=",
+                        "PiezaBoss.CenterX()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "HojaHades",
+                        "Esfera.ObjY",
+                        "=",
+                        "PiezaBoss.CenterY()"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -232844,7 +233393,7 @@
                       "parameters": [
                         "DistanceBetweenPositions(HojaHades.X(), HojaHades.Y(), Grp_Bosses.CenterX(), Grp_Bosses.CenterY())",
                         "<=",
-                        "ConfigGame.Combate.Mejoras.DB.HojasHades.Config.DistBusqueda"
+                        "ConfigGame.Combate.Mejoras.DB.HojasHades.Config.DistBusquedaJefe"
                       ]
                     }
                   ],
@@ -232882,7 +233431,8 @@
                         "Grp_Bosses.CenterY()"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
