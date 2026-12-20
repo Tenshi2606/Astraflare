@@ -22944,19 +22944,19 @@
               "name": "Mejora_InstintoLetal_Nivel1",
               "persistentUuid": "6679ee08-8d0b-447d-8338-42e252433919",
               "type": "string",
-              "value": "+5% critical chance (7% total)"
+              "value": "+4% critical chance (6% total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel2",
               "persistentUuid": "6c836e22-6340-4069-a4b0-f62090feab25",
               "type": "string",
-              "value": "+10% critical chance (12% total)"
+              "value": "+8% critical chance (10% total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel3",
               "persistentUuid": "65bebc73-4b52-4be2-89cc-93d2c8d9370e",
               "type": "string",
-              "value": "+15% critical chance (17% total)"
+              "value": "+12% critical chance (14% total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nombre",
@@ -23004,19 +23004,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "d5d8052f-ce74-4a91-999b-7264d0d0e6a9",
               "type": "string",
-              "value": "Your shots pierce 1 extra enemy; +25% damage when piercing it"
+              "value": "Your shots pierce 1 extra enemy; +20% damage when piercing it"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "f17a6498-eb7a-4ba8-b4ca-387939b2d784",
               "type": "string",
-              "value": "Pierce 2 extra enemies; +30% damage per enemy pierced (max +60%)"
+              "value": "Pierce 2 extra enemies; +25% damage per enemy pierced (max +50%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "54a4261f-0b7d-4b29-bf26-5d2facb98867",
               "type": "string",
-              "value": "Pierce 3 extra enemies; +35% per enemy pierced (max +105%)"
+              "value": "Pierce 3 extra enemies; +30% per enemy pierced (max +90%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -24356,19 +24356,19 @@
               "name": "Mejora_InstintoLetal_Nivel1",
               "persistentUuid": "a7f86371-4a1c-4f9d-ae65-230dfa0aa678",
               "type": "string",
-              "value": "+5% de probabilidad de crítico (7% en total)"
+              "value": "+4% de probabilidad de crítico (6% en total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel2",
               "persistentUuid": "7bbdc8ce-f9aa-459b-a098-4348f36e4bc4",
               "type": "string",
-              "value": "+10% de probabilidad de crítico (12% en total)"
+              "value": "+8% de probabilidad de crítico (10% en total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel3",
               "persistentUuid": "ea91b23a-1e2e-454a-82f8-2d15dc3a6b05",
               "type": "string",
-              "value": "+15% de probabilidad de crítico (17% en total)"
+              "value": "+12% de probabilidad de crítico (14% en total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nombre",
@@ -24416,19 +24416,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "a8c1d0fc-6719-4616-8d4f-676a92878df8",
               "type": "string",
-              "value": "Tus disparos atraviesan 1 enemigo más; +25% de daño al atravesarlo"
+              "value": "Tus disparos atraviesan 1 enemigo más; +20% de daño al atravesarlo"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "ba4f8215-7a83-4c5d-90cd-a2ec0bf094e1",
               "type": "string",
-              "value": "Atraviesan 2 enemigos más; +30% de daño por enemigo atravesado (máx. +60%)"
+              "value": "Atraviesan 2 enemigos más; +25% de daño por enemigo atravesado (máx. +50%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "5191a31b-f748-4af2-b187-af63c64c0e7d",
               "type": "string",
-              "value": "Atraviesan 3 enemigos más; +35% por enemigo atravesado (máx. +105%)"
+              "value": "Atraviesan 3 enemigos más; +30% por enemigo atravesado (máx. +90%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -25768,19 +25768,19 @@
               "name": "Mejora_InstintoLetal_Nivel1",
               "persistentUuid": "b9600430-fd96-49c4-aa3c-1498f70905fb",
               "type": "string",
-              "value": "+5% de chance de crítico (7% no total)"
+              "value": "+4% de chance de crítico (6% no total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel2",
               "persistentUuid": "d6e6335b-ddbf-4137-afc6-8bdb17e4fa89",
               "type": "string",
-              "value": "+10% de chance de crítico (12% no total)"
+              "value": "+8% de chance de crítico (10% no total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nivel3",
               "persistentUuid": "78c0323a-30b6-4e72-bd24-bb550d3adbbf",
               "type": "string",
-              "value": "+15% de chance de crítico (17% no total)"
+              "value": "+12% de chance de crítico (14% no total)"
             },
             {
               "name": "Mejora_InstintoLetal_Nombre",
@@ -25828,19 +25828,19 @@
               "name": "Mejora_PerforacionInfernal_Nivel1",
               "persistentUuid": "97d31728-867b-48b5-8282-0b7d7c8d9f86",
               "type": "string",
-              "value": "Seus tiros atravessam mais 1 inimigo; +25% de dano ao atravessá-lo"
+              "value": "Seus tiros atravessam mais 1 inimigo; +20% de dano ao atravessá-lo"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel2",
               "persistentUuid": "f07dfd51-e792-49be-8494-a397310caa80",
               "type": "string",
-              "value": "Atravessam mais 2 inimigos; +30% de dano por inimigo atravessado (máx. +60%)"
+              "value": "Atravessam mais 2 inimigos; +25% de dano por inimigo atravessado (máx. +50%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nivel3",
               "persistentUuid": "c293c9c6-85cb-4c03-8e94-ac6cbb20aea7",
               "type": "string",
-              "value": "Atravessam mais 3 inimigos; +35% por inimigo atravessado (máx. +105%)"
+              "value": "Atravessam mais 3 inimigos; +30% por inimigo atravessado (máx. +90%)"
             },
             {
               "name": "Mejora_PerforacionInfernal_Nombre",
@@ -45301,6 +45301,12 @@
                                       "value": "Hada"
                                     },
                                     {
+                                      "name": "Mod",
+                                      "persistentUuid": "6c4dccd2-2174-4dc2-b1a6-35fbaf59f117",
+                                      "type": "string",
+                                      "value": "Cadencia"
+                                    },
+                                    {
                                       "name": "Peso",
                                       "persistentUuid": "967e950b-4b8e-43fd-8cd0-3becf7243541",
                                       "type": "number",
@@ -45343,6 +45349,12 @@
                                       "persistentUuid": "3787c8b8-df80-45bf-8618-cfafeb855a24",
                                       "type": "string",
                                       "value": "HadaRegen"
+                                    },
+                                    {
+                                      "name": "Mod",
+                                      "persistentUuid": "0f4cd7f5-b85e-40e9-887c-058b4bfcaf2f",
+                                      "type": "string",
+                                      "value": "Regen"
                                     },
                                     {
                                       "name": "Peso",
@@ -54335,7 +54347,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "e527f40a-81d2-416d-9152-bffc176e57a9",
                                       "type": "number",
-                                      "value": 0.05
+                                      "value": 0.04
                                     }
                                   ]
                                 },
@@ -54347,7 +54359,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "13d5553a-4e54-4dd9-ba7d-b5c934176190",
                                       "type": "number",
-                                      "value": 0.1
+                                      "value": 0.08
                                     }
                                   ]
                                 },
@@ -54359,7 +54371,7 @@
                                       "name": "Valor",
                                       "persistentUuid": "68d3f3e0-1e25-4008-8a38-14bfed4b08a8",
                                       "type": "number",
-                                      "value": 0.15
+                                      "value": 0.12
                                     }
                                   ]
                                 }
@@ -54431,7 +54443,7 @@
                               "name": "Valor",
                               "persistentUuid": "84d80075-39da-44d4-839a-8408d95d00f4",
                               "type": "number",
-                              "value": 0.05
+                              "value": 0.04
                             }
                           ]
                         },
@@ -54698,7 +54710,7 @@
                                       "name": "PotenciaPorPerforacion",
                                       "persistentUuid": "b60ec562-cd85-45ee-8ad5-acfa7647d2ef",
                                       "type": "number",
-                                      "value": 0.25
+                                      "value": 0.2
                                     },
                                     {
                                       "name": "Valor",
@@ -54723,7 +54735,7 @@
                                       "name": "PotenciaPorPerforacion",
                                       "persistentUuid": "0a5bf17c-69d7-4ee7-8d9f-ed527e31ed3f",
                                       "type": "number",
-                                      "value": 0.3
+                                      "value": 0.25
                                     },
                                     {
                                       "name": "Valor",
@@ -54748,7 +54760,7 @@
                                       "name": "PotenciaPorPerforacion",
                                       "persistentUuid": "f5463b89-76f6-480d-b843-1a7791339d6e",
                                       "type": "number",
-                                      "value": 0.35
+                                      "value": 0.3
                                     },
                                     {
                                       "name": "Valor",
@@ -64535,6 +64547,113 @@
                   "persistentUuid": "2146a120-fa64-4400-95e3-2bfd588a7883",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "AjusteTexto",
+                      "persistentUuid": "d35a7e29-9303-4d29-85ac-50c50a007ddb",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "CartaNombre",
+                          "persistentUuid": "fd6ceb46-9bd4-4573-acf0-681d4394f421",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "bd2cb42f-4829-44ea-9acc-c3d29d13d148",
+                              "type": "number",
+                              "value": 15
+                            },
+                            {
+                              "name": "Min",
+                              "persistentUuid": "b22fccd7-327f-48c0-9acb-510bfa0d72b1",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "Alto",
+                              "persistentUuid": "062ec057-887d-42e5-89db-ed5927cec26a",
+                              "type": "number",
+                              "value": 36
+                            }
+                          ]
+                        },
+                        {
+                          "name": "CartaNivel",
+                          "persistentUuid": "f9f7d260-d5a4-4d3b-b11e-2040e4eb4387",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "af4a7e19-b4b8-4609-ba67-471cd31dfe84",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "Min",
+                              "persistentUuid": "297c9740-742f-41e0-944b-fb1b4fb0d234",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "Alto",
+                              "persistentUuid": "159b7618-055f-4d4a-9c69-a85c56dd8864",
+                              "type": "number",
+                              "value": 24
+                            }
+                          ]
+                        },
+                        {
+                          "name": "CartaDescripcion",
+                          "persistentUuid": "4bbad79a-90ec-41d6-8d08-9680d8cc219b",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "9e2be4e3-3277-4ff0-b294-dc15932748cb",
+                              "type": "number",
+                              "value": 18
+                            },
+                            {
+                              "name": "Min",
+                              "persistentUuid": "ffd59b05-20a4-4b1c-87aa-a49797ab4b70",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "Alto",
+                              "persistentUuid": "5e9c7c5f-e678-4b32-888b-3007b079779f",
+                              "type": "number",
+                              "value": 185
+                            }
+                          ]
+                        },
+                        {
+                          "name": "CartaEvolucion",
+                          "persistentUuid": "9dc1c638-24c4-4a3c-8379-c98cd60c47ac",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "b07b865a-3a5a-4ade-ac5d-da8fbf7ca41c",
+                              "type": "number",
+                              "value": 18
+                            },
+                            {
+                              "name": "Min",
+                              "persistentUuid": "73f961cf-eb7d-4bdc-9f2e-cbadbf42acee",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "Alto",
+                              "persistentUuid": "49355daa-db44-4bc5-970e-955599e3e80e",
+                              "type": "number",
+                              "value": 180
+                            }
+                          ]
+                        }
+                      ]
+                    },
                     {
                       "name": "Atenuar",
                       "persistentUuid": "9cddbd1a-61f9-4e9b-97ce-5334d2c7f02b",
@@ -76000,6 +76119,12 @@
                     {
                       "name": "DanoMult",
                       "persistentUuid": "51c0dca9-b082-4f4c-979c-1722fd410c20",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Regen",
+                      "persistentUuid": "5462aa51-6c7b-4f0e-bdf6-a9faff39784d",
                       "type": "number",
                       "value": 0
                     },
@@ -111289,7 +111414,7 @@
                             "Jugador",
                             "StatsFinales.Stats.Regen",
                             "=",
-                            "Jugador.MejorasPermanentes.Bonos.RegeneracionBonus + Jugador.MejorasRun.Bonos.RegeneracionBonus + Temporal.Jugador.Efectos.RegenHada.Valor"
+                            "Jugador.MejorasPermanentes.Bonos.RegeneracionBonus + Jugador.MejorasRun.Bonos.RegeneracionBonus + Jugador.StatsFinales.Mods.Regen"
                           ]
                         },
                         {
@@ -150463,6 +150588,26 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Textos largos: ajusta el tamano de letra de las cartas segun su caja (AjusteTexto en ConfigGame.UI.SubidaNivel).",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "// Ajuste de textos largos de las cartas: baja el tamano de letra (de Base a Min) hasta que el texto cabe en Alto. Datos: ConfigGame.UI.SubidaNivel.AjusteTexto.<Objeto> = {Base, Min, Alto}.\nconst cfg = runtimeScene.getVariables().get(\"ConfigGame\").getChild(\"UI\").getChild(\"SubidaNivel\").getChild(\"AjusteTexto\").getAllChildren();\nfor (const name of Object.keys(cfg)) {\n  const c = cfg[name], base = c.getChild(\"Base\").getAsNumber(), min = c.getChild(\"Min\").getAsNumber(), alto = c.getChild(\"Alto\").getAsNumber();\n  for (const t of runtimeScene.getObjects(name)) {\n    let s = base;\n    t.setCharacterSize(s);\n    while (s > min && t.getHeight() > alto) { s -= 1; t.setCharacterSize(s); }\n  }\n}",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 }
@@ -150704,12 +150849,47 @@
                       },
                       "parameters": [
                         "Jugador",
-                        "StatsFinales.Mods.Cadencia",
-                        "+",
-                        "Temporal.Jugador.Efectos.CadenciaHada.Valor"
+                        "StatsFinales.Mods.Regen",
+                        "=",
+                        "0"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Hadas: cada variante suma su efecto activo a StatsFinales.Mods[Mod] (datos en ConfigGame.Combate.Colectables.DB.Hada.Variantes). Tipo nuevo con Mod existente = solo datos.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                  "iterableVariableName": "ConfigGame.Combate.Colectables.DB.Hada.Variantes",
+                  "valueIteratorVariableName": "Temporal.Combate.Hadas.IterV",
+                  "keyIteratorVariableName": "Temporal.Combate.Hadas.IterK",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Jugador",
+                        "StatsFinales.Mods[VariableString(Temporal.Combate.Hadas.IterV.Mod)]",
+                        "+",
+                        "Temporal.Jugador.Efectos[VariableString(Temporal.Combate.Hadas.IterV.Efecto)].Valor"
+                      ]
+                    }
+                  ],
+                  "events": []
                 },
                 {
                   "aiGeneratedEventId": "01M9C2Q9RYXM5DWK50CT1JHDKT",
@@ -189886,7 +190066,8 @@
                         "Temporal.UI.Mapa.Camara.ActualX"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -189949,7 +190130,7 @@
                       "parameters": [
                         "Temporal.UI.Mapa.Camara.Actual",
                         "=",
-                        "clamp(Temporal.UI.Mapa.Camara.InicioY - (CursorY(\"\", 0) - Temporal.UI.Mapa.Interaccion.PresionY), Temporal.UI.Mapa.Camara.Min, Temporal.UI.Mapa.Camara.Max)"
+                        "clamp(Temporal.UI.Mapa.Camara.InicioY - (CursorY(\"\", 0) - Temporal.UI.Mapa.Interaccion.PresionY) / Temporal.UI.Mapa.Zoom.Actual, Temporal.UI.Mapa.Camara.Min, Temporal.UI.Mapa.Camara.Max)"
                       ]
                     },
                     {
@@ -189959,10 +190140,11 @@
                       "parameters": [
                         "Temporal.UI.Mapa.Camara.ActualX",
                         "=",
-                        "clamp(Temporal.UI.Mapa.Camara.InicioX - (CursorX(\"\", 0) - Temporal.UI.Mapa.Interaccion.PresionX), Temporal.UI.Mapa.Camara.MinX, Temporal.UI.Mapa.Camara.MaxX)"
+                        "clamp(Temporal.UI.Mapa.Camara.InicioX - (CursorX(\"\", 0) - Temporal.UI.Mapa.Interaccion.PresionX) / Temporal.UI.Mapa.Zoom.Actual, Temporal.UI.Mapa.Camara.MinX, Temporal.UI.Mapa.Camara.MaxX)"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "folded": true,
@@ -190105,7 +190287,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Toque 1 = seleccionar; toque 2 sobre el mismo = confirmar (el confirmar va antes para no encadenarse)."
+                          "comment": "Un toque sobre un nodo desbloqueado abre la ventana de confirmacion (Aceptar/Cancelar); sin paso previo de seleccion."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -190118,16 +190300,6 @@
                                 "Temporal.UI.Mapa.Interaccion.NodoTocado",
                                 "!=",
                                 "\"\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "StringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Mapa.Interaccion.NodoTocado",
-                                "=",
-                                "Temporal.UI.Mapa.Interaccion.Marcado"
                               ]
                             },
                             {
@@ -190184,76 +190356,8 @@
                                 ""
                               ]
                             }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Mapa.Interaccion.NodoTocado",
-                                "!=",
-                                "\"\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "StringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Mapa.Interaccion.NodoTocado",
-                                "!=",
-                                "Temporal.UI.Mapa.Interaccion.Marcado"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "StringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Partida.Flujo.MenuEstado",
-                                "=",
-                                "\"Jugar\""
-                              ]
-                            }
                           ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetStringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Mapa.Interaccion.Marcado",
-                                "=",
-                                "Temporal.UI.Mapa.Interaccion.NodoTocado"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Mapa.Estado.Refrescar",
-                                "=",
-                                "1"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PlaySound"
-                              },
-                              "parameters": [
-                                "",
-                                "sfx_ui_mapa.wav",
-                                "no",
-                                "Perfil.Audio.SFX",
-                                ""
-                              ]
-                            }
-                          ]
+                          "events": []
                         }
                       ]
                     },
@@ -190613,6 +190717,115 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Queda un dedo tras el pellizco: se re-ancla el arrastre (Arrastrando=1 evita que al soltar cuente como toque de nodo).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Activo",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Zoom.Toques",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "MouseButtonFromTextPressed"
+                      },
+                      "parameters": [
+                        "",
+                        "\"Left\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Presionado",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.PresionY",
+                        "=",
+                        "CursorY(\"\", 0)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.InicioY",
+                        "=",
+                        "Temporal.UI.Mapa.Camara.Actual"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Interaccion.PresionX",
+                        "=",
+                        "CursorX(\"\", 0)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Camara.InicioX",
+                        "=",
+                        "Temporal.UI.Mapa.Camara.ActualX"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -190647,7 +190860,8 @@
                         "0"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
