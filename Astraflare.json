@@ -187559,7 +187559,7 @@
                               "parameters": [
                                 "Guardado.Carga.Audio[Guardado.Iter.Id]",
                                 "=",
-                                "Guardado.Iter.Hijo"
+                                "Guardado.Carga.AudioConfig[Guardado.Iter.Id]"
                               ]
                             }
                           ]
@@ -188915,7 +188915,7 @@
                                 "value": "SetStringVariable"
                               },
                               "parameters": [
-                                "Guardado.Iter.Id",
+                                "Guardado.Iter.Inv",
                                 "=",
                                 "StrReplaceAll(Guardado.Iter.Id, \"Nave\", \"TroncoAeronautico\")"
                               ]
@@ -188932,7 +188932,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Bajas del bestiario por criatura; se conservan aunque su entrada ya no exista. Guardados antiguos sin el campo: no se recorre nada."
+                          "comment": "Bajas del bestiario por criatura; se conservan aunque su entrada ya no exista. Guardados antiguos sin el campo: no se recorre nada. El valor se lee por su ruta: Iter.Hijo esta declarada como estructura y no sirve como numero en una expresion."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -188943,9 +188943,9 @@
                                 "value": "SetNumberVariable"
                               },
                               "parameters": [
-                                "Perfil.Progreso.Bestiario[Guardado.Iter.Id]",
+                                "Perfil.Progreso.Bestiario[Guardado.Iter.Inv]",
                                 "=",
-                                "max(0, floor(Guardado.Iter.Hijo))"
+                                "max(0, floor(Guardado.Carga.Progreso.Bestiario[Guardado.Iter.Id]))"
                               ]
                             }
                           ]

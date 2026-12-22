@@ -433,9 +433,10 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - `properties.version` sigue en 0.0.1 (es la que muestra el juego).
 - Antes de publicar: quitar los atajos D1 a D6.
 
-### Bestiario que no se conserva (sigue abierto) y orden de la mesa de cartas (2026-12-22)
-- **Bestiario, abierto:** Tenshi lo reproduce también con partida nueva, así que la causa de la entrada anterior (faltaba pedir el guardado) no era la única o no era la principal. **Causa sin demostrar.**
-  - Leído sin encontrar el fallo: conteo de bajas, `Sistema_Guardado` completo, lectura en `Menu_Bestiario`, variables o grupos con el mismo nombre, y en el código de GDevelop v5.6.250 el almacenamiento, el JSON, `Variable`, `StrReplaceAll` y "Para cada variable hija".
-  - `probar_guardado.py` da OK, pero imita el motor: no lo sustituye.
-  - **Dato que falta:** contenido real del guardado tras descubrir una criatura. En la vista previa, consola (F12): `JSON.parse(JSON.parse(localStorage.getItem("GDJS_PartidaGuardada")).MiProgreso.str).Progreso.Bestiario`. Con bajas = falla la carga; vacío, a cero o error = falla la escritura.
+### Bestiario que no se conserva y orden de la mesa de cartas (2026-12-22)
+- **Bestiario, corregido (falta prueba en juego):** Tenshi vio en el guardado que `BestiarioVisto` se conserva y `Bestiario` no. Los dos se escriben juntos; solo se diferencian al cargar: `BestiarioVisto` pone un 1 fijo y `Bestiario` leía `floor(Guardado.Iter.Hijo)`. `Iter.Hijo` está declarada como estructura y era el único dato del proyecto leído así como número. Las bajas volvían a 0 al abrir y el siguiente guardado dejaba el 0 escrito.
+  - Ahora se lee por su ruta (`Guardado.Carga.Progreso.Bestiario[Id]`, `Sistema_Guardado` 1.3.21.20). Mismo cambio en la migración antigua de audio (1.3.18.2).
+  - **Inferido, no demostrado:** en el código de GDevelop v5.6.250 leído no aparece el punto exacto que da 0. La simulación con sus bibliotecas no genera el código de las expresiones, por eso no lo reproducía.
+  - `probar_guardado.py` trata ese caso como 0: el proyecto anterior falla y el actual pasa.
+- **Avisos de la consola, sin tocar:** `Unknown easing identifier: 0`, `Unable to find texture for resource ""` y la fuente `assets\8BitOperatorPlus8Regular.fnt` no encontrada (se usa la de defecto).
 - **Mesa de cartas, corregido (falta prueba en juego):** la mezcla era solo visual; al voltear se leía `Slots.Lista` por hueco, siempre habilidad, pasiva, instantánea. Ahora la lista se mezcla al abrir la mesa (`Jugador_HabilidadesMejoras` 4.11-4.13). La subida de nivel normal no cambia.

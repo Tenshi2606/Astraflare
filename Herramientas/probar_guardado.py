@@ -43,6 +43,13 @@ def poner(ruta, val):
 FUNCIONES = dict(max=max, min=min, floor=math.floor, ToString=str, TimeDelta=lambda: 1 / 60,
                  StrReplaceAll=lambda t, a, b: str(t).replace(a, b))
 
+def es_coleccion(ruta):
+    n = {'children': p['variables']}
+    for s in ruta.split('.'):
+        n = next((c for c in n.get('children', []) if c.get('name') == s), None)
+        if not n: return False
+    return n['type'] in ('structure', 'array')
+
 def ev(e):
     out, i = '', 0
     while i < len(e):
@@ -60,7 +67,8 @@ def ev(e):
         n = 0
         while j < len(e) and (n or e[j] == '.' or e[j] == '[' or e[j].isalnum() or e[j] == '_'):
             n += {'[': 1, ']': -1}.get(e[j], 0); j += 1
-        v = leer(e[i:j]); out += repr(v if not isinstance(v, (dict, list)) else 0); i = j
+        # una ruta declarada como estructura no vale como numero en una expresion (asi se perdia el Bestiario)
+        v = 0 if es_coleccion(e[i:j]) else leer(e[i:j]); out += repr(v if not isinstance(v, (dict, list)) else 0); i = j
     return eval(out, {'__builtins__': {}}, FUNCIONES)
 
 OPS = {'=': lambda a, b: a == b, '!=': lambda a, b: a != b, '<': lambda a, b: a < b,
