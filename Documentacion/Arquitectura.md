@@ -25,13 +25,13 @@ La escena solo contiene grupos de orquestación. La lógica vive en 44 eventos e
   - 7.1: `Sistema_ReferenciasJs`, `Combate_Generador`.
   - 7.2: `Jugador_Control`, `Jugador_Disparos`, `Recompensas_Colectables`, `Combate_Enemigos`, `Combate_Marcas`, `Combate_Bosses`, `Combate_ProyectilesEnemigos`.
   - 7.3: `Efectos_Luces`, `Jugador_HabilidadesMejoras`, `Efectos_NumerosFlotantes`, `Efectos_ComboMonedas`.
-  - 7.4: `Sistema_EstadosGame`, `Efectos_Cinematicas`, `Interfaz_MotorMenus`, `Interfaz_DerrotaVictoria`, `Sistema_Transiciones`, `Sistema_MusicaJuego`, `Sistema_Musica`.
+  - 7.4: `Sistema_EstadosGame`, `Sistema_Dialogos`, `Efectos_Cinematicas`, `Interfaz_MotorMenus`, `Interfaz_DerrotaVictoria`, `Sistema_Transiciones`, `Sistema_MusicaJuego`, `Sistema_Musica`.
   - 7.5: `Interfaz_HUD`, `Efectos_Feedback`, `Interfaz_Ventanas`, `Efectos_RecompensasFin`.
 
 ### Orden de enlaces en `Menu Principal`
 - **A)** `Sistema_Idioma`, "0) Debugs Temporales" (atajos E/Y/U/I, ver `EstadoProyecto.md`, sección 3), inicialización, intro, `Sistema_Guardado` (en "2) Cargar Datos").
 - **B)** `Menu_SelectorHabilidades`, `Menu_SelectorMapa`, `Menu_SelectorMejoras`, `Menu_SelectorIdioma`.
-- **D)** `Interfaz_MotorMenus`, `Sistema_Transiciones`, `Interfaz_Indicadores`, `Sistema_Musica`.
+- **D)** `Sistema_Dialogos` (con su puente, grupo 10.5), `Interfaz_MotorMenus`, `Sistema_Transiciones`, `Interfaz_Indicadores`, `Sistema_Musica`.
 
 Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`.
 
@@ -248,3 +248,21 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - (2026-12-18) Ambiente: emisores por datos en `Efectos_Parallax` 1.7 (`Ambiente.Emisores` → `Grp_AmbienteParticulas`, objetos `Amb_*` con variable `Amb`). Objeto nuevo de ambiente = añadir al grupo y declarar la estructura `Amb`. `Rafagas` acepta `Aviso`, `Cantidad`, `Cono`, `DesvioPorRafaga`.
 - (2026-12-18) `Combate_Generador` 4.2.6.2: grupos 2.2.1-2.2.4 (reintento por `Patrones.Reintento`). Mapa de niveles: zoom por pellizco (`Zoom`, `Escenario.Mapa.ZoomMin/ZoomMax`). Emisores ambientales: `Patrones`/`PatronEscala` para manadas.
 - (2026-12-19) Fusiones: `Mejoras.Fusiones[Id].NivelBase/NivelCatalizador` = umbral exacto (usar el `MaxNivel`). Hojas de Hades: `Config.DistBusquedaJefe`. Onda de Fuego Voraz: `Niveles[].OndaPuntaRel`.
+- (2026-12-20) Hadas: `Variantes[Id].Mod` indica el mod de `Jugador.StatsFinales.Mods` al que suma el efecto (bucle único en `Jugador_HabilidadesMejoras` 6.3). Textos de carta: `ConfigGame.UI.SubidaNivel.AjusteTexto` + JS de ajuste en `Jugador_HabilidadesMejoras` 5.2.4. Mapa: un toque abre la confirmación; arrastre en unidades de mundo (÷ zoom).
+- (2026-12-22) Muerte de jefe: `Bosses.Muerte.Jefes.<Clave>.Pre` (antes de la animación de muerte) y `.Post` (después: `Combate_Generador` 5.11, estado en `Temporal.Combate.Boss.Muerte.Post`). Con `Post`, la recompensa espera a la etapa 4 y el jefe se elimina al salir (etapa 5); la cinemática no se cierra hasta entonces.
+- (2026-12-22) Luces: ninguna calidad queda a 0 (40/80/140/220). `Limitable` 0 siempre, 1 amenaza o disparo del jugador, 2 cosmética (`CosmeticoFraccion`).
+- (2026-12-22) Manadas: `Temporal.Combate.Manadas.DB[Id]` guarda el rumbo compartido (`Combate_Enemigos` grupo 2, fuera del bucle `Grp_Enemigos`; ajustes en `Enemigos.DB.Hexaptero_Zafiro.Vuelo`). `Combate_SpawnPatron` pone el Id (uno por patrón y lado). Patrón nuevo de zafiros = mismo formato que los de `Hexaptero_Esmeralda`.
+
+## Diálogos de personajes (2026-12-22, prueba en juego pendiente)
+- **Pedir uno desde cualquier evento:** `Temporal.UI.Dialogo.Solicitud = "<Id>"` (Menu o Game). Espera su turno; se descarta si el Id no existe o ya se vio (`UnaVez`).
+- **Datos (`Datos.Dialogos`):** `DB.<Id>` {UnaVez, Lineas[{Personaje, Texto}]}, `Personajes.<Id>` {Anim, Color, Nombre}, `Config` (posiciones, fundido, `EsperaToque`). `Texto` y `Nombre` son claves de `Textos` (es/en/pt).
+- **Ganchos (vacío = sin diálogo):** `Datos.Escenarios.DB.<Esc>.DialogoInicio` (antes de la cuenta atrás), `.Bosses[i].DialogoAntes` (jefe ya colocado) y `.DialogoDespues` (al cerrar su muerte, antes de la victoria), `Datos.Paginas.DB.<Universo>.Dialogo` (al entrar en su mapa).
+- **Lógica:** `Sistema_Dialogos` (validar, abrir, mostrar línea, tocar, dibujar/cerrar) es común. Cada escena tiene su puente, que fija `Permiso` y congela el juego:
+  - Game: `Efectos_Cinematicas` > Dialogo. Dentro de InicioPartida/BossEntrada se abre encima y para sus relojes; desde Jugando pide la cinemática `Dialogo`. Escala de tiempo 0 en `Sistema_EstadosGame` 1.5.
+  - Menu: grupo 10.5. `MenuEstado = "Dialogo"` mientras se lee; el mapa sigue dibujado y vuelve al estado `MenuRetorno`.
+- **Personaje nuevo:** línea en `Herramientas/generar_iconos_dialogo.py` (o un PNG redondo de 192 px), animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
+- **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
+- **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
+- **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
+- **Arte:** `Herramientas/generar_ui_dialogo.py` (DialogoPanel, DialogoPlaca en `assets/sprites/DialogoUI`).
+
