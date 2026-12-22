@@ -56,6 +56,7 @@ Además debe estar reproducido en el juego. Sin todo eso, se clasifica como **bu
   - No inventes índices de iteración (por ejemplo, LoopIndex sin verificar).
   - Ten presente la diferencia entre eventos hermanos y subeventos.
 - Un campo que falta se lee como `0`/`"0"`, no vacío: protégelo con `VariableChildExists2` y ejecuta `Herramientas/validar_campos_opcionales.py` tras editar.
+- "Elegir objetos enlazados a X" sin ningún X en escena no filtra: un Borrar detrás borra todas las instancias. Elige X antes (el mismo validador lo comprueba).
 - Respeta los contratos existentes: helpers vía Link (como `Combate_DanoPeticion`), las DB en `ConfigGame`/`Datos` y la "Ley de interfaces" del HUD. Ver `Documentacion/Arquitectura.md`.
 
 ## 6. Diseño y arquitectura

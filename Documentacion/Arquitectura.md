@@ -264,6 +264,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
 - **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
+- **Saltar (2026-12-22):** `Config.Saltar` {Habilitado, Alto, Margen, Separacion}; objetos `DialogoSaltar` y `DialogoSaltarTexto`. Pone `Linea` = total de líneas y usa el cierre normal (también marca `UnaVez`). No sale en la última línea.
 - **Arte:** `Herramientas/generar_ui_dialogo.py` (DialogoPanel, DialogoPlaca en `assets/sprites/DialogoUI`).
 
 ## Bestiario (2026-12-22, prueba en juego pendiente)
@@ -271,6 +272,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, filas, posición, paso, caja de la previa), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
 - **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. Con más de Columnas × Filas entradas aparecen las flechas de página.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
+- **Vistas:** `Perfil.Progreso.BestiarioVisto.<Clave>` = 1 al abrir una ficha descubierta. Ver "Marca de nuevo".
 - **Ocultos ahora:** Meteoro, Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
 
 ## Muerte de jefe con piezas rotas (2026-12-22)
@@ -303,3 +305,16 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - En GDevelop un hijo de variable que no existe se lee como `0` (texto `"0"`), no como `""`. `Campo != ""` sobre un campo que falta sale VERDADERO.
 - Regla: antes de comparar un campo opcional, condición `VariableChildExists2(<entrada>, "Campo")`.
 - Comprobación: `python3 Herramientas/validar_campos_opcionales.py` (desde la raíz; debe decir `OK`).
+
+## Marca de "nuevo" (2026-12-22, prueba en juego pendiente)
+- **En un botón:** el sistema dueño publica `Temporal.UI.Novedades.Cuenta.<Accion del botón>` (> 0 = marca). `Interfaz_Indicadores` grupo 3 la dibuja en cualquier botón del menú principal con esa `Accion`; no hay que tocarlo para añadir otro menú.
+- **En una celda:** la crea su propio menú (`MarcaNuevo` con `Clave` rellena) y la borra al cambiar de página, al salir o al ver la ficha. `Menu_Bestiario` grupos 3, 5 y 8 son el ejemplo.
+- **Ajustes:** `Datos.UI.Indicadores.Novedad` (posición en botón y celda, pulso). Arte: `Herramientas/generar_marca_nuevo.py`.
+
+## Aviso de poca vida y sacudida (2026-12-22, prueba en juego pendiente)
+- **Borde rojo:** `Efectos_Feedback` 5.5, ajustes en `ConfigGame.AudioCamara.Feedback.VidaBaja` (Ancho, Bandas, Color, OpacidadMax, Reposo, Fundido, Habilitado). Dibuja en `VFX_Vignette`. Umbral y ritmo son los del sonido de latido: `Sonido.VidaBaja.Umbral` e `Intervalos.Latido`.
+- **Sacudida:** `Perfil.Opciones.Sacudida` (1/0), botón en Opciones > General. Con 0 no arranca ninguna sacudida (todas pasan por el gestor de `Efectos_Feedback` 2).
+
+## Elegir enlazados sin origen (2026-12-22)
+- `Elegir los objetos enlazados a X` no filtra nada si no hay ningún X en escena, y un `Borrar` detrás borra TODAS las instancias. Antes hay que tener X elegido (Para cada objeto, colisión, Crear o una condición sobre X). Lo comprueba también `validar_campos_opcionales.py`.
+- `VFX_LuzUniversal`: no hace falta borrar la luz al borrar su dueño; `Efectos_Luces` limpia las huérfanas.

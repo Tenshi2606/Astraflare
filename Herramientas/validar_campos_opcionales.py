@@ -1,6 +1,8 @@
 """Busca condiciones de texto sobre campos que faltan en alguna entrada de una coleccion.
 En GDevelop un hijo inexistente se lee como "0", no como "": `Campo != ""` sale VERDADERO.
 Protege la condicion con VariableChildExists2 o declara el campo en todas las entradas.
+Tambien busca "Elegir objetos enlazados a X" (accion) sin X elegido antes: si no hay ningun X
+en escena no filtra nada, y un Borrar detras borra TODAS las instancias.
 Uso (desde la raiz del proyecto): python3 Herramientas/validar_campos_opcionales.py [proyecto.json]
 """
 import json, sys
@@ -56,7 +58,33 @@ def revisar(p):
         mirar(x['events'], x['name'], set())
     return malos
 
+def condiciones(cs):
+    for c in cs:
+        yield c
+        yield from condiciones(c.get('subInstructions', []))
+
+def revisar_enlaces(p):
+    malos = []
+    def mirar(eventos, donde, elegidos):
+        for e in eventos:
+            d = donde + ('/' + e['name'] if e.get('name') else '')
+            g = set(elegidos) | {e.get('object')}
+            for c in condiciones(e.get('conditions', [])):
+                if not c['type'].get('inverted'):
+                    g.update(c.get('parameters', []))
+            for a in e.get('actions', []):
+                t, q = a['type']['value'], a['parameters']
+                if t.startswith('Create'):
+                    g.add(q[1])
+                if t == 'LinkedObjects::PickObjectsLinkedTo' and q[2] not in g:
+                    malos.append(f'{d}: {q[1]} enlazados a {q[2]} sin comprobar que haya {q[2]}')
+            mirar(e.get('events', []), d, g)
+    for x in p['layouts'] + p['externalEvents']:
+        mirar(x['events'], x['name'], set())
+    return malos
+
 if __name__ == '__main__':
-    malos = revisar(json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8')))
+    proyecto = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
+    malos = revisar(proyecto) + revisar_enlaces(proyecto)
     print('\n'.join(malos) or 'OK')
     sys.exit(1 if malos else 0)

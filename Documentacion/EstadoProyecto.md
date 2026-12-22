@@ -391,3 +391,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Reportado por Tenshi:** menú principal, pausa e interfaces rotos. Introducido en la ronda de la mesa de cartas.
 - **Causa (verificada en el archivo y en `GDJS/Runtime/variable.ts` v5.6.250):** `Interfaz_MotorMenus` preguntaba `Botones[I].Anuncio != ""`; 40 de 42 botones no tienen ese campo, se lee `"0"`, la disponibilidad `"0"` vale 0 y se borraba cada botón.
 - **Corrección:** condición `VariableChildExists2` en el motor, en `Sistema_Anuncios` (petición) y en `StatExtra` (mismo patrón, sin efecto visible).
+
+### Luz del jugador en cinemáticas, Saltar, sacudida, "nuevo" y poca vida (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Bug corregido (reportado por Tenshi):** la luz del cuerpo se apagaba al entrar el jefe. `Combate_Generador` 5.8 elegía las luces enlazadas a `ProyectilesJugador` y las borraba; sin disparos en pantalla la elección no filtra y borraba todas (verificado en `linkedobjects.ts` v5.6.250). `Jugador.Luz.Activa` seguía en 1 y no se volvía a crear. Se quitó ese borrado: `Efectos_Luces` ya limpia las huérfanas.
+- **Bug potencial corregido (mismo patrón):** `Recompensas_Colectables` 5, borrado de hadas al acabar la partida.
+- **Bug potencial corregido:** `TableroCartas` tenía configuración de luz pero no estaba en `Grp_ConLuz` ni `Grp_PerfilLuzColectable`, así que no brillaba.
+- **Nuevo:** botón Saltar en diálogos, opción Sacudida, marca de "nuevo" en Bestiario y borde rojo de poca vida (el sonido de latido ya existía). Recetas en Arquitectura.
+- **Guardado:** campos nuevos opcionales `Perfil.Opciones.Sacudida` y `Perfil.Progreso.BestiarioVisto`; `VersionActual` no cambia. En partidas existentes, lo ya descubierto sale como "nuevo" hasta abrir su ficha.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (289 por idioma), diferencia estructural y montaje de pantallas. El validador nuevo marca los dos casos de luz en la versión anterior y ninguno en esta.

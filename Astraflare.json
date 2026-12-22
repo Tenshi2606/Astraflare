@@ -5268,6 +5268,14 @@
         "preloadAsSound": false,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Avisos/Marca_Nuevo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Marca_Nuevo.png",
+        "smoothed": false,
+        "userAdded": true
       }
     ]
   },
@@ -5338,6 +5346,12 @@
             {
               "name": "Fase",
               "persistentUuid": "f7fec54e-5262-4e4a-855b-518602ce4409",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Marca",
+              "persistentUuid": "cb0af3f0-fd58-419e-b606-42007c1a0a94",
               "type": "number",
               "value": 0
             },
@@ -5946,6 +5960,67 @@
         "lineHeight": 0,
         "color": "255;255;255"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 30,
+      "height": 68,
+      "leftMargin": 30,
+      "name": "DialogoSaltar",
+      "persistentUuid": "9c4da05d-e414-47a5-af2c-cfd695486a2c",
+      "rightMargin": 30,
+      "texture": "DialogoPlaca.png",
+      "tiled": false,
+      "topMargin": 30,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 96,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "DialogoSaltarTexto",
+      "persistentUuid": "c3d312d2-1800-468a-8ddf-1885539c083f",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "DialogoSaltarTexto",
+      "font": "KiwiSoda.ttf",
+      "textAlignment": "center",
+      "characterSize": 30,
+      "color": {
+        "b": 225,
+        "g": 195,
+        "r": 205
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "36;22;48",
+        "outlineThickness": 3,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "155;155;155",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "DialogoSaltarTexto",
+        "font": "KiwiSoda.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 30,
+        "lineHeight": 0,
+        "color": "205;195;225"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -6010,6 +6085,12 @@
               },
               {
                 "objectName": "DialogoContinuar"
+              },
+              {
+                "objectName": "DialogoSaltar"
+              },
+              {
+                "objectName": "DialogoSaltarTexto"
               }
             ]
           }
@@ -7102,6 +7183,37 @@
                       "persistentUuid": "690481ca-b375-418e-8f0f-a7b01b602e74",
                       "type": "number",
                       "value": 20
+                    }
+                  ]
+                },
+                {
+                  "name": "Saltar",
+                  "persistentUuid": "09982da7-3c2a-4fb4-aa9f-7f7421493672",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Alto",
+                      "persistentUuid": "bd7e3339-01af-4f3c-836f-df190c2c0af8",
+                      "type": "number",
+                      "value": 64
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "819249df-4255-46c0-b7e3-4b780e3698c8",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Margen",
+                      "persistentUuid": "5afeb101-e2c9-48e1-9c36-19cb30b7746a",
+                      "type": "number",
+                      "value": 30
+                    },
+                    {
+                      "name": "Separacion",
+                      "persistentUuid": "11bd82fa-c4e8-4d26-8f24-0ed1858815fd",
+                      "type": "number",
+                      "value": 14
                     }
                   ]
                 },
@@ -23354,6 +23466,43 @@
                   "value": 0.2
                 },
                 {
+                  "name": "Novedad",
+                  "persistentUuid": "2d94476d-7bb8-45f9-a0b7-053de4326721",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "BotonX",
+                      "persistentUuid": "8eaaa81c-6494-4654-a45c-c1471b18ee2d",
+                      "type": "number",
+                      "value": -10
+                    },
+                    {
+                      "name": "BotonY",
+                      "persistentUuid": "d0f372c9-4adf-40e8-9d3e-27c1c4c69e1a",
+                      "type": "number",
+                      "value": 8
+                    },
+                    {
+                      "name": "CeldaX",
+                      "persistentUuid": "ba6deb4f-7d6e-4903-8456-e92e06c743b8",
+                      "type": "number",
+                      "value": 86
+                    },
+                    {
+                      "name": "CeldaY",
+                      "persistentUuid": "da7a6587-49e1-463e-84ac-ccf89cabb756",
+                      "type": "number",
+                      "value": -58
+                    },
+                    {
+                      "name": "Pulso",
+                      "persistentUuid": "e457c94a-3e90-449d-a0c1-abe55d478919",
+                      "type": "number",
+                      "value": 0.14
+                    }
+                  ]
+                },
+                {
                   "name": "OpacidadApagada",
                   "persistentUuid": "433064b6-164c-4754-b611-387a0a3358e1",
                   "type": "number",
@@ -23793,6 +23942,12 @@
               "value": 2
             },
             {
+              "name": "Sacudida",
+              "persistentUuid": "39e40e83-5865-4937-bdd5-56073c248982",
+              "type": "number",
+              "value": 1
+            },
+            {
               "name": "Vibracion",
               "persistentUuid": "efb6e069-a4f6-4f37-b933-6c44dc441138",
               "type": "number",
@@ -23809,6 +23964,12 @@
             {
               "name": "Bestiario",
               "persistentUuid": "f34434db-4b21-4867-8589-55c8aa016417",
+              "type": "structure",
+              "children": []
+            },
+            {
+              "name": "BestiarioVisto",
+              "persistentUuid": "ba5cdd4c-2e4b-4445-add4-c48d294fbe94",
               "type": "structure",
               "children": []
             },
@@ -25233,6 +25394,18 @@
               "value": ">"
             },
             {
+              "name": "Btn_Sacudida_0",
+              "persistentUuid": "0a6cc89f-144d-4588-9d3d-db59960ec2ac",
+              "type": "string",
+              "value": "Screen shake: OFF"
+            },
+            {
+              "name": "Btn_Sacudida_1",
+              "persistentUuid": "7045e2ad-a711-417b-97b7-5ebb04113bc0",
+              "type": "string",
+              "value": "Screen shake: ON"
+            },
+            {
               "name": "Btn_Seleccionar",
               "persistentUuid": "d2f95495-d5d7-4384-a210-a70adda1516d",
               "type": "string",
@@ -26361,6 +26534,12 @@
               "value": "Tap to continue"
             },
             {
+              "name": "UI_Dialogo_Saltar",
+              "persistentUuid": "ffdcb117-a6d6-43cf-910d-6ffa9bee33f6",
+              "type": "string",
+              "value": "Skip"
+            },
+            {
               "name": "UI_EfectoActual",
               "persistentUuid": "df0a98f3-1cde-40db-938a-ee40da07bacb",
               "type": "string",
@@ -26955,6 +27134,18 @@
               "persistentUuid": "dca091b4-7e14-4d18-bc83-c46e4d00f92a",
               "type": "string",
               "value": ">"
+            },
+            {
+              "name": "Btn_Sacudida_0",
+              "persistentUuid": "67a8b877-aef5-4afc-b54d-5fd8a658c10f",
+              "type": "string",
+              "value": "Sacudida: NO"
+            },
+            {
+              "name": "Btn_Sacudida_1",
+              "persistentUuid": "58c52b27-5683-44d5-904a-410c5d7e402f",
+              "type": "string",
+              "value": "Sacudida: SÍ"
             },
             {
               "name": "Btn_Seleccionar",
@@ -28085,6 +28276,12 @@
               "value": "Toca para continuar"
             },
             {
+              "name": "UI_Dialogo_Saltar",
+              "persistentUuid": "bad26c83-91fd-425f-9175-f0d96e45a370",
+              "type": "string",
+              "value": "Saltar"
+            },
+            {
               "name": "UI_EfectoActual",
               "persistentUuid": "654d4e54-0f00-488a-9d69-8aa04f7c9e1f",
               "type": "string",
@@ -28679,6 +28876,18 @@
               "persistentUuid": "dfcd481d-b04f-4979-a0e7-fc1446e8bdca",
               "type": "string",
               "value": ">"
+            },
+            {
+              "name": "Btn_Sacudida_0",
+              "persistentUuid": "ddf6386b-4f3c-462e-b396-b13b72654590",
+              "type": "string",
+              "value": "Tremor: NÃO"
+            },
+            {
+              "name": "Btn_Sacudida_1",
+              "persistentUuid": "c59c6c8c-2d87-4c66-bac7-735dc3a82ffe",
+              "type": "string",
+              "value": "Tremor: SIM"
             },
             {
               "name": "Btn_Seleccionar",
@@ -29807,6 +30016,12 @@
               "persistentUuid": "5258c146-3fb3-49d4-b7be-7e315b152333",
               "type": "string",
               "value": "Toque para continuar"
+            },
+            {
+              "name": "UI_Dialogo_Saltar",
+              "persistentUuid": "b6ef115b-559d-4f59-86a3-9c3e99592dd9",
+              "type": "string",
+              "value": "Pular"
             },
             {
               "name": "UI_EfectoActual",
@@ -32014,6 +32229,63 @@
                   ]
                 },
                 {
+                  "name": "Novedades",
+                  "persistentUuid": "224db0d8-05d2-4a02-9034-fc86f2f6d9ce",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Cuenta",
+                      "persistentUuid": "2cab0794-9a67-4e31-972c-f9420642f1ed",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Bestiario",
+                          "persistentUuid": "319116b0-4c58-4c68-88d7-7d35d65fa5c1",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Idx",
+                      "persistentUuid": "d09ba106-e65a-4b3a-a785-31d92baa5ff5",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "It",
+                      "persistentUuid": "43edff81-d4a7-45f5-87fe-8da18450e7af",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Clave",
+                          "persistentUuid": "329ff013-1b33-4fea-9788-d92d14a0edae",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Oculto",
+                          "persistentUuid": "de3c6c22-40e8-4b4b-893b-ec722a0a847e",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Requeridas",
+                          "persistentUuid": "88ac80c7-1aa9-4488-a56d-a3e0444e1e05",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Menu",
+                      "persistentUuid": "74f6629d-8a26-4c21-a4c8-59c60441fae0",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
                   "name": "Onda",
                   "persistentUuid": "46c26934-6ef9-4067-996a-66d025bb2bd4",
                   "type": "structure",
@@ -33521,6 +33793,55 @@
                     },
                     {
                       "folded": true,
+                      "persistentUuid": "f3bf7607-e865-4750-9b92-1f3c8ba60e3f",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "persistentUuid": "598c4eaa-3f94-4939-99b1-ba28588d0d04",
+                          "type": "string",
+                          "value": "Sacudida"
+                        },
+                        {
+                          "name": "Clave",
+                          "persistentUuid": "96207513-6052-4f02-b803-9b983ed4ada5",
+                          "type": "string",
+                          "value": "Btn_Sacudida_1"
+                        },
+                        {
+                          "name": "Destino",
+                          "persistentUuid": "152041ee-6c3f-48b6-a006-d91e81ebd094",
+                          "type": "string",
+                          "value": "Sacudida"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "c11f2b61-8db0-4de7-9f79-5d15112d6ef4",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "persistentUuid": "54a97ba2-081e-4d1b-90b7-269a25cb53b5",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "persistentUuid": "2b78a16b-592a-4a09-a7ea-628302ebfede",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "persistentUuid": "0683696d-06e0-4a73-ac7c-1c70b5dfa50e",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
                       "persistentUuid": "7b3a1550-92c0-4bf7-acd5-55d7b9d3b524",
                       "type": "structure",
                       "children": [
@@ -33635,7 +33956,7 @@
                       "name": "BaseY",
                       "persistentUuid": "c0ff6180-c297-4442-9ecd-2f39d0fdf3ad",
                       "type": "number",
-                      "value": 550
+                      "value": 485
                     },
                     {
                       "name": "Escala",
@@ -40135,6 +40456,55 @@
               "type": "Tween::TweenBehavior"
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "MarcaNuevo",
+          "persistentUuid": "d7579054-d1d5-4d55-896e-08ac0335ee09",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Clave",
+              "persistentUuid": "932f8e54-2d53-4d6f-b8b7-835811377558",
+              "type": "string",
+              "value": ""
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Nuevo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Marca_Nuevo.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 18,
+                        "y": 18
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -40191,6 +40561,9 @@
                   },
                   {
                     "objectName": "TextoVersion"
+                  },
+                  {
+                    "objectName": "MarcaNuevo"
                   }
                 ]
               },
@@ -44738,6 +45111,9 @@
             },
             {
               "name": "MinaAbisal"
+            },
+            {
+              "name": "TableroCartas"
             }
           ]
         },
@@ -44875,6 +45251,9 @@
             },
             {
               "name": "Hada"
+            },
+            {
+              "name": "TableroCartas"
             }
           ]
         },
@@ -47231,6 +47610,55 @@
                           "persistentUuid": "50456e2e-2150-4c65-96b8-d0d04ea48b6c",
                           "type": "number",
                           "value": 0.22
+                        }
+                      ]
+                    },
+                    {
+                      "name": "VidaBaja",
+                      "persistentUuid": "b6d3d515-6bd3-4422-af0b-d1d2e95c7f9f",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Ancho",
+                          "persistentUuid": "a24b9e21-30d5-4280-a25a-786be8e57bd6",
+                          "type": "number",
+                          "value": 84
+                        },
+                        {
+                          "name": "Bandas",
+                          "persistentUuid": "795eb673-d1f2-467c-a98a-de6e8248b6e6",
+                          "type": "number",
+                          "value": 7
+                        },
+                        {
+                          "name": "Color",
+                          "persistentUuid": "77627d6b-f151-48f3-85c0-3653bd53487c",
+                          "type": "string",
+                          "value": "225;30;40"
+                        },
+                        {
+                          "name": "Fundido",
+                          "persistentUuid": "035263f8-3a58-48e4-971a-a7ec63dad0d8",
+                          "type": "number",
+                          "value": 0.4
+                        },
+                        {
+                          "name": "Habilitado",
+                          "persistentUuid": "38eb9cae-9b6c-4aa3-9a3b-87ecdfff9bd7",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "OpacidadMax",
+                          "persistentUuid": "e674ec6e-26a9-4b28-a248-e215af9375fb",
+                          "type": "number",
+                          "value": 130
+                        },
+                        {
+                          "name": "Reposo",
+                          "persistentUuid": "80195828-4ae0-4c41-bae9-0506bb5240a4",
+                          "type": "number",
+                          "value": 0.35
                         }
                       ]
                     },
@@ -76339,6 +76767,43 @@
                       ]
                     },
                     {
+                      "name": "VidaBaja",
+                      "persistentUuid": "b50e95ca-fed7-4c5e-9ba0-230ae2e795d2",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Alfa",
+                          "persistentUuid": "7101cb0d-ebf4-484c-b504-8297807cc408",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Banda",
+                          "persistentUuid": "b6f4c829-7dc5-4621-adfd-eccbb19599a8",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Objetivo",
+                          "persistentUuid": "172b5660-44e6-43c5-b2e5-d8424685e98f",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Paso",
+                          "persistentUuid": "81c81dbf-f542-4379-b618-dcf2da673a86",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Pulso",
+                          "persistentUuid": "9737b7c6-c328-497c-91fc-f6b7c514453d",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
                       "folded": true,
                       "name": "Vignette",
                       "persistentUuid": "511d775c-c39c-491f-852a-87764e60f992",
@@ -82926,6 +83391,49 @@
                     },
                     {
                       "folded": true,
+                      "persistentUuid": "131b3f2d-4f74-410b-b1e7-609ce25355de",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "persistentUuid": "d6d56ccc-8fb8-4baa-a0e9-96a704864517",
+                          "type": "string",
+                          "value": "Sacudida"
+                        },
+                        {
+                          "name": "Clave",
+                          "persistentUuid": "8eb61b79-4240-4272-8fdb-03f856dee19f",
+                          "type": "string",
+                          "value": "Btn_Sacudida_1"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "a4506bfe-08d6-498a-9d32-a9ad4d4c2456",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "persistentUuid": "e175742b-f58a-483a-ba72-f676ee6c8222",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "persistentUuid": "aa1140bb-3706-4b5c-8c99-8a3da65e272a",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "persistentUuid": "294d51f4-6a62-4b6c-b412-6b2f5cda6379",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
                       "persistentUuid": "e39b66fa-c20b-4f89-8461-828903d3806f",
                       "type": "structure",
                       "children": [
@@ -83028,7 +83536,7 @@
                       "name": "BaseY",
                       "persistentUuid": "6bafbfe6-c3d9-403f-b6da-4373ed2adbcb",
                       "type": "number",
-                      "value": 540
+                      "value": 480
                     },
                     {
                       "name": "Escala",
@@ -138580,26 +139088,6 @@
                 },
                 {
                   "type": {
-                    "value": "LinkedObjects::PickObjectsLinkedTo"
-                  },
-                  "parameters": [
-                    "",
-                    "VFX_LuzUniversal",
-                    "ProyectilesJugador",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "VFX_LuzUniversal",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
                     "value": "Delete"
                   },
                   "parameters": [
@@ -168543,7 +169031,7 @@
               "comment": "Limpieza: fin de partida."
             },
             {
-              "type": "BuiltinCommonInstructions::Standard",
+              "type": "BuiltinCommonInstructions::ForEach",
               "conditions": [
                 {
                   "type": {
@@ -168586,7 +169074,9 @@
                     ""
                   ]
                 }
-              ]
+              ],
+              "object": "Hada",
+              "events": []
             }
           ],
           "parameters": []
@@ -187415,6 +187905,41 @@
                           },
                           "parameters": [
                             "Guardado.Carga.Opciones",
+                            "\"Sacudida\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Perfil.Opciones",
+                            "\"Sacudida\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Opciones.Sacudida",
+                            "=",
+                            "max(0, min(1, floor(Guardado.Carga.Opciones.Sacudida)))"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Guardado.Carga.Opciones",
                             "\"Luces\""
                           ]
                         },
@@ -188053,6 +188578,56 @@
                                 "Perfil.Progreso.Bestiario[Guardado.Iter.Id]",
                                 "=",
                                 "max(0, floor(Guardado.Iter.Hijo))"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Guardado.Carga.Progreso.BestiarioVisto",
+                      "valueIteratorVariableName": "Guardado.Iter.Hijo",
+                      "keyIteratorVariableName": "Guardado.Iter.Id",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Fichas del bestiario ya abiertas (quitan la marca de nuevo). Guardados antiguos sin el campo: no se recorre nada."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Guardado.Iter.Hijo",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.BestiarioVisto[Guardado.Iter.Id]",
+                                "=",
+                                "1"
                               ]
                             }
                           ]
@@ -217195,6 +217770,16 @@
                 },
                 {
                   "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Perfil.Opciones.Sacudida",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinCommonInstructions::CompareNumbers"
                   },
                   "parameters": [
@@ -219583,6 +220168,267 @@
                       ]
                     }
                   ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "5.5) Aviso de poca vida (ConfigGame.AudioCamara.Feedback.VidaBaja)",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Marco rojo pegado al borde, translucido y bajo el HUD (dibuja en VFX_Vignette). Umbral = Sonido.VidaBaja.Umbral y ritmo = Sonido.Intervalos.Latido: los mismos del sonido de latido (Jugador_Control 4.7).",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Objetivo",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ConfigGame.AudioCamara.Feedback.VidaBaja.Habilitado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Salud.Salud",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Salud.Salud",
+                    "<=",
+                    "Jugador.StatsFinales.Stats.VidaMax * ConfigGame.AudioCamara.Sonido.VidaBaja.Umbral"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Objetivo",
+                    "=",
+                    "1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Alfa",
+                    "+",
+                    "clamp(Temporal.Combate.Feedback.VidaBaja.Objetivo - Temporal.Combate.Feedback.VidaBaja.Alfa, -min(TimeDelta(), 0.05) / max(0.01, ConfigGame.AudioCamara.Feedback.VidaBaja.Fundido), min(TimeDelta(), 0.05) / max(0.01, ConfigGame.AudioCamara.Feedback.VidaBaja.Fundido))"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Alfa",
+                    ">",
+                    "0.001"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Pulso",
+                    "=",
+                    "ConfigGame.AudioCamara.Feedback.VidaBaja.Reposo + (1 - ConfigGame.AudioCamara.Feedback.VidaBaja.Reposo) * pow(1 - clamp((Temporal.Partida.Tiempo.Reloj - Temporal.Sonido.UltimoLatido) / max(0.01, ConfigGame.AudioCamara.Sonido.Intervalos.Latido), 0, 1), 2)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Paso",
+                    "=",
+                    "ConfigGame.AudioCamara.Feedback.VidaBaja.Ancho / max(1, ConfigGame.AudioCamara.Feedback.VidaBaja.Bandas)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Feedback.VidaBaja.Banda",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PrimitiveDrawing::FillColor"
+                  },
+                  "parameters": [
+                    "VFX_Vignette",
+                    "ConfigGame.AudioCamara.Feedback.VidaBaja.Color"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Repeat",
+                  "repeatExpression": "ConfigGame.AudioCamara.Feedback.VidaBaja.Bandas",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PrimitiveDrawing::FillOpacity"
+                      },
+                      "parameters": [
+                        "VFX_Vignette",
+                        "=",
+                        "Temporal.Combate.Feedback.VidaBaja.Alfa * Temporal.Combate.Feedback.VidaBaja.Pulso * ConfigGame.AudioCamara.Feedback.VidaBaja.OpacidadMax * pow(1 - Temporal.Combate.Feedback.VidaBaja.Banda / max(1, ConfigGame.AudioCamara.Feedback.VidaBaja.Bandas), 2)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PrimitiveDrawing::Rectangle"
+                      },
+                      "parameters": [
+                        "VFX_Vignette",
+                        "Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "(Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PrimitiveDrawing::Rectangle"
+                      },
+                      "parameters": [
+                        "VFX_Vignette",
+                        "Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto - (Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto - Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PrimitiveDrawing::Rectangle"
+                      },
+                      "parameters": [
+                        "VFX_Vignette",
+                        "Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "(Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "(Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto - (Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PrimitiveDrawing::Rectangle"
+                      },
+                      "parameters": [
+                        "VFX_Vignette",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - (Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "(Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - Temporal.Combate.Feedback.VidaBaja.Banda * Temporal.Combate.Feedback.VidaBaja.Paso",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto - (Temporal.Combate.Feedback.VidaBaja.Banda + 1) * Temporal.Combate.Feedback.VidaBaja.Paso"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Feedback.VidaBaja.Banda",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "events": []
                 }
               ]
             }
@@ -227718,6 +228564,230 @@
                     "Opacity",
                     "=",
                     "Datos.UI.Indicadores.OpacidadApagada"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "3) Marca de \"nuevo\" en botones",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Cualquier boton del menu: el sistema duenio publica Temporal.UI.Novedades.Cuenta.<Accion del boton> (> 0 = marca). Las marcas de las celdas llevan Clave y las crea su propio menu. Posicion y pulso en Datos.UI.Indicadores.Novedad.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "BotonFondo",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Marca",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Destino",
+                    "!=",
+                    "Temporal.Partida.Flujo.MenuEstado"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VariableChildExists2"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Novedades.Cuenta",
+                    "BotonFondo.Interaccion.Destino"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Novedades.Cuenta[BotonFondo.Interaccion.Destino]",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Marca",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "MarcaNuevo",
+                    "0",
+                    "0",
+                    "Temporal.UI.Menu.Capa"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "MarcaNuevo",
+                    "=",
+                    "11"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "LinkedObjects::LinkObjects"
+                  },
+                  "parameters": [
+                    "",
+                    "BotonFondo",
+                    "MarcaNuevo"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "MarcaNuevo",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "MarcaNuevo",
+                    "Scale",
+                    "=",
+                    "1 + Datos.UI.Indicadores.Novedad.Pulso * (0.5 + 0.5 * sin(TimeFromStart() * Datos.UI.Indicadores.PulsoVel))"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "Clave",
+                        "=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "LinkedObjects::PickObjectsLinkedTo"
+                      },
+                      "parameters": [
+                        "",
+                        "BotonFondo",
+                        "MarcaNuevo",
+                        ""
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "PickedInstancesCount"
+                          },
+                          "parameters": [
+                            "BotonFondo",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "MarcaNuevo",
+                            ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "PickedInstancesCount"
+                          },
+                          "parameters": [
+                            "BotonFondo",
+                            ">",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetXY"
+                          },
+                          "parameters": [
+                            "MarcaNuevo",
+                            "=",
+                            "BotonFondo.X() + BotonFondo.Width() + Datos.UI.Indicadores.Novedad.BotonX",
+                            "=",
+                            "BotonFondo.Y() + Datos.UI.Indicadores.Novedad.BotonY"
+                          ]
+                        }
+                      ]
+                    }
                   ]
                 }
               ]
@@ -251497,6 +252567,63 @@
                   "parameters": [
                     "Temporal.Partida.Flujo.Solicitud",
                     "=",
+                    "\"Sacudida\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Perfil.Opciones.Sacudida",
+                    "=",
+                    "1 - Perfil.Opciones.Sacudida"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.SolicitudGuardado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Menu.PulsoKey",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
                     "\"Luces\""
                   ]
                 }
@@ -251817,6 +252944,56 @@
                         "Text",
                         "=",
                         "Textos.Activo[\"Btn_Vib_\" + ToString(Perfil.Opciones.Vibracion)]"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "BotonFondo",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Destino",
+                    "=",
+                    "\"Sacudida\""
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoBoton",
+                        "Estados.BotonKey",
+                        "=",
+                        "BotonFondo.Estados.BotonKey"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoBoton",
+                        "Text",
+                        "=",
+                        "Textos.Activo[\"Btn_Sacudida_\" + ToString(Perfil.Opciones.Sacudida)]"
                       ]
                     }
                   ]
@@ -254590,6 +255767,33 @@
                   "conditions": [
                     {
                       "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "Clave",
+                        "!=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
                         "value": "NumberObjectVariable"
                       },
                       "parameters": [
@@ -254951,6 +256155,66 @@
                                     "Text",
                                     "=",
                                     "ToString(Perfil.Progreso.Bestiario[Temporal.UI.Bestiario.It.Clave]) + \" / \" + ToString(Temporal.UI.Bestiario.It.Requeridas)"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[Temporal.UI.Bestiario.It.Clave]",
+                                    ">=",
+                                    "Temporal.UI.Bestiario.It.Requeridas"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.BestiarioVisto[Temporal.UI.Bestiario.It.Clave]",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "MarcaNuevo",
+                                    "BestiarioCelda.X() + Datos.UI.Indicadores.Novedad.CeldaX",
+                                    "BestiarioCelda.Y() + Datos.UI.Indicadores.Novedad.CeldaY",
+                                    "\"\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetZOrder"
+                                  },
+                                  "parameters": [
+                                    "MarcaNuevo",
+                                    "=",
+                                    "5"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "MarcaNuevo",
+                                    "Clave",
+                                    "=",
+                                    "Temporal.UI.Bestiario.It.Clave"
                                   ]
                                 }
                               ]
@@ -255552,6 +256816,65 @@
                             "Textos.Activo[\"Bestiario_\" + BestiarioCelda.Bestiario.Clave + \"_Descripcion\"]"
                           ]
                         }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.BestiarioVisto[BestiarioCelda.Bestiario.Clave]",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "MarcaNuevo",
+                                "Clave",
+                                "=",
+                                "BestiarioCelda.Bestiario.Clave"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.BestiarioVisto[BestiarioCelda.Bestiario.Clave]",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Guardado.SolicitudGuardado",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "Delete"
+                              },
+                              "parameters": [
+                                "MarcaNuevo",
+                                ""
+                              ]
+                            }
+                          ]
+                        }
                       ]
                     },
                     {
@@ -256039,6 +257362,143 @@
                     "Temporal.UI.Ventanas.Bestiario.Fase",
                     "=",
                     "0"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "Clave",
+                        "!=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        ""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "8) Cuenta de fichas nuevas (la marca la dibuja Interfaz_Indicadores)",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Novedades.Menu",
+                    "!=",
+                    "Temporal.Partida.Flujo.MenuEstado"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Novedades.Menu",
+                    "=",
+                    "Temporal.Partida.Flujo.MenuEstado"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Novedades.Cuenta.Bestiario",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                  "iterableVariableName": "Datos.Bestiario.Lista",
+                  "valueIteratorVariableName": "Temporal.UI.Novedades.It",
+                  "keyIteratorVariableName": "Temporal.UI.Novedades.Idx",
+                  "conditions": [],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Novedades.It.Oculto",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Progreso.Bestiario[Temporal.UI.Novedades.It.Clave]",
+                            ">=",
+                            "Temporal.UI.Novedades.It.Requeridas"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Perfil.Progreso.BestiarioVisto[Temporal.UI.Novedades.It.Clave]",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Novedades.Cuenta.Bestiario",
+                            "+",
+                            "1"
+                          ]
+                        }
+                      ]
+                    }
                   ]
                 }
               ]
@@ -256635,6 +258095,102 @@
                     "0"
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Datos.Dialogos.Config.Saltar.Habilitado",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "DialogoSaltar",
+                        "0",
+                        "0",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "DialogoSaltar",
+                        "=",
+                        "Datos.Dialogos.Config.Z + 3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DialogoSaltar",
+                        "Opacity",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "DialogoSaltarTexto",
+                        "0",
+                        "0",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "DialogoSaltarTexto",
+                        "=",
+                        "Datos.Dialogos.Config.Z + 4"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DialogoSaltarTexto",
+                        "Opacity",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DialogoSaltarTexto",
+                        "Text",
+                        "=",
+                        "Textos.Activo.UI_Dialogo_Saltar"
+                      ]
+                    }
+                  ]
+                }
               ]
             }
           ],
@@ -256872,6 +258428,107 @@
               "comment": "Primer toque: completa la frase. Segundo: siguiente linea. EsperaToque evita saltar sin querer."
             },
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Saltar (Config.Saltar): pasa a la linea final y usa el mismo cierre. No sale en la ultima linea, donde tocar ya cierra.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Abierto",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Alfa",
+                    ">=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Estado",
+                    "=",
+                    "\"Reposo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Linea",
+                    "<",
+                    "VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas) - 1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HasAnyTouchOrMouseStarted"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Linea",
+                    "=",
+                    "VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_ui_toque.wav",
+                    "no",
+                    "Perfil.Audio.SFX * 0.8",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -256954,74 +258611,6 @@
                     "no",
                     "Perfil.Audio.SFX * 0.8",
                     ""
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::CompareNumbers"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Dialogo.Linea",
-                        ">=",
-                        "VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas)"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Dialogo.Abierto",
-                        "=",
-                        "2"
-                      ]
-                    }
-                  ],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].UnaVez",
-                            "=",
-                            "1"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Perfil.Progreso.Dialogos[Temporal.UI.Dialogo.Actual]",
-                            "=",
-                            "1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Guardado.SolicitudGuardado",
-                            "=",
-                            "1"
-                          ]
-                        }
-                      ]
-                    }
                   ]
                 }
               ]
@@ -257117,6 +258706,82 @@
                     "Temporal.UI.Dialogo.T",
                     "=",
                     "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Abierto",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Linea",
+                    ">=",
+                    "VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas)"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Abierto",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].UnaVez",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Progreso.Dialogos[Temporal.UI.Dialogo.Actual]",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.SolicitudGuardado",
+                        "=",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -257534,6 +259199,74 @@
                     "=",
                     "255 * Temporal.UI.Dialogo.Alfa"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    "Resizable",
+                    "=",
+                    "DialogoSaltarTexto.Width() + 2 * Datos.Dialogos.Config.Saltar.Margen"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    "Resizable",
+                    "=",
+                    "Datos.Dialogos.Config.Saltar.Alto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    "=",
+                    "DialogoPanel.X() + DialogoPanel.Width() - DialogoSaltar.Width()",
+                    "=",
+                    "DialogoPanel.Y() + DialogoPanel.Height() + Datos.Dialogos.Config.Saltar.Separacion"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "DialogoSaltarTexto",
+                    "=",
+                    "DialogoSaltar.X() + (DialogoSaltar.Width() - DialogoSaltarTexto.Width()) / 2",
+                    "=",
+                    "DialogoSaltar.Y() + (DialogoSaltar.Height() - DialogoSaltarTexto.Height()) / 2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    "Opacity",
+                    "=",
+                    "255 * Temporal.UI.Dialogo.Alfa * clamp(VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas) - 1 - Temporal.UI.Dialogo.Linea, 0, 1)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogoSaltarTexto",
+                    "Opacity",
+                    "=",
+                    "255 * Temporal.UI.Dialogo.Alfa * clamp(VariableChildCount(Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas) - 1 - Temporal.UI.Dialogo.Linea, 0, 1)"
+                  ]
                 }
               ]
             },
@@ -257562,6 +259295,24 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "DialogoSaltar",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "DialogoSaltarTexto",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "Delete"
