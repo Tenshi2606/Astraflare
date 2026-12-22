@@ -162119,6 +162119,157 @@
                 "textG": 0,
                 "textR": 0
               },
+              "comment": "Mesa de cartas de los elites: mezcla Slots.Lista (Fisher-Yates) para que la posicion no delate la categoria. La subida de nivel normal conserva su orden.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Mejoras.MejoraPendiente",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.SlotsGenerados",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Mesa.Fase",
+                    "=",
+                    "\"Abrir\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.Idx",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEachChildVariable",
+              "iterableVariableName": "ConfigGame.UI.SubidaNivel.Tarjetas",
+              "valueIteratorVariableName": "Temporal.UI.Tarjetas.Slots.DatosTarjeta",
+              "keyIteratorVariableName": "",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Mejoras.MejoraPendiente",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.SlotsGenerados",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Mesa.Fase",
+                    "=",
+                    "\"Abrir\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Mesa.A",
+                    "=",
+                    "RandomInRange(0, Temporal.UI.Tarjetas.Slots.Idx)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta",
+                    "=",
+                    "Temporal.UI.Tarjetas.Slots.Lista[Temporal.UI.Tarjetas.Slots.Idx]"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.Lista[Temporal.UI.Tarjetas.Slots.Idx]",
+                    "=",
+                    "Temporal.UI.Tarjetas.Slots.Lista[Temporal.UI.Mesa.A]"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.Lista[Temporal.UI.Mesa.A]",
+                    "=",
+                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Tarjetas.Slots.Idx",
+                    "+",
+                    "1"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
               "comment": "Marcar Slots como Generados"
             },
             {
@@ -189843,8 +189994,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Autoguardado: Guardado.Pendiente = 1 para cambios frecuentes que no merecen una escritura cada vez (bajas del bestiario). Se escriben juntos cada Config.AutoguardadoSegundos; cualquier otro guardado los incluye.",
-              "comment2": ""
+              "comment": "Autoguardado: Guardado.Pendiente = 1 para cambios frecuentes que no merecen una escritura cada vez (bajas del bestiario). Se escriben juntos cada Config.AutoguardadoSegundos; cualquier otro guardado los incluye."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",

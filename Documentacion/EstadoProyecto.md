@@ -432,3 +432,10 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Salir desde Pausa (o cerrar la app a mitad de partida) descarta las monedas de esa partida: solo se suman en Derrota o Victoria.
 - `properties.version` sigue en 0.0.1 (es la que muestra el juego).
 - Antes de publicar: quitar los atajos D1 a D6.
+
+### Bestiario que no se conserva (sigue abierto) y orden de la mesa de cartas (2026-12-22)
+- **Bestiario, abierto:** Tenshi lo reproduce también con partida nueva, así que la causa de la entrada anterior (faltaba pedir el guardado) no era la única o no era la principal. **Causa sin demostrar.**
+  - Leído sin encontrar el fallo: conteo de bajas, `Sistema_Guardado` completo, lectura en `Menu_Bestiario`, variables o grupos con el mismo nombre, y en el código de GDevelop v5.6.250 el almacenamiento, el JSON, `Variable`, `StrReplaceAll` y "Para cada variable hija".
+  - `probar_guardado.py` da OK, pero imita el motor: no lo sustituye.
+  - **Dato que falta:** contenido real del guardado tras descubrir una criatura. En la vista previa, consola (F12): `JSON.parse(JSON.parse(localStorage.getItem("GDJS_PartidaGuardada")).MiProgreso.str).Progreso.Bestiario`. Con bajas = falla la carga; vacío, a cero o error = falla la escritura.
+- **Mesa de cartas, corregido (falta prueba en juego):** la mezcla era solo visual; al voltear se leía `Slots.Lista` por hueco, siempre habilidad, pasiva, instantánea. Ahora la lista se mezcla al abrir la mesa (`Jugador_HabilidadesMejoras` 4.11-4.13). La subida de nivel normal no cambia.

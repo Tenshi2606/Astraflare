@@ -301,6 +301,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Botín:** `TableroCartas` lo suelta cualquier élite (`Combate_Enemigos` 1.2.14, subevento de élite). Config en `ConfigGame.Combate.Colectables.DB.TableroCartas`: `Chance` (%, se multiplica por Suerte) y `MaxPorPartida`. Recogerlo suma `Temporal.UI.Mesa.Pendientes`.
 - **Mesa (`Interfaz_MesaCartas`):** fases Abrir > Reparto > Barajar > Elegir > Girar > Revelar > Cierre. Tiempos, cambios, arco y posiciones en `ConfigGame.UI.MesaCartas`.
 - **Sin lista propia de mejoras:** usa el generador, `CartaMejora`, el efecto y el cierre de la subida de nivel (`Temporal.UI.SubidaNivel.Fase` = "Mesa" y después "Confirmando"). Una mejora nueva añadida a la DB de mejoras sale también aquí. El número de cartas sale de `ConfigGame.UI.SubidaNivel.Tarjetas`.
+- **Orden al azar (solo aquí):** con `Mesa.Fase` = "Abrir", `Jugador_HabilidadesMejoras` 4.11-4.13 mezcla `Slots.Lista` antes de rellenar las cartas (incluida la de fusión). La subida de nivel normal mantiene habilidad, pasiva, instantánea.
 - **Prueba rápida:** `Chance` = 100.
 
 ## Anuncios con recompensa (2026-12-22, DESACTIVADO)
