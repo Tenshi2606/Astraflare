@@ -279,3 +279,22 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Menú de Habilidades (2026-12-22)
 - Los orbes se crean desde `Datos.HabilidadesDB.<Id>` {PosX, PosY = centro sobre la balda, Icono}; ya no están en el layout. Habilidad nueva = entrada + animación en `IconoHabilidad`.
 - La ventana ocupa 16,864 688×400, el frente del mostrador (igual que Mejoras).
+
+## Avisos de esquina (2026-12-22, prueba en juego pendiente)
+- **Lógica:** `Interfaz_HUD` grupo 7. Cola `Temporal.UI.Avisos.Cola[N]`; se muestran de uno en uno con `AvisoIcono` (una animación por tipo). Lugar y tiempos en `ConfigGame.UI.Avisos`.
+- **Lanzar uno desde otro sistema:** `Avisos.Cola[Avisos.N] = "<Tipo>"` y `Avisos.N + 1`. Tipo nuevo = una animación con ese nombre en `AvisoIcono`.
+- **Bestiario:** cada `Intervalo` compara `Perfil.Progreso.Bestiario` con `Requeridas`. La primera pasada solo anota lo ya descubierto, sin avisar. Las entradas con `Oculto` 1 no avisan.
+
+## Mesa de cartas (2026-12-22, prueba en juego pendiente)
+- **Botín:** `TableroCartas` lo suelta cualquier élite (`Combate_Enemigos` 1.2.14, subevento de élite). Config en `ConfigGame.Combate.Colectables.DB.TableroCartas`: `Chance` (%, se multiplica por Suerte) y `MaxPorPartida`. Recogerlo suma `Temporal.UI.Mesa.Pendientes`.
+- **Mesa (`Interfaz_MesaCartas`):** fases Abrir > Reparto > Barajar > Elegir > Girar > Revelar > Cierre. Tiempos, cambios, arco y posiciones en `ConfigGame.UI.MesaCartas`.
+- **Sin lista propia de mejoras:** usa el generador, `CartaMejora`, el efecto y el cierre de la subida de nivel (`Temporal.UI.SubidaNivel.Fase` = "Mesa" y después "Confirmando"). Una mejora nueva añadida a la DB de mejoras sale también aquí. El número de cartas sale de `ConfigGame.UI.SubidaNivel.Tarjetas`.
+- **Prueba rápida:** `Chance` = 100.
+
+## Anuncios con recompensa (2026-12-22, DESACTIVADO)
+- **Interruptor:** `Datos.Anuncios.Habilitado` (0 ahora). Con 0 no se crean los botones ni se ofrece revivir.
+- **Lugares (`Datos.Anuncios.Lugares.<Id>`):** `Habilitado`, `MaxPorDia`, `MaxPorPartida` (0 = sin tope), `EsperaSegundos`, `Economia` + `Cantidad` (premio en `Perfil.Economia.<Economia>`; vacío = el premio lo da otro sistema). Hoy: `MenuMonedas` y `Revivir`.
+- **Lugar nuevo:** 1) entrada en `Lugares`; 2) botón en `MenuData` con campo `Anuncio` = Id y `Accion` = el propio menú, o `Temporal.Anuncios.Solicitud` = Id desde eventos; 3) si el premio no es economía, leer `Temporal.Anuncios.Estado` = "Completado" con `Temporal.Anuncios.Lugar` = Id (dura un fotograma).
+- **Proveedor:** `Datos.Anuncios.Proveedor` = "Simulado" (pantalla de prueba de `DuracionSimulada` s). Para anuncios reales: instalar la extensión AdMob, poner el App ID, y añadir en `Sistema_Anuncios` grupo 3 un evento hermano para "AdMob" que cargue y muestre el vídeo y ponga `Estado` en "Completado" solo al recibir la recompensa, o en "Fallido".
+- **Revivir:** `Interfaz_DerrotaVictoria` 0.5, estado `RevivirAnuncio`. Se ofrece cuando ya no quedan resurrecciones de la mejora Revivir y usa su misma reaparición.
+- **Guardado:** `Perfil.Anuncios.<Id>` {Dia, Usos, Ultimo}. Usa el reloj del dispositivo.

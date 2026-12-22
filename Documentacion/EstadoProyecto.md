@@ -377,3 +377,12 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 3. Los iconos de Mejoras permanentes siguen colocados a mano en el layout; se puede hacer lo mismo que con las habilidades.
 4. El Bestiario y `Enemigos.DB` están separados porque `ConfigGame` es de la escena Game y el menú no lo ve: una criatura nueva necesita entrada en los dos sitios.
 - No hay bloques de eventos grandes duplicados entre los externos.
+
+### Mesa de cartas, avisos y base de anuncios (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Avisos:** icono de esquina con sonido al descubrir una entrada del Bestiario en partida.
+- **Bestiario y Mejoras:** tocar lo ya elegido cierra su ventana, igual que en Habilidades. El Bestiario ya no abre la primera ficha solo.
+- **Mesa de cartas:** 20 % por élite (× Suerte), 3 por partida como máximo. En Bosque los élites salen desde el tier 4. Al elegir se enseñan atenuadas las cartas descartadas.
+- **Anuncios:** base lista con `Datos.Anuncios.Habilitado` = 0 y proveedor simulado. AdMob NO está incluido: añade una dependencia al APK y necesita el App ID.
+- **Guardado:** campo nuevo opcional `Perfil.Anuncios`; `VersionActual` no cambia.
+- **Límite conocido:** el botón de anuncio del menú principal reaparece tras la espera al volver a entrar en Principal, no estando dentro.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (286 por idioma), diferencia estructural contra la versión anterior y montaje de las pantallas. Arte y sonidos generados (`Herramientas/generar_mesa_cartas.py`, `generar_sfx_mesa.py`), sustituibles sin tocar eventos.
