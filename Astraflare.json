@@ -6241,36 +6241,36 @@
           "children": [
             {
               "name": "Desliz",
-              "persistentUuid": "e4cb71fd-c4e1-4f4a-ae26-3b8ac42c9cf7",
+              "persistentUuid": "3262a7eb-cf55-4a02-a985-8b87cf7e650d",
               "type": "structure",
               "children": [
                 {
                   "name": "Abajo",
-                  "persistentUuid": "3d7ba8e9-3b67-4c30-9339-aca3a7e674eb",
+                  "persistentUuid": "d611ca2c-cf21-4eb4-8163-2c67baf9c253",
                   "type": "number",
                   "value": 1272
                 },
                 {
                   "name": "Arriba",
-                  "persistentUuid": "9f4141f8-4c7d-40fa-bfb2-131037a3913a",
+                  "persistentUuid": "d50e4b5e-a42f-4576-b0c8-a7f26906a62c",
                   "type": "number",
                   "value": 100
                 },
                 {
                   "name": "Fundido",
-                  "persistentUuid": "386f3fdb-fcfd-4138-be8c-2c9af1122d01",
+                  "persistentUuid": "fe56fa3a-0812-4ea9-9d02-7b03c83d75fe",
                   "type": "number",
                   "value": 40
                 },
                 {
                   "name": "Inercia",
-                  "persistentUuid": "05c79b07-08c3-4c2c-b262-0c1d9b9d575e",
+                  "persistentUuid": "183b0656-1c4c-40f1-ac99-310b3020903f",
                   "type": "number",
                   "value": 4
                 },
                 {
                   "name": "Suavizado",
-                  "persistentUuid": "97246df2-b6cb-4e9e-96e7-a14be7654e00",
+                  "persistentUuid": "343c84cf-3195-4593-b14c-2d619abb8d72",
                   "type": "number",
                   "value": 18
                 }
@@ -6358,48 +6358,48 @@
             },
             {
               "name": "Fila",
-              "persistentUuid": "b4feaee7-4785-4af7-b969-3e6515a4db69",
+              "persistentUuid": "0b2079b5-5914-435b-b65a-780c17962f25",
               "type": "structure",
               "children": [
                 {
                   "name": "Caja",
-                  "persistentUuid": "badc2698-6c01-434a-80f2-74bd9dc1cb20",
+                  "persistentUuid": "bb4ce778-ab8f-457c-9e9e-787c0dbe6ce4",
                   "type": "number",
                   "value": 104
                 },
                 {
                   "name": "PasoY",
-                  "persistentUuid": "ee55746a-eb55-42a0-b0ed-34a78cc26d13",
+                  "persistentUuid": "6edb4a7e-677e-405a-8504-26677c05b7b6",
                   "type": "number",
                   "value": 152
                 },
                 {
                   "name": "PreviaX",
-                  "persistentUuid": "34c711a4-f900-45a9-b013-73bf3a7a6cbe",
+                  "persistentUuid": "dadfe2a7-173e-4183-81f0-50700494ce08",
                   "type": "number",
                   "value": -260
                 },
                 {
                   "name": "TextoAncho",
-                  "persistentUuid": "091bb188-0875-41b5-8763-90d21e69fa3e",
+                  "persistentUuid": "bdff235a-1fe3-468f-85e6-9a6c304d1ce8",
                   "type": "number",
                   "value": 430
                 },
                 {
                   "name": "TextoX",
-                  "persistentUuid": "bd9424b8-22aa-480d-b7b7-43cf808bd4ca",
+                  "persistentUuid": "7b04d6bf-c992-4cee-a02e-568433b324ca",
                   "type": "number",
                   "value": -160
                 },
                 {
                   "name": "TextoY",
-                  "persistentUuid": "7fd44892-cc1b-4773-94c9-e47eb9981166",
+                  "persistentUuid": "f3e463c4-eb66-4045-8e5a-30f93bc8e324",
                   "type": "number",
                   "value": -42
                 },
                 {
                   "name": "X",
-                  "persistentUuid": "f2d4175f-9a5b-4ef9-9668-37f94955aa8e",
+                  "persistentUuid": "01bbf2a5-f09c-47d8-9004-009b58edebd4",
                   "type": "number",
                   "value": 360
                 }
@@ -31174,7 +31174,7 @@
                     },
                     {
                       "name": "Arrastrando",
-                      "persistentUuid": "4989e86b-3de2-4319-8e6e-5b961af07267",
+                      "persistentUuid": "cba0765a-a174-4126-bea0-4e043f19b9c4",
                       "type": "number",
                       "value": 0
                     },
@@ -31192,13 +31192,13 @@
                     },
                     {
                       "name": "Destino",
-                      "persistentUuid": "d6f7e8ac-9bb0-4969-9653-31741830b9e8",
+                      "persistentUuid": "45b11a09-c655-4c0e-93ea-95a478faf0c0",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Fondo",
-                      "persistentUuid": "500b21fe-b08c-44b0-b0b8-ebf628e89d45",
+                      "persistentUuid": "8db3fc2f-44b0-489b-8541-da3c47efd6ea",
                       "type": "number",
                       "value": 0
                     },
@@ -31210,7 +31210,7 @@
                     },
                     {
                       "name": "Inicio",
-                      "persistentUuid": "a58120d9-510d-40e2-881d-33fc5de654b2",
+                      "persistentUuid": "1c4b355c-4259-47e4-91a9-59785a9864f7",
                       "type": "number",
                       "value": 0
                     },
@@ -31259,25 +31259,25 @@
                     },
                     {
                       "name": "PresionY",
-                      "persistentUuid": "9ebf8211-8e65-4f74-a3d5-5fac05975af0",
+                      "persistentUuid": "89990582-0cb2-4b49-b309-e2465ef5364c",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Presionado",
-                      "persistentUuid": "78b04cac-dfca-4349-9fab-b91820a9a905",
+                      "persistentUuid": "700c676f-7723-4d14-9eeb-9326f4014bd5",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Scroll",
-                      "persistentUuid": "d43dcd9c-69a2-4e82-ae15-6c96a82b7791",
+                      "persistentUuid": "a1091d67-8d95-4506-9479-8453559f3d36",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "ScrollPrevio",
-                      "persistentUuid": "c3480f4c-0b05-477a-b24e-bc3ed68a5d8b",
+                      "persistentUuid": "a9f72f3b-cbda-4e78-be05-5eea4addfd30",
                       "type": "number",
                       "value": 0
                     },
@@ -39150,7 +39150,7 @@
             },
             {
               "name": "Fila",
-              "persistentUuid": "758c9dc2-c955-4c23-b93c-80ff32fa5305",
+              "persistentUuid": "876d1939-2a08-4f41-952b-c6937a78cc64",
               "type": "number",
               "value": -1
             }
@@ -39298,7 +39298,7 @@
             },
             {
               "name": "Fila",
-              "persistentUuid": "b45fc45a-271d-4f42-a162-aee0a6f98760",
+              "persistentUuid": "17221efc-7d1b-4fcc-aad3-f3659708083f",
               "type": "number",
               "value": -1
             }
@@ -40215,7 +40215,7 @@
           "variables": [
             {
               "name": "Fila",
-              "persistentUuid": "3fa1fb18-a1bf-448d-aa7e-56b56ef878fa",
+              "persistentUuid": "452fb9d5-7598-4f1c-9b89-3c4d65bf6dce",
               "type": "number",
               "value": -1
             }
@@ -40424,7 +40424,7 @@
             },
             {
               "name": "Fila",
-              "persistentUuid": "36224635-7bbd-4b0d-84be-05ef08b6bf30",
+              "persistentUuid": "b1386ea1-a043-414a-9a92-8731b91bb317",
               "type": "number",
               "value": -1
             }
@@ -257240,7 +257240,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Con la ficha abierta la lista termina en su borde. Las filas que salen por arriba o por abajo se funden en Fundido px, asi no tapan el titulo ni la ficha.",
+              "comment": "Con la ficha abierta la lista termina en su borde. Por arriba las filas se funden en Fundido px para no tapar el titulo; por abajo, poco a poco, para que se vea que la lista sigue.",
               "comment2": ""
             },
             {
@@ -257380,7 +257380,7 @@
                         "Grp_BestiarioFila",
                         "Opacity",
                         "=",
-                        "255 * clamp(1 + min((Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2 - Datos.Bestiario.Desliz.Arriba, Temporal.UI.Bestiario.Fondo - (Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2) / Datos.Bestiario.Desliz.Fundido, 0, 1)"
+                        "255 * clamp(1 + min(((Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2 - Datos.Bestiario.Desliz.Arriba) / Datos.Bestiario.Desliz.Fundido, (Temporal.UI.Bestiario.Fondo - (Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2) / Datos.Bestiario.Fila.PasoY), 0, 1)"
                       ]
                     }
                   ],
