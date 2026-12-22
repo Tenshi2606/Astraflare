@@ -409,3 +409,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Cambio pedido por Tenshi:** vuelve la rejilla de 3 columnas (celdas como antes), que ahora baja deslizando cuando no caben las filas. La lista de una columna queda descartada.
 - **Calidad de vida:** "!" en los botones Mejoras y Habilidades cuando hay algo que se puede comprar o desbloquear. El coste de mejoras sigue saliendo de `Menu_SelectorMejoras` grupo 1.
 - **Validado sin jugar:** JSON, referencias, firmas, paridad de textos, validador de campos opcionales y montaje de la rejilla.
+
+### Tronco Aeronáutico (antes Nave), ataques reutilizables y Meteoro en el Bestiario (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Ataques:** Barrido, Círculos, Abanico y Embestida pasan a primitivas por datos en `Combate_Bosses`; disparo pasivo, reposición, agotamiento y pesos contextuales se activan por datos en cualquier jefe. Desaparece el grupo "Nave IA Completa" y `Pools.Bonus`. Mismos valores de daño, tiempos y pesos.
+- **Única diferencia de comportamiento:** si se rompe el cañón durante Círculos o Abanico, el jefe descansa su `Recuperacion` (1,2 s / 0,8 s) como el resto de primitivas; antes volvía sin ella.
+- **Nombre:** `Nave` → `TroncoAeronautico` en objeto, claves, textos, recursos, carpetas y generadores. Las entradas anteriores de este documento conservan el nombre antiguo. El guardado traduce las claves viejas al cargar.
+- **Barra de jefe:** `TextoNombreBoss` ensanchado de 480 a 560 px (el nombre mide 491 px y se partía en dos líneas).
+- **Bestiario:** Meteoro visible (10 bajas para descubrirlo; solo sale en el combate del Tronco desde la fase 2).
+- **Límite conocido:** `Temporal.Combate.Boss` (slots, primitiva actual) admite un solo jefe a la vez, igual que antes.

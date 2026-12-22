@@ -81,7 +81,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 | `ConfigGame.Combate.Habilidades.DB` | EsferaFuego, Lanzallamas |
 
 Notas:
-- Los jefes (objetos `Nave` y `BroteGuardian`, grupo `Grp_Bosses`) se definen por escenario en `Datos.Escenarios.DB[esc].Bosses`. Ataques, piezas, muerte y recompensa comunes están en `ConfigGame.Combate.Bosses`.
+- Los jefes (objetos `TroncoAeronautico` y `BroteGuardian`, grupo `Grp_Bosses`) se definen por escenario en `Datos.Escenarios.DB[esc].Bosses`. Ataques, piezas, muerte y recompensa comunes están en `ConfigGame.Combate.Bosses`.
 - **[NV]** `Datos.HabilidadesDB` y `ConfigGame.Combate.Habilidades.DB` tienen las mismas claves. No está verificado si duplican datos o cumplen roles distintos (menú frente a combate).
 
 ## Flujos principales
@@ -159,10 +159,17 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 1. **Objeto:** duplicar `Boss_Plantilla` (variables completas, incluidos `Stats.Estados` y `Stats.Salud.DanoEstado*`) y añadirlo a `Grp_Bosses`.
 2. **Escenario:** entrada en `Datos.Escenarios.DB[esc].Bosses` (`NombreBoss` = nombre del objeto, Vida, umbrales, fragmentos, música).
 3. **Datos de combate:** `ConfigGame.Combate.Bosses.Bocas[<Nombre>]`, `.Piezas[<Nombre>]` y `.PoolAtaques[<Nombre>]`; VFX opcionales en `.VFX.Disparos[<Nombre>]`.
-4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` y no necesita eventos.
+4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` y no necesita eventos.
    - `LluviaEnemigos`: crea `Objeto` (de `Grp_Enemigos`) arriba cada `Intervalo`, `Cantidad` veces; `SesgoJugador`/`DispersionJugador`, `SpawnXMin/Max`, `SpawnY`, `VelocidadMin/Max`, tope `MaxActivos` de ese objeto; `TiempoCarga`, `FlashInicio`; dispara `Slot` con `Modo`/`Angulo`/`Tipo`.
    - `Rafagas`: sigue al jugador en X (`VelocidadSeguir`, `AlineacionTolerancia`, `AlineacionTimeout`) y dispara `Rafagas` × `Disparos` cada `Intervalo` (pausa `Pausa`) por cada slot de `SlotsDisparo` (bits 2^slot) con `Modo`/`Angulo`/`Tipo`.
-5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Ejemplo de referencia: `BroteGuardian` (5 primitivas + 2 propios). `Nave`: Meteoros y Ráfagas ya son primitivas (2026-12-11); conserva 6 ataques propios (Barrido, Círculos, Cañón pasivo, Abanico, Reposición, Embestida) y sus pesos contextuales.
+   - `Barrido` (2026-12-22): cruza la pantalla, sale y vuelve al centro (`Velocidad`, `MargenFuera`, `TiempoFuera`); dispara recto por cada bit de `SlotsDisparo` y un abanico predictivo por `Slot`. No se corta si se rompe la pieza de `Slot`.
+   - `Circulos`: se acerca a `CentroX` y gira la pieza de `Slot` disparando `Arco` de cada `Periodo` grados, `Vueltas` vueltas.
+   - `Abanico`: apunta (`Apuntar`), bloquea el ángulo (`Bloqueo`) y suelta `Ondas` por `Slot`.
+   - `Embestida`: marca de carril y aterrizaje, caída hasta `YImpacto`, onda radial y regreso; `Repeticiones` desde `FaseCombo`.
+   - Todas terminan con `FinPrimitiva` y `Recuperacion`; `Circulos` y `Abanico` se cortan si se destruye la pieza de su `Slot`. Ejemplo de datos: `TroncoAeronautico`.
+   - Opcionales de cualquier jefe, por datos: disparo pasivo (`Stats.Danos.Disparo.Pasivo` 1 + `Slot`; `PausaPasivo` 1 en el ataque que lo calla), reposición lateral (`Stats.Movimiento.LateralPaso` > 0), agotamiento (`Stats.Ataques.Agotamiento`; `FaseMin` 99 = nunca) y pesos contextuales (`DistanciaCercania`/`BonusCercania`, `FaseCombo`/`PesoFase3`).
+5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Hoy solo queda uno: `BarridoBrazos` del `BroteGuardian`. `TroncoAeronautico` no tiene eventos propios de ataque.
+- **Clave antigua:** el jefe se llamaba `Nave` hasta 2026-12-22. `Sistema_Guardado` traduce esa clave al cargar (Bosses, Dialogos, Bestiario, BestiarioVisto): no borrar esas acciones ni crear otra clave que contenga "Nave".
 
 ## Habilidades nuevas y receta (2026-12-11, prueba en juego pendiente)
 - **Receta para una habilidad:** entrada `ConfigGame.Combate.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
@@ -172,7 +179,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Idiomas y balance (2026-12-11)
 - **Idiomas:** añadir uno = `Textos.<codigo>` (mismas claves que `es`; vacío = usa `es`) + `Datos.Idiomas.DB.<codigo>.Icono` (animación de `LenguajeIcon`) + un bloque de overlay en `Sistema_Idioma` (copia del de `en`). Activos: es, en, pt.
-- **Balance Bosque:** dificultad en `Datos.Escenarios.DB.Bosque.Tiers[i].MultiplicadorVida/MultiplicadorDano` (+ spawns). Curva en dientes de sierra: sube hasta T4 (575-650, crescendo antes de la Nave), alivio en T5 tras el jefe, picos T7/T9 y crescendo T11 antes de BroteGuardian. `Resonancia.Niveles[n].DanoMult` es el total del nivel (no acumulativo): 0.1/0.2/0.3.
+- **Balance Bosque:** dificultad en `Datos.Escenarios.DB.Bosque.Tiers[i].MultiplicadorVida/MultiplicadorDano` (+ spawns). Curva en dientes de sierra: sube hasta T4 (575-650, crescendo antes del Tronco Aeronáutico), alivio en T5 tras el jefe, picos T7/T9 y crescendo T11 antes de BroteGuardian. `Resonancia.Niveles[n].DanoMult` es el total del nivel (no acumulativo): 0.1/0.2/0.3.
 
 ## Fusión de pasivas, coste de entrada y audio (2026-12-11)
 - **Resonancia absorbe Cadencia:** 4 niveles con `DanoMult`, `Cadencia`, `DanoBasePct`, `Valor` (explosiones). La cadencia se suma en `Jugador_HabilidadesMejoras` 5.2 (`Mods.Cadencia`). `Mejoras.DB.Cadencia` conserva sus datos con `Peso 0` (no sale en cartas). Para desactivar una mejora sin borrarla: `Peso 0`.
@@ -233,7 +240,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Hadas: grupo "5) Hadas temporales" de `Recompensas_Colectables`; objeto `Hada`, datos `ConfigGame.Combate.Colectables.DB.Hada` (ronda 3); luz por perfil `Luces.Colectables.Hada`. El buff `Temporal.Jugador.Efectos.CadenciaHada` se suma a `Mods.Cadencia` en `Jugador_HabilidadesMejoras` grupo 5.
 - Cartas: `Grp_CartaTitulo` = `CartaNombre` + `CartaNivel` (nivel, "Nueva", "Fusión", "Fusionable"); comparten posición, opacidad y color. Solo los textos se fijan por separado (`Jugador_HabilidadesMejoras` 5.2.4.4.10–16).
 - `RaizDragon` (antes Tronco): gira hacia su velocidad (`atan2(vy, vx) - 90`; la cabeza está abajo en el sprite).
-- VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Nave: `MuerteCanonGrandeNave` → `VFX_DestruccionCanonGrandeNave` + `MuertePieza`.
+- VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Tronco Aeronáutico: `MuerteCanonGrandeTroncoAeronautico` → `VFX_DestruccionCanonGrandeTroncoAeronautico` + `MuertePieza`.
 - Cartas: `Interfaz_Ventanas` 1.8.3 captura `OffX/OffY` de los textos desde el layout `Ability/Skill` la primera vez (Y del texto = centro, porque su alineación vertical es "center").
 - Música: `gdjs.projectFireMusic` guarda la pista propia (`P.ref`) y para la huérfana tras `clearAll`; no reproduce a volumen 0 y arranca al subirlo (`volumen`).
 - Ronda 3 (2026-12-16): patrones con `Lateral` = 1 (`VelocidadX`, `YMin`/`YMax`): `Combate_SpawnPatron` calcula `Temporal.Generador.Patron.BaseX/BaseY/SignoX/Lado`; `OffsetX` lateral = distancia hacia atrás, reflejada en el lado derecho; los miembros reciben `Stats.Movimiento.VelocidadX` (stat común de todos los `Grp_Enemigos`). Marcas: `AltoMult` × ancho del emisor. Muerte: animación `"Dead" + Comportamientos.Animaciones.SufijoMuerte` (Flor: "SinPetalos" tras atacar).
@@ -274,10 +281,10 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
 - **Deslizar (2026-12-22):** rejilla sin páginas que baja. Cada pieza de una celda lleva `Fila` (0, 1, 2…; -1 = no es de la rejilla; la celda también `Col`) y pertenece a `Grp_BestiarioFila`; el grupo 5 las mueve y las funde en los bordes. Con la ficha abierta la zona visible termina en `Ficha.Y`. Usa el `Escenario.Mapa.UmbralArrastre` del mapa.
 - **Vistas:** `Perfil.Progreso.BestiarioVisto.<Clave>` = 1 al abrir una ficha descubierta. Ver "Marca de nuevo".
-- **Ocultos ahora:** Meteoro, Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
+- **Ocultos ahora:** Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
 
 ## Muerte de jefe con piezas rotas (2026-12-22)
-- `Bosses.Muerte.Jefes.<Clave>.SufijoPiezaRota`: si `PiezasDestruidas` > 0, las animaciones de muerte usan `<nombre><sufijo>` (Nave: `PreDead_SinCanon`, `Dead_SinCanon`). Los `Restos` colgantes se borran al empezar a morir. Es un único sufijo por jefe: no distingue qué pieza falta si hay varias.
+- `Bosses.Muerte.Jefes.<Clave>.SufijoPiezaRota`: si `PiezasDestruidas` > 0, las animaciones de muerte usan `<nombre><sufijo>` (Tronco Aeronáutico: `PreDead_SinCanon`, `Dead_SinCanon`). Los `Restos` colgantes se borran al empezar a morir. Es un único sufijo por jefe: no distingue qué pieza falta si hay varias.
 
 ## Menú de Habilidades (2026-12-22)
 - Los orbes se crean desde `Datos.HabilidadesDB.<Id>` {PosX, PosY = centro sobre la balda, Icono}; ya no están en el layout. Habilidad nueva = entrada + animación en `IconoHabilidad`.

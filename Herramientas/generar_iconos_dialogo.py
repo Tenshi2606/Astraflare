@@ -16,7 +16,7 @@ RETRATOS = {
     # nombre: (recurso de imagen, recorte, color del anillo, fondo)
     "Jugador": ("667 sin título2_20261125191736.png", (37, 47, 118), (255, 150, 40), (70, 30, 45)),
     "BroteGuardian": ("663 sin título_20261123203913.png", None, (40, 220, 220), (24, 40, 62)),
-    "Nave": ("595 sin título_20261112185215.png", (54, 34, 148), (190, 110, 255), (92, 70, 140)),
+    "TroncoAeronautico": ("595 sin título_20261112185215.png", (54, 34, 148), (190, 110, 255), (92, 70, 140)),
 }
 
 

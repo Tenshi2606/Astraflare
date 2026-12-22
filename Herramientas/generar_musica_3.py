@@ -217,7 +217,7 @@ for s,(pr,lead) in enumerate(((prog[:8],lambda f,d:brassv(f,d,False,0.34)),(prog
 # alarma de la nave: dos tonos de metal grave cada 4 compases
 for bar in range(0,32,4):
     T.put(brassv(n2f(38),T.spb*1.5,False,0.35),bar*4*T.spb,wet=0.3); T.put(brassv(n2f(39),T.spb*1.5,False,0.35),(bar*4+2)*T.spb,wet=0.3)
-finish2(T,'MusicaBossNave',0.47,1.8)
+finish2(T,'MusicaBossTroncoAeronautico',0.47,1.8)
 # --- BROTE GUARDIAN: amenaza mayor, Mi menor, 144 BPM sin swing, metales graves + toms + coro
 rng=np.random.default_rng(55)
 prog=(['Em','Em','C','B7']*2+['Am','Em','C','B7','Am','C','B7','B7'])*2
