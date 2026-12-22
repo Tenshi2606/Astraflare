@@ -399,3 +399,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Nuevo:** botón Saltar en diálogos, opción Sacudida, marca de "nuevo" en Bestiario y borde rojo de poca vida (el sonido de latido ya existía). Recetas en Arquitectura.
 - **Guardado:** campos nuevos opcionales `Perfil.Opciones.Sacudida` y `Perfil.Progreso.BestiarioVisto`; `VersionActual` no cambia. En partidas existentes, lo ya descubierto sale como "nuevo" hasta abrir su ficha.
 - **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (289 por idioma), diferencia estructural y montaje de pantallas. El validador nuevo marca los dos casos de luz en la versión anterior y ninguno en esta.
+
+### Bestiario como lista deslizable (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Cambio:** las celdas en rejilla con páginas pasan a una fila por criatura (miniatura, nombre y bajas), una debajo de otra, que se desliza con el dedo. Tocar abre o cierra la ficha como antes, ahora al soltar y solo si no se ha deslizado. Al abrirla, la lista se mueve lo justo para dejar visible la fila tocada.
+- **Eliminado por quedar sin uso:** botones y textos `Btn_PagAnterior`/`Btn_PagSiguiente`, `Datos.Bestiario.Rejilla` y las variables de página. El guardado no cambia.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (287 por idioma), diferencia estructural y montaje.

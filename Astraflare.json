@@ -6240,6 +6240,43 @@
           "type": "structure",
           "children": [
             {
+              "name": "Desliz",
+              "persistentUuid": "e4cb71fd-c4e1-4f4a-ae26-3b8ac42c9cf7",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Abajo",
+                  "persistentUuid": "3d7ba8e9-3b67-4c30-9339-aca3a7e674eb",
+                  "type": "number",
+                  "value": 1272
+                },
+                {
+                  "name": "Arriba",
+                  "persistentUuid": "9f4141f8-4c7d-40fa-bfb2-131037a3913a",
+                  "type": "number",
+                  "value": 100
+                },
+                {
+                  "name": "Fundido",
+                  "persistentUuid": "386f3fdb-fcfd-4138-be8c-2c9af1122d01",
+                  "type": "number",
+                  "value": 40
+                },
+                {
+                  "name": "Inercia",
+                  "persistentUuid": "05c79b07-08c3-4c2c-b262-0c1d9b9d575e",
+                  "type": "number",
+                  "value": 4
+                },
+                {
+                  "name": "Suavizado",
+                  "persistentUuid": "97246df2-b6cb-4e9e-96e7-a14be7654e00",
+                  "type": "number",
+                  "value": 18
+                }
+              ]
+            },
+            {
               "name": "Detalle",
               "persistentUuid": "e40f43be-e080-4a58-a633-89998b13df4e",
               "type": "structure",
@@ -6316,6 +6353,55 @@
                   "persistentUuid": "5eceb931-8866-4beb-b47f-f4fe22803203",
                   "type": "number",
                   "value": 1004
+                }
+              ]
+            },
+            {
+              "name": "Fila",
+              "persistentUuid": "b4feaee7-4785-4af7-b969-3e6515a4db69",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Caja",
+                  "persistentUuid": "badc2698-6c01-434a-80f2-74bd9dc1cb20",
+                  "type": "number",
+                  "value": 104
+                },
+                {
+                  "name": "PasoY",
+                  "persistentUuid": "ee55746a-eb55-42a0-b0ed-34a78cc26d13",
+                  "type": "number",
+                  "value": 152
+                },
+                {
+                  "name": "PreviaX",
+                  "persistentUuid": "34c711a4-f900-45a9-b013-73bf3a7a6cbe",
+                  "type": "number",
+                  "value": -260
+                },
+                {
+                  "name": "TextoAncho",
+                  "persistentUuid": "091bb188-0875-41b5-8763-90d21e69fa3e",
+                  "type": "number",
+                  "value": 430
+                },
+                {
+                  "name": "TextoX",
+                  "persistentUuid": "bd9424b8-22aa-480d-b7b7-43cf808bd4ca",
+                  "type": "number",
+                  "value": -160
+                },
+                {
+                  "name": "TextoY",
+                  "persistentUuid": "7fd44892-cc1b-4773-94c9-e47eb9981166",
+                  "type": "number",
+                  "value": -42
+                },
+                {
+                  "name": "X",
+                  "persistentUuid": "f2d4175f-9a5b-4ef9-9668-37f94955aa8e",
+                  "type": "number",
+                  "value": 360
                 }
               ]
             },
@@ -6911,67 +6997,6 @@
                       "value": "Jefe"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "name": "Rejilla",
-              "persistentUuid": "786b80e5-9362-4585-b249-e1976bb05742",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "Caja",
-                  "persistentUuid": "31a0a29d-6b8a-4732-8405-e8840fec15fe",
-                  "type": "number",
-                  "value": 96
-                },
-                {
-                  "name": "Columnas",
-                  "persistentUuid": "80471d15-5e2e-4dba-8cd9-5724e5e40d21",
-                  "type": "number",
-                  "value": 3
-                },
-                {
-                  "name": "Filas",
-                  "persistentUuid": "6bf079c9-766d-41f2-af55-ca52ee20abb3",
-                  "type": "number",
-                  "value": 4
-                },
-                {
-                  "name": "PasoX",
-                  "persistentUuid": "62795683-4b2a-4dbf-b39c-554c49a7f08c",
-                  "type": "number",
-                  "value": 224
-                },
-                {
-                  "name": "PasoY",
-                  "persistentUuid": "04ec87b0-e3b4-4f2c-aa5d-acb72be43851",
-                  "type": "number",
-                  "value": 164
-                },
-                {
-                  "name": "PreviaY",
-                  "persistentUuid": "421e85e9-0576-4c94-84bc-fc38f07e826b",
-                  "type": "number",
-                  "value": -20
-                },
-                {
-                  "name": "TextoY",
-                  "persistentUuid": "cef920cb-bddf-4d4d-986f-bfefb8b71637",
-                  "type": "number",
-                  "value": 37
-                },
-                {
-                  "name": "X",
-                  "persistentUuid": "1e61e686-8cfb-4ce3-af30-a54c82835834",
-                  "type": "number",
-                  "value": 136
-                },
-                {
-                  "name": "Y",
-                  "persistentUuid": "76912924-94af-42d1-a4f8-4e1d13e7ee29",
-                  "type": "number",
-                  "value": 176
                 }
               ]
             },
@@ -23486,13 +23511,13 @@
                       "name": "CeldaX",
                       "persistentUuid": "ba6deb4f-7d6e-4903-8456-e92e06c743b8",
                       "type": "number",
-                      "value": 86
+                      "value": 300
                     },
                     {
                       "name": "CeldaY",
                       "persistentUuid": "da7a6587-49e1-463e-84ac-ccf89cabb756",
                       "type": "number",
-                      "value": -58
+                      "value": 0
                     },
                     {
                       "name": "Pulso",
@@ -25382,18 +25407,6 @@
               "value": "Options"
             },
             {
-              "name": "Btn_PagAnterior",
-              "persistentUuid": "4c34dfc5-0323-42a8-b9bc-ebf72adc32f6",
-              "type": "string",
-              "value": "<"
-            },
-            {
-              "name": "Btn_PagSiguiente",
-              "persistentUuid": "9fa33791-d8ca-4dd5-8951-eb72e85a69b7",
-              "type": "string",
-              "value": ">"
-            },
-            {
               "name": "Btn_Sacudida_0",
               "persistentUuid": "0a6cc89f-144d-4588-9d3d-db59960ec2ac",
               "type": "string",
@@ -27122,18 +27135,6 @@
               "persistentUuid": "56b3c375-edb5-4a27-8d13-c4910026a397",
               "type": "string",
               "value": "Opciones"
-            },
-            {
-              "name": "Btn_PagAnterior",
-              "persistentUuid": "1f1e4f22-c4b8-422d-a141-9467e39a228c",
-              "type": "string",
-              "value": "<"
-            },
-            {
-              "name": "Btn_PagSiguiente",
-              "persistentUuid": "dca091b4-7e14-4d18-bc83-c46e4d00f92a",
-              "type": "string",
-              "value": ">"
             },
             {
               "name": "Btn_Sacudida_0",
@@ -28866,18 +28867,6 @@
               "value": "Opções"
             },
             {
-              "name": "Btn_PagAnterior",
-              "persistentUuid": "cef348e3-189f-4c77-a6b1-52c62f1e47b3",
-              "type": "string",
-              "value": "<"
-            },
-            {
-              "name": "Btn_PagSiguiente",
-              "persistentUuid": "dfcd481d-b04f-4979-a0e7-fc1446e8bdca",
-              "type": "string",
-              "value": ">"
-            },
-            {
               "name": "Btn_Sacudida_0",
               "persistentUuid": "ddf6386b-4f3c-462e-b396-b13b72654590",
               "type": "string",
@@ -30328,6 +30317,23 @@
               "name": "BestiarioCelda"
             }
           ]
+        },
+        {
+          "name": "Grp_BestiarioFila",
+          "objects": [
+            {
+              "name": "BestiarioCelda"
+            },
+            {
+              "name": "BestiarioPrevia"
+            },
+            {
+              "name": "TextoBestiarioCelda"
+            },
+            {
+              "name": "MarcaNuevo"
+            }
+          ]
         }
       ],
       "variables": [
@@ -31167,6 +31173,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Arrastrando",
+                      "persistentUuid": "4989e86b-3de2-4319-8e6e-5b961af07267",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Cuenta",
                       "persistentUuid": "b8e41075-e59e-4e0a-98df-9e4dff6d83de",
                       "type": "number",
@@ -31179,10 +31191,28 @@
                       "value": 0
                     },
                     {
+                      "name": "Destino",
+                      "persistentUuid": "d6f7e8ac-9bb0-4969-9653-31741830b9e8",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Fondo",
+                      "persistentUuid": "500b21fe-b08c-44b0-b0b8-ebf628e89d45",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Idx",
                       "persistentUuid": "049cdd9c-a188-450c-ae69-6f11ec9a7f6a",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "Inicio",
+                      "persistentUuid": "a58120d9-510d-40e2-881d-33fc5de654b2",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "It",
@@ -31228,22 +31258,28 @@
                       ]
                     },
                     {
-                      "name": "Pagina",
-                      "persistentUuid": "03dd83aa-823f-48de-a6d8-d02d048b6514",
+                      "name": "PresionY",
+                      "persistentUuid": "9ebf8211-8e65-4f74-a3d5-5fac05975af0",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "PaginaVista",
-                      "persistentUuid": "5eeeabbc-d8cd-403b-b9f4-55acc864a3a4",
+                      "name": "Presionado",
+                      "persistentUuid": "78b04cac-dfca-4349-9fab-b91820a9a905",
                       "type": "number",
-                      "value": -1
+                      "value": 0
                     },
                     {
-                      "name": "Paginas",
-                      "persistentUuid": "6163529e-f078-4ca3-bd44-1731d22e3e9d",
+                      "name": "Scroll",
+                      "persistentUuid": "d43dcd9c-69a2-4e82-ae15-6c96a82b7791",
                       "type": "number",
-                      "value": 1
+                      "value": 0
+                    },
+                    {
+                      "name": "ScrollPrevio",
+                      "persistentUuid": "c3480f4c-0b05-477a-b24e-bc3ed68a5d8b",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "Sel",
@@ -31256,12 +31292,6 @@
                       "persistentUuid": "cec8f3cb-060d-4186-9374-ece71783876b",
                       "type": "string",
                       "value": ""
-                    },
-                    {
-                      "name": "Slot",
-                      "persistentUuid": "8a318804-b8e2-4c6f-be7c-3905de04ce57",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
                 },
@@ -32731,104 +32761,6 @@
                           "persistentUuid": "b568b0d3-6d6c-47a2-90ec-f00e73a38a18",
                           "type": "number",
                           "value": 8
-                        }
-                      ]
-                    },
-                    {
-                      "folded": true,
-                      "persistentUuid": "1f0bf7d6-1ab5-4ba7-be77-6ab8cae7711a",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Accion",
-                          "persistentUuid": "ef850508-e567-4687-aba6-dd68bab07735",
-                          "type": "string",
-                          "value": "Bestiario"
-                        },
-                        {
-                          "name": "Clave",
-                          "persistentUuid": "818e1735-3666-426c-9d46-e3c27d202f56",
-                          "type": "string",
-                          "value": "Btn_PagAnterior"
-                        },
-                        {
-                          "name": "Destino",
-                          "persistentUuid": "f55d5eda-bc82-48b7-9e44-d877ee0166d1",
-                          "type": "string",
-                          "value": "Bestiario"
-                        },
-                        {
-                          "name": "Escala",
-                          "persistentUuid": "9565568e-0e29-499d-8c2f-62ddb317b518",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosManual",
-                          "persistentUuid": "cfdde806-3db0-4b52-8aab-b69fc6243687",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosX",
-                          "persistentUuid": "55bfb5d8-4ea0-494c-abd2-6d4299b852c2",
-                          "type": "number",
-                          "value": 240
-                        },
-                        {
-                          "name": "PosY",
-                          "persistentUuid": "2a8f59ff-559b-49dc-b254-1f8c99b4b943",
-                          "type": "number",
-                          "value": 800
-                        }
-                      ]
-                    },
-                    {
-                      "folded": true,
-                      "persistentUuid": "071d6a22-7962-4d02-b249-2cd33a15d7d0",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Accion",
-                          "persistentUuid": "cad95000-3501-4868-8000-4302a2340b4b",
-                          "type": "string",
-                          "value": "Bestiario"
-                        },
-                        {
-                          "name": "Clave",
-                          "persistentUuid": "32133337-9b7f-4ebe-9654-b8d956abff96",
-                          "type": "string",
-                          "value": "Btn_PagSiguiente"
-                        },
-                        {
-                          "name": "Destino",
-                          "persistentUuid": "85140774-1c34-463f-ba03-e8eea0d4ab23",
-                          "type": "string",
-                          "value": "Bestiario"
-                        },
-                        {
-                          "name": "Escala",
-                          "persistentUuid": "877fe52b-8534-493b-b54c-327ca8d70784",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosManual",
-                          "persistentUuid": "4977fb98-644b-4220-894e-a6a97f545b90",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosX",
-                          "persistentUuid": "d2c876bd-e8a8-4674-8e47-8a5f3e862ea1",
-                          "type": "number",
-                          "value": 480
-                        },
-                        {
-                          "name": "PosY",
-                          "persistentUuid": "6635d276-03ff-413d-9ffa-39eb3ae4705a",
-                          "type": "number",
-                          "value": 800
                         }
                       ]
                     }
@@ -39215,6 +39147,12 @@
                   "value": ""
                 }
               ]
+            },
+            {
+              "name": "Fila",
+              "persistentUuid": "758c9dc2-c955-4c23-b93c-80ff32fa5305",
+              "type": "number",
+              "value": -1
             }
           ],
           "effects": [],
@@ -39234,8 +39172,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 37
+                        "x": 170,
+                        "y": 35
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -39263,8 +39201,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 37
+                        "x": 170,
+                        "y": 35
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -39292,8 +39230,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 37
+                        "x": 170,
+                        "y": 35
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -39321,8 +39259,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 37
+                        "x": 170,
+                        "y": 35
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -39357,6 +39295,12 @@
               "persistentUuid": "6fa6398a-45e4-4afd-93f3-c5dc16f5d1c0",
               "type": "number",
               "value": 1
+            },
+            {
+              "name": "Fila",
+              "persistentUuid": "b45fc45a-271d-4f42-a162-aee0a6f98760",
+              "type": "number",
+              "value": -1
             }
           ],
           "effects": [],
@@ -40268,13 +40212,20 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [],
+          "variables": [
+            {
+              "name": "Fila",
+              "persistentUuid": "3fa1fb18-a1bf-448d-aa7e-56b56ef878fa",
+              "type": "number",
+              "value": -1
+            }
+          ],
           "effects": [],
           "behaviors": [],
           "string": "",
           "font": "KiwiSoda.ttf",
-          "textAlignment": "center",
-          "characterSize": 22,
+          "textAlignment": "left",
+          "characterSize": 36,
           "color": {
             "b": 255,
             "g": 255,
@@ -40296,9 +40247,9 @@
             "underlined": false,
             "text": "",
             "font": "KiwiSoda.ttf",
-            "textAlignment": "center",
+            "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 22,
+            "characterSize": 36,
             "lineHeight": 0,
             "color": "255;255;255"
           }
@@ -40470,6 +40421,12 @@
               "persistentUuid": "932f8e54-2d53-4d6f-b8b7-835811377558",
               "type": "string",
               "value": ""
+            },
+            {
+              "name": "Fila",
+              "persistentUuid": "36224635-7bbd-4b0d-84be-05ef08b6bf30",
+              "type": "number",
+              "value": -1
             }
           ],
           "effects": [],
@@ -255322,7 +255279,7 @@
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "Temporal.UI.Bestiario.Pagina",
+                    "Temporal.UI.Bestiario.Cuenta",
                     "=",
                     "0"
                   ]
@@ -255332,9 +255289,49 @@
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "Temporal.UI.Bestiario.PaginaVista",
+                    "Temporal.UI.Bestiario.Descubiertos",
                     "=",
-                    "-1"
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Scroll",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Destino",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Fondo",
+                    "=",
+                    "Datos.Bestiario.Desliz.Abajo"
                   ]
                 },
                 {
@@ -255376,7 +255373,7 @@
                   "parameters": [
                     "BestiarioPanel",
                     "=",
-                    "1"
+                    "6"
                   ]
                 },
                 {
@@ -255442,7 +255439,7 @@
                   "parameters": [
                     "TextoBestiarioNombre",
                     "=",
-                    "3"
+                    "7"
                   ]
                 },
                 {
@@ -255464,7 +255461,7 @@
                   "parameters": [
                     "TextoBestiarioConteo",
                     "=",
-                    "3"
+                    "7"
                   ]
                 },
                 {
@@ -255486,7 +255483,7 @@
                   "parameters": [
                     "TextoBestiarioDescripcion",
                     "=",
-                    "3"
+                    "7"
                   ]
                 },
                 {
@@ -255527,7 +255524,7 @@
                   "parameters": [
                     "BestiarioPrevia",
                     "=",
-                    "3"
+                    "7"
                   ]
                 },
                 {
@@ -255551,7 +255548,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "2) Cambio de pagina",
+          "name": "2) Lista de criaturas (una fila debajo de otra)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -255570,22 +255567,12 @@
                 },
                 {
                   "type": {
-                    "value": "StringVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temporal.Partida.Flujo.Solicitud",
+                    "Temporal.UI.Bestiario.Activo",
                     "=",
-                    "\"Bestiario\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Menu.PulsoKey",
-                    "=",
-                    "\"Boton2\""
+                    "1"
                   ]
                 }
               ],
@@ -255595,227 +255582,13 @@
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "Temporal.UI.Bestiario.Pagina",
+                    "Temporal.UI.Bestiario.Activo",
                     "=",
-                    "mod(Temporal.UI.Bestiario.Pagina + Temporal.UI.Bestiario.Paginas - 1, Temporal.UI.Bestiario.Paginas)"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "=",
-                    "\"Bestiario\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.Solicitud",
-                    "=",
-                    "\"Bestiario\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Menu.PulsoKey",
-                    "=",
-                    "\"Boton3\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Pagina",
-                    "=",
-                    "mod(Temporal.UI.Bestiario.Pagina + 1, Temporal.UI.Bestiario.Paginas)"
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "name": "3) Rejilla de la pagina",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "=",
-                    "\"Bestiario\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Pagina",
-                    "!=",
-                    "Temporal.UI.Bestiario.PaginaVista"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.PaginaVista",
-                    "=",
-                    "Temporal.UI.Bestiario.Pagina"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Cuenta",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Descubiertos",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Sel",
-                    "=",
-                    "\"\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.SelVista",
-                    "=",
-                    "\"-\""
+                    "2"
                   ]
                 }
               ],
               "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "BestiarioCelda",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "TextoBestiarioCelda",
-                        ""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringObjectVariable"
-                      },
-                      "parameters": [
-                        "MarcaNuevo",
-                        "Clave",
-                        "!=",
-                        "\"\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "MarcaNuevo",
-                        ""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "BestiarioPrevia",
-                        "Detalle",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "BestiarioPrevia",
-                        ""
-                      ]
-                    }
-                  ]
-                },
                 {
                   "type": "BuiltinCommonInstructions::ForEachChildVariable",
                   "iterableVariableName": "Datos.Bestiario.Lista",
@@ -255869,39 +255642,8 @@
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Bestiario.Cuenta",
-                                ">=",
-                                "Temporal.UI.Bestiario.Pagina * (Datos.Bestiario.Rejilla.Columnas * Datos.Bestiario.Rejilla.Filas)"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Bestiario.Cuenta",
-                                "<",
-                                "(Temporal.UI.Bestiario.Pagina + 1) * (Datos.Bestiario.Rejilla.Columnas * Datos.Bestiario.Rejilla.Filas)"
-                              ]
-                            }
-                          ],
+                          "conditions": [],
                           "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Bestiario.Slot",
-                                "=",
-                                "Temporal.UI.Bestiario.Cuenta - Temporal.UI.Bestiario.Pagina * (Datos.Bestiario.Rejilla.Columnas * Datos.Bestiario.Rejilla.Filas)"
-                              ]
-                            },
                             {
                               "type": {
                                 "value": "Create"
@@ -255909,8 +255651,8 @@
                               "parameters": [
                                 "",
                                 "BestiarioCelda",
-                                "Datos.Bestiario.Rejilla.X + Datos.Bestiario.Rejilla.PasoX * mod(Temporal.UI.Bestiario.Slot, Datos.Bestiario.Rejilla.Columnas)",
-                                "Datos.Bestiario.Rejilla.Y + Datos.Bestiario.Rejilla.PasoY * floor(Temporal.UI.Bestiario.Slot / Datos.Bestiario.Rejilla.Columnas)",
+                                "Datos.Bestiario.Fila.X",
+                                "Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Temporal.UI.Bestiario.Cuenta + 0.5)",
                                 "\"\""
                               ]
                             },
@@ -256003,6 +255745,17 @@
                             },
                             {
                               "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "BestiarioCelda",
+                                "Fila",
+                                "=",
+                                "Temporal.UI.Bestiario.Cuenta"
+                              ]
+                            },
+                            {
+                              "type": {
                                 "value": "Create"
                               },
                               "parameters": [
@@ -256021,6 +255774,17 @@
                                 "BestiarioPrevia",
                                 "=",
                                 "3"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "BestiarioPrevia",
+                                "Fila",
+                                "=",
+                                "Temporal.UI.Bestiario.Cuenta"
                               ]
                             },
                             {
@@ -256053,7 +255817,7 @@
                                 "BestiarioPrevia",
                                 "Scale",
                                 "=",
-                                "Temporal.UI.Bestiario.It.Escala * min(Datos.Bestiario.Rejilla.Caja / max(1, BestiarioPrevia.Width()), Datos.Bestiario.Rejilla.Caja / max(1, BestiarioPrevia.Height()))"
+                                "Temporal.UI.Bestiario.It.Escala * min(Datos.Bestiario.Fila.Caja / max(1, BestiarioPrevia.Width()), Datos.Bestiario.Fila.Caja / max(1, BestiarioPrevia.Height()))"
                               ]
                             },
                             {
@@ -256063,9 +255827,9 @@
                               "parameters": [
                                 "BestiarioPrevia",
                                 "=",
-                                "Datos.Bestiario.Rejilla.X + Datos.Bestiario.Rejilla.PasoX * mod(Temporal.UI.Bestiario.Slot, Datos.Bestiario.Rejilla.Columnas) - (BestiarioPrevia.CenterX() - BestiarioPrevia.X())",
+                                "Datos.Bestiario.Fila.X + Datos.Bestiario.Fila.PreviaX - (BestiarioPrevia.CenterX() - BestiarioPrevia.X())",
                                 "=",
-                                "Datos.Bestiario.Rejilla.Y + Datos.Bestiario.Rejilla.PasoY * floor(Temporal.UI.Bestiario.Slot / Datos.Bestiario.Rejilla.Columnas) + Datos.Bestiario.Rejilla.PreviaY - (BestiarioPrevia.CenterY() - BestiarioPrevia.Y())"
+                                "Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Temporal.UI.Bestiario.Cuenta + 0.5) - (BestiarioPrevia.CenterY() - BestiarioPrevia.Y())"
                               ]
                             },
                             {
@@ -256075,8 +255839,8 @@
                               "parameters": [
                                 "",
                                 "TextoBestiarioCelda",
-                                "Datos.Bestiario.Rejilla.X + Datos.Bestiario.Rejilla.PasoX * mod(Temporal.UI.Bestiario.Slot, Datos.Bestiario.Rejilla.Columnas) - 100",
-                                "Datos.Bestiario.Rejilla.Y + Datos.Bestiario.Rejilla.PasoY * floor(Temporal.UI.Bestiario.Slot / Datos.Bestiario.Rejilla.Columnas) + Datos.Bestiario.Rejilla.TextoY",
+                                "Datos.Bestiario.Fila.X + Datos.Bestiario.Fila.TextoX",
+                                "Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Temporal.UI.Bestiario.Cuenta + 0.5) + Datos.Bestiario.Fila.TextoY",
                                 "\"\""
                               ]
                             },
@@ -256088,6 +255852,17 @@
                                 "TextoBestiarioCelda",
                                 "=",
                                 "4"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "TextoBestiarioCelda",
+                                "Fila",
+                                "=",
+                                "Temporal.UI.Bestiario.Cuenta"
                               ]
                             },
                             {
@@ -256106,7 +255881,7 @@
                               "parameters": [
                                 "TextoBestiarioCelda",
                                 "=",
-                                "200"
+                                "Datos.Bestiario.Fila.TextoAncho"
                               ]
                             },
                             {
@@ -256117,7 +255892,7 @@
                                 "TextoBestiarioCelda",
                                 "Text",
                                 "=",
-                                "Textos.Activo[Temporal.UI.Bestiario.It.Nombre]"
+                                "Textos.Activo[Temporal.UI.Bestiario.It.Nombre] + NewLine() + Textos.Activo.UI_BestiarioBajas + \": \" + ToString(Perfil.Progreso.Bestiario[Temporal.UI.Bestiario.It.Clave])"
                               ]
                             }
                           ],
@@ -256154,7 +255929,7 @@
                                     "TextoBestiarioCelda",
                                     "Text",
                                     "=",
-                                    "ToString(Perfil.Progreso.Bestiario[Temporal.UI.Bestiario.It.Clave]) + \" / \" + ToString(Temporal.UI.Bestiario.It.Requeridas)"
+                                    "\"???\" + NewLine() + ToString(Perfil.Progreso.Bestiario[Temporal.UI.Bestiario.It.Clave]) + \" / \" + ToString(Temporal.UI.Bestiario.It.Requeridas)"
                                   ]
                                 }
                               ]
@@ -256216,6 +255991,17 @@
                                     "=",
                                     "Temporal.UI.Bestiario.It.Clave"
                                   ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "MarcaNuevo",
+                                    "Fila",
+                                    "=",
+                                    "Temporal.UI.Bestiario.Cuenta"
+                                  ]
                                 }
                               ]
                             }
@@ -256247,16 +256033,6 @@
                   "actions": [
                     {
                       "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Bestiario.Paginas",
-                        "=",
-                        "max(1, ceil(Temporal.UI.Bestiario.Cuenta / (Datos.Bestiario.Rejilla.Columnas * Datos.Bestiario.Rejilla.Filas)))"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
@@ -256278,10 +256054,23 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "4) Tocar una celda",
+          "name": "3) Deslizar y tocar",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Pulsar frena la lista; mover mas de Escenario.Mapa.UmbralArrastre = deslizar; soltar sin deslizar = tocar la fila. Al soltar sigue un poco: Inercia x lo que la lista iba por detras del dedo.",
+              "comment2": ""
+            },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
@@ -256297,6 +256086,26 @@
                 },
                 {
                   "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Activo",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "StringVariable"
                   },
                   "parameters": [
@@ -256307,13 +256116,117 @@
                 },
                 {
                   "type": {
-                    "value": "IsCursorOnObject"
+                    "value": "HasAnyTouchOrMouseStarted"
                   },
                   "parameters": [
-                    "BestiarioCelda",
-                    "",
-                    "",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "CursorY(\"\", 0)",
+                    ">",
+                    "Datos.Bestiario.Desliz.Arriba"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "CursorY(\"\", 0)",
+                    "<",
+                    "Temporal.UI.Bestiario.Fondo"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Arrastrando",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.PresionY",
+                    "=",
+                    "CursorY(\"\", 0)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Destino",
+                    "=",
+                    "Temporal.UI.Bestiario.Scroll"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Inicio",
+                    "=",
+                    "Temporal.UI.Bestiario.Scroll"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Bestiario\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Arrastrando",
+                    "=",
+                    "0"
                   ]
                 },
                 {
@@ -256327,22 +256240,127 @@
                 },
                 {
                   "type": {
-                    "value": "BuiltinCommonInstructions::Once"
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
                   },
-                  "parameters": []
+                  "parameters": [
+                    "abs(CursorY(\"\", 0) - Temporal.UI.Bestiario.PresionY)",
+                    ">",
+                    "Escenario.Mapa.UmbralArrastre"
+                  ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "PlaySound"
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Arrastrando",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.PresionY",
+                    "=",
+                    "CursorY(\"\", 0)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Bestiario\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Arrastrando",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed"
                   },
                   "parameters": [
                     "",
-                    "sfx_ui_toque.wav",
-                    "no",
-                    "Perfil.Audio.SFX",
-                    ""
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Destino",
+                    "=",
+                    "Temporal.UI.Bestiario.Inicio + Temporal.UI.Bestiario.PresionY - CursorY(\"\", 0)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": true
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Presionado",
+                    "=",
+                    "0"
                   ]
                 }
               ],
@@ -256352,40 +256370,147 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "StringVariable"
+                        "value": "NumberVariable"
                       },
                       "parameters": [
-                        "Temporal.UI.Bestiario.Sel",
+                        "Temporal.UI.Bestiario.Arrastrando",
                         "=",
-                        "BestiarioCelda.Bestiario.Clave"
+                        "1"
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "SetStringVariable"
+                        "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.UI.Bestiario.Sel",
-                        "=",
-                        "\"\""
+                        "Temporal.UI.Bestiario.Destino",
+                        "+",
+                        "(Temporal.UI.Bestiario.Destino - Temporal.UI.Bestiario.Scroll) * Datos.Bestiario.Desliz.Inercia"
                       ]
                     }
                   ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::Else",
-                  "conditions": [],
-                  "actions": [
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
                     {
                       "type": {
-                        "value": "SetStringVariable"
+                        "value": "NumberVariable"
                       },
                       "parameters": [
-                        "Temporal.UI.Bestiario.Sel",
+                        "Temporal.UI.Bestiario.Arrastrando",
                         "=",
-                        "BestiarioCelda.Bestiario.Clave"
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Bestiario\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Estado",
+                        "=",
+                        "\"Reposo\""
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "BestiarioCelda",
+                            "Fila",
+                            "=",
+                            "floor((Temporal.UI.Bestiario.PresionY - Datos.Bestiario.Desliz.Arriba + Temporal.UI.Bestiario.Scroll) / Datos.Bestiario.Fila.PasoY)"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_ui_toque.wav",
+                            "no",
+                            "Perfil.Audio.SFX",
+                            ""
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Bestiario.Sel",
+                                "=",
+                                "BestiarioCelda.Bestiario.Clave"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Bestiario.Sel",
+                                "=",
+                                "\"\""
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Else",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Bestiario.Sel",
+                                "=",
+                                "BestiarioCelda.Bestiario.Clave"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Bestiario.Destino",
+                                "=",
+                                "clamp(Temporal.UI.Bestiario.Destino, Datos.Bestiario.Fila.PasoY * (BestiarioCelda.Fila + 1) - (Datos.Bestiario.Ficha.Y - Datos.Bestiario.Desliz.Arriba), Datos.Bestiario.Fila.PasoY * BestiarioCelda.Fila)"
+                              ]
+                            }
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -256400,7 +256525,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "5) Ficha de la criatura elegida",
+          "name": "4) Ficha de la criatura elegida",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -257097,78 +257222,26 @@
           "parameters": []
         },
         {
+          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "6) Flechas solo con mas de una pagina",
+          "name": "5) Mover la lista (Datos.Bestiario.Desliz)",
           "source": "",
-          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "=",
-                    "\"Bestiario\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Bestiario.Paginas",
-                    "<=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "Estados.BotonKey",
-                    "=",
-                    "\"Boton2\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "TextoBoton",
-                    "Estados.BotonKey",
-                    "=",
-                    "\"Boton2\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "Hide"
-                  },
-                  "parameters": [
-                    "BotonFondo"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Hide"
-                  },
-                  "parameters": [
-                    "TextoBoton"
-                  ]
-                }
-              ]
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Con la ficha abierta la lista termina en su borde. Las filas que salen por arriba o por abajo se funden en Fundido px, asi no tapan el titulo ni la ficha.",
+              "comment2": ""
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -257188,50 +257261,130 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temporal.UI.Bestiario.Paginas",
-                    "<=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "Estados.BotonKey",
+                    "Temporal.UI.Bestiario.Activo",
                     "=",
-                    "\"Boton3\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "TextoBoton",
-                    "Estados.BotonKey",
-                    "=",
-                    "\"Boton3\""
+                    "2"
                   ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "Hide"
+                    "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "BotonFondo"
+                    "Temporal.UI.Bestiario.Fondo",
+                    "=",
+                    "Datos.Bestiario.Desliz.Abajo"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Ventanas.Bestiario.Fase",
+                        "!=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Bestiario.Fondo",
+                        "=",
+                        "Datos.Bestiario.Ficha.Y"
+                      ]
+                    }
                   ]
                 },
                 {
-                  "type": {
-                    "value": "Hide"
-                  },
-                  "parameters": [
-                    "TextoBoton"
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Bestiario.Destino",
+                        "=",
+                        "clamp(Temporal.UI.Bestiario.Destino, 0, max(0, Temporal.UI.Bestiario.Cuenta * Datos.Bestiario.Fila.PasoY - (Temporal.UI.Bestiario.Fondo - Datos.Bestiario.Desliz.Arriba)))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Bestiario.ScrollPrevio",
+                        "=",
+                        "Temporal.UI.Bestiario.Scroll"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Bestiario.Scroll",
+                        "+",
+                        "(Temporal.UI.Bestiario.Destino - Temporal.UI.Bestiario.Scroll) * min(1, TimeDelta() * Datos.Bestiario.Desliz.Suavizado)"
+                      ]
+                    }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Grp_BestiarioFila",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_BestiarioFila",
+                        "Fila",
+                        ">=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "Grp_BestiarioFila",
+                        "+",
+                        "0",
+                        "+",
+                        "Temporal.UI.Bestiario.ScrollPrevio - Temporal.UI.Bestiario.Scroll"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Grp_BestiarioFila",
+                        "Opacity",
+                        "=",
+                        "255 * clamp(1 + min((Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2 - Datos.Bestiario.Desliz.Arriba, Temporal.UI.Bestiario.Fondo - (Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Fila.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Fila.PasoY / 2) / Datos.Bestiario.Desliz.Fundido, 0, 1)"
+                      ]
+                    }
+                  ],
+                  "events": []
                 }
               ]
             }
@@ -257243,7 +257396,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "7) Salida",
+          "name": "6) Salida",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -257266,8 +257419,8 @@
                   },
                   "parameters": [
                     "Temporal.UI.Bestiario.Activo",
-                    "=",
-                    "1"
+                    ">",
+                    "0"
                   ]
                 }
               ],
@@ -257404,7 +257557,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "8) Cuenta de fichas nuevas (la marca la dibuja Interfaz_Indicadores)",
+          "name": "7) Cuenta de fichas nuevas (la marca la dibuja Interfaz_Indicadores)",
           "source": "",
           "events": [
             {

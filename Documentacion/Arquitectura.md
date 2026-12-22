@@ -269,9 +269,10 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Bestiario (2026-12-22, prueba en juego pendiente)
 - **Lógica:** `Menu_Bestiario` (enlazado en Menu Principal B > 6.7, antes del motor de menús); estado `Bestiario` en `MenuData`. Crea sus objetos al entrar y los borra al salir; estado en `Temporal.UI.Bestiario`.
-- **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, filas, posición, paso, caja de la previa), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
-- **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. Con más de Columnas × Filas entradas aparecen las flechas de página.
+- **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Fila` (posición, paso, caja de la previa, texto), `Desliz` (Arriba/Abajo = zona visible, Fundido, Suavizado, Inercia), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
+- **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. La fila nueva sale sola debajo de las demás.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
+- **Deslizar (2026-12-22):** lista vertical sin páginas. Cada pieza de una fila lleva `Fila` (0, 1, 2…; -1 = no es de la lista) y pertenece a `Grp_BestiarioFila`; el grupo 5 las mueve y las funde en los bordes. Con la ficha abierta la zona visible termina en `Ficha.Y`. Usa el `Escenario.Mapa.UmbralArrastre` del mapa.
 - **Vistas:** `Perfil.Progreso.BestiarioVisto.<Clave>` = 1 al abrir una ficha descubierta. Ver "Marca de nuevo".
 - **Ocultos ahora:** Meteoro, Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
 
@@ -308,7 +309,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Marca de "nuevo" (2026-12-22, prueba en juego pendiente)
 - **En un botón:** el sistema dueño publica `Temporal.UI.Novedades.Cuenta.<Accion del botón>` (> 0 = marca). `Interfaz_Indicadores` grupo 3 la dibuja en cualquier botón del menú principal con esa `Accion`; no hay que tocarlo para añadir otro menú.
-- **En una celda:** la crea su propio menú (`MarcaNuevo` con `Clave` rellena) y la borra al cambiar de página, al salir o al ver la ficha. `Menu_Bestiario` grupos 3, 5 y 8 son el ejemplo.
+- **En una celda:** la crea su propio menú (`MarcaNuevo` con `Clave` rellena) y la borra al salir o al ver la ficha. `Menu_Bestiario` grupos 2, 4 y 7 son el ejemplo.
 - **Ajustes:** `Datos.UI.Indicadores.Novedad` (posición en botón y celda, pulso). Arte: `Herramientas/generar_marca_nuevo.py`.
 
 ## Aviso de poca vida y sacudida (2026-12-22, prueba en juego pendiente)
