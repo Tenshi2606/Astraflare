@@ -1,5 +1,5 @@
-# Nave: fotogramas de muerte (PreDead y Dead) con el canon ya destruido, y Idle con canon para el Bestiario.
-# El canon intacto, el destruido y la Nave comparten lienzo (256x256) y silueta: basta cambiar sus pixeles.
+# Tronco Aeronautico: fotogramas de muerte (PreDead y Dead) con el canon ya destruido, y Idle con canon para el Bestiario.
+# El canon intacto, el destruido y el Tronco Aeronautico comparten lienzo (256x256) y silueta: basta cambiar sus pixeles.
 import os
 import numpy as np
 from PIL import Image
@@ -17,11 +17,11 @@ canon, roto = leer('PiezaBoss', P + '185205.png'), leer('VFX', '595 sin título_
 forma = canon[..., 3] > 0
 assert (forma == (roto[..., 3] > 0)).all(), 'el canon destruido debe tener la misma silueta'
 # Colores propios del canon (no los usa el casco): sirven para reconocer sus trozos en la explosion.
-casco = {tuple(c) for c in leer('Nave', P + IDLE[0] + '.png').reshape(-1, 4)}
+casco = {tuple(c) for c in leer('TroncoAeronautico', P + IDLE[0] + '.png').reshape(-1, 4)}
 propios = {tuple(c) for c in canon[forma]} - casco
 
 for i, n in enumerate(PRE + DEAD):
-    img = leer('Nave', P + n + '.png')
+    img = leer('TroncoAeronautico', P + n + '.png')
     sal = img.copy()
     entera = i < len(PRE) + 5
     if entera:
@@ -31,10 +31,10 @@ for i, n in enumerate(PRE + DEAD):
     else:
         m = np.array([tuple(c) in propios for c in img.reshape(-1, 4)]).reshape(img.shape[:2])
         sal[m, :3] = (sal[m, :3] * 0.28).astype('uint8')
-    guardar(sal, 'Nave', f'Nave_{"PreDead" if i < 3 else "Dead"}_SinCanon_{i if i < 3 else i - 3}.png')
+    guardar(sal, 'TroncoAeronautico', f'TroncoAeronautico_{"PreDead" if i < 3 else "Dead"}_SinCanon_{i if i < 3 else i - 3}.png')
 
 os.makedirs(os.path.join(SPR, 'Bestiario'), exist_ok=True)
 for i, n in enumerate(IDLE):
-    nave = Image.open(os.path.join(SPR, 'Nave', P + n + '.png')).convert('RGBA')
+    nave = Image.open(os.path.join(SPR, 'TroncoAeronautico', P + n + '.png')).convert('RGBA')
     nave.alpha_composite(Image.fromarray(canon))
-    nave.save(os.path.join(SPR, 'Bestiario', f'Nave_Idle_{i}.png'))
+    nave.save(os.path.join(SPR, 'Bestiario', f'TroncoAeronautico_Idle_{i}.png'))

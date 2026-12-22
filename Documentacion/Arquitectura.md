@@ -56,7 +56,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
   - `HabilidadesDB`, `Fragmentos`, `Idiomas`, `Musica`, `UI`.
 - `Perfil`: **lo único que se guarda**. Contiene Audio, Economia (MonedasTotales, FragmentosTotales), Idioma, Progreso (Bosses, Escenarios, Habilidades, Mejoras) y Version.
 - `Guardado`: estado del sistema de guardado.
-  - `Config.GuardadoActivo=1`, `Config.VersionActual=1`.
+  - `Config.GuardadoActivo=1`, `Config.VersionActual=3`, `Config.AutoguardadoSegundos=5`.
   - También: Estado, Carga, Iter, JSONTexto, SolicitudGuardado.
 - `Escenario`: Mapa, Transiciones, Intro y EscenarioSeleccionado.
 - `Idioma`: Actual, Solicitud y Reconstruir.
@@ -81,7 +81,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 | `ConfigGame.Combate.Habilidades.DB` | EsferaFuego, Lanzallamas |
 
 Notas:
-- Los jefes (objetos `Nave` y `BroteGuardian`, grupo `Grp_Bosses`) se definen por escenario en `Datos.Escenarios.DB[esc].Bosses`. Ataques, piezas, muerte y recompensa comunes están en `ConfigGame.Combate.Bosses`.
+- Los jefes (objetos `TroncoAeronautico` y `BroteGuardian`, grupo `Grp_Bosses`) se definen por escenario en `Datos.Escenarios.DB[esc].Bosses`. Ataques, piezas, muerte y recompensa comunes están en `ConfigGame.Combate.Bosses`.
 - **[NV]** `Datos.HabilidadesDB` y `ConfigGame.Combate.Habilidades.DB` tienen las mismas claves. No está verificado si duplican datos o cumplen roles distintos (menú frente a combate).
 
 ## Flujos principales
@@ -108,6 +108,8 @@ Notas:
   8. Vuelve a guardar si el resultado fue Nuevo, Danado o Migrado.
 - **Inicialización:** después crea en `Perfil.Progreso` los campos que falten, con los valores `*Inicial` de `Datos`, y valida la habilidad equipada.
 - **Escritura:** `Guardado.SolicitudGuardado=1` → `ToJSON(Perfil)` → "PartidaGuardada"/"MiProgreso". Requiere `GuardadoActivo`, que no haya bloqueo y que la carga esté hecha.
+- **Cuándo pedirlo (2026-12-22):** compras, desbloqueos, opciones y descubrimientos → `Guardado.SolicitudGuardado = 1` (se escribe en el siguiente fotograma). Cambios frecuentes, como las bajas → `Guardado.Pendiente = 1` (se escriben juntos cada `AutoguardadoSegundos`; cualquier otro guardado los incluye).
+- **Campo nuevo en `Perfil`:** declararlo, cargarlo en el paso 7 de `Sistema_Guardado` y pedir guardado al cambiarlo. Después, `python3 Herramientas/probar_guardado.py`: ejecuta los eventos reales de guardado y falla si un campo no sobrevive a guardar y cargar.
 - **Desbloqueo de escenarios:** `Escenario.Mapa.Completado` desbloquea las rutas de `SiguienteDesbloqueo`.  Flags `Oculto`/`SoloAviso` en cada entrada de `Escenarios.DB` (2026-12-11): ocultar nodo y aviso sin entrar a Game.
 
 ## Idioma
@@ -159,10 +161,17 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 1. **Objeto:** duplicar `Boss_Plantilla` (variables completas, incluidos `Stats.Estados` y `Stats.Salud.DanoEstado*`) y añadirlo a `Grp_Bosses`.
 2. **Escenario:** entrada en `Datos.Escenarios.DB[esc].Bosses` (`NombreBoss` = nombre del objeto, Vida, umbrales, fragmentos, música).
 3. **Datos de combate:** `ConfigGame.Combate.Bosses.Bocas[<Nombre>]`, `.Piezas[<Nombre>]` y `.PoolAtaques[<Nombre>]`; VFX opcionales en `.VFX.Disparos[<Nombre>]`.
-4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` y no necesita eventos.
+4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` y no necesita eventos.
    - `LluviaEnemigos`: crea `Objeto` (de `Grp_Enemigos`) arriba cada `Intervalo`, `Cantidad` veces; `SesgoJugador`/`DispersionJugador`, `SpawnXMin/Max`, `SpawnY`, `VelocidadMin/Max`, tope `MaxActivos` de ese objeto; `TiempoCarga`, `FlashInicio`; dispara `Slot` con `Modo`/`Angulo`/`Tipo`.
    - `Rafagas`: sigue al jugador en X (`VelocidadSeguir`, `AlineacionTolerancia`, `AlineacionTimeout`) y dispara `Rafagas` × `Disparos` cada `Intervalo` (pausa `Pausa`) por cada slot de `SlotsDisparo` (bits 2^slot) con `Modo`/`Angulo`/`Tipo`.
-5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Ejemplo de referencia: `BroteGuardian` (5 primitivas + 2 propios). `Nave`: Meteoros y Ráfagas ya son primitivas (2026-12-11); conserva 6 ataques propios (Barrido, Círculos, Cañón pasivo, Abanico, Reposición, Embestida) y sus pesos contextuales.
+   - `Barrido` (2026-12-22): cruza la pantalla, sale y vuelve al centro (`Velocidad`, `MargenFuera`, `TiempoFuera`); dispara recto por cada bit de `SlotsDisparo` y un abanico predictivo por `Slot`. No se corta si se rompe la pieza de `Slot`.
+   - `Circulos`: se acerca a `CentroX` y gira la pieza de `Slot` disparando `Arco` de cada `Periodo` grados, `Vueltas` vueltas.
+   - `Abanico`: apunta (`Apuntar`), bloquea el ángulo (`Bloqueo`) y suelta `Ondas` por `Slot`.
+   - `Embestida`: marca de carril y aterrizaje, caída hasta `YImpacto`, onda radial y regreso; `Repeticiones` desde `FaseCombo`.
+   - Todas terminan con `FinPrimitiva` y `Recuperacion`; `Circulos` y `Abanico` se cortan si se destruye la pieza de su `Slot`. Ejemplo de datos: `TroncoAeronautico`.
+   - Opcionales de cualquier jefe, por datos: disparo pasivo (`Stats.Danos.Disparo.Pasivo` 1 + `Slot`; `PausaPasivo` 1 en el ataque que lo calla), reposición lateral (`Stats.Movimiento.LateralPaso` > 0), agotamiento (`Stats.Ataques.Agotamiento`; `FaseMin` 99 = nunca) y pesos contextuales (`DistanciaCercania`/`BonusCercania`, `FaseCombo`/`PesoFase3`).
+5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Hoy solo queda uno: `BarridoBrazos` del `BroteGuardian`. `TroncoAeronautico` no tiene eventos propios de ataque.
+- **Clave antigua:** el jefe se llamaba `Nave` hasta 2026-12-22. `Sistema_Guardado` traduce esa clave al cargar (Bosses, Dialogos, Bestiario, BestiarioVisto): no borrar esas acciones ni crear otra clave que contenga "Nave".
 
 ## Habilidades nuevas y receta (2026-12-11, prueba en juego pendiente)
 - **Receta para una habilidad:** entrada `ConfigGame.Combate.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
@@ -172,7 +181,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Idiomas y balance (2026-12-11)
 - **Idiomas:** añadir uno = `Textos.<codigo>` (mismas claves que `es`; vacío = usa `es`) + `Datos.Idiomas.DB.<codigo>.Icono` (animación de `LenguajeIcon`) + un bloque de overlay en `Sistema_Idioma` (copia del de `en`). Activos: es, en, pt.
-- **Balance Bosque:** dificultad en `Datos.Escenarios.DB.Bosque.Tiers[i].MultiplicadorVida/MultiplicadorDano` (+ spawns). Curva en dientes de sierra: sube hasta T4 (575-650, crescendo antes de la Nave), alivio en T5 tras el jefe, picos T7/T9 y crescendo T11 antes de BroteGuardian. `Resonancia.Niveles[n].DanoMult` es el total del nivel (no acumulativo): 0.1/0.2/0.3.
+- **Balance Bosque:** dificultad en `Datos.Escenarios.DB.Bosque.Tiers[i].MultiplicadorVida/MultiplicadorDano` (+ spawns). Curva en dientes de sierra: sube hasta T4 (575-650, crescendo antes del Tronco Aeronáutico), alivio en T5 tras el jefe, picos T7/T9 y crescendo T11 antes de BroteGuardian. `Resonancia.Niveles[n].DanoMult` es el total del nivel (no acumulativo): 0.1/0.2/0.3.
 
 ## Fusión de pasivas, coste de entrada y audio (2026-12-11)
 - **Resonancia absorbe Cadencia:** 4 niveles con `DanoMult`, `Cadencia`, `DanoBasePct`, `Valor` (explosiones). La cadencia se suma en `Jugador_HabilidadesMejoras` 5.2 (`Mods.Cadencia`). `Mejoras.DB.Cadencia` conserva sus datos con `Peso 0` (no sale en cartas). Para desactivar una mejora sin borrarla: `Peso 0`.
@@ -233,7 +242,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Hadas: grupo "5) Hadas temporales" de `Recompensas_Colectables`; objeto `Hada`, datos `ConfigGame.Combate.Colectables.DB.Hada` (ronda 3); luz por perfil `Luces.Colectables.Hada`. El buff `Temporal.Jugador.Efectos.CadenciaHada` se suma a `Mods.Cadencia` en `Jugador_HabilidadesMejoras` grupo 5.
 - Cartas: `Grp_CartaTitulo` = `CartaNombre` + `CartaNivel` (nivel, "Nueva", "Fusión", "Fusionable"); comparten posición, opacidad y color. Solo los textos se fijan por separado (`Jugador_HabilidadesMejoras` 5.2.4.4.10–16).
 - `RaizDragon` (antes Tronco): gira hacia su velocidad (`atan2(vy, vx) - 90`; la cabeza está abajo en el sprite).
-- VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Nave: `MuerteCanonGrandeNave` → `VFX_DestruccionCanonGrandeNave` + `MuertePieza`.
+- VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Tronco Aeronáutico: `MuerteCanonGrandeTroncoAeronautico` → `VFX_DestruccionCanonGrandeTroncoAeronautico` + `MuertePieza`.
 - Cartas: `Interfaz_Ventanas` 1.8.3 captura `OffX/OffY` de los textos desde el layout `Ability/Skill` la primera vez (Y del texto = centro, porque su alineación vertical es "center").
 - Música: `gdjs.projectFireMusic` guarda la pista propia (`P.ref`) y para la huérfana tras `clearAll`; no reproduce a volumen 0 y arranca al subirlo (`volumen`).
 - Ronda 3 (2026-12-16): patrones con `Lateral` = 1 (`VelocidadX`, `YMin`/`YMax`): `Combate_SpawnPatron` calcula `Temporal.Generador.Patron.BaseX/BaseY/SignoX/Lado`; `OffsetX` lateral = distancia hacia atrás, reflejada en el lado derecho; los miembros reciben `Stats.Movimiento.VelocidadX` (stat común de todos los `Grp_Enemigos`). Marcas: `AltoMult` × ancho del emisor. Muerte: animación `"Dead" + Comportamientos.Animaciones.SufijoMuerte` (Flor: "SinPetalos" tras atacar).
@@ -264,18 +273,59 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
 - **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
+- **Saltar (2026-12-22):** `Config.Saltar` {Habilitado, Alto, Margen, Separacion}; objetos `DialogoSaltar` y `DialogoSaltarTexto`. Pone `Linea` = total de líneas y usa el cierre normal (también marca `UnaVez`). No sale en la última línea.
 - **Arte:** `Herramientas/generar_ui_dialogo.py` (DialogoPanel, DialogoPlaca en `assets/sprites/DialogoUI`).
 
 ## Bestiario (2026-12-22, prueba en juego pendiente)
 - **Lógica:** `Menu_Bestiario` (enlazado en Menu Principal B > 6.7, antes del motor de menús); estado `Bestiario` en `MenuData`. Crea sus objetos al entrar y los borra al salir; estado en `Temporal.UI.Bestiario`.
-- **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, filas, posición, paso, caja de la previa), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
-- **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. Con más de Columnas × Filas entradas aparecen las flechas de página.
+- **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, posición, paso, caja de la previa, texto; las filas se calculan solas), `Desliz` (Arriba/Abajo = zona visible, Fundido, Suavizado, Inercia), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
+- **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. La celda nueva sale sola en la siguiente posición.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
-- **Ocultos ahora:** Meteoro, Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
+- **Deslizar (2026-12-22):** rejilla sin páginas que baja. Cada pieza de una celda lleva `Fila` (0, 1, 2…; -1 = no es de la rejilla; la celda también `Col`) y pertenece a `Grp_BestiarioFila`; el grupo 5 las mueve y las funde en los bordes. Con la ficha abierta la zona visible termina en `Ficha.Y`. Usa el `Escenario.Mapa.UmbralArrastre` del mapa.
+- **Vistas:** `Perfil.Progreso.BestiarioVisto.<Clave>` = 1 al abrir una ficha descubierta. Ver "Marca de nuevo".
+- **Ocultos ahora:** Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
 
 ## Muerte de jefe con piezas rotas (2026-12-22)
-- `Bosses.Muerte.Jefes.<Clave>.SufijoPiezaRota`: si `PiezasDestruidas` > 0, las animaciones de muerte usan `<nombre><sufijo>` (Nave: `PreDead_SinCanon`, `Dead_SinCanon`). Los `Restos` colgantes se borran al empezar a morir. Es un único sufijo por jefe: no distingue qué pieza falta si hay varias.
+- `Bosses.Muerte.Jefes.<Clave>.SufijoPiezaRota`: si `PiezasDestruidas` > 0, las animaciones de muerte usan `<nombre><sufijo>` (Tronco Aeronáutico: `PreDead_SinCanon`, `Dead_SinCanon`). Los `Restos` colgantes se borran al empezar a morir. Es un único sufijo por jefe: no distingue qué pieza falta si hay varias.
 
 ## Menú de Habilidades (2026-12-22)
 - Los orbes se crean desde `Datos.HabilidadesDB.<Id>` {PosX, PosY = centro sobre la balda, Icono}; ya no están en el layout. Habilidad nueva = entrada + animación en `IconoHabilidad`.
 - La ventana ocupa 16,864 688×400, el frente del mostrador (igual que Mejoras).
+
+## Avisos de esquina (2026-12-22, prueba en juego pendiente)
+- **Lógica:** `Interfaz_HUD` grupo 7. Cola `Temporal.UI.Avisos.Cola[N]`; se muestran de uno en uno con `AvisoIcono` (una animación por tipo). Lugar y tiempos en `ConfigGame.UI.Avisos`.
+- **Lanzar uno desde otro sistema:** `Avisos.Cola[Avisos.N] = "<Tipo>"` y `Avisos.N + 1`. Tipo nuevo = una animación con ese nombre en `AvisoIcono`.
+- **Bestiario:** cada `Intervalo` compara `Perfil.Progreso.Bestiario` con `Requeridas`. La primera pasada solo anota lo ya descubierto, sin avisar. Las entradas con `Oculto` 1 no avisan.
+
+## Mesa de cartas (2026-12-22, prueba en juego pendiente)
+- **Botín:** `TableroCartas` lo suelta cualquier élite (`Combate_Enemigos` 1.2.14, subevento de élite). Config en `ConfigGame.Combate.Colectables.DB.TableroCartas`: `Chance` (%, se multiplica por Suerte) y `MaxPorPartida`. Recogerlo suma `Temporal.UI.Mesa.Pendientes`.
+- **Mesa (`Interfaz_MesaCartas`):** fases Abrir > Reparto > Barajar > Elegir > Girar > Revelar > Cierre. Tiempos, cambios, arco y posiciones en `ConfigGame.UI.MesaCartas`.
+- **Sin lista propia de mejoras:** usa el generador, `CartaMejora`, el efecto y el cierre de la subida de nivel (`Temporal.UI.SubidaNivel.Fase` = "Mesa" y después "Confirmando"). Una mejora nueva añadida a la DB de mejoras sale también aquí. El número de cartas sale de `ConfigGame.UI.SubidaNivel.Tarjetas`.
+- **Orden al azar (solo aquí):** con `Mesa.Fase` = "Abrir", `Jugador_HabilidadesMejoras` 4.11-4.13 mezcla `Slots.Lista` antes de rellenar las cartas (incluida la de fusión). La subida de nivel normal mantiene habilidad, pasiva, instantánea.
+- **Prueba rápida:** `Chance` = 100.
+
+## Anuncios con recompensa (2026-12-22, DESACTIVADO)
+- **Interruptor:** `Datos.Anuncios.Habilitado` (0 ahora). Con 0 no se crean los botones ni se ofrece revivir.
+- **Lugares (`Datos.Anuncios.Lugares.<Id>`):** `Habilitado`, `MaxPorDia`, `MaxPorPartida` (0 = sin tope), `EsperaSegundos`, `Economia` + `Cantidad` (premio en `Perfil.Economia.<Economia>`; vacío = el premio lo da otro sistema). Hoy: `MenuMonedas` y `Revivir`.
+- **Lugar nuevo:** 1) entrada en `Lugares`; 2) botón en `MenuData` con campo `Anuncio` = Id y `Accion` = el propio menú, o `Temporal.Anuncios.Solicitud` = Id desde eventos; 3) si el premio no es economía, leer `Temporal.Anuncios.Estado` = "Completado" con `Temporal.Anuncios.Lugar` = Id (dura un fotograma).
+- **Proveedor:** `Datos.Anuncios.Proveedor` = "Simulado" (pantalla de prueba de `DuracionSimulada` s). Para anuncios reales: instalar la extensión AdMob, poner el App ID, y añadir en `Sistema_Anuncios` grupo 3 un evento hermano para "AdMob" que cargue y muestre el vídeo y ponga `Estado` en "Completado" solo al recibir la recompensa, o en "Fallido".
+- **Revivir:** `Interfaz_DerrotaVictoria` 0.5, estado `RevivirAnuncio`. Se ofrece cuando ya no quedan resurrecciones de la mejora Revivir y usa su misma reaparición.
+- **Guardado:** `Perfil.Anuncios.<Id>` {Dia, Usos, Ultimo}. Usa el reloj del dispositivo.
+
+## Campos opcionales en datos (2026-12-22)
+- En GDevelop un hijo de variable que no existe se lee como `0` (texto `"0"`), no como `""`. `Campo != ""` sobre un campo que falta sale VERDADERO.
+- Regla: antes de comparar un campo opcional, condición `VariableChildExists2(<entrada>, "Campo")`.
+- Comprobación: `python3 Herramientas/validar_campos_opcionales.py` (desde la raíz; debe decir `OK`).
+
+## Marca de "nuevo" (2026-12-22, prueba en juego pendiente)
+- **En un botón:** se publica `Temporal.UI.Novedades.Cuenta.<Accion del botón>` (> 0 = marca). `Interfaz_Indicadores` grupo 3 la dibuja en cualquier botón del menú principal con esa `Accion`; no hay que tocarlo para añadir otro menú. Hoy publican Bestiario (fichas sin ver), Mejoras (compras posibles) y Habilidades (desbloqueos posibles). Los tres se cuentan en `Interfaz_Indicadores` 3.1 y se dibujan en 3.2, después de las transiciones, cuando `Temporal.UI.Novedades.Menu` difiere del menú actual. Menú nuevo con marca = un evento más en 3.1. No contar desde los selectores (grupo B): corren antes del cambio de menú y la marca se queda puesta.
+- **En una celda:** la crea su propio menú (`MarcaNuevo` con `Clave` rellena) y la borra al salir o al ver la ficha. `Menu_Bestiario` grupos 2, 4 y 7 son el ejemplo.
+- **Ajustes:** `Datos.UI.Indicadores.Novedad` (posición en botón y celda, pulso). Arte: `Herramientas/generar_marca_nuevo.py`.
+
+## Aviso de poca vida y sacudida (2026-12-22, prueba en juego pendiente)
+- **Borde rojo:** `Efectos_Feedback` 5.5, ajustes en `ConfigGame.AudioCamara.Feedback.VidaBaja` (Ancho, Bandas, Color, OpacidadMax, Reposo, Fundido, Habilitado). Dibuja en `VFX_Vignette`. Umbral y ritmo son los del sonido de latido: `Sonido.VidaBaja.Umbral` e `Intervalos.Latido`.
+- **Sacudida:** `Perfil.Opciones.Sacudida` (1/0), botón en Opciones > General. Con 0 no arranca ninguna sacudida (todas pasan por el gestor de `Efectos_Feedback` 2).
+
+## Elegir enlazados sin origen (2026-12-22)
+- `Elegir los objetos enlazados a X` no filtra nada si no hay ningún X en escena, y un `Borrar` detrás borra TODAS las instancias. Antes hay que tener X elegido (Para cada objeto, colisión, Crear o una condición sobre X). Lo comprueba también `validar_campos_opcionales.py`.
+- `VFX_LuzUniversal`: no hace falta borrar la luz al borrar su dueño; `Efectos_Luces` limpia las huérfanas.

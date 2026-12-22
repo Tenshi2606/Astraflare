@@ -135,7 +135,7 @@ for bar in range(32):
     melody(T,bar,r,iv,rr,SC_MIN if r in (2,7,9) else SC_MAJ,60,82,lambda f,d: brass(f,d,1.3),0.5,pats=[[0,2,3,4,6],[0,1,3,4,6,7],[0,3,4,5,6],[2,3,4,6]])
     for beat in (0,2): T.put(brass(n2f(50+(r%12)+12),0.18,1.4),(bar*4+beat+2/3)*T.spb,g=0.38)     # hits de metales a contratiempo
     T.put(np.sin(2*np.pi*1760*tt(0.3))*env(len(tt(0.3)),0.002,0.02,5),bar*4*T.spb,wet=1,g=0.12)                                      # ping de radar
-finish(T,'MusicaBossNave',0.62)
+finish(T,'MusicaBossTroncoAeronautico',0.62)
 # ================= BOSS BROTE GUARDIAN: amenaza mayor (Mi menor, 120 BPM, pesado y epico)
 prog=['Em']*2+['C','D']+['Em']*2+['C','B7']
 prog=prog*4

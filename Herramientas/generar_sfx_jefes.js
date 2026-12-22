@@ -15,7 +15,7 @@ function save(name,x,peak){let m=0;for(const v of x)m=Math.max(m,Math.abs(v));co
  const b=Buffer.alloc(44+x.length*2);b.write('RIFF',0);b.writeUInt32LE(36+x.length*2,4);b.write('WAVEfmt ',8);b.writeUInt32LE(16,16);b.writeUInt16LE(1,20);b.writeUInt16LE(1,22);b.writeUInt32LE(SR,24);b.writeUInt32LE(SR*2,28);b.writeUInt16LE(2,32);b.writeUInt16LE(16,34);b.write('data',36);b.writeUInt32LE(x.length*2,40);
  x.forEach((v,i)=>b.writeInt16LE(Math.round(Math.max(-1,Math.min(1,v*g))*32767),44+i*2));fs.writeFileSync(path.join(out,name+'.wav'),b);console.log(name,(x.length/SR).toFixed(2)+'s')}
 
-// 1) Cañón grande de la Nave: estampido grave con chasquido y cola de energía
+// 1) Cañón grande del Tronco Aeronáutico: estampido grave con chasquido y cola de energía
 {const d=0.85;const n=N(d);
  const boom=mul(sweep(150,32,d,5),env(n,0.002,4.2));
  const punch=mul(sweep(420,90,0.14,8),env(N(0.14),0.0008,22));
@@ -23,7 +23,7 @@ function save(name,x,peak){let m=0;for(const v of x)m=Math.max(m,Math.abs(v));co
  const crack=mul(hp(noise(0.06),0.5),env(N(0.06),0.0003,60));
  const zap=mul(sweep(1800,300,0.25,6),env(N(0.25),0.001,14));
  save('sfx_canon_grande',sat(mix(d,[boom,1.3],[punch,0.9],[blast,1.0],[crack,0.6],[zap,0.18]),1.8),0.9)}
-// 2) Cañón pequeño de la Nave: disparo de energía corto
+// 2) Cañón pequeño del Tronco Aeronáutico: disparo de energía corto
 {const d=0.22;const n=N(d);
  const zap=mul(sweep(1400,260,d,7),env(n,0.001,18));
  const body=mul(sweep(300,110,d,6),env(n,0.001,20));

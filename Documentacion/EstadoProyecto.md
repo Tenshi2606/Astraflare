@@ -16,7 +16,7 @@ Ninguno por ahora.
 
 ## 2. Bugs potenciales pendientes de verificar
 
-### P1. Las migraciones de guardado v2 y v3 nunca se ejecutan
+### P1. Las migraciones de guardado v2 y v3 nunca se ejecutan — **Corregido en el archivo** (2026-12-22, `VersionActual` 1 → 3; falta prueba en el juego)
 - **Ubicación:** `Sistema_Guardado`, paso "6) Migraciones encadenadas".
 - **Evidencia en el archivo:**
   - `Guardado.Config.VersionActual = 1`.
@@ -89,7 +89,7 @@ Notas:
 ## 5. Mejoras técnicas recomendadas
 - **M1. Bandera de debug:** agrupar D1 a D6 bajo una sola condición (propuesta nueva: una variable global de debug que no exista hoy en el proyecto) o desactivar los grupos antes de publicar.
 - **M2. Comentarios de debug en `Game`:** actualizarlos para que digan lo que hacen los eventos (activos, +50 de daño).
-- **M3. Versión del formato de guardado:** decidir el valor correcto de `Guardado.Config.VersionActual` (relacionado con P1).
+- **M3. Versión del formato de guardado (hecho 2026-12-22: 3):** decidir el valor correcto de `Guardado.Config.VersionActual` (relacionado con P1).
 - **M4. Revisión de traducciones:** hecha 2026-12-11 (2 claves huérfanas borradas: `Btn_Idioma`, `UI_SiguienteNivel`).
 - **M5. Portugués:** añadido 2026-12-11 (`Textos.pt` + selector existente). Prueba en el juego pendiente; revisar textos largos en pt.
 - **M6. Habilidades nuevas, pendientes de Tenshi:** iconos de carta (copia del de Esferas), texturas placeholder (Espina, círculo de marcas), balance, no hay mejora de "daño de contacto" (solo sinergia de Cadencia), la Plaga no envenena jefes por contagio.
@@ -377,3 +377,71 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 3. Los iconos de Mejoras permanentes siguen colocados a mano en el layout; se puede hacer lo mismo que con las habilidades.
 4. El Bestiario y `Enemigos.DB` están separados porque `ConfigGame` es de la escena Game y el menú no lo ve: una criatura nueva necesita entrada en los dos sitios.
 - No hay bloques de eventos grandes duplicados entre los externos.
+
+### Mesa de cartas, avisos y base de anuncios (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Avisos:** icono de esquina con sonido al descubrir una entrada del Bestiario en partida.
+- **Bestiario y Mejoras:** tocar lo ya elegido cierra su ventana, igual que en Habilidades. El Bestiario ya no abre la primera ficha solo.
+- **Mesa de cartas:** 20 % por élite (× Suerte), 3 por partida como máximo. En Bosque los élites salen desde el tier 4. Al elegir se enseñan atenuadas las cartas descartadas.
+- **Anuncios:** base lista con `Datos.Anuncios.Habilitado` = 0 y proveedor simulado. AdMob NO está incluido: añade una dependencia al APK y necesita el App ID.
+- **Guardado:** campo nuevo opcional `Perfil.Anuncios`; `VersionActual` no cambia.
+- **Límite conocido:** el botón de anuncio del menú principal reaparece tras la espera al volver a entrar en Principal, no estando dentro.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (286 por idioma), diferencia estructural contra la versión anterior y montaje de las pantallas. Arte y sonidos generados (`Herramientas/generar_mesa_cartas.py`, `generar_sfx_mesa.py`), sustituibles sin tocar eventos.
+
+### Menús sin botones (2026-12-22) — corregido, falta prueba en juego
+- **Reportado por Tenshi:** menú principal, pausa e interfaces rotos. Introducido en la ronda de la mesa de cartas.
+- **Causa (verificada en el archivo y en `GDJS/Runtime/variable.ts` v5.6.250):** `Interfaz_MotorMenus` preguntaba `Botones[I].Anuncio != ""`; 40 de 42 botones no tienen ese campo, se lee `"0"`, la disponibilidad `"0"` vale 0 y se borraba cada botón.
+- **Corrección:** condición `VariableChildExists2` en el motor, en `Sistema_Anuncios` (petición) y en `StatExtra` (mismo patrón, sin efecto visible).
+
+### Luz del jugador en cinemáticas, Saltar, sacudida, "nuevo" y poca vida (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Bug corregido (reportado por Tenshi):** la luz del cuerpo se apagaba al entrar el jefe. `Combate_Generador` 5.8 elegía las luces enlazadas a `ProyectilesJugador` y las borraba; sin disparos en pantalla la elección no filtra y borraba todas (verificado en `linkedobjects.ts` v5.6.250). `Jugador.Luz.Activa` seguía en 1 y no se volvía a crear. Se quitó ese borrado: `Efectos_Luces` ya limpia las huérfanas.
+- **Bug potencial corregido (mismo patrón):** `Recompensas_Colectables` 5, borrado de hadas al acabar la partida.
+- **Bug potencial corregido:** `TableroCartas` tenía configuración de luz pero no estaba en `Grp_ConLuz` ni `Grp_PerfilLuzColectable`, así que no brillaba.
+- **Nuevo:** botón Saltar en diálogos, opción Sacudida, marca de "nuevo" en Bestiario y borde rojo de poca vida (el sonido de latido ya existía). Recetas en Arquitectura.
+- **Guardado:** campos nuevos opcionales `Perfil.Opciones.Sacudida` y `Perfil.Progreso.BestiarioVisto`; `VersionActual` no cambia. En partidas existentes, lo ya descubierto sale como "nuevo" hasta abrir su ficha.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (289 por idioma), diferencia estructural y montaje de pantallas. El validador nuevo marca los dos casos de luz en la versión anterior y ninguno en esta.
+
+### Bestiario como lista deslizable (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Cambio:** las celdas en rejilla con páginas pasan a una fila por criatura (miniatura, nombre y bajas), una debajo de otra, que se desliza con el dedo. Tocar abre o cierra la ficha como antes, ahora al soltar y solo si no se ha deslizado. Al abrirla, la lista se mueve lo justo para dejar visible la fila tocada.
+- **Eliminado por quedar sin uso:** botones y textos `Btn_PagAnterior`/`Btn_PagSiguiente`, `Datos.Bestiario.Rejilla` y las variables de página. El guardado no cambia.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (287 por idioma), diferencia estructural y montaje.
+
+### Bestiario en rejilla deslizable y aviso de compra (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Cambio pedido por Tenshi:** vuelve la rejilla de 3 columnas (celdas como antes), que ahora baja deslizando cuando no caben las filas. La lista de una columna queda descartada.
+- **Calidad de vida:** "!" en los botones Mejoras y Habilidades cuando hay algo que se puede comprar o desbloquear. El coste de mejoras sigue saliendo de `Menu_SelectorMejoras` grupo 1.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos, validador de campos opcionales y montaje de la rejilla.
+
+### Tronco Aeronáutico (antes Nave), ataques reutilizables y Meteoro en el Bestiario (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Ataques:** Barrido, Círculos, Abanico y Embestida pasan a primitivas por datos en `Combate_Bosses`; disparo pasivo, reposición, agotamiento y pesos contextuales se activan por datos en cualquier jefe. Desaparece el grupo "Nave IA Completa" y `Pools.Bonus`. Mismos valores de daño, tiempos y pesos.
+- **Única diferencia de comportamiento:** si se rompe el cañón durante Círculos o Abanico, el jefe descansa su `Recuperacion` (1,2 s / 0,8 s) como el resto de primitivas; antes volvía sin ella.
+- **Nombre:** `Nave` → `TroncoAeronautico` en objeto, claves, textos, recursos, carpetas y generadores. Las entradas anteriores de este documento conservan el nombre antiguo. El guardado traduce las claves viejas al cargar.
+- **Barra de jefe:** `TextoNombreBoss` ensanchado de 480 a 560 px (el nombre mide 491 px y se partía en dos líneas).
+- **Bestiario:** Meteoro visible (10 bajas para descubrirlo; solo sale en el combate del Tronco desde la fase 2).
+- **Límite conocido:** `Temporal.Combate.Boss` (slots, primitiva actual) admite un solo jefe a la vez, igual que antes.
+
+### Guardado del Bestiario y repaso de sistemas nuevos (2026-12-22) — prueba en GDevelop/Android pendiente
+**Corregido**
+- **Lo desbloqueado en el Bestiario se perdía (reportado por Tenshi).** Las bajas (`Combate_Enemigos` 1.2.14 y dorado, `Combate_Generador` 5.10.7) suben `Perfil.Progreso.Bestiario` sin pedir guardado; solo se escribía al entrar en Pausa, al recoger un fragmento o al terminar la partida. Cerrar el juego o la vista previa antes perdía las bajas, aunque el aviso ya hubiera salido. Ahora descubrir una criatura guarda al momento y las bajas se guardan cada 5 s.
+- **Al minimizar en Android** la pausa automática pide el guardado en el siguiente fotograma, que puede no llegar si se cierra la app. El autoguardado reduce la pérdida del Bestiario a 5 s como mucho.
+- **P1:** las migraciones estaban apagadas por la versión 1. Las partidas actuales pasan a la 3 al abrirse, con copia `MiProgreso_Backup_Migrado_v1`. Un proyecto anterior a este cambio no escribirá sobre una partida ya migrada (protección "Downgrade").
+- **Victoria (bug potencial):** en `Interfaz_DerrotaVictoria` 6.7 "Disparar una vez" iba antes de dos condiciones; si una fallaba en ese fotograma, la victoria podía no salir. Pasa a ser la última.
+- **Universo recordado:** entrar al mapa cambiaba `Perfil.Universos.EnMapa` sin guardarlo.
+
+**Revisado sin fallos:** carga de todos los campos de `Perfil`, traducción de `Nave`, opciones, idioma, compras, diálogos `UnaVez`, límites de anuncios, marcas de "nuevo" y mesa de cartas (lectura de eventos y validadores; no en el motor).
+
+**Pendiente de decidir o hacer**
+- Salir desde Pausa (o cerrar la app a mitad de partida) descarta las monedas de esa partida: solo se suman en Derrota o Victoria.
+- `properties.version` sigue en 0.0.1 (es la que muestra el juego).
+- Antes de publicar: quitar los atajos D1 a D6.
+
+### Bestiario que no se conserva y orden de la mesa de cartas (2026-12-22)
+- **Bestiario, corregido (falta prueba en juego):** Tenshi vio en el guardado que `BestiarioVisto` se conserva y `Bestiario` no. Los dos se escriben juntos; solo se diferencian al cargar: `BestiarioVisto` pone un 1 fijo y `Bestiario` leía `floor(Guardado.Iter.Hijo)`. `Iter.Hijo` está declarada como estructura y era el único dato del proyecto leído así como número. Las bajas volvían a 0 al abrir y el siguiente guardado dejaba el 0 escrito.
+  - Ahora se lee por su ruta (`Guardado.Carga.Progreso.Bestiario[Id]`, `Sistema_Guardado` 1.3.21.20). Mismo cambio en la migración antigua de audio (1.3.18.2).
+  - **Inferido, no demostrado:** en el código de GDevelop v5.6.250 leído no aparece el punto exacto que da 0. La simulación con sus bibliotecas no genera el código de las expresiones, por eso no lo reproducía.
+  - `probar_guardado.py` trata ese caso como 0: el proyecto anterior falla y el actual pasa.
+- **Avisos de la consola, sin tocar:** `Unknown easing identifier: 0`, `Unable to find texture for resource ""` y la fuente `assets\8BitOperatorPlus8Regular.fnt` no encontrada (se usa la de defecto).
+- **Mesa de cartas, corregido (falta prueba en juego):** la mezcla era solo visual; al voltear se leía `Slots.Lista` por hueco, siempre habilidad, pasiva, instantánea. Ahora la lista se mezcla al abrir la mesa (`Jugador_HabilidadesMejoras` 4.11-4.13). La subida de nivel normal no cambia.
+
+### Marca de pendiente que no se quitaba del menú (2026-12-22) — corregido, falta prueba en juego
+- **Causa (reportado por Tenshi, leída en los eventos):** Bestiario, Habilidades y Mejoras contaban en el grupo B, antes de "Aplicacion de Transiciones" (grupo C). En el fotograma del cambio de menú el botón nuevo se marcaba con el dato del menú anterior y `Novedades.Menu` se actualizaba al final, así que no se volvía a contar hasta reiniciar la escena.
+- **Cambio:** los tres conteos pasan sin modificar sus instrucciones a `Interfaz_Indicadores` 3.1; el dibujo queda en 3.2.
+- **Comportamiento que se mantiene:** la marca del Bestiario sigue mientras quede alguna ficha descubierta sin abrir.
