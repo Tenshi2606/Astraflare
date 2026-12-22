@@ -318,7 +318,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Comprobación: `python3 Herramientas/validar_campos_opcionales.py` (desde la raíz; debe decir `OK`).
 
 ## Marca de "nuevo" (2026-12-22, prueba en juego pendiente)
-- **En un botón:** el sistema dueño publica `Temporal.UI.Novedades.Cuenta.<Accion del botón>` (> 0 = marca). `Interfaz_Indicadores` grupo 3 la dibuja en cualquier botón del menú principal con esa `Accion`; no hay que tocarlo para añadir otro menú. Hoy publican Bestiario (fichas sin ver), Mejoras (compras posibles) y Habilidades (desbloqueos posibles). Cada dueño cuenta cuando `Temporal.UI.Novedades.Menu` difiere del menú actual; `Interfaz_Indicadores` lo actualiza al final, así que un dueño nuevo debe enlazarse antes que él.
+- **En un botón:** se publica `Temporal.UI.Novedades.Cuenta.<Accion del botón>` (> 0 = marca). `Interfaz_Indicadores` grupo 3 la dibuja en cualquier botón del menú principal con esa `Accion`; no hay que tocarlo para añadir otro menú. Hoy publican Bestiario (fichas sin ver), Mejoras (compras posibles) y Habilidades (desbloqueos posibles). Los tres se cuentan en `Interfaz_Indicadores` 3.1 y se dibujan en 3.2, después de las transiciones, cuando `Temporal.UI.Novedades.Menu` difiere del menú actual. Menú nuevo con marca = un evento más en 3.1. No contar desde los selectores (grupo B): corren antes del cambio de menú y la marca se queda puesta.
 - **En una celda:** la crea su propio menú (`MarcaNuevo` con `Clave` rellena) y la borra al salir o al ver la ficha. `Menu_Bestiario` grupos 2, 4 y 7 son el ejemplo.
 - **Ajustes:** `Datos.UI.Indicadores.Novedad` (posición en botón y celda, pulso). Arte: `Herramientas/generar_marca_nuevo.py`.
 

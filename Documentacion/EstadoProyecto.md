@@ -440,3 +440,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
   - `probar_guardado.py` trata ese caso como 0: el proyecto anterior falla y el actual pasa.
 - **Avisos de la consola, sin tocar:** `Unknown easing identifier: 0`, `Unable to find texture for resource ""` y la fuente `assets\8BitOperatorPlus8Regular.fnt` no encontrada (se usa la de defecto).
 - **Mesa de cartas, corregido (falta prueba en juego):** la mezcla era solo visual; al voltear se leía `Slots.Lista` por hueco, siempre habilidad, pasiva, instantánea. Ahora la lista se mezcla al abrir la mesa (`Jugador_HabilidadesMejoras` 4.11-4.13). La subida de nivel normal no cambia.
+
+### Marca de pendiente que no se quitaba del menú (2026-12-22) — corregido, falta prueba en juego
+- **Causa (reportado por Tenshi, leída en los eventos):** Bestiario, Habilidades y Mejoras contaban en el grupo B, antes de "Aplicacion de Transiciones" (grupo C). En el fotograma del cambio de menú el botón nuevo se marcaba con el dato del menú anterior y `Novedades.Menu` se actualizaba al final, así que no se volvía a contar hasta reiniciar la escena.
+- **Cambio:** los tres conteos pasan sin modificar sus instrucciones a `Interfaz_Indicadores` 3.1; el dibujo queda en 3.2.
+- **Comportamiento que se mantiene:** la marca del Bestiario sigue mientras quede alguna ficha descubierta sin abrir.

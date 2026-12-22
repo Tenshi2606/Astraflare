@@ -200688,149 +200688,6 @@
                 }
               ],
               "parameters": []
-            },
-            {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 109,
-                "g": 230,
-                "r": 255,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "Marca \"!\" en el boton Habilidades: hay alguna que se puede desbloquear con lo que tienes."
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Menu",
-                    "!=",
-                    "Temporal.Partida.Flujo.MenuEstado"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Cuenta.Habilidades",
-                    "=",
-                    "0"
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
-                  "iterableVariableName": "Datos.HabilidadesDB",
-                  "valueIteratorVariableName": "Temporal.UI.Novedades.Hab",
-                  "keyIteratorVariableName": "Temporal.UI.Novedades.HabId",
-                  "conditions": [],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Perfil.Progreso.Habilidades[Temporal.UI.Novedades.HabId].Desbloqueada",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.UI.Novedades.Hab.DesbloqueadaInicial",
-                            "=",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetStringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.UI.Novedades.Frag",
-                            "=",
-                            "Datos.Fragmentos.Defecto"
-                          ]
-                        }
-                      ],
-                      "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "VariableChildExists2"
-                              },
-                              "parameters": [
-                                "Datos.HabilidadesDB[Temporal.UI.Novedades.HabId]",
-                                "\"FragmentoCosto\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetStringVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Novedades.Frag",
-                                "=",
-                                "Temporal.UI.Novedades.Hab.FragmentoCosto"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Perfil.Economia[Datos.Fragmentos.DB[Temporal.UI.Novedades.Frag].Inventario]",
-                                ">=",
-                                "Temporal.UI.Novedades.Hab.CostoDesbloqueo"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Novedades.Cuenta.Habilidades",
-                                "+",
-                                "1"
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
             }
           ],
           "parameters": []
@@ -208096,94 +207953,6 @@
                             "Temporal.UI.MejorasPermanentes.Costos[Temporal.UI.MejorasPermanentes.IdMejoraTmp]",
                             "=",
                             "floor(Datos.MejorasPermanentes.DB[Temporal.UI.MejorasPermanentes.IdMejoraTmp].CostoBase * pow(Datos.MejorasPermanentes.DB[Temporal.UI.MejorasPermanentes.IdMejoraTmp].MultiplicadorCosto, Perfil.Progreso.Mejoras[Temporal.UI.MejorasPermanentes.IdMejoraTmp].NivelActual))"
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Marca \"!\" en el boton Mejoras: cuantas mejoras se pueden comprar ahora (Interfaz_Indicadores la dibuja)."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Novedades.Menu",
-                        "!=",
-                        "Temporal.Partida.Flujo.MenuEstado"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Novedades.Cuenta.Mejoras",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
-                      "iterableVariableName": "Datos.MejorasPermanentes.DB",
-                      "valueIteratorVariableName": "Temporal.UI.Novedades.Mej",
-                      "keyIteratorVariableName": "Temporal.UI.Novedades.MejId",
-                      "conditions": [],
-                      "actions": [],
-                      "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Perfil.Progreso.Mejoras[Temporal.UI.Novedades.MejId].NivelActual",
-                                "<",
-                                "Temporal.UI.Novedades.Mej.NivelMaximo"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Perfil.Economia.MonedasTotales",
-                                ">=",
-                                "Temporal.UI.MejorasPermanentes.Costos[Temporal.UI.Novedades.MejId]"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.UI.Novedades.Cuenta.Mejoras",
-                                "+",
-                                "1"
-                              ]
-                            }
                           ]
                         }
                       ]
@@ -229314,7 +229083,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "3) Marca de \"nuevo\" en botones",
+          "name": "3) Marcas de pendiente en botones",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -229331,140 +229100,477 @@
               "comment": "Cualquier boton del menu: el sistema duenio publica Temporal.UI.Novedades.Cuenta.<Accion del boton> (> 0 = marca). Las marcas de las celdas llevan Clave y las crea su propio menu. Posicion y pulso en Datos.UI.Indicadores.Novedad."
             },
             {
-              "type": "BuiltinCommonInstructions::ForEach",
-              "object": "BotonFondo",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberObjectVariable"
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "Interaccion.Marca",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringObjectVariable"
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "Interaccion.Destino",
-                    "!=",
-                    "Temporal.Partida.Flujo.MenuEstado"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "VariableChildExists2"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Cuenta",
-                    "BotonFondo.Interaccion.Destino"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Cuenta[BotonFondo.Interaccion.Destino]",
-                    ">",
-                    "0"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberObjectVariable"
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "Interaccion.Marca",
-                    "=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "MarcaNuevo",
-                    "0",
-                    "0",
-                    "Temporal.UI.Menu.Capa"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "MarcaNuevo",
-                    "=",
-                    "11"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "LinkedObjects::LinkObjects"
-                  },
-                  "parameters": [
-                    "",
-                    "BotonFondo",
-                    "MarcaNuevo"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::ForEach",
-              "object": "MarcaNuevo",
-              "conditions": [],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ScalableCapability::ScalableBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "MarcaNuevo",
-                    "Scale",
-                    "=",
-                    "1 + Datos.UI.Indicadores.Novedad.Pulso * (0.5 + 0.5 * sin(TimeFromStart() * Datos.UI.Indicadores.PulsoVel))"
-                  ]
-                }
-              ],
+              "type": "BuiltinCommonInstructions::Group",
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "3.1) Contar lo pendiente (una vez por cambio de menu)",
+              "source": "",
               "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Debe ir despues de \"Aplicacion de Transiciones\": si se cuenta antes, el boton nuevo se marca con el dato del menu anterior y la marca no se quita. Menu nuevo con marca = un evento aqui que publique Temporal.UI.Novedades.Cuenta.<Accion>.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Habilidades: cuantas se pueden desbloquear con los fragmentos que tienes.",
+                  "comment2": ""
+                },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
                       "type": {
-                        "value": "StringObjectVariable"
+                        "value": "StringVariable"
                       },
                       "parameters": [
-                        "MarcaNuevo",
-                        "Clave",
-                        "=",
-                        "\"\""
+                        "Temporal.UI.Novedades.Menu",
+                        "!=",
+                        "Temporal.Partida.Flujo.MenuEstado"
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "LinkedObjects::PickObjectsLinkedTo"
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta.Habilidades",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.HabilidadesDB",
+                      "valueIteratorVariableName": "Temporal.UI.Novedades.Hab",
+                      "keyIteratorVariableName": "Temporal.UI.Novedades.HabId",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.Habilidades[Temporal.UI.Novedades.HabId].Desbloqueada",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Novedades.Hab.DesbloqueadaInicial",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Novedades.Frag",
+                                "=",
+                                "Datos.Fragmentos.Defecto"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2"
+                                  },
+                                  "parameters": [
+                                    "Datos.HabilidadesDB[Temporal.UI.Novedades.HabId]",
+                                    "\"FragmentoCosto\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Novedades.Frag",
+                                    "=",
+                                    "Temporal.UI.Novedades.Hab.FragmentoCosto"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Economia[Datos.Fragmentos.DB[Temporal.UI.Novedades.Frag].Inventario]",
+                                    ">=",
+                                    "Temporal.UI.Novedades.Hab.CostoDesbloqueo"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Novedades.Cuenta.Habilidades",
+                                    "+",
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Mejoras: cuantas se pueden comprar (Costos lo calcula Menu_SelectorMejoras).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Menu",
+                        "!=",
+                        "Temporal.Partida.Flujo.MenuEstado"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta.Mejoras",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.MejorasPermanentes.DB",
+                      "valueIteratorVariableName": "Temporal.UI.Novedades.Mej",
+                      "keyIteratorVariableName": "Temporal.UI.Novedades.MejId",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.Mejoras[Temporal.UI.Novedades.MejId].NivelActual",
+                                "<",
+                                "Temporal.UI.Novedades.Mej.NivelMaximo"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Perfil.Economia.MonedasTotales",
+                                ">=",
+                                "Temporal.UI.MejorasPermanentes.Costos[Temporal.UI.Novedades.MejId]"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Novedades.Cuenta.Mejoras",
+                                "+",
+                                "1"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Bestiario: criaturas descubiertas cuya ficha no se ha abierto.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Menu",
+                        "!=",
+                        "Temporal.Partida.Flujo.MenuEstado"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta.Bestiario",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Bestiario.Lista",
+                      "valueIteratorVariableName": "Temporal.UI.Novedades.It",
+                      "keyIteratorVariableName": "Temporal.UI.Novedades.Idx",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Novedades.It.Oculto",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.Bestiario[Temporal.UI.Novedades.It.Clave]",
+                                ">=",
+                                "Temporal.UI.Novedades.It.Requeridas"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Progreso.BestiarioVisto[Temporal.UI.Novedades.It.Clave]",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Novedades.Cuenta.Bestiario",
+                                "+",
+                                "1"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Group",
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "3.2) Dibujar las marcas",
+              "source": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "BotonFondo",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "BotonFondo",
+                        "Interaccion.Marca",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "BotonFondo",
+                        "Interaccion.Destino",
+                        "!=",
+                        "Temporal.Partida.Flujo.MenuEstado"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta",
+                        "BotonFondo.Interaccion.Destino"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta[BotonFondo.Interaccion.Destino]",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "BotonFondo",
+                        "Interaccion.Marca",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "MarcaNuevo",
+                        "0",
+                        "0",
+                        "Temporal.UI.Menu.Capa"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "=",
+                        "11"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "LinkedObjects::LinkObjects"
                       },
                       "parameters": [
                         "",
                         "BotonFondo",
+                        "MarcaNuevo"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "MarcaNuevo",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ScalableCapability::ScalableBehavior::SetValue"
+                      },
+                      "parameters": [
                         "MarcaNuevo",
-                        ""
+                        "Scale",
+                        "=",
+                        "1 + Datos.UI.Indicadores.Novedad.Pulso * (0.5 + 0.5 * sin(TimeFromStart() * Datos.UI.Indicadores.PulsoVel))"
                       ]
                     }
                   ],
@@ -229474,59 +229580,91 @@
                       "conditions": [
                         {
                           "type": {
-                            "value": "PickedInstancesCount"
+                            "value": "StringObjectVariable"
                           },
                           "parameters": [
-                            "BotonFondo",
+                            "MarcaNuevo",
+                            "Clave",
                             "=",
-                            "0"
+                            "\"\""
                           ]
                         }
                       ],
                       "actions": [
                         {
                           "type": {
-                            "value": "Delete"
+                            "value": "LinkedObjects::PickObjectsLinkedTo"
                           },
                           "parameters": [
+                            "",
+                            "BotonFondo",
                             "MarcaNuevo",
                             ""
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "PickedInstancesCount"
-                          },
-                          "parameters": [
-                            "BotonFondo",
-                            ">",
-                            "0"
-                          ]
-                        }
                       ],
-                      "actions": [
+                      "events": [
                         {
-                          "type": {
-                            "value": "SetXY"
-                          },
-                          "parameters": [
-                            "MarcaNuevo",
-                            "=",
-                            "BotonFondo.X() + BotonFondo.Width() + Datos.UI.Indicadores.Novedad.BotonX",
-                            "=",
-                            "BotonFondo.Y() + Datos.UI.Indicadores.Novedad.BotonY"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "PickedInstancesCount"
+                              },
+                              "parameters": [
+                                "BotonFondo",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "Delete"
+                              },
+                              "parameters": [
+                                "MarcaNuevo",
+                                ""
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "PickedInstancesCount"
+                              },
+                              "parameters": [
+                                "BotonFondo",
+                                ">",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetXY"
+                              },
+                              "parameters": [
+                                "MarcaNuevo",
+                                "=",
+                                "BotonFondo.X() + BotonFondo.Width() + Datos.UI.Indicadores.Novedad.BotonX",
+                                "=",
+                                "BotonFondo.Y() + Datos.UI.Indicadores.Novedad.BotonY"
+                              ]
+                            }
                           ]
                         }
                       ]
                     }
                   ]
                 }
-              ]
+              ],
+              "parameters": []
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -258377,104 +258515,6 @@
                       "parameters": [
                         "MarcaNuevo",
                         ""
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "name": "7) Cuenta de fichas nuevas (la marca la dibuja Interfaz_Indicadores)",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Menu",
-                    "!=",
-                    "Temporal.Partida.Flujo.MenuEstado"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Novedades.Cuenta.Bestiario",
-                    "=",
-                    "0"
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
-                  "iterableVariableName": "Datos.Bestiario.Lista",
-                  "valueIteratorVariableName": "Temporal.UI.Novedades.It",
-                  "keyIteratorVariableName": "Temporal.UI.Novedades.Idx",
-                  "conditions": [],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.UI.Novedades.It.Oculto",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Perfil.Progreso.Bestiario[Temporal.UI.Novedades.It.Clave]",
-                            ">=",
-                            "Temporal.UI.Novedades.It.Requeridas"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Perfil.Progreso.BestiarioVisto[Temporal.UI.Novedades.It.Clave]",
-                            "=",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.UI.Novedades.Cuenta.Bestiario",
-                            "+",
-                            "1"
-                          ]
-                        }
                       ]
                     }
                   ]
