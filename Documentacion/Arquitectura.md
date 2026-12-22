@@ -266,3 +266,16 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
 - **Arte:** `Herramientas/generar_ui_dialogo.py` (DialogoPanel, DialogoPlaca en `assets/sprites/DialogoUI`).
 
+## Bestiario (2026-12-22, prueba en juego pendiente)
+- **Lógica:** `Menu_Bestiario` (enlazado en Menu Principal B > 6.7, antes del motor de menús); estado `Bestiario` en `MenuData`. Crea sus objetos al entrar y los borra al salir; estado en `Temporal.UI.Bestiario`.
+- **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, filas, posición, paso, caja de la previa), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
+- **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. Con más de Columnas × Filas entradas aparecen las flechas de página.
+- **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
+- **Ocultos ahora:** Meteoro, Gravitator, Phantasma y Hexaptero_Zafiro (solo salen en `Test`). Al usarlos en un nivel, `Oculto` = 0.
+
+## Muerte de jefe con piezas rotas (2026-12-22)
+- `Bosses.Muerte.Jefes.<Clave>.SufijoPiezaRota`: si `PiezasDestruidas` > 0, las animaciones de muerte usan `<nombre><sufijo>` (Nave: `PreDead_SinCanon`, `Dead_SinCanon`). Los `Restos` colgantes se borran al empezar a morir. Es un único sufijo por jefe: no distingue qué pieza falta si hay varias.
+
+## Menú de Habilidades (2026-12-22)
+- Los orbes se crean desde `Datos.HabilidadesDB.<Id>` {PosX, PosY = centro sobre la balda, Icono}; ya no están en el layout. Habilidad nueva = entrada + animación en `IconoHabilidad`.
+- La ventana ocupa 16,864 688×400, el frente del mostrador (igual que Mejoras).

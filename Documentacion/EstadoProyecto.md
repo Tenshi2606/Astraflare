@@ -363,3 +363,17 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Validado sin jugar: JSON, firmas, paridad de textos y el bloque JS con un motor simulado (10 frases). No verificado: medida de texto en el motor real, latencia de audio en Android.
 - Sugerencias sin aplicar: `UnaVez` = 1 en los diálogos de jefe definitivos (con 0 se repiten en cada intento) y botón "Saltar" para conversaciones largas.
 
+### Bestiario, muerte de la Nave y menú de Habilidades (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Nave (causa verificada en los sprites):** los fotogramas PreDead y Dead llevan pintado el cañón intacto. `Herramientas/generar_nave_muerte_sin_canon.py` crea las 13 variantes con el cañón destruido; se eligen por `SufijoPiezaRota`.
+- **Bestiario:** 10 entradas visibles y 4 ocultas (ver Arquitectura). Campo de guardado nuevo y opcional `Perfil.Progreso.Bestiario`; `VersionActual` no cambia. Empieza a contar desde esta versión.
+- **Guardado al pausar:** entrar en Pausa pide guardado. Antes solo se guardaba al terminar, y salir desde la pausa y cerrar el juego habría perdido las bajas.
+- **Habilidades:** `Tienda.png` editada con `Herramientas/editar_tienda_mostrador.py` (se quita una balda de cada estantería y el mostrador sube 58 px de imagen, 169 px en pantalla). Ventana, textos, botón, orbes y contador de fragmentos recolocados.
+- **Otras mejoras:** ortografía en 14 textos en español; la versión se oculta donde la ventana llega a la esquina (Habilidades, Mejoras, Bestiario); quitados los recursos `Nave.png` y `Cañon .png` (sin archivo ni uso); los 8 fotogramas del Hexáptero Esmeralda pasan de la raíz a su carpeta.
+- **Validado sin jugar:** JSON, referencias, número de parámetros, paridad de textos (277 por idioma), ancho de los textos en los tres idiomas y montaje de ambas pantallas con los datos reales.
+
+**Revisión de escalabilidad (sin aplicar, por prioridad)**
+1. `Abismo` repite enteras las listas `Enemigos` y `Patrones` de `Bosque` (iguales hoy): cada ajuste de Bosque hay que hacerlo dos veces. Propuesta: campo `HeredaDe` resuelto al cargar.
+2. Los ataques de la Nave siguen siendo propios (unas 290 líneas del volcado de `Combate_Bosses`, el externo más grande). Propuesta: pasarlos a las primitivas que ya usa el Brote, de uno en uno.
+3. Los iconos de Mejoras permanentes siguen colocados a mano en el layout; se puede hacer lo mismo que con las habilidades.
+4. El Bestiario y `Enemigos.DB` están separados porque `ConfigGame` es de la escena Game y el menú no lo ve: una criatura nueva necesita entrada en los dos sitios.
+- No hay bloques de eventos grandes duplicados entre los externos.
