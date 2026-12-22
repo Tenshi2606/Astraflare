@@ -404,3 +404,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Cambio:** las celdas en rejilla con páginas pasan a una fila por criatura (miniatura, nombre y bajas), una debajo de otra, que se desliza con el dedo. Tocar abre o cierra la ficha como antes, ahora al soltar y solo si no se ha deslizado. Al abrirla, la lista se mueve lo justo para dejar visible la fila tocada.
 - **Eliminado por quedar sin uso:** botones y textos `Btn_PagAnterior`/`Btn_PagSiguiente`, `Datos.Bestiario.Rejilla` y las variables de página. El guardado no cambia.
 - **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (287 por idioma), diferencia estructural y montaje.
+
+### Bestiario en rejilla deslizable y aviso de compra (2026-12-22) — prueba en GDevelop/Android pendiente
+- **Cambio pedido por Tenshi:** vuelve la rejilla de 3 columnas (celdas como antes), que ahora baja deslizando cuando no caben las filas. La lista de una columna queda descartada.
+- **Calidad de vida:** "!" en los botones Mejoras y Habilidades cuando hay algo que se puede comprar o desbloquear. El coste de mejoras sigue saliendo de `Menu_SelectorMejoras` grupo 1.
+- **Validado sin jugar:** JSON, referencias, firmas, paridad de textos, validador de campos opcionales y montaje de la rejilla.
