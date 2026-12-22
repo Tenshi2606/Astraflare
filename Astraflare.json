@@ -4726,6 +4726,70 @@
         "name": "503 sin título_20261206173156.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Idle_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Idle_0.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Idle_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Idle_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Idle_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Idle_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Dead_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Dead_0.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Dead_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Dead_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Dead_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Dead_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Dead_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Dead_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Hexaptero_Zafiro/Hexaptero_Zafiro_Dead_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Hexaptero_Zafiro_Dead_4.png",
+        "smoothed": false,
+        "userAdded": true
       }
     ]
   },
@@ -17518,6 +17582,49 @@
                               "value": 1
                             }
                           ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "3cb1b7cd-9401-4acf-abce-2eaa611cef81",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "LimitePantalla",
+                              "persistentUuid": "a260f6a2-4882-49e9-9a99-32fe017c177c",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "NombreObjeto",
+                              "persistentUuid": "af2c3b53-3386-4704-8655-1da27a1af8c5",
+                              "type": "string",
+                              "value": "Hexaptero_Zafiro"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "d4343970-9d20-45c2-b8a4-16490b602c89",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "persistentUuid": "8ed5e579-b1a9-4d76-9842-995f6067e047",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "9cc44e45-17c4-4308-85dc-e57b5e0f966a",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "bff6d15f-6da5-491b-ae83-d1073c2b6a75",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
                         }
                       ]
                     },
@@ -17815,6 +17922,68 @@
                               "persistentUuid": "da2c308a-bdca-44ae-a710-13f4180acc1e",
                               "type": "number",
                               "value": 2
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "6e834c43-4bb6-48ae-a747-e6903ab56859",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "cd13ad1d-88c9-4e09-b741-e70f38ef6215",
+                              "type": "string",
+                              "value": "BandadaZafiro"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "f5033ad6-7004-483e-8460-f5610774cb89",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "f511ab6d-4a75-4fc2-9291-738ca128825c",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "0e73a51b-d1c0-49ef-b157-0f98c00b5284",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "4071c67f-6c7d-423b-81ca-b6d1822eb7cf",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombrePatron",
+                              "persistentUuid": "f6621899-eb3c-4eb9-936c-c4a8e76e2881",
+                              "type": "string",
+                              "value": "BandadaZafiroLateral"
+                            },
+                            {
+                              "name": "Peso",
+                              "persistentUuid": "b76e2e0f-b3dd-494b-8ee4-7ee24d596cff",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "persistentUuid": "ddc63fc3-33b9-4c1c-85d1-6fa5aa346185",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "persistentUuid": "0739c6a6-ff9b-4f29-98a1-d93cfb76d7a3",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         }
@@ -18188,7 +18357,7 @@
                           "name": "MaxLuces",
                           "persistentUuid": "f1d8115f-3062-48d6-9e8c-e3cbcc799752",
                           "type": "number",
-                          "value": 0
+                          "value": 40
                         }
                       ]
                     },
@@ -18213,7 +18382,7 @@
                           "name": "MaxLuces",
                           "persistentUuid": "c57e665a-a854-4c50-8c85-2c8b03235efb",
                           "type": "number",
-                          "value": 45
+                          "value": 80
                         }
                       ]
                     },
@@ -18238,7 +18407,7 @@
                           "name": "MaxLuces",
                           "persistentUuid": "1d0a63c9-b0ea-426e-bc48-7e1a78577811",
                           "type": "number",
-                          "value": 90
+                          "value": 140
                         }
                       ]
                     },
@@ -18263,7 +18432,7 @@
                           "name": "MaxLuces",
                           "persistentUuid": "a8a07da9-d702-4999-9201-2b3b3665785c",
                           "type": "number",
-                          "value": 150
+                          "value": 220
                         }
                       ]
                     }
@@ -27654,6 +27823,18 @@
                           "value": 1
                         },
                         {
+                          "name": "AnclaX",
+                          "persistentUuid": "0334d119-6803-4cd2-811c-39fda3e8b4ac",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "AnclaY",
+                          "persistentUuid": "505e088c-c32b-4a3a-a64e-84535428388b",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Dist",
                           "persistentUuid": "6fe2193f-f6c7-4d3c-a838-6e98a63e5594",
                           "type": "number",
@@ -27666,8 +27847,26 @@
                           "value": 1
                         },
                         {
+                          "name": "MedX",
+                          "persistentUuid": "6e1918e8-b824-4621-90be-4745e5ca34df",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "MedY",
+                          "persistentUuid": "ec61cc04-1460-4d9a-b720-da1ed635ee10",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Toques",
                           "persistentUuid": "63a077c2-ee6b-461e-b345-dd03d658edd9",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ToquesPrev",
+                          "persistentUuid": "579b422f-dc79-4af7-af94-a6722013c601",
                           "type": "number",
                           "value": 0
                         },
@@ -38375,6 +38574,9 @@
               "name": "Hexaptero_Esmeralda"
             },
             {
+              "name": "Hexaptero_Zafiro"
+            },
+            {
               "name": "Meteoro"
             },
             {
@@ -38658,6 +38860,9 @@
           "objects": [
             {
               "name": "Hexaptero_Esmeralda"
+            },
+            {
+              "name": "Hexaptero_Zafiro"
             },
             {
               "name": "Meteoro"
@@ -42618,7 +42823,7 @@
                                   "name": "Limitable",
                                   "persistentUuid": "c77d5f2a-f391-40cc-ac09-51453c57eeba",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 1
                                 },
                                 {
                                   "name": "Parpadea",
@@ -42686,7 +42891,7 @@
                                   "name": "Limitable",
                                   "persistentUuid": "372e6a4c-6055-4362-ab2a-9a3193fbe912",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 1
                                 },
                                 {
                                   "name": "Parpadea",
@@ -42754,7 +42959,7 @@
                                   "name": "Limitable",
                                   "persistentUuid": "23526e36-d9df-435e-9c8a-f33dd07d8885",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 1
                                 },
                                 {
                                   "name": "Parpadea",
@@ -42822,7 +43027,7 @@
                                   "name": "Limitable",
                                   "persistentUuid": "9422a1b6-7142-4dfc-af01-81371c4c9467",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 1
                                 },
                                 {
                                   "name": "Parpadea",
@@ -42890,7 +43095,7 @@
                                   "name": "Limitable",
                                   "persistentUuid": "730dc2a9-fa23-49b2-97e3-4159d8253bd8",
                                   "type": "number",
-                                  "value": 2
+                                  "value": 1
                                 },
                                 {
                                   "name": "Parpadea",
@@ -43246,6 +43451,68 @@
                           "persistentUuid": "6a469c71-66df-4144-89e5-98bd8b1b1caa",
                           "type": "structure",
                           "children": [
+                            {
+                              "name": "BroteGuardian",
+                              "persistentUuid": "a9f9e35a-fa60-4c6a-b1d6-94b2213c6941",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Animacion",
+                                  "persistentUuid": "427837b4-5362-4862-8931-ddae11c047fa",
+                                  "type": "string",
+                                  "value": "Dead"
+                                },
+                                {
+                                  "name": "Post",
+                                  "persistentUuid": "d1351afb-2a15-446f-9d6c-a88e82e78d2a",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "AnimRecompensa",
+                                      "persistentUuid": "fa0bfbf5-ba7a-4da8-b85d-0a435e27aaf1",
+                                      "type": "string",
+                                      "value": "Recompesas"
+                                    },
+                                    {
+                                      "name": "DuracionSalida",
+                                      "persistentUuid": "caa6b683-fc7c-4e49-b98b-fbf1597c8418",
+                                      "type": "number",
+                                      "value": 1.3
+                                    },
+                                    {
+                                      "name": "DuracionSubida",
+                                      "persistentUuid": "665ec752-1721-4643-b470-39db51b54c27",
+                                      "type": "number",
+                                      "value": 1.2
+                                    },
+                                    {
+                                      "name": "Pausa",
+                                      "persistentUuid": "65ca665c-0a98-4fc4-a3a4-35f335c99aaa",
+                                      "type": "number",
+                                      "value": 0.5
+                                    },
+                                    {
+                                      "name": "TiempoRecompensa",
+                                      "persistentUuid": "4cb951af-5cc2-4ecb-a89d-ab1ef68a9745",
+                                      "type": "number",
+                                      "value": 0.6
+                                    },
+                                    {
+                                      "name": "Y",
+                                      "persistentUuid": "61a2c97f-f107-4051-a330-54289be20044",
+                                      "type": "number",
+                                      "value": 260
+                                    },
+                                    {
+                                      "name": "YSalida",
+                                      "persistentUuid": "8fcb79c1-6aab-40db-a2d6-4b3dd154f0b6",
+                                      "type": "number",
+                                      "value": -260
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
                             {
                               "folded": true,
                               "name": "Nave",
@@ -48238,6 +48505,174 @@
                               "persistentUuid": "aae812bc-18b3-496e-a659-019259e940a6",
                               "type": "string",
                               "value": ""
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Hexaptero_Zafiro",
+                          "persistentUuid": "2960dfae-6923-4265-8723-d73432b0642e",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DropsPerfil",
+                              "persistentUuid": "be9b19bf-ae68-4473-adf8-336c370369f6",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "EstadoInicial",
+                              "persistentUuid": "8817f5b7-5034-41b3-849e-d74a4b1d6806",
+                              "type": "string",
+                              "value": "Bajando"
+                            },
+                            {
+                              "name": "Stats",
+                              "persistentUuid": "6e6c9e6f-4582-45b9-baf8-cc3d053453f8",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Combate",
+                                  "persistentUuid": "89996152-c722-470b-811a-4bcc578dcc2f",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Dano",
+                                      "persistentUuid": "2f7f8396-41ce-48ce-98b4-fee97360a83d",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Movimiento",
+                                  "persistentUuid": "7f51a2ac-a191-42cf-8e0d-a08098591067",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "VelocidadMax",
+                                      "persistentUuid": "8b61c6f9-6347-4246-b828-8677572b5bb9",
+                                      "type": "number",
+                                      "value": 160
+                                    },
+                                    {
+                                      "name": "VelocidadMin",
+                                      "persistentUuid": "0fe257a2-2641-4b72-8a40-9cf1fb80f491",
+                                      "type": "number",
+                                      "value": 110
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Salud",
+                                  "persistentUuid": "bb24a530-562f-4cc6-8c6a-8910610dd98a",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "VidaBase",
+                                      "persistentUuid": "fd7dc133-38b1-4c54-918e-f3777a12473b",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "TipoIA",
+                              "persistentUuid": "90146127-1038-49fe-9e8a-1a58b59fc9ec",
+                              "type": "string",
+                              "value": "Planeador"
+                            },
+                            {
+                              "name": "TipoProyectil",
+                              "persistentUuid": "6e639171-35f0-4d33-aa16-61c9318589e8",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Vuelo",
+                              "persistentUuid": "1387ca5d-a20d-4397-8c97-27554d3b2bfd",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Enfriamiento",
+                                  "persistentUuid": "ecf0a10b-f545-4304-9867-0470edf9a11f",
+                                  "type": "number",
+                                  "value": 0.5
+                                },
+                                {
+                                  "name": "GiroPaso",
+                                  "persistentUuid": "5919e255-7f4a-4ca6-800c-f360a3086828",
+                                  "type": "number",
+                                  "value": 45
+                                },
+                                {
+                                  "name": "GiroPasosMax",
+                                  "persistentUuid": "7ec2426a-b848-4bb7-86f8-35f596a8813d",
+                                  "type": "number",
+                                  "value": 4
+                                },
+                                {
+                                  "name": "GirosMax",
+                                  "persistentUuid": "bb790e98-88db-4bf6-9579-c77773c28bf1",
+                                  "type": "number",
+                                  "value": 6
+                                },
+                                {
+                                  "name": "GirosMin",
+                                  "persistentUuid": "a8ddefaf-4634-4f7a-9939-ba6dfa992574",
+                                  "type": "number",
+                                  "value": 3
+                                },
+                                {
+                                  "name": "IntervaloMax",
+                                  "persistentUuid": "1d4c854e-50b5-4f29-8a79-2dde8bf481da",
+                                  "type": "number",
+                                  "value": 2.3
+                                },
+                                {
+                                  "name": "IntervaloMin",
+                                  "persistentUuid": "2cf1d595-0f60-4a37-93c6-6a1b8b5b8651",
+                                  "type": "number",
+                                  "value": 1.3
+                                },
+                                {
+                                  "name": "MargenX",
+                                  "persistentUuid": "1be77194-8330-4200-8cd1-f0e47a1ca24a",
+                                  "type": "number",
+                                  "value": 110
+                                },
+                                {
+                                  "name": "ProbRegreso",
+                                  "persistentUuid": "7ade3011-2700-4d54-8367-2473e2117ba4",
+                                  "type": "number",
+                                  "value": 30
+                                },
+                                {
+                                  "name": "TiempoEntrada",
+                                  "persistentUuid": "f6dc32ec-111b-4676-9cda-7d97d3be31ea",
+                                  "type": "number",
+                                  "value": 2
+                                },
+                                {
+                                  "name": "VelGiro",
+                                  "persistentUuid": "9b7d9bef-e6a2-4f7b-a58f-9aeb478885dd",
+                                  "type": "number",
+                                  "value": 170
+                                },
+                                {
+                                  "name": "YMax",
+                                  "persistentUuid": "4818b277-b58a-4109-a1a0-159ff4c57064",
+                                  "type": "number",
+                                  "value": 760
+                                },
+                                {
+                                  "name": "YMin",
+                                  "persistentUuid": "8472b57e-b1c1-43b1-9d8c-11173f4b0ba8",
+                                  "type": "number",
+                                  "value": 140
+                                }
+                              ]
                             }
                           ]
                         },
@@ -58283,6 +58718,186 @@
                           "type": "structure",
                           "children": [
                             {
+                              "name": "BandadaZafiroLateral",
+                              "persistentUuid": "a5aa2e06-afed-4043-874a-1a114f9ac3cc",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "AnchoLibre",
+                                  "persistentUuid": "6903ecfc-5f16-430e-b9f9-310f37a7f360",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "Miembros",
+                                  "persistentUuid": "201cf756-edc7-4465-968a-74748f9de9d5",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "33252a49-5758-4612-a836-f61c4787c9b2",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "07e1d60d-d20b-4f65-ab30-5f83db22edc3",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "3ef9162b-7238-400c-9ef4-4bc1dbbc631c",
+                                          "type": "number",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "66893f80-d73f-4f7a-864c-e3e93fb8798c",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "79d391e9-7845-4d9d-b30d-efca0007570a",
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "d6da80fd-ba06-4499-9a74-a4962438eb58",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "5f84041a-acb2-4737-8c6b-772f5b552337",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "3d0793af-8619-4514-adb4-90692310978c",
+                                          "type": "number",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "350c4540-bce3-46b7-a115-c2c5d637704b",
+                                          "type": "number",
+                                          "value": -100
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "fec1b5e3-be0b-4df3-ac27-0da7fe89ddf1",
+                                          "type": "number",
+                                          "value": 60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "a1f4aaa5-d543-4d07-b5c8-2bd1a8a081f6",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "989fa180-2468-4482-ae7f-66e45c0ec979",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "0b7a7b4a-68f2-4f3c-b30d-f4d76c2a0eef",
+                                          "type": "number",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "092db1b7-e8e0-4b77-9336-ad8760f6b0dd",
+                                          "type": "number",
+                                          "value": -100
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "e33ca2aa-1368-4f96-8cd2-9a014059d29b",
+                                          "type": "number",
+                                          "value": -60
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "bd700d97-0e66-4612-b9fc-192975ab4d81",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "edd0cb40-c209-416a-8a81-23ca1b2f68c5",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "9974919a-b751-4220-8299-cd816171cf58",
+                                          "type": "number",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "35215395-aa39-47d9-80c1-038bf4f12d4e",
+                                          "type": "number",
+                                          "value": -200
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "23c27760-a4ca-460f-9480-d2dd14e635df",
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Velocidad",
+                                  "persistentUuid": "19986b2a-68b4-47f2-a849-2b0ae3ab8d70",
+                                  "type": "number",
+                                  "value": 30
+                                },
+                                {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "5e49db89-cfd4-46cb-805a-caded720acd5",
+                                  "type": "number",
+                                  "value": 150
+                                },
+                                {
+                                  "name": "XMax",
+                                  "persistentUuid": "0e7814bf-128f-48fd-a26c-e259c5d2663f",
+                                  "type": "number",
+                                  "value": 360
+                                },
+                                {
+                                  "name": "XMin",
+                                  "persistentUuid": "223b17e4-a664-4b18-bb73-7eaa9fcc2221",
+                                  "type": "number",
+                                  "value": 360
+                                },
+                                {
+                                  "name": "YMax",
+                                  "persistentUuid": "58d9f2f9-154d-4f7b-b12a-65ab38cc6856",
+                                  "type": "number",
+                                  "value": 340
+                                },
+                                {
+                                  "name": "YMin",
+                                  "persistentUuid": "fc3e9e0d-bdfc-4dfc-b5f2-b41b31ed4fb7",
+                                  "type": "number",
+                                  "value": 220
+                                }
+                              ]
+                            },
+                            {
                               "folded": true,
                               "name": "DobleFilaLateral",
                               "persistentUuid": "97de31f4-09ae-4077-b767-7caeefe671d5",
@@ -59689,6 +60304,217 @@
                           "persistentUuid": "e6d44912-6175-410f-937f-99d178b40ef0",
                           "type": "structure",
                           "children": [
+                            {
+                              "name": "BandadaZafiro",
+                              "persistentUuid": "d7d4787c-fdad-48c4-b6e2-b454ece9c5cb",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "AnchoLibre",
+                                  "persistentUuid": "2a0592f2-badb-4bc6-ac02-064c894b4c2c",
+                                  "type": "number",
+                                  "value": 460
+                                },
+                                {
+                                  "name": "Miembros",
+                                  "persistentUuid": "6ed115ef-2c3e-4033-8e56-0ec1e22b7a9a",
+                                  "type": "array",
+                                  "children": [
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "7005634f-8bfc-42f6-a1ea-043864f4ffde",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "3530af72-68e7-460e-a9d8-ef00eb0b9b36",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "fdf44bd5-87ce-44a1-b3a6-367180659d81",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "8f9773c0-633d-418e-bb15-52c4c3de0320",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "402fb8e7-9c09-4128-8f13-70acaa9692d9",
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "e716359f-9e25-4de1-a7fa-a2b7862e3069",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "ef2bd1d8-21c7-440a-98c2-b38c97b90f67",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "960d9674-4257-4bf8-9dc8-ad4572f1bfd2",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "6e9dcf51-931d-475d-8f64-8368e459dbb7",
+                                          "type": "number",
+                                          "value": -100
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "5a84ab4b-ed1c-4d8a-8475-66699dbd1285",
+                                          "type": "number",
+                                          "value": -75
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "2c543f7e-1de5-4d37-a492-4b667325bba9",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "af3fdd4c-0e50-4d93-83df-c3e7fc1e29e6",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "71a57622-283e-45a7-bddb-eb41badbb587",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "639c9b98-e5c6-4552-9bc3-a23e29c1e7e8",
+                                          "type": "number",
+                                          "value": 100
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "978257b9-30a8-4635-a4be-8ac08fa5a7f2",
+                                          "type": "number",
+                                          "value": -75
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "bf72b7c6-2c47-4e32-9604-bff8a163a657",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "7fab9076-975f-41fa-a022-92709160d380",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "3402b5d0-e790-4c48-a594-821e6fa51eeb",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "f8800ba5-13de-4072-ace5-09c7cce4e223",
+                                          "type": "number",
+                                          "value": -200
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "e0cab2ed-1f5a-4b49-8159-894092babdef",
+                                          "type": "number",
+                                          "value": -150
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "",
+                                      "persistentUuid": "ac0141a9-6970-466e-af22-64d0d24b0f75",
+                                      "type": "structure",
+                                      "children": [
+                                        {
+                                          "name": "Enemigo",
+                                          "persistentUuid": "45778437-c74c-46df-9852-12e28edff1e3",
+                                          "type": "string",
+                                          "value": "Hexaptero_Zafiro"
+                                        },
+                                        {
+                                          "name": "Lateral",
+                                          "persistentUuid": "8b095ef3-c9c1-42cf-9a65-b0332f1ac546",
+                                          "type": "number",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "OffsetX",
+                                          "persistentUuid": "2f838c0c-6640-4faf-88be-d16c01de02d9",
+                                          "type": "number",
+                                          "value": 200
+                                        },
+                                        {
+                                          "name": "OffsetY",
+                                          "persistentUuid": "6d7f39b7-6081-4770-8132-7da52523309b",
+                                          "type": "number",
+                                          "value": -150
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Velocidad",
+                                  "persistentUuid": "bb52376d-4669-42f5-8896-90fb7b0ed527",
+                                  "type": "number",
+                                  "value": 140
+                                },
+                                {
+                                  "name": "VelocidadX",
+                                  "persistentUuid": "15c837e9-c5e8-468a-b1fe-1d3a81fb7142",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "XMax",
+                                  "persistentUuid": "58f99d55-8f53-4c99-b4b6-2baf329cfb0b",
+                                  "type": "number",
+                                  "value": 420
+                                },
+                                {
+                                  "name": "XMin",
+                                  "persistentUuid": "b6ca7e5a-1fe4-4fef-9ff4-a7c33469cff4",
+                                  "type": "number",
+                                  "value": 300
+                                },
+                                {
+                                  "name": "YMax",
+                                  "persistentUuid": "ba8e6954-88c6-480d-abeb-48fb625c1b85",
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "YMin",
+                                  "persistentUuid": "a1c02264-1f03-4b95-a9b4-b692020f0e74",
+                                  "type": "number",
+                                  "value": 0
+                                }
+                              ]
+                            },
                             {
                               "folded": true,
                               "name": "ColumnaCentral",
@@ -65737,6 +66563,55 @@
                           "value": 0
                         },
                         {
+                          "name": "Post",
+                          "persistentUuid": "649b9a38-49cf-48c3-bece-5d0aaea85e58",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Activa",
+                              "persistentUuid": "e08d81df-cba1-4ea6-8d19-6de0f08a5f3e",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Clave",
+                              "persistentUuid": "56e840fd-2705-4089-a3ac-e4429be0fbaf",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Etapa",
+                              "persistentUuid": "b5a59b89-39a9-4cf2-9857-bee8e65cc227",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Prog",
+                              "persistentUuid": "9321ab2c-2811-486f-b903-0cbbda1b3905",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Tiempo",
+                              "persistentUuid": "bf207e70-3967-4d6d-aed8-4bda60562fe2",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "X0",
+                              "persistentUuid": "2f69cfca-fcf1-4a5c-abae-e6c0cf409635",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Y0",
+                              "persistentUuid": "0a84150d-c6db-4350-b002-710f070ecbd0",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
                           "folded": true,
                           "name": "Pre",
                           "persistentUuid": "be94f810-fd20-4787-a60f-a4a438422c30",
@@ -69200,6 +70075,31 @@
                       "persistentUuid": "30d60f16-0332-4fc9-b86a-af9a7739de90",
                       "type": "string",
                       "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "Manadas",
+                  "persistentUuid": "299ef78c-26ee-47e4-939c-637f552e88f3",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Clave",
+                      "persistentUuid": "99144078-5cd1-42c5-9169-701761906854",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Contador",
+                      "persistentUuid": "2da1f85b-5161-4e58-82ff-18decc5b55ff",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DB",
+                      "persistentUuid": "5706b7d4-b14e-48e7-9411-7ffc5ecc89a3",
+                      "type": "structure",
+                      "children": []
                     }
                   ]
                 },
@@ -80194,7 +81094,7 @@
           "name": "MiniBarraPieza",
           "persistentUuid": "0eb73c80-09d5-42ce-9a6b-eee116533fcb",
           "type": "PanelSpriteContinuousBar::PanelSpriteContinuousBar",
-          "variant": "Wood Yellow Bar2",
+          "variant": "Wood Yellow Bar",
           "variables": [
             {
               "folded": true,
@@ -83781,6 +84681,944 @@
                     {
                       "hasCustomCollisionMask": true,
                       "image": "503 sin título_20261206173156.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Hexaptero_Zafiro",
+          "persistentUuid": "d311bbab-051a-4149-bfc9-83b787f46401",
+          "preScale": 2.5,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "folded": true,
+              "name": "Comportamientos",
+              "persistentUuid": "7f2d3d5a-f74e-4ba1-a743-3e6c161b8366",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Animaciones",
+                  "persistentUuid": "b74a1cdf-8485-4003-9e41-2c2a3a94dace",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Anim",
+                      "persistentUuid": "5c83603b-caf3-4a39-8510-4db3857e003d",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "AnimSiguiente",
+                      "persistentUuid": "394782ed-8bd2-4c66-b8a5-336985ae8d7b",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "SufijoMuerte",
+                      "persistentUuid": "acf16e5c-f8f5-429b-a48a-747d8cb698f2",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "ContadorAccion",
+                  "persistentUuid": "625c06b4-26db-49d1-868f-7d14175b42c3",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DBAplicada",
+                  "persistentUuid": "45eb083b-2976-4c3a-b231-2b54d7b3eb06",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "EsElite",
+                  "persistentUuid": "9cf623c9-4086-4bac-b029-8f98177167a4",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "c82d3332-7336-4a9b-85f5-715c0c58f399",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "GeneradoPorPatron",
+                  "persistentUuid": "b52ec5e8-3ba2-4d97-a66d-283ac58f3e6f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Invocado",
+                  "persistentUuid": "79e5a225-a32f-43b1-a0c9-a7b0ed2df6a5",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "MarcaPedir",
+                  "persistentUuid": "f37775b3-6f1c-46f2-b70a-92a4f7942852",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "ObjetivoY",
+                  "persistentUuid": "2a5e4666-9553-4eb3-b35a-49a6f1ad4ea8",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Peligro",
+                  "persistentUuid": "de356012-ed3f-427e-b191-f49a8a292da9",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "d82fae1e-ec93-4d63-ab42-0d8671d892b1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Id",
+                      "persistentUuid": "8bd33185-42d4-442f-a8df-26a8abad2914",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "TierAplicado",
+                  "persistentUuid": "ea087d32-bc60-4e8b-8855-042e0d6ed358",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "TipoIA",
+                  "persistentUuid": "587c4778-571b-4157-b508-d254e99aa538",
+                  "type": "string",
+                  "value": ""
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Recompensas",
+              "persistentUuid": "ad596167-6b1e-4bdc-b5a5-17506691bfb1",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "TablaDrops",
+                  "persistentUuid": "6db5b53d-f874-4dbf-ae61-fdfd4cdea562",
+                  "type": "array",
+                  "children": []
+                },
+                {
+                  "folded": true,
+                  "name": "TablaDropsElite",
+                  "persistentUuid": "8ec44711-91ad-466d-95e2-e604139197d6",
+                  "type": "array",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Stats",
+              "persistentUuid": "ebd59ce1-2deb-42fe-9e1b-3ca4b96ffae8",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Combate",
+                  "persistentUuid": "dabd226d-4036-4bbb-95aa-d90b01da75ad",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "persistentUuid": "b995c066-6cfc-40b6-8552-ef941e661e1c",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "ComportamientoEspecial",
+                  "persistentUuid": "06cdcc17-43ae-4db1-bd7e-e743a7c676cb",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "RadioContraido",
+                      "persistentUuid": "b604a524-71fe-4c95-8fbb-35e233d0c979",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "RadioImpacto",
+                      "persistentUuid": "9a5ea828-c53b-43ca-9599-cee2a8247240",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "RadioOrbital",
+                      "persistentUuid": "ca3507dd-4ff7-445f-8a2f-24ec93585164",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoApagado",
+                      "persistentUuid": "bad7d712-7506-494d-b446-92938501a48a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoContraccion",
+                      "persistentUuid": "d07fcfa5-05ab-4f33-ae97-9340baf50cd8",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoMarca",
+                      "persistentUuid": "c3a83dbb-b0b7-4a9a-91bd-f47b5b0242be",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoOculto",
+                      "persistentUuid": "ab6a82e5-3904-405c-a773-68cfc71c90fc",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoOrbita",
+                      "persistentUuid": "8ca34e12-67b1-48d7-9529-33412ddad615",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Disparo",
+                  "persistentUuid": "f8b76b6c-c52d-4f4f-8df6-30e6ce7b6f3b",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "AnguloCono",
+                      "persistentUuid": "348fa249-e5b3-4c7b-b117-01f86c892aaf",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Cadencia",
+                      "persistentUuid": "5b9b2475-6a11-4e9e-b942-bd16fe163a19",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ProyectilesPorRafaga",
+                      "persistentUuid": "b039c1b5-f6e6-4afe-aeeb-0cc2d929f20a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TipoProyectil",
+                      "persistentUuid": "4f9bf2ed-41ad-4b84-9cb9-bbcfb34989eb",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Estados",
+                  "persistentUuid": "80208709-9e21-434b-b9f8-d8a038db749b",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "CadenaGolpe",
+                      "persistentUuid": "00069fde-0b38-4c97-8846-6d32917e7c31",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DebilMult",
+                      "persistentUuid": "f6061be8-a239-45a0-88b8-5ab293d44300",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DebilT",
+                      "persistentUuid": "d1693d59-96bf-4151-87c5-2f07f62d12ee",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DoT",
+                      "persistentUuid": "60db7d1f-e125-46df-b6eb-0e1a3e81e391",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "EsferaReservaT",
+                      "persistentUuid": "c04621fa-48eb-4708-ac07-a9a6376f6795",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MuerteCadena",
+                      "persistentUuid": "3fc7e934-71d0-460a-a77c-25152885b51b",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MuerteFuente",
+                      "persistentUuid": "cc55d3c5-ea9f-4bde-97de-bf240d306a47",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "OndaUltimaId",
+                      "persistentUuid": "912006d8-8bf1-4e6c-924c-e808f5927be6",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "QuemaFVActiva",
+                      "persistentUuid": "ce3fa4cc-54b3-4ac1-b4dd-6bd8ef2cc609",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "QuemaFVT",
+                      "persistentUuid": "8bcbaf25-daee-41c9-a4e8-721e259ae7b4",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ZonaGolpeT",
+                      "persistentUuid": "6e18e8ad-fb2c-426a-83c2-fb45175fa0f0",
+                      "type": "number",
+                      "value": -999
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "IA",
+                  "persistentUuid": "e96c0eda-84de-4124-ae3e-3f80b0ca3797",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Muriendo",
+                      "persistentUuid": "976059e7-d3b1-4cef-a5ae-1bc01c2a235a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetX",
+                      "persistentUuid": "9a405f8f-0fc0-48f1-86be-7aff402c43e2",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetY",
+                      "persistentUuid": "6cd0e44d-6a8b-42e9-8ead-f4ec75400887",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Timer",
+                      "persistentUuid": "c06b7eab-999e-4451-a6f3-b801913633ae",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Movimiento",
+                  "persistentUuid": "9354e2db-b80f-4ae1-b855-9dc3d85e1e37",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "VelocidadBase",
+                      "persistentUuid": "943d5628-e909-4e13-865a-ff96336db0a5",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMax",
+                      "persistentUuid": "a81ed34e-8b5a-4383-a142-e215c64f6807",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMin",
+                      "persistentUuid": "9efe2bd5-582a-4cc9-83de-b8c0a40ead47",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadX",
+                      "persistentUuid": "8482d467-b48a-4f21-89b4-fd15adf61e10",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Salud",
+                  "persistentUuid": "93288937-8603-4537-9259-b234d3df0bd1",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "DanoCriticoPendiente",
+                      "persistentUuid": "dbe8e40c-e3b8-408c-8951-bec2e3ee6db4",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DanoEstadoPendiente",
+                      "persistentUuid": "7255dac4-fe6b-424b-af9b-5185b22d7ce7",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DanoEstadoTipo",
+                      "persistentUuid": "1fea5ac7-ac38-4347-89a5-5228841ffc49",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "DanoExplosionPendiente",
+                      "persistentUuid": "ddb78a8c-400c-45e4-8ddc-0ccc0066ec0e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DanoPendiente",
+                      "persistentUuid": "881d7e93-ac55-4d08-bb36-c63c7b140ac1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DuracionInvulnerable",
+                      "persistentUuid": "d17f797f-32bf-4e37-abce-18657e686fe1",
+                      "type": "number",
+                      "value": 0.15
+                    },
+                    {
+                      "name": "GolpeFuente",
+                      "persistentUuid": "87ddda55-c560-49d3-83d8-022b5c95c991",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "GolpeHabilidad",
+                      "persistentUuid": "fdab3a52-7afb-4682-ac82-f5e2542aef06",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "GolpeId",
+                      "persistentUuid": "d7f4dc35-1f87-477b-a078-fa618662f8bf",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Intangible",
+                      "persistentUuid": "38843795-77ca-4293-ba17-e1160f11797d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Invulnerable",
+                      "persistentUuid": "fb29a222-e07b-4bb8-bff3-9e6abfd12aed",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "PrismaGolpes",
+                      "persistentUuid": "bd631d29-ad75-4ba9-a021-1221975007c2",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "PrismaT",
+                      "persistentUuid": "f67858b0-ba2a-4cf5-a1a0-e56e36248217",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "UltimoImpactoA",
+                      "persistentUuid": "a1469659-eb0a-41eb-b5e9-fb6ff5a128ed",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "UltimoImpactoB",
+                      "persistentUuid": "32e0870e-6cf9-4f94-852f-17034e07a377",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaBase",
+                      "persistentUuid": "83d11cf2-7d5e-4de6-9629-d73b50cec359",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaMax",
+                      "persistentUuid": "892187ce-22c7-4b35-bc47-c7f6567e08fd",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Visual",
+              "persistentUuid": "4ebcf0b1-ce6f-4ff2-9abe-1836595599b7",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "IdFlotante",
+                  "persistentUuid": "d37f9ae6-32f1-4e4d-8d48-cad27f0e9c02",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "folded": true,
+                  "name": "Squash",
+                  "persistentUuid": "f00c910f-e48c-4c25-bc6c-db4ceb93eac4",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "674185af-2274-47fc-86b2-4ee67183abaf",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "BaseX",
+                      "persistentUuid": "51439b22-aa1e-48f2-ae32-b916358be3e2",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "BaseY",
+                      "persistentUuid": "5bc00da9-09ec-40fd-8eeb-8d9dc387724a",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Tiempo",
+                      "persistentUuid": "7f185416-44e3-424f-8933-aef0089ce5dd",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Vuelo",
+              "persistentUuid": "51739d28-1436-4d3c-9676-bd3d5d9afa0c",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Manada",
+                  "persistentUuid": "317845a7-2703-4227-99d3-7d7d11c5fb2a",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Vel",
+                  "persistentUuid": "b89e558e-273d-42a6-9c13-4e224790845f",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "disabled": true,
+              "effectType": "HslAdjustment",
+              "name": "DañoFeel",
+              "doubleParameters": {
+                "alpha": 0.55,
+                "hue": 0,
+                "lightness": 1,
+                "saturation": 0
+              },
+              "stringParameters": {},
+              "booleanParameters": {
+                "colorize": false
+              }
+            },
+            {
+              "disabled": true,
+              "effectType": "Outline",
+              "name": "Elites",
+              "doubleParameters": {
+                "padding": 4,
+                "thickness": 2.5
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [
+            {
+              "name": "FlashEffect",
+              "type": "Flash::FlashEffect",
+              "Effect": "Effect",
+              "HalfPeriodTime": 0.1,
+              "IsFlashing": false,
+              "FlashDuration": 0,
+              "EffectName": ""
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.3,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Idle_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Idle_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Idle_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dead",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Dead_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Dead_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Dead_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Dead_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 1
+                          },
+                          {
+                            "x": 63,
+                            "y": 45
+                          },
+                          {
+                            "x": 1,
+                            "y": 45
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Hexaptero_Zafiro_Dead_4.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -110500,6 +112338,9 @@
                     "objectName": "Hexaptero_Esmeralda"
                   },
                   {
+                    "objectName": "Hexaptero_Zafiro"
+                  },
+                  {
                     "objectName": "EnemigoDorado"
                   },
                   {
@@ -129174,6 +131015,16 @@
                         "Perfil.Audio.SFX * 0.9",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Activa",
+                        "=",
+                        "0"
+                      ]
                     }
                   ],
                   "events": [
@@ -129328,6 +131179,62 @@
                                 "Temporal.Combate.Boss.Muerte.Pre.JugadorY1",
                                 "=",
                                 "max(Jugador.Y(), ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Pre.Clave].Pre.JugadorY)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "VariableChildExists2"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Bosses.Muerte.Jefes[Grp_Bosses.Stats.General.Clave]",
+                                "\"Post\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Clave",
+                                "=",
+                                "Grp_Bosses.Stats.General.Clave"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Activa",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                                "=",
+                                "0"
                               ]
                             }
                           ]
@@ -129860,6 +131767,486 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Group",
+                  "colorB": 228,
+                  "colorG": 176,
+                  "colorR": 74,
+                  "creationTime": 0,
+                  "name": "Coreografia posterior (Post): sube, entrega la recompensa y se retira",
+                  "source": "",
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Datos en Bosses.Muerte.Jefes.<Clave>.Post. Etapas: 0 animacion de muerte, 1 quieto en su ultimo fotograma (Pausa), 2 sube a Y centrado (la camara lo sigue), 3 AnimRecompensa, 4 suelta la recompensa (evento de fin de muerte), 5 se retira hacia arriba y se elimina.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Pre.Activa",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                            "+",
+                            "TimeDelta()"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Pre.Activa",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.IA.Flags.Muriendo",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Animation"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                            ">=",
+                            "ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.Pausa"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.IA.Flags.Muriendo",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "2"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.X0",
+                            "=",
+                            "Grp_Bosses.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Y0",
+                            "=",
+                            "Grp_Bosses.Y()"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "2"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.IA.Flags.Muriendo",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Prog",
+                            "=",
+                            "clamp(Temporal.Combate.Boss.Muerte.Post.Tiempo / max(0.01, ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.DuracionSubida), 0, 1)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetXY"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "=",
+                            "lerp(Temporal.Combate.Boss.Muerte.Post.X0, ConfigGame.AudioCamara.Camara.Encuadre.CentroX, Temporal.Combate.Boss.Muerte.Post.Prog * Temporal.Combate.Boss.Muerte.Post.Prog * (3 - 2 * Temporal.Combate.Boss.Muerte.Post.Prog))",
+                            "=",
+                            "lerp(Temporal.Combate.Boss.Muerte.Post.Y0, ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.Y, Temporal.Combate.Boss.Muerte.Post.Prog * Temporal.Combate.Boss.Muerte.Post.Prog * (3 - 2 * Temporal.Combate.Boss.Muerte.Post.Prog))"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Prog",
+                                ">=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                                "=",
+                                "3"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                              },
+                              "parameters": [
+                                "Grp_Bosses",
+                                "Animation",
+                                "=",
+                                "ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.AnimRecompensa"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "3"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                            ">=",
+                            "ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.TiempoRecompensa"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "4"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Activa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                            "=",
+                            "5"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "Stats.IA.Flags.Muriendo",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Boss.Muerte.Post.Prog",
+                            "=",
+                            "clamp(Temporal.Combate.Boss.Muerte.Post.Tiempo / max(0.01, ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.DuracionSalida), 0, 1)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetY"
+                          },
+                          "parameters": [
+                            "Grp_Bosses",
+                            "=",
+                            "lerp(Temporal.Combate.Boss.Muerte.Post.Y0, ConfigGame.Combate.Bosses.Muerte.Jefes[Temporal.Combate.Boss.Muerte.Post.Clave].Post.YSalida, Temporal.Combate.Boss.Muerte.Post.Prog * Temporal.Combate.Boss.Muerte.Post.Prog)"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Prog",
+                                ">=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Muerte.Post.Activa",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "Delete"
+                              },
+                              "parameters": [
+                                "Grp_Bosses",
+                                ""
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "parameters": []
                 }
               ],
               "parameters": []
@@ -129906,6 +132293,34 @@
                     "Temporal.Combate.Boss.Muerte.Pre.Activa",
                     "=",
                     "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Or"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Activa",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                        "=",
+                        "4"
+                      ]
+                    }
                   ]
                 },
                 {
@@ -130322,11 +132737,22 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Eliminar el jefe derrotado"
+                  "comment": "Eliminar el jefe derrotado; con coreografia posterior se retira hacia arriba y se elimina al salir (grupo de coreografia, etapa 5)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Activa",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
                   "actions": [
                     {
                       "type": {
@@ -130335,6 +132761,53 @@
                       "parameters": [
                         "Grp_Bosses",
                         ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Activa",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Etapa",
+                        "=",
+                        "5"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Tiempo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Y0",
+                        "=",
+                        "Grp_Bosses.Y()"
                       ]
                     }
                   ]
@@ -145098,6 +147571,810 @@
                           "parameters": [
                             "",
                             "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "5) Hexaptero Zafiro (vuelo en manada)",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Hexaptero_Zafiro (TipoIA \"Planeador\", datos en Enemigos.DB.Hexaptero_Zafiro.Vuelo): entra bajando o por un lateral y cambia de rumbo suavemente. El rumbo es de la MANADA (Manadas.DB[Id]), no de cada uno: todos giran a la vez y conservan la formacion. Id = la que pone Combate_SpawnPatron (una por patron y lado); suelto = manada de uno.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Jugador",
+                    "Movimiento.Estado",
+                    "!=",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "Hexaptero_Zafiro",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "VariableChildCount(Temporal.Combate.Manadas.DB)",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ClearVariableChildren"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Manadas.DB"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Alta: velocidad y rumbo inicial salen de la velocidad del patron (o de VelocidadMin/Max si va suelto).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hexaptero_Zafiro",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "Stats.IA.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "Vuelo.Vel",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Stats.Movimiento.VelocidadBase",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Stats.Movimiento.VelocidadBase",
+                            "=",
+                            "RandomFloatInRange(Hexaptero_Zafiro.Stats.Movimiento.VelocidadMin, Hexaptero_Zafiro.Stats.Movimiento.VelocidadMax)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Vuelo.Manada",
+                            "=",
+                            "\"\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.Contador",
+                            "+",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Vuelo.Manada",
+                            "=",
+                            "\"S\" + ToString(Temporal.Combate.Manadas.Contador)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2",
+                            "inverted": true
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB",
+                            "Hexaptero_Zafiro.Vuelo.Manada"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Rumbo",
+                            "=",
+                            "ToDeg(atan2(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase, Hexaptero_Zafiro.Stats.Movimiento.VelocidadX))"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj",
+                            "=",
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Rumbo"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Vel",
+                            "=",
+                            "max(1, sqrt(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase * Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase + Hexaptero_Zafiro.Stats.Movimiento.VelocidadX * Hexaptero_Zafiro.Stats.Movimiento.VelocidadX))"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Giros",
+                            "=",
+                            "RandomInRange(ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.GirosMin, ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.GirosMax)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Retirada",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.TiempoEntrada"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Proximo",
+                            "=",
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Vuelo.Vel",
+                            "=",
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Vel"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Rumbo de cada manada: cada IntervaloMin..Max gira GiroPaso x 1..GiroPasosMax grados a un lado (180 = vuelve por donde vino); tras Giros maniobras se retira hacia abajo, o hacia arriba con ProbRegreso %.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                  "conditions": [],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Retirada",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Proximo"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Giros",
+                            "-",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Proximo",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.IntervaloMin, ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.IntervaloMax)"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Giros",
+                                ">=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].RumboObj",
+                                "+",
+                                "(2 * RandomInRange(0, 1) - 1) * ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.GiroPaso * RandomInRange(1, ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.GiroPasosMax)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Giros",
+                                "<",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Retirada",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].RumboObj",
+                                "=",
+                                "90"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "RandomFloatInRange(0, 100)",
+                                    "<",
+                                    "ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.ProbRegreso"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].RumboObj",
+                                    "=",
+                                    "270"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Rumbo",
+                            "+",
+                            "clamp(AngleDifference(Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].RumboObj, Temporal.Combate.Manadas.DB[Temporal.Combate.Manadas.Clave].Rumbo), -ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.VelGiro * Temporal.Combate.Tiempo.Delta, ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.VelGiro * Temporal.Combate.Tiempo.Delta)"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "iterableVariableName": "Temporal.Combate.Manadas.DB",
+                  "valueIteratorVariableName": "",
+                  "keyIteratorVariableName": "Temporal.Combate.Manadas.Clave"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Movimiento (el sprite mira abajo con angulo 0) y rebote suave en los margenes: el primero que llega gira a toda la manada.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Hexaptero_Zafiro",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "Stats.IA.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetX"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "+",
+                        "cos(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Rumbo)) * Hexaptero_Zafiro.Vuelo.Vel * Temporal.Combate.Tiempo.Delta"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetY"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "+",
+                        "sin(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Rumbo)) * Hexaptero_Zafiro.Vuelo.Vel * Temporal.Combate.Tiempo.Delta"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetAngle"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "=",
+                        "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Rumbo - 90"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "Hexaptero_Zafiro",
+                        "Comportamientos.Animaciones.Anim",
+                        "=",
+                        "\"Idle\""
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Retirada",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::And"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.X()",
+                                    "<",
+                                    "ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.MargenX"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "cos(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj))",
+                                    "<",
+                                    "-0.01"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::And"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.X()",
+                                    ">",
+                                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.MargenX"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "cos(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj))",
+                                    ">",
+                                    "0.01"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj",
+                            "=",
+                            "180 - Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.Enfriamiento"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Proximo",
+                            "=",
+                            "max(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Proximo, Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.Enfriamiento + 0.6)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Retirada",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::And"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.Y()",
+                                    "<",
+                                    "ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.YMin"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "sin(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj))",
+                                    "<",
+                                    "-0.01"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::And"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.Y()",
+                                    ">",
+                                    "ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.YMax"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "sin(ToRad(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj))",
+                                    ">",
+                                    "0.01"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj",
+                            "=",
+                            "0 - Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].RumboObj"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Correccion",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.Enfriamiento"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Proximo",
+                            "=",
+                            "max(Temporal.Combate.Manadas.DB[Hexaptero_Zafiro.Vuelo.Manada].Proximo, Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.DB.Hexaptero_Zafiro.Vuelo.Enfriamiento + 0.6)"
                           ]
                         }
                       ]
@@ -190444,7 +193721,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
-              "name": "3b) Zoom con pellizco (ZoomMin/ZoomMax en Escenario.Mapa; centrado en la vista)",
+              "name": "3b) Zoom con pellizco (ZoomMin/ZoomMax en Escenario.Mapa; anclado a los dedos)",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
               "events": [
@@ -190458,7 +193735,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Dos toques: la distancia relativa escala Zoom.Actual; mientras dura se cancela el arrastre y el toque de nodos. Zoom alrededor del centro de la vista (shortcut: no sigue el punto medio de los dedos)."
+                  "comment": "Pellizco anclado al punto entre los dedos: ese punto del mapa se queda bajo ellos al acercar, alejar y desplazar. Mientras dura (Zoom.Activo = 1, hasta soltar todos los dedos) manda sobre el arrastre y el toque de nodos. Los limites de la camara (grupo 4) impiden ver fuera del fondo."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190508,14 +193785,7 @@
                   "events": [
                     {
                       "type": "BuiltinCommonInstructions::JsCode",
-                      "inlineCode": [
-                        "// Pellizco: cuenta de toques y distancia entre los dos primeros (coordenadas de pantalla). El zoom se aplica en eventos.",
-                        "const inp = runtimeScene.getGame().getInputManager();",
-                        "const z = runtimeScene.getVariables().get(\"Temporal\").getChild(\"UI\").getChild(\"Mapa\").getChild(\"Zoom\");",
-                        "const ids = inp.getAllTouchIdentifiers();",
-                        "z.getChild(\"Toques\").setNumber(ids.length);",
-                        "if (ids.length >= 2) z.getChild(\"Dist\").setNumber(Math.hypot(inp.getTouchX(ids[0]) - inp.getTouchX(ids[1]), inp.getTouchY(ids[0]) - inp.getTouchY(ids[1])));"
-                      ],
+                      "inlineCode": "\n// Toques vivos (sin los que se levantan este fotograma), su punto medio y la distancia entre los dos primeros, en pixeles de pantalla.\nconst inp = runtimeScene.getGame().getInputManager();\nconst z = runtimeScene.getVariables().get(\"Temporal\").getChild(\"UI\").getChild(\"Mapa\").getChild(\"Zoom\");\nconst ids = inp.getAllTouchIdentifiers().filter((id) => !inp.hasTouchEnded(id));\nz.getChild(\"Toques\").setNumber(ids.length);\nif (ids.length > 0) {\n  z.getChild(\"MedX\").setNumber(ids.reduce((s, id) => s + inp.getTouchX(id), 0) / ids.length);\n  z.getChild(\"MedY\").setNumber(ids.reduce((s, id) => s + inp.getTouchY(id), 0) / ids.length);\n}\nif (ids.length >= 2) z.getChild(\"Dist\").setNumber(Math.hypot(inp.getTouchX(ids[0]) - inp.getTouchX(ids[1]), inp.getTouchY(ids[0]) - inp.getTouchY(ids[1])));\n",
                       "parameterObjects": "",
                       "useStrict": true,
                       "eventsSheetExpanded": false
@@ -190592,42 +193862,25 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.UI.Mapa.Zoom.Dist0",
-                        "=",
-                        "max(Temporal.UI.Mapa.Zoom.Dist, 1)"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Zoom.Zoom0",
-                        "=",
-                        "Temporal.UI.Mapa.Zoom.Actual"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Presionado",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
+                        "Temporal.UI.Mapa.Zoom.ToquesPrev",
                         "=",
                         "0"
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Cada vez que cambia el numero de dedos se re-ancla (sin saltos); el dedo que quede sigue desplazando el mapa.",
+                  "comment2": ""
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190679,55 +193932,153 @@
                       "parameters": [
                         "Temporal.UI.Mapa.Zoom.Toques",
                         ">=",
-                        "2"
+                        "1"
                       ]
                     }
                   ],
-                  "actions": [
+                  "actions": [],
+                  "events": [
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Zoom.Actual",
-                        "=",
-                        "clamp(Temporal.UI.Mapa.Zoom.Zoom0 * Temporal.UI.Mapa.Zoom.Dist / Temporal.UI.Mapa.Zoom.Dist0, max(max(Escenario.Mapa.ZoomMin, Escenario.Mapa.VistaAncho / Escenario.Mapa.Ancho), Escenario.Mapa.VistaAlto / (Escenario.Mapa.Alto + Escenario.Mapa.MargenSuperior + Escenario.Mapa.MargenInferior)), Escenario.Mapa.ZoomMax)"
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.Toques",
+                            "!=",
+                            "Temporal.UI.Mapa.Zoom.ToquesPrev"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.ToquesPrev",
+                            "=",
+                            "Temporal.UI.Mapa.Zoom.Toques"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.Dist0",
+                            "=",
+                            "max(Temporal.UI.Mapa.Zoom.Dist, 1)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.Zoom0",
+                            "=",
+                            "Temporal.UI.Mapa.Zoom.Actual"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.AnclaX",
+                            "=",
+                            "Temporal.UI.Mapa.Camara.ActualX + (Temporal.UI.Mapa.Zoom.MedX - Escenario.Mapa.VistaAncho / 2) / Temporal.UI.Mapa.Zoom.Actual"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.AnclaY",
+                            "=",
+                            "Temporal.UI.Mapa.Camara.Actual + (Temporal.UI.Mapa.Zoom.MedY - Escenario.Mapa.VistaAlto / 2) / Temporal.UI.Mapa.Zoom.Actual"
+                          ]
+                        }
                       ]
                     },
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Presionado",
-                        "=",
-                        "0"
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.Toques",
+                            ">=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Zoom.Actual",
+                            "=",
+                            "clamp(Temporal.UI.Mapa.Zoom.Zoom0 * Temporal.UI.Mapa.Zoom.Dist / Temporal.UI.Mapa.Zoom.Dist0, max(max(Escenario.Mapa.ZoomMin, Escenario.Mapa.VistaAncho / Escenario.Mapa.Ancho), Escenario.Mapa.VistaAlto / (Escenario.Mapa.Alto + Escenario.Mapa.MargenSuperior + Escenario.Mapa.MargenInferior)), Escenario.Mapa.ZoomMax)"
+                          ]
+                        }
                       ]
                     },
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
-                        "=",
-                        "0"
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Camara.ActualX",
+                            "=",
+                            "Temporal.UI.Mapa.Zoom.AnclaX - (Temporal.UI.Mapa.Zoom.MedX - Escenario.Mapa.VistaAncho / 2) / Temporal.UI.Mapa.Zoom.Actual"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Camara.Actual",
+                            "=",
+                            "Temporal.UI.Mapa.Zoom.AnclaY - (Temporal.UI.Mapa.Zoom.MedY - Escenario.Mapa.VistaAlto / 2) / Temporal.UI.Mapa.Zoom.Actual"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Interaccion.Presionado",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.Interaccion.Arrastrando",
+                            "=",
+                            "0"
+                          ]
+                        }
                       ]
                     }
                   ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Queda un dedo tras el pellizco: se re-ancla el arrastre (Arrastrando=1 evita que al soltar cuente como toque de nodo).",
-                  "comment2": ""
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -190749,103 +194100,7 @@
                       "parameters": [
                         "Temporal.UI.Mapa.Zoom.Toques",
                         "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "MouseButtonFromTextPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"Left\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Presionado",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.Arrastrando",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.PresionY",
-                        "=",
-                        "CursorY(\"\", 0)"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Camara.InicioY",
-                        "=",
-                        "Temporal.UI.Mapa.Camara.Actual"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Interaccion.PresionX",
-                        "=",
-                        "CursorX(\"\", 0)"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Camara.InicioX",
-                        "=",
-                        "Temporal.UI.Mapa.Camara.ActualX"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Zoom.Activo",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Mapa.Zoom.Toques",
-                        "<",
-                        "2"
+                        "0"
                       ]
                     }
                   ],
@@ -190860,8 +194115,7 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -191261,17 +194515,6 @@
                         "Perfil.Audio.SFX",
                         ""
                       ]
-                    },
-                    {
-                      "type": {
-                        "value": "ZoomCamera"
-                      },
-                      "parameters": [
-                        "",
-                        "Temporal.UI.Mapa.Zoom.Actual",
-                        "\"Mapa\"",
-                        "0"
-                      ]
                     }
                   ]
                 },
@@ -191621,6 +194864,17 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "ZoomCamera"
+                      },
+                      "parameters": [
+                        "",
+                        "Temporal.UI.Mapa.Zoom.Actual",
+                        "\"Mapa\"",
+                        "0"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "SetCameraCenterX"
@@ -197893,7 +201147,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Conteo de luces vivas (tope global: Datos.Graficos.Luces.Calidades[Perfil.Opciones.Luces].MaxLuces, opcion Luces de General; solo frena entidades con Luz.Limitable = 1, como los proyectiles)"
+                  "comment": "Conteo de luces vivas (tope global: Datos.Graficos.Luces.Calidades[Perfil.Opciones.Luces].MaxLuces, opcion Luces de General; solo frena entidades con Luz.Limitable = 1 o 2)"
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -198670,7 +201924,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Opcion Luces cambiada (General): borra todas las luces y deja que el creador las reponga respetando el nuevo tope (Max 0 = sin luces, ni jugador ni jefe). Limitable: 0 siempre (si Max>0), 1 amenaza (tope Max), 2 decorativa (tope Max*CosmeticoFraccion)."
+                      "comment": "Opcion Luces cambiada (General): borra todas las luces y el creador las repone con el nuevo tope. Ninguna calidad queda a 0: en Bajas siguen el jugador, sus disparos y las amenazas. Limitable: 0 siempre, 1 amenaza o disparo del jugador (tope completo), 2 cosmetica (hasta MaxLuces * Luces.CosmeticoFraccion)."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -198959,6 +202213,45 @@
                         }
                       ],
                       "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Luz sin dueño (se borro sin quitar su luz): se elimina, si no se quedaria en (0,0) ocupando tope.",
+                          "comment2": ""
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "PickedInstancesCount"
+                              },
+                              "parameters": [
+                                "Grp_ConLuz",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "Delete"
+                              },
+                              "parameters": [
+                                "VFX_LuzUniversal",
+                                ""
+                              ]
+                            }
+                          ]
+                        },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
@@ -201557,6 +204850,16 @@
                         "Temporal.Combate.Boss.Muerte.Fase",
                         "=",
                         "4"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Boss.Muerte.Post.Activa",
+                        "=",
+                        "0"
                       ]
                     },
                     {
@@ -207066,6 +210369,16 @@
                     "=",
                     "RandomInRange(ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido].YMin, ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido].YMax)"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Manadas.Contador",
+                    "+",
+                    "1"
+                  ]
                 }
               ]
             },
@@ -207290,6 +210603,36 @@
                             "Stats.Movimiento.VelocidadX",
                             "=",
                             "-Variable(Temporal.Generador.Patron.MiembroLado) * ConfigGame.Generador.Patrones.DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido].VelocidadX * Temporal.Generador.Patron.MultVel"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Manada: los Hexaptero_Zafiro del mismo patron y lado giran juntos (Combate_Enemigos, grupo 5).",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Vuelo.Manada",
+                            "=",
+                            "\"P\" + ToString(Temporal.Combate.Manadas.Contador) + \"_\" + ToString(Temporal.Generador.Patron.MiembroLado)"
                           ]
                         }
                       ]
