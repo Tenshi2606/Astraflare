@@ -6122,22 +6122,16 @@
           "type": "structure",
           "children": [
             {
-              "name": "Habilitado",
-              "persistentUuid": "383b975c-b28a-4fa2-82b9-bdb82beebb82",
-              "type": "number",
-              "value": 0
-            },
-            {
-              "name": "Proveedor",
-              "persistentUuid": "af5f4a08-e929-485c-88ac-f9d021e696d2",
-              "type": "string",
-              "value": "Simulado"
-            },
-            {
               "name": "DuracionSimulada",
               "persistentUuid": "dd996aa5-8e5b-481a-a3f6-5f6690a4efad",
               "type": "number",
               "value": 3
+            },
+            {
+              "name": "Habilitado",
+              "persistentUuid": "383b975c-b28a-4fa2-82b9-bdb82beebb82",
+              "type": "number",
+              "value": 0
             },
             {
               "name": "Lugares",
@@ -6150,10 +6144,10 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "06d3e582-692f-483a-91ad-62940f44c899",
+                      "name": "Cantidad",
+                      "persistentUuid": "f0b90e8a-9ab0-4806-bf76-73a892916b33",
                       "type": "number",
-                      "value": 1
+                      "value": 100
                     },
                     {
                       "name": "Economia",
@@ -6162,10 +6156,16 @@
                       "value": "MonedasTotales"
                     },
                     {
-                      "name": "Cantidad",
-                      "persistentUuid": "f0b90e8a-9ab0-4806-bf76-73a892916b33",
+                      "name": "EsperaSegundos",
+                      "persistentUuid": "84879dd8-c013-4112-8de0-0b2bbb71a177",
                       "type": "number",
-                      "value": 100
+                      "value": 60
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "06d3e582-692f-483a-91ad-62940f44c899",
+                      "type": "number",
+                      "value": 1
                     },
                     {
                       "name": "MaxPorDia",
@@ -6178,12 +6178,6 @@
                       "persistentUuid": "8bf040aa-c425-4c37-be75-681bb5adb114",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "EsperaSegundos",
-                      "persistentUuid": "84879dd8-c013-4112-8de0-0b2bbb71a177",
-                      "type": "number",
-                      "value": 60
                     }
                   ]
                 },
@@ -6193,10 +6187,10 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "94421566-3dcf-4d0f-b8d9-508b78c5ab03",
+                      "name": "Cantidad",
+                      "persistentUuid": "1a44d4c8-7a71-4aac-9ec4-1b2f9b4a1c83",
                       "type": "number",
-                      "value": 1
+                      "value": 0
                     },
                     {
                       "name": "Economia",
@@ -6205,10 +6199,16 @@
                       "value": ""
                     },
                     {
-                      "name": "Cantidad",
-                      "persistentUuid": "1a44d4c8-7a71-4aac-9ec4-1b2f9b4a1c83",
+                      "name": "EsperaSegundos",
+                      "persistentUuid": "f390f27a-5a41-4561-8d90-8a03d4b83c76",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "94421566-3dcf-4d0f-b8d9-508b78c5ab03",
+                      "type": "number",
+                      "value": 1
                     },
                     {
                       "name": "MaxPorDia",
@@ -6221,16 +6221,16 @@
                       "persistentUuid": "43d1f801-e706-4d4b-b204-faa316e287da",
                       "type": "number",
                       "value": 1
-                    },
-                    {
-                      "name": "EsperaSegundos",
-                      "persistentUuid": "f390f27a-5a41-4561-8d90-8a03d4b83c76",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
                 }
               ]
+            },
+            {
+              "name": "Proveedor",
+              "persistentUuid": "af5f4a08-e929-485c-88ac-f9d021e696d2",
+              "type": "string",
+              "value": "Simulado"
             }
           ]
         },
@@ -6307,42 +6307,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "X",
-                  "persistentUuid": "e5e9abda-9148-4285-9ddc-c5a3e01aa18b",
-                  "type": "number",
-                  "value": 16
-                },
-                {
-                  "name": "Y",
-                  "persistentUuid": "fcece4aa-41cd-4808-8287-0026d55dd3a2",
-                  "type": "number",
-                  "value": 864
-                },
-                {
-                  "name": "W",
-                  "persistentUuid": "51aa49d8-0816-475c-b53c-818ed1f8d7c6",
-                  "type": "number",
-                  "value": 688
-                },
-                {
-                  "name": "H",
-                  "persistentUuid": "30738bc9-e936-4fd0-8df4-9c45c4acac87",
-                  "type": "number",
-                  "value": 400
-                },
-                {
-                  "name": "TextoX",
-                  "persistentUuid": "22c692fb-4179-4390-b0e0-ebf66e528b63",
-                  "type": "number",
-                  "value": 272
-                },
-                {
-                  "name": "NombreY",
-                  "persistentUuid": "4459ed05-606f-40d1-afc5-2c57254ab85c",
-                  "type": "number",
-                  "value": 896
-                },
-                {
                   "name": "ConteoY",
                   "persistentUuid": "dc7732e5-8ca2-4fb4-bd32-4ced8f609aba",
                   "type": "number",
@@ -6353,6 +6317,42 @@
                   "persistentUuid": "5eceb931-8866-4beb-b47f-f4fe22803203",
                   "type": "number",
                   "value": 1004
+                },
+                {
+                  "name": "H",
+                  "persistentUuid": "30738bc9-e936-4fd0-8df4-9c45c4acac87",
+                  "type": "number",
+                  "value": 400
+                },
+                {
+                  "name": "NombreY",
+                  "persistentUuid": "4459ed05-606f-40d1-afc5-2c57254ab85c",
+                  "type": "number",
+                  "value": 896
+                },
+                {
+                  "name": "TextoX",
+                  "persistentUuid": "22c692fb-4179-4390-b0e0-ebf66e528b63",
+                  "type": "number",
+                  "value": 272
+                },
+                {
+                  "name": "W",
+                  "persistentUuid": "51aa49d8-0816-475c-b53c-818ed1f8d7c6",
+                  "type": "number",
+                  "value": 688
+                },
+                {
+                  "name": "X",
+                  "persistentUuid": "e5e9abda-9148-4285-9ddc-c5a3e01aa18b",
+                  "type": "number",
+                  "value": 16
+                },
+                {
+                  "name": "Y",
+                  "persistentUuid": "fcece4aa-41cd-4808-8287-0026d55dd3a2",
+                  "type": "number",
+                  "value": 864
                 }
               ]
             },
@@ -24085,6 +24085,12 @@
           "type": "structure",
           "children": [
             {
+              "name": "AutoguardadoSegundos",
+              "persistentUuid": "ccea93a8-28b8-4cc7-89ae-78219348ab00",
+              "type": "number",
+              "value": 5
+            },
+            {
               "name": "GuardadoActivo",
               "persistentUuid": "e8615722-65d9-450a-8a09-f12153c562c3",
               "type": "number",
@@ -24094,7 +24100,7 @@
               "name": "VersionActual",
               "persistentUuid": "90711c9d-3eae-4896-ae1d-45817db96c7e",
               "type": "number",
-              "value": 1
+              "value": 3
             }
           ]
         },
@@ -24186,6 +24192,18 @@
           "persistentUuid": "39096eb6-b9b7-4439-bd75-186dad5eeea1",
           "type": "string",
           "value": ""
+        },
+        {
+          "name": "Pendiente",
+          "persistentUuid": "cdc87c38-7656-49ea-bf3e-a114396b9342",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "PendienteT",
+          "persistentUuid": "d6d1e2af-638c-41d9-8f83-f045316ae105",
+          "type": "number",
+          "value": 0
         },
         {
           "name": "SolicitudGuardado",
@@ -25155,12 +25173,6 @@
               "value": "Meteor"
             },
             {
-              "name": "Bestiario_TroncoAeronautico_Descripcion",
-              "persistentUuid": "4c493df3-ad5c-44a3-a7f5-50b1764c679a",
-              "type": "string",
-              "value": "Mechanical keeper of the forest. Less dangerous without its cannon."
-            },
-            {
               "name": "Bestiario_OjoDelBosqueEspiral_Descripcion",
               "persistentUuid": "b5bf1757-4ec2-4633-96e9-a6b2353fa618",
               "type": "string",
@@ -25207,6 +25219,12 @@
               "persistentUuid": "4ccdf420-d442-4c2a-9b79-fb8de7421333",
               "type": "string",
               "value": "Dragon Root"
+            },
+            {
+              "name": "Bestiario_TroncoAeronautico_Descripcion",
+              "persistentUuid": "4c493df3-ad5c-44a3-a7f5-50b1764c679a",
+              "type": "string",
+              "value": "Mechanical keeper of the forest. Less dangerous without its cannon."
             },
             {
               "name": "Boss_BroteGuardian_Nombre",
@@ -26885,12 +26903,6 @@
               "value": "Meteoro"
             },
             {
-              "name": "Bestiario_TroncoAeronautico_Descripcion",
-              "persistentUuid": "deef7850-915d-438f-b372-03ba24442757",
-              "type": "string",
-              "value": "Guardián mecánico del bosque. Sin su cañón es menos peligroso."
-            },
-            {
               "name": "Bestiario_OjoDelBosqueEspiral_Descripcion",
               "persistentUuid": "254d9b9c-cb6a-4f70-b09f-77e19fbdd616",
               "type": "string",
@@ -26937,6 +26949,12 @@
               "persistentUuid": "309c96c4-d950-4232-8898-0730145afeaf",
               "type": "string",
               "value": "Raíz Dragón"
+            },
+            {
+              "name": "Bestiario_TroncoAeronautico_Descripcion",
+              "persistentUuid": "deef7850-915d-438f-b372-03ba24442757",
+              "type": "string",
+              "value": "Guardián mecánico del bosque. Sin su cañón es menos peligroso."
             },
             {
               "name": "Boss_BroteGuardian_Nombre",
@@ -28615,12 +28633,6 @@
               "value": "Meteoro"
             },
             {
-              "name": "Bestiario_TroncoAeronautico_Descripcion",
-              "persistentUuid": "0a1a0227-53e8-467c-b2dc-dfa5e7a505ca",
-              "type": "string",
-              "value": "Guardião mecânico da floresta. Sem o canhão é menos perigoso."
-            },
-            {
               "name": "Bestiario_OjoDelBosqueEspiral_Descripcion",
               "persistentUuid": "ce969bf5-4ca6-4e1a-89a4-43c6bcdc8435",
               "type": "string",
@@ -28667,6 +28679,12 @@
               "persistentUuid": "2d285e3f-9d45-4a28-8374-e3b89ca48334",
               "type": "string",
               "value": "Raiz Dragão"
+            },
+            {
+              "name": "Bestiario_TroncoAeronautico_Descripcion",
+              "persistentUuid": "0a1a0227-53e8-467c-b2dc-dfa5e7a505ca",
+              "type": "string",
+              "value": "Guardião mecânico da floresta. Sem o canhão é menos perigoso."
             },
             {
               "name": "Boss_BroteGuardian_Nombre",
@@ -30868,36 +30886,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Solicitud",
-                  "persistentUuid": "4e74927d-0f89-4139-a8e0-f020d5685a87",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Estado",
-                  "persistentUuid": "625397d5-dd13-46a4-af25-dd716e37e038",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Lugar",
-                  "persistentUuid": "ac4977bc-711d-4607-a676-72a6f353eaf1",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "T",
-                  "persistentUuid": "d3e75dfc-3f00-42ba-9643-c12e36c96715",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Pantalla",
-                  "persistentUuid": "ecf6b7e8-1fd8-42b3-add9-e6da11078e23",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Ahora",
                   "persistentUuid": "bb4e84aa-ae1e-4f90-9d2c-eb2a2d69952f",
                   "type": "number",
@@ -30910,8 +30898,20 @@
                   "value": 0
                 },
                 {
+                  "name": "Disponible",
+                  "persistentUuid": "8f230749-5e01-4942-b3da-a092014393ae",
+                  "type": "structure",
+                  "children": []
+                },
+                {
                   "name": "Economia",
                   "persistentUuid": "15d448a7-59f8-43b4-9a89-554cc9a16ab6",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "625397d5-dd13-46a4-af25-dd716e37e038",
                   "type": "string",
                   "value": ""
                 },
@@ -30922,31 +30922,13 @@
                   "value": ""
                 },
                 {
-                  "name": "Oferta",
-                  "persistentUuid": "0043d724-4614-405c-a908-b942d567e2cc",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Disponible",
-                  "persistentUuid": "8f230749-5e01-4942-b3da-a092014393ae",
-                  "type": "structure",
-                  "children": []
-                },
-                {
-                  "name": "UsosPartida",
-                  "persistentUuid": "d1983a49-d9c2-462e-9301-8a7e6fc98cf4",
-                  "type": "structure",
-                  "children": []
-                },
-                {
                   "name": "It",
                   "persistentUuid": "8aa9aa5a-d7fd-4ef1-ae6c-2be73bb7b032",
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "52780fd5-b85c-48a1-b7b9-5c602e446002",
+                      "name": "Cantidad",
+                      "persistentUuid": "1e5a1b83-2a4c-4a7e-bedf-d83cd1907c40",
                       "type": "number",
                       "value": 0
                     },
@@ -30957,8 +30939,14 @@
                       "value": ""
                     },
                     {
-                      "name": "Cantidad",
-                      "persistentUuid": "1e5a1b83-2a4c-4a7e-bedf-d83cd1907c40",
+                      "name": "EsperaSegundos",
+                      "persistentUuid": "59b5033d-fbc0-48a7-94dc-dac354166c11",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "52780fd5-b85c-48a1-b7b9-5c602e446002",
                       "type": "number",
                       "value": 0
                     },
@@ -30973,14 +30961,44 @@
                       "persistentUuid": "c3bb8dc1-f686-43bc-a2bd-7541d572ee63",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "EsperaSegundos",
-                      "persistentUuid": "59b5033d-fbc0-48a7-94dc-dac354166c11",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
+                },
+                {
+                  "name": "Lugar",
+                  "persistentUuid": "ac4977bc-711d-4607-a676-72a6f353eaf1",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Oferta",
+                  "persistentUuid": "0043d724-4614-405c-a908-b942d567e2cc",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Pantalla",
+                  "persistentUuid": "ecf6b7e8-1fd8-42b3-add9-e6da11078e23",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Solicitud",
+                  "persistentUuid": "4e74927d-0f89-4139-a8e0-f020d5685a87",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "d3e75dfc-3f00-42ba-9643-c12e36c96715",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UsosPartida",
+                  "persistentUuid": "d1983a49-d9c2-462e-9301-8a7e6fc98cf4",
+                  "type": "structure",
+                  "children": []
                 }
               ]
             },
@@ -52491,6 +52509,18 @@
                               "value": "TableroCartas"
                             },
                             {
+                              "name": "Chance",
+                              "persistentUuid": "1c4e0aea-13ab-45cb-8884-cea809eb55dd",
+                              "type": "number",
+                              "value": 20
+                            },
+                            {
+                              "name": "MaxPorPartida",
+                              "persistentUuid": "1c9f035e-5f44-42e3-b699-f5a803031fd2",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
                               "name": "NombreObjeto",
                               "persistentUuid": "437321ef-2d91-402f-943e-5f2a0b694658",
                               "type": "string",
@@ -52507,18 +52537,6 @@
                               "persistentUuid": "a7994fce-2f70-4a96-a30d-41ddddf2b067",
                               "type": "number",
                               "value": 0
-                            },
-                            {
-                              "name": "Chance",
-                              "persistentUuid": "1c4e0aea-13ab-45cb-8884-cea809eb55dd",
-                              "type": "number",
-                              "value": 20
-                            },
-                            {
-                              "name": "MaxPorPartida",
-                              "persistentUuid": "1c9f035e-5f44-42e3-b699-f5a803031fd2",
-                              "type": "number",
-                              "value": 3
                             }
                           ]
                         }
@@ -69131,6 +69149,30 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "Entrada",
+                      "persistentUuid": "9a3565fb-848b-4a63-a58b-68495c5dd09f",
+                      "type": "number",
+                      "value": 0.35
+                    },
+                    {
+                      "name": "Espera",
+                      "persistentUuid": "d3447cf8-46a0-43db-92d3-0e67be16f567",
+                      "type": "number",
+                      "value": 2.4
+                    },
+                    {
+                      "name": "Intervalo",
+                      "persistentUuid": "a0df62b0-dc16-4352-a6ef-d8a76519cd29",
+                      "type": "number",
+                      "value": 0.5
+                    },
+                    {
+                      "name": "Salida",
+                      "persistentUuid": "a03f9696-01bc-4d6d-bf79-ee141eb7355c",
+                      "type": "number",
+                      "value": 0.4
+                    },
+                    {
                       "name": "X",
                       "persistentUuid": "8259be8e-9ace-4289-9b22-cdb74dfad472",
                       "type": "number",
@@ -69147,30 +69189,6 @@
                       "persistentUuid": "3e2f4a6b-e244-4879-918a-a66873bfb4c3",
                       "type": "number",
                       "value": 30
-                    },
-                    {
-                      "name": "Entrada",
-                      "persistentUuid": "9a3565fb-848b-4a63-a58b-68495c5dd09f",
-                      "type": "number",
-                      "value": 0.35
-                    },
-                    {
-                      "name": "Espera",
-                      "persistentUuid": "d3447cf8-46a0-43db-92d3-0e67be16f567",
-                      "type": "number",
-                      "value": 2.4
-                    },
-                    {
-                      "name": "Salida",
-                      "persistentUuid": "a03f9696-01bc-4d6d-bf79-ee141eb7355c",
-                      "type": "number",
-                      "value": 0.4
-                    },
-                    {
-                      "name": "Intervalo",
-                      "persistentUuid": "a0df62b0-dc16-4352-a6ef-d8a76519cd29",
-                      "type": "number",
-                      "value": 0.5
                     }
                   ]
                 },
@@ -69879,6 +69897,60 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "Arco",
+                      "persistentUuid": "146bd682-981a-40fb-b6a7-2401087958cb",
+                      "type": "number",
+                      "value": 46
+                    },
+                    {
+                      "name": "Cambios",
+                      "persistentUuid": "789d8107-8ae3-4a5e-bc87-990e5609b7e3",
+                      "type": "number",
+                      "value": 7
+                    },
+                    {
+                      "name": "DuracionCambio",
+                      "persistentUuid": "f48c2460-e722-4693-ac95-e9850f9245fe",
+                      "type": "number",
+                      "value": 0.26
+                    },
+                    {
+                      "name": "EsperaToque",
+                      "persistentUuid": "994acb4b-3852-4361-8686-7ae2a19a3c0f",
+                      "type": "number",
+                      "value": 0.7
+                    },
+                    {
+                      "name": "Giro",
+                      "persistentUuid": "dd4c5c59-540e-43a0-a47c-a8fd07d7125d",
+                      "type": "number",
+                      "value": 0.16
+                    },
+                    {
+                      "name": "Mostrar",
+                      "persistentUuid": "7287934f-9fe9-4dd6-912e-654b1a61aea7",
+                      "type": "number",
+                      "value": 2.2
+                    },
+                    {
+                      "name": "Reparto",
+                      "persistentUuid": "4302bfc3-f1df-4146-8996-6b995d9b6ef7",
+                      "type": "number",
+                      "value": 0.4
+                    },
+                    {
+                      "name": "RetardoReparto",
+                      "persistentUuid": "608ab5b7-5b5f-42af-992a-4dcd16c75e57",
+                      "type": "number",
+                      "value": 0.12
+                    },
+                    {
+                      "name": "TextoY",
+                      "persistentUuid": "e5fb874f-ccb1-41f5-92e5-e416dcdb85f1",
+                      "type": "number",
+                      "value": 196
+                    },
+                    {
                       "name": "YInicio",
                       "persistentUuid": "dd893860-c7e9-4188-8e69-c248512363d6",
                       "type": "number",
@@ -69895,60 +69967,6 @@
                       "persistentUuid": "a528d8fe-71b3-4315-92a6-d0f9ca699796",
                       "type": "number",
                       "value": 28
-                    },
-                    {
-                      "name": "TextoY",
-                      "persistentUuid": "e5fb874f-ccb1-41f5-92e5-e416dcdb85f1",
-                      "type": "number",
-                      "value": 196
-                    },
-                    {
-                      "name": "Reparto",
-                      "persistentUuid": "4302bfc3-f1df-4146-8996-6b995d9b6ef7",
-                      "type": "number",
-                      "value": 0.4
-                    },
-                    {
-                      "name": "RetardoReparto",
-                      "persistentUuid": "608ab5b7-5b5f-42af-992a-4dcd16c75e57",
-                      "type": "number",
-                      "value": 0.12
-                    },
-                    {
-                      "name": "Cambios",
-                      "persistentUuid": "789d8107-8ae3-4a5e-bc87-990e5609b7e3",
-                      "type": "number",
-                      "value": 7
-                    },
-                    {
-                      "name": "DuracionCambio",
-                      "persistentUuid": "f48c2460-e722-4693-ac95-e9850f9245fe",
-                      "type": "number",
-                      "value": 0.26
-                    },
-                    {
-                      "name": "Arco",
-                      "persistentUuid": "146bd682-981a-40fb-b6a7-2401087958cb",
-                      "type": "number",
-                      "value": 46
-                    },
-                    {
-                      "name": "Giro",
-                      "persistentUuid": "dd4c5c59-540e-43a0-a47c-a8fd07d7125d",
-                      "type": "number",
-                      "value": 0.16
-                    },
-                    {
-                      "name": "Mostrar",
-                      "persistentUuid": "7287934f-9fe9-4dd6-912e-654b1a61aea7",
-                      "type": "number",
-                      "value": 2.2
-                    },
-                    {
-                      "name": "EsperaToque",
-                      "persistentUuid": "994acb4b-3852-4361-8686-7ae2a19a3c0f",
-                      "type": "number",
-                      "value": 0.7
                     }
                   ]
                 },
@@ -72921,36 +72939,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Solicitud",
-                  "persistentUuid": "7c381ac0-1628-46d8-be83-1b43f48cab3f",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Estado",
-                  "persistentUuid": "d0b15bba-d7f8-42f4-b292-216447f0b9a7",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Lugar",
-                  "persistentUuid": "5883b4ca-18a2-4bd0-8b9d-bdfc09afdb78",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "T",
-                  "persistentUuid": "68898e9d-ef28-4bb0-9b41-3a4c70688814",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Pantalla",
-                  "persistentUuid": "b181acf1-bafa-4743-a73d-b50916a9aeed",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Ahora",
                   "persistentUuid": "1acb2176-77d4-4550-9190-0d6b8a4fc8e6",
                   "type": "number",
@@ -72963,8 +72951,20 @@
                   "value": 0
                 },
                 {
+                  "name": "Disponible",
+                  "persistentUuid": "c738ba89-8528-430d-8354-2747240fcd41",
+                  "type": "structure",
+                  "children": []
+                },
+                {
                   "name": "Economia",
                   "persistentUuid": "3582d8ff-26b0-48e3-b866-07b1add45df5",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "d0b15bba-d7f8-42f4-b292-216447f0b9a7",
                   "type": "string",
                   "value": ""
                 },
@@ -72975,31 +72975,13 @@
                   "value": ""
                 },
                 {
-                  "name": "Oferta",
-                  "persistentUuid": "2ceef96d-82c8-4bbb-a89c-567b589d827b",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Disponible",
-                  "persistentUuid": "c738ba89-8528-430d-8354-2747240fcd41",
-                  "type": "structure",
-                  "children": []
-                },
-                {
-                  "name": "UsosPartida",
-                  "persistentUuid": "c5afc06e-4d35-4e08-9b15-c03fba2082cd",
-                  "type": "structure",
-                  "children": []
-                },
-                {
                   "name": "It",
                   "persistentUuid": "ca1ee0c9-57bc-494d-9224-a391945ec1db",
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Habilitado",
-                      "persistentUuid": "ed469664-12aa-4115-922d-3f5090865e0c",
+                      "name": "Cantidad",
+                      "persistentUuid": "579f8843-bbc9-4fc1-8674-5fc72b604f23",
                       "type": "number",
                       "value": 0
                     },
@@ -73010,8 +72992,14 @@
                       "value": ""
                     },
                     {
-                      "name": "Cantidad",
-                      "persistentUuid": "579f8843-bbc9-4fc1-8674-5fc72b604f23",
+                      "name": "EsperaSegundos",
+                      "persistentUuid": "97d435c3-5a2c-4c8c-ab4d-c03954aaff3c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Habilitado",
+                      "persistentUuid": "ed469664-12aa-4115-922d-3f5090865e0c",
                       "type": "number",
                       "value": 0
                     },
@@ -73026,14 +73014,44 @@
                       "persistentUuid": "10d2e4a9-f425-47d7-bd11-fb1ce8a0bf22",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "EsperaSegundos",
-                      "persistentUuid": "97d435c3-5a2c-4c8c-ab4d-c03954aaff3c",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
+                },
+                {
+                  "name": "Lugar",
+                  "persistentUuid": "5883b4ca-18a2-4bd0-8b9d-bdfc09afdb78",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Oferta",
+                  "persistentUuid": "2ceef96d-82c8-4bbb-a89c-567b589d827b",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Pantalla",
+                  "persistentUuid": "b181acf1-bafa-4743-a73d-b50916a9aeed",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Solicitud",
+                  "persistentUuid": "7c381ac0-1628-46d8-be83-1b43f48cab3f",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "T",
+                  "persistentUuid": "68898e9d-ef28-4bb0-9b41-3a4c70688814",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "UsosPartida",
+                  "persistentUuid": "c5afc06e-4d35-4e08-9b15-c03fba2082cd",
+                  "type": "structure",
+                  "children": []
                 }
               ]
             },
@@ -81560,44 +81578,8 @@
                       "value": 0
                     },
                     {
-                      "name": "T",
-                      "persistentUuid": "37b5c591-3cbc-4710-880c-2fc0f84fb85e",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "N",
-                      "persistentUuid": "ce65b91f-e616-4a7b-beb2-f72a411044d2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Leidos",
-                      "persistentUuid": "e6ce4a17-80e5-4a49-b99f-ad8724f8b23e",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "Cola",
                       "persistentUuid": "789a0f18-55db-428e-9269-16ee89bd0d20",
-                      "type": "structure",
-                      "children": []
-                    },
-                    {
-                      "name": "Revision",
-                      "persistentUuid": "660df1bd-f9c4-4b90-94e2-840e039f2d61",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Iniciado",
-                      "persistentUuid": "7ca47aaf-3fa9-4dc1-858a-a878c58b166b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Vistos",
-                      "persistentUuid": "c8958d17-ff09-4bbe-9a93-7bc71a1ae3a1",
                       "type": "structure",
                       "children": []
                     },
@@ -81606,6 +81588,12 @@
                       "persistentUuid": "3f1e6cdd-46c7-4be2-b842-87c45d3ff3bc",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "Iniciado",
+                      "persistentUuid": "7ca47aaf-3fa9-4dc1-858a-a878c58b166b",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "It",
@@ -81649,6 +81637,36 @@
                           "value": ""
                         }
                       ]
+                    },
+                    {
+                      "name": "Leidos",
+                      "persistentUuid": "e6ce4a17-80e5-4a49-b99f-ad8724f8b23e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "N",
+                      "persistentUuid": "ce65b91f-e616-4a7b-beb2-f72a411044d2",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Revision",
+                      "persistentUuid": "660df1bd-f9c4-4b90-94e2-840e039f2d61",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "T",
+                      "persistentUuid": "37b5c591-3cbc-4710-880c-2fc0f84fb85e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Vistos",
+                      "persistentUuid": "c8958d17-ff09-4bbe-9a93-7bc71a1ae3a1",
+                      "type": "structure",
+                      "children": []
                     }
                   ]
                 },
@@ -82312,32 +82330,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "Pendientes",
-                      "persistentUuid": "d7f3fa89-9277-4b65-a7b3-88979ad93c27",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Fase",
-                      "persistentUuid": "bf9ecf2c-d218-4284-a432-875c9b996acf",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "T",
-                      "persistentUuid": "ad91438d-4066-4be2-919a-1d1afec0f5ca",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Cambios",
-                      "persistentUuid": "5248bb72-a1fa-461d-abc8-76c84f9c05c2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "A",
                       "persistentUuid": "89df270d-fbd0-4ccd-a40d-39f05ccebbfe",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Alfa",
+                      "persistentUuid": "39fcabc3-c7b1-4a4c-8870-28f110574c48",
                       "type": "number",
                       "value": 0
                     },
@@ -82348,8 +82348,8 @@
                       "value": 0
                     },
                     {
-                      "name": "P",
-                      "persistentUuid": "98fb2c9d-b3f7-4997-91df-fa97a3547f78",
+                      "name": "Cambios",
+                      "persistentUuid": "5248bb72-a1fa-461d-abc8-76c84f9c05c2",
                       "type": "number",
                       "value": 0
                     },
@@ -82360,8 +82360,26 @@
                       "value": 0
                     },
                     {
-                      "name": "Alfa",
-                      "persistentUuid": "39fcabc3-c7b1-4a4c-8870-28f110574c48",
+                      "name": "Fase",
+                      "persistentUuid": "bf9ecf2c-d218-4284-a432-875c9b996acf",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "P",
+                      "persistentUuid": "98fb2c9d-b3f7-4997-91df-fa97a3547f78",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pendientes",
+                      "persistentUuid": "d7f3fa89-9277-4b65-a7b3-88979ad93c27",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "T",
+                      "persistentUuid": "ad91438d-4066-4be2-919a-1d1afec0f5ca",
                       "type": "number",
                       "value": 0
                     },
@@ -83950,7 +83968,6 @@
                   "type": "array",
                   "children": [
                     {
-                      "name": "",
                       "persistentUuid": "67c64e27-79ee-4b42-87d1-fc3abe56c76a",
                       "type": "structure",
                       "children": [
@@ -83999,7 +84016,6 @@
                       ]
                     },
                     {
-                      "name": "",
                       "persistentUuid": "eed0cb86-9341-40cb-a522-dc025f111a31",
                       "type": "structure",
                       "children": [
@@ -120885,7 +120901,6 @@
           "assetStoreId": "",
           "name": "TableroCartas",
           "persistentUuid": "5dd5135a-1b84-48ad-b4fe-e927ac3e55c0",
-          "preScale": 1,
           "type": "Sprite",
           "updateIfNotVisible": false,
           "variables": [
@@ -140067,6 +140082,16 @@
                         "+",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.Pendiente",
+                        "=",
+                        "1"
+                      ]
                     }
                   ],
                   "events": [
@@ -145027,13 +145052,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "7) Avisos de esquina (cola)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -145045,8 +145070,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Aviso nuevo desde cualquier sistema: Avisos.Cola[Avisos.N] = <animacion de AvisoIcono> y Avisos.N + 1. Se muestran de uno en uno. Tipo nuevo = una animacion en AvisoIcono. Tiempos y lugar en ConfigGame.UI.Avisos.",
-              "comment2": ""
+              "comment": "Aviso nuevo desde cualquier sistema: Avisos.Cola[Avisos.N] = <animacion de AvisoIcono> y Avisos.N + 1. Se muestran de uno en uno. Tipo nuevo = una animacion en AvisoIcono. Tiempos y lugar en ConfigGame.UI.Avisos."
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -145058,8 +145082,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Bestiario: revisa Datos.Bestiario.Lista cada Intervalo; la primera pasada solo anota lo ya descubierto.",
-              "comment2": ""
+              "comment": "Bestiario: revisa Datos.Bestiario.Lista cada Intervalo; la primera pasada solo anota lo ya descubierto."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -145175,6 +145198,16 @@
                               "parameters": [
                                 "Temporal.UI.Avisos.N",
                                 "+",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Guardado.SolicitudGuardado",
+                                "=",
                                 "1"
                               ]
                             }
@@ -145768,13 +145801,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "0.5) Revivir con anuncio (Sistema_Anuncios, lugar \"Revivir\")",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -145786,8 +145819,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Se ofrece al morir sin mas resurrecciones de la mejora Revivir y con el lugar disponible (MaxPorPartida). Oferta: 0 nada, 1 ofrecida, 2 rechazada. Al completarse usa la misma reaparicion del grupo 0.",
-              "comment2": ""
+              "comment": "Se ofrece al morir sin mas resurrecciones de la mejora Revivir y con el lugar disponible (MaxPorPartida). Oferta: 0 nada, 1 ofrecida, 2 rechazada. Al completarse usa la misma reaparicion del grupo 0."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -145963,8 +145995,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Si otra solicitud del mismo fotograma gano la carrera, se repite.",
-              "comment2": ""
+              "comment": "Si otra solicitud del mismo fotograma gano la carrera, se repite."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -147236,12 +147267,6 @@
                 },
                 {
                   "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                },
-                {
-                  "type": {
                     "value": "NumberVariable"
                   },
                   "parameters": [
@@ -147259,6 +147284,12 @@
                     "=",
                     "0"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -150367,6 +150398,16 @@
                         "+",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.Pendiente",
+                        "=",
+                        "1"
+                      ]
                     }
                   ],
                   "events": [
@@ -150420,8 +150461,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Tablero de cartas: cualquier elite puede soltarlo (Chance x Suerte, tope por partida en Colectables.DB.TableroCartas). Al recogerlo abre Interfaz_MesaCartas.",
-                          "comment2": ""
+                          "comment": "Tablero de cartas: cualquier elite puede soltarlo (Chance x Suerte, tope por partida en Colectables.DB.TableroCartas). Al recogerlo abre Interfaz_MesaCartas."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -157446,6 +157486,16 @@
                                       "parameters": [
                                         "Perfil.Progreso.Bestiario.EnemigoDorado",
                                         "+",
+                                        "1"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Guardado.Pendiente",
+                                        "=",
                                         "1"
                                       ]
                                     }
@@ -166699,8 +166749,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Tablero de cartas: anota una partida de cartas pendiente (la abre Interfaz_MesaCartas).",
-                      "comment2": ""
+                      "comment": "Tablero de cartas: anota una partida de cartas pendiente (la abre Interfaz_MesaCartas)."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -169377,6 +169426,7 @@
             },
             {
               "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Hada",
               "conditions": [
                 {
                   "type": {
@@ -169419,9 +169469,7 @@
                     ""
                   ]
                 }
-              ],
-              "object": "Hada",
-              "events": []
+              ]
             }
           ],
           "parameters": []
@@ -170335,8 +170383,7 @@
                                     "textG": 0,
                                     "textR": 0
                                   },
-                                  "comment": "Pesos contextuales opcionales del ataque: BonusCercania si el jugador esta a menos de DistanciaCercania; PesoFase3 desde FaseCombo.",
-                                  "comment2": ""
+                                  "comment": "Pesos contextuales opcionales del ataque: BonusCercania si el jugador esta a menos de DistanciaCercania; PesoFase3 desde FaseCombo."
                                 },
                                 {
                                   "type": "BuiltinCommonInstructions::Standard",
@@ -170699,8 +170746,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Comun: nuevo destino de reposicion y cuenta de la racha para el agotamiento.",
-                          "comment2": ""
+                          "comment": "Comun: nuevo destino de reposicion y cuenta de la racha para el agotamiento."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -172099,8 +172145,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Pasivo = 1 lo activa; Slot, Cadencia, Aviso, TipoProyectil... son datos. Callado mientras entra, si esta agotado o durante un ataque con PausaPasivo = 1.",
-                          "comment2": ""
+                          "comment": "Pasivo = 1 lo activa; Slot, Cadencia, Aviso, TipoProyectil... son datos. Callado mientras entra, si esta agotado o durante un ataque con PausaPasivo = 1."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -179582,8 +179627,8 @@
                           "conditions": [
                             {
                               "type": {
-                                "value": "StringVariable",
-                                "inverted": true
+                                "inverted": true,
+                                "value": "StringVariable"
                               },
                               "parameters": [
                                 "Temporal.Combate.Boss.Estado.Primitiva",
@@ -188551,8 +188596,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "El jefe Nave paso a llamarse TroncoAeronautico (2026-12-22): se traduce su clave al cargar para no perder progreso.",
-                          "comment2": ""
+                          "comment": "El jefe Nave paso a llamarse TroncoAeronautico (2026-12-22): se traduce su clave al cargar para no perder progreso."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -188841,8 +188885,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Limites de anuncios por lugar (Dia, Usos, Ultimo). Guardados antiguos sin el campo: no se recorre nada.",
-                          "comment2": ""
+                          "comment": "Limites de anuncios por lugar (Dia, Usos, Ultimo). Guardados antiguos sin el campo: no se recorre nada."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -189791,6 +189834,93 @@
               "comment": "Solicitud: SolicitudGuardado=1. Solo serializa el PERFIL. Requiere GuardadoActivo, sin bloqueo y carga hecha."
             },
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Autoguardado: Guardado.Pendiente = 1 para cambios frecuentes que no merecen una escritura cada vez (bajas del bestiario). Se escriben juntos cada Config.AutoguardadoSegundos; cualquier otro guardado los incluye.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.Pendiente",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.PendienteT",
+                    "+",
+                    "TimeDelta()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Guardado.PendienteT",
+                    ">=",
+                    "Guardado.Config.AutoguardadoSegundos"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.SolicitudGuardado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.Pendiente",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Guardado.PendienteT",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
               "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
@@ -189906,6 +190036,26 @@
                       },
                       "parameters": [
                         "Guardado.SolicitudGuardado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.Pendiente",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.PendienteT",
                         "=",
                         "0"
                       ]
@@ -200399,8 +200549,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Marca \"!\" en el boton Habilidades: hay alguna que se puede desbloquear con lo que tienes.",
-              "comment2": ""
+              "comment": "Marca \"!\" en el boton Habilidades: hay alguna que se puede desbloquear con lo que tienes."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -200803,6 +200952,16 @@
                           },
                           "parameters": [
                             "Perfil.Universos.EnMapa",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Guardado.Pendiente",
                             "=",
                             "1"
                           ]
@@ -207803,8 +207962,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Marca \"!\" en el boton Mejoras: cuantas mejoras se pueden comprar ahora (Interfaz_Indicadores la dibuja).",
-                  "comment2": ""
+                  "comment": "Marca \"!\" en el boton Mejoras: cuantas mejoras se pueden comprar ahora (Interfaz_Indicadores la dibuja)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -220615,13 +220773,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "5.5) Aviso de poca vida (ConfigGame.AudioCamara.Feedback.VidaBaja)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -220633,8 +220791,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Marco rojo pegado al borde, translucido y bajo el HUD (dibuja en VFX_Vignette). Umbral = Sonido.VidaBaja.Umbral y ritmo = Sonido.Intervalos.Latido: los mismos del sonido de latido (Jugador_Control 4.7).",
-              "comment2": ""
+              "comment": "Marco rojo pegado al borde, translucido y bajo el HUD (dibuja en VFX_Vignette). Umbral = Sonido.VidaBaja.Umbral y ritmo = Sonido.Intervalos.Latido: los mismos del sonido de latido (Jugador_Control 4.7)."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -220867,8 +221024,7 @@
                         "1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -226446,8 +226602,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "MESA DE CARTAS: juego de 3 cartas boca abajo que abre el TableroCartas. No tiene mejoras propias: usa el generador, las cartas, el efecto y el cierre de la subida de nivel (Jugador_HabilidadesMejoras), con SubidaNivel.Fase = \"Mesa\". Una mejora nueva en Mejoras.DB entra sola.",
-          "comment2": ""
+          "comment": "MESA DE CARTAS: juego de 3 cartas boca abajo que abre el TableroCartas. No tiene mejoras propias: usa el generador, las cartas, el efecto y el cierre de la subida de nivel (Jugador_HabilidadesMejoras), con SubidaNivel.Fase = \"Mesa\". Una mejora nueva en Mejoras.DB entra sola."
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -226459,17 +226614,16 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Fases: Abrir > Reparto > Barajar > Elegir > Girar > Revelar > Cierre. Tiempos en ConfigGame.UI.MesaCartas. Una carta por entrada de SubidaNivel.Tarjetas (minimo 2). Para abrirla desde otro sistema: Temporal.UI.Mesa.Pendientes + 1.",
-          "comment2": ""
+          "comment": "Fases: Abrir > Reparto > Barajar > Elegir > Girar > Revelar > Cierre. Tiempos en ConfigGame.UI.MesaCartas. Una carta por entrada de SubidaNivel.Tarjetas (minimo 2). Para abrirla desde otro sistema: Temporal.UI.Mesa.Pendientes + 1."
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "1) Abrir",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -227001,13 +227155,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "2) Reparto y mezcla",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -227052,8 +227206,7 @@
                         "Tween::Ease(\"easeOutCubic\", ConfigGame.UI.MesaCartas.YInicio, Temporal.UI.SubidaNivel.Panel.CartaY, clamp((Temporal.UI.Mesa.T - CartaReverso.Variable(Indice) * ConfigGame.UI.MesaCartas.RetardoReparto) / ConfigGame.UI.MesaCartas.Reparto, 0, 1))"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -227135,8 +227288,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Cada cambio intercambia dos huecos distintos al azar; la carta elegida es la del hueco donde acaba.",
-              "comment2": ""
+              "comment": "Cada cambio intercambia dos huecos distintos al azar; la carta elegida es la del hueco donde acaba."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -227202,8 +227354,7 @@
                         "Temporal.UI.SubidaNivel.Panel.CartaY"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -227510,8 +227661,7 @@
                         "Temporal.UI.SubidaNivel.Panel.CartaY + CartaReverso.Variable(Signo) * ConfigGame.UI.MesaCartas.Arco * sin(ToRad(180 * Temporal.UI.Mesa.P))"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -227519,13 +227669,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "3) Elegir y voltear",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -227660,8 +227810,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "La carta de verdad (CartaMejora del mismo hueco) aparece con el foco de la subida de nivel; las otras dos se ven atenuadas.",
-              "comment2": ""
+              "comment": "La carta de verdad (CartaMejora del mismo hueco) aparece con el foco de la subida de nivel; las otras dos se ven atenuadas."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -227834,8 +227983,7 @@
                         "max(1, CartaReverso.Variable(Ancho) * (1 - min(Temporal.UI.Mesa.T / ConfigGame.UI.MesaCartas.Giro, 1)))"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -227980,13 +228128,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "4) Cierre (lo aplica y cierra la subida de nivel)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -229012,13 +229160,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "3) Marca de \"nuevo\" en botones",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -229030,8 +229178,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Cualquier boton del menu: el sistema duenio publica Temporal.UI.Novedades.Cuenta.<Accion del boton> (> 0 = marca). Las marcas de las celdas llevan Clave y las crea su propio menu. Posicion y pulso en Datos.UI.Indicadores.Novedad.",
-              "comment2": ""
+              "comment": "Cualquier boton del menu: el sistema duenio publica Temporal.UI.Novedades.Cuenta.<Accion del boton> (> 0 = marca). Las marcas de las celdas llevan Clave y las crea su propio menu. Posicion y pulso en Datos.UI.Indicadores.Novedad."
             },
             {
               "type": "BuiltinCommonInstructions::ForEach",
@@ -229123,8 +229270,7 @@
                     "MarcaNuevo"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::ForEach",
@@ -229242,8 +229388,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Ultimo paso del fotograma: los duenos comparan Novedades.Menu con el menu actual para contar solo al cambiar.",
-              "comment2": ""
+              "comment": "Ultimo paso del fotograma: los duenos comparan Novedades.Menu con el menu actual para contar solo al cambiar."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -256601,8 +256746,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Pulsar frena la lista; mover mas de Escenario.Mapa.UmbralArrastre = deslizar; soltar sin deslizar = tocar la fila. Al soltar sigue un poco: Inercia x lo que la lista iba por detras del dedo.",
-              "comment2": ""
+              "comment": "Pulsar frena la lista; mover mas de Escenario.Mapa.UmbralArrastre = deslizar; soltar sin deslizar = tocar la fila. Al soltar sigue un poco: Inercia x lo que la lista iba por detras del dedo."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -256876,8 +257020,8 @@
                 },
                 {
                   "type": {
-                    "value": "MouseButtonFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "MouseButtonFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -257120,8 +257264,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Tocar la misma celda deja Sel vacio y cierra la ventana (igual que Habilidades y Mejoras).",
-                  "comment2": ""
+                  "comment": "Tocar la misma celda deja Sel vacio y cierra la ventana (igual que Habilidades y Mejoras)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -257766,13 +257909,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "5) Mover la lista (Datos.Bestiario.Desliz)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -257784,8 +257927,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Con la ficha abierta la lista termina en su borde. Por arriba las filas se funden en Fundido px para no tapar el titulo; por abajo, poco a poco, para que se vea que la lista sigue.",
-              "comment2": ""
+              "comment": "Con la ficha abierta la lista termina en su borde. Por arriba las filas se funden en Fundido px para no tapar el titulo; por abajo, poco a poco, para que se vea que la lista sigue."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -257927,8 +258069,7 @@
                         "255 * clamp(1 + min(((Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Rejilla.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Rejilla.PasoY / 2 - Datos.Bestiario.Desliz.Arriba) / Datos.Bestiario.Desliz.Fundido, (Temporal.UI.Bestiario.Fondo - (Datos.Bestiario.Desliz.Arriba + Datos.Bestiario.Rejilla.PasoY * (Grp_BestiarioFila.Fila + 0.5) - Temporal.UI.Bestiario.Scroll) - Datos.Bestiario.Rejilla.PasoY / 2) / Datos.Bestiario.Rejilla.PasoY), 0, 1)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -258096,13 +258237,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "7) Cuenta de fichas nuevas (la marca la dibuja Interfaz_Indicadores)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -259124,8 +259265,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Saltar (Config.Saltar): pasa a la linea final y usa el mismo cierre. No sale en la ultima linea, donde tocar ya cierra.",
-              "comment2": ""
+              "comment": "Saltar (Config.Saltar): pasa a la linea final y usa el mismo cierre. No sale en la ultima linea, donde tocar ya cierra."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -260104,8 +260244,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "ANUNCIOS CON RECOMPENSA (apagados: Datos.Anuncios.Habilitado = 0; con 0 no se crea ningun boton ni ventana). Lugar nuevo = una entrada en Datos.Anuncios.Lugares + un boton con el campo Anuncio = <Lugar> en MenuData. Premio en monedas/fragmentos = Economia (campo de Perfil.Economia) + Cantidad; otro premio = leer Temporal.Anuncios.Estado = \"Completado\" con Lugar = <Lugar> (dura un fotograma). Limites: 0 = sin limite.",
-          "comment2": ""
+          "comment": "ANUNCIOS CON RECOMPENSA (apagados: Datos.Anuncios.Habilitado = 0; con 0 no se crea ningun boton ni ventana). Lugar nuevo = una entrada en Datos.Anuncios.Lugares + un boton con el campo Anuncio = <Lugar> en MenuData. Premio en monedas/fragmentos = Economia (campo de Perfil.Economia) + Cantidad; otro premio = leer Temporal.Anuncios.Estado = \"Completado\" con Lugar = <Lugar> (dura un fotograma). Limites: 0 = sin limite."
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -260117,17 +260256,16 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "PARA MONETIZAR: Proveedor = \"AdMob\" y anadir en el grupo 3 las acciones de la extension AdMob (LoadRewardedVideo, ShowRewardedVideo y las condiciones RewardedVideoRewardReceived / RewardedVideoErrored) que dejen Estado en \"Completado\" o \"Fallido\". No se incluyen todavia porque usar la extension mete el SDK de anuncios en el APK y exige el App ID.",
-          "comment2": ""
+          "comment": "PARA MONETIZAR: Proveedor = \"AdMob\" y anadir en el grupo 3 las acciones de la extension AdMob (LoadRewardedVideo, ShowRewardedVideo y las condiciones RewardedVideoRewardReceived / RewardedVideoErrored) que dejen Estado en \"Completado\" o \"Fallido\". No se incluyen todavia porque usar la extension mete el SDK de anuncios en el APK y exige el App ID."
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "1) Estado y disponibilidad",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -260356,13 +260494,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "2) Peticion (boton con campo Anuncio, o Temporal.Anuncios.Solicitud = <Lugar>)",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -260564,13 +260702,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "3) Proveedor",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -260582,8 +260720,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Simulado: pantalla de prueba con cuenta atras; siempre da el premio.",
-              "comment2": ""
+              "comment": "Simulado: pantalla de prueba con cuenta atras; siempre da el premio."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -260895,13 +261032,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "4) Premio y registro",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",

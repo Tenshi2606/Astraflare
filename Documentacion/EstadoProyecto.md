@@ -16,7 +16,7 @@ Ninguno por ahora.
 
 ## 2. Bugs potenciales pendientes de verificar
 
-### P1. Las migraciones de guardado v2 y v3 nunca se ejecutan
+### P1. Las migraciones de guardado v2 y v3 nunca se ejecutan — **Corregido en el archivo** (2026-12-22, `VersionActual` 1 → 3; falta prueba en el juego)
 - **Ubicación:** `Sistema_Guardado`, paso "6) Migraciones encadenadas".
 - **Evidencia en el archivo:**
   - `Guardado.Config.VersionActual = 1`.
@@ -89,7 +89,7 @@ Notas:
 ## 5. Mejoras técnicas recomendadas
 - **M1. Bandera de debug:** agrupar D1 a D6 bajo una sola condición (propuesta nueva: una variable global de debug que no exista hoy en el proyecto) o desactivar los grupos antes de publicar.
 - **M2. Comentarios de debug en `Game`:** actualizarlos para que digan lo que hacen los eventos (activos, +50 de daño).
-- **M3. Versión del formato de guardado:** decidir el valor correcto de `Guardado.Config.VersionActual` (relacionado con P1).
+- **M3. Versión del formato de guardado (hecho 2026-12-22: 3):** decidir el valor correcto de `Guardado.Config.VersionActual` (relacionado con P1).
 - **M4. Revisión de traducciones:** hecha 2026-12-11 (2 claves huérfanas borradas: `Btn_Idioma`, `UI_SiguienteNivel`).
 - **M5. Portugués:** añadido 2026-12-11 (`Textos.pt` + selector existente). Prueba en el juego pendiente; revisar textos largos en pt.
 - **M6. Habilidades nuevas, pendientes de Tenshi:** iconos de carta (copia del de Esferas), texturas placeholder (Espina, círculo de marcas), balance, no hay mejora de "daño de contacto" (solo sinergia de Cadencia), la Plaga no envenena jefes por contagio.
@@ -417,3 +417,18 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Barra de jefe:** `TextoNombreBoss` ensanchado de 480 a 560 px (el nombre mide 491 px y se partía en dos líneas).
 - **Bestiario:** Meteoro visible (10 bajas para descubrirlo; solo sale en el combate del Tronco desde la fase 2).
 - **Límite conocido:** `Temporal.Combate.Boss` (slots, primitiva actual) admite un solo jefe a la vez, igual que antes.
+
+### Guardado del Bestiario y repaso de sistemas nuevos (2026-12-22) — prueba en GDevelop/Android pendiente
+**Corregido**
+- **Lo desbloqueado en el Bestiario se perdía (reportado por Tenshi).** Las bajas (`Combate_Enemigos` 1.2.14 y dorado, `Combate_Generador` 5.10.7) suben `Perfil.Progreso.Bestiario` sin pedir guardado; solo se escribía al entrar en Pausa, al recoger un fragmento o al terminar la partida. Cerrar el juego o la vista previa antes perdía las bajas, aunque el aviso ya hubiera salido. Ahora descubrir una criatura guarda al momento y las bajas se guardan cada 5 s.
+- **Al minimizar en Android** la pausa automática pide el guardado en el siguiente fotograma, que puede no llegar si se cierra la app. El autoguardado reduce la pérdida del Bestiario a 5 s como mucho.
+- **P1:** las migraciones estaban apagadas por la versión 1. Las partidas actuales pasan a la 3 al abrirse, con copia `MiProgreso_Backup_Migrado_v1`. Un proyecto anterior a este cambio no escribirá sobre una partida ya migrada (protección "Downgrade").
+- **Victoria (bug potencial):** en `Interfaz_DerrotaVictoria` 6.7 "Disparar una vez" iba antes de dos condiciones; si una fallaba en ese fotograma, la victoria podía no salir. Pasa a ser la última.
+- **Universo recordado:** entrar al mapa cambiaba `Perfil.Universos.EnMapa` sin guardarlo.
+
+**Revisado sin fallos:** carga de todos los campos de `Perfil`, traducción de `Nave`, opciones, idioma, compras, diálogos `UnaVez`, límites de anuncios, marcas de "nuevo" y mesa de cartas (lectura de eventos y validadores; no en el motor).
+
+**Pendiente de decidir o hacer**
+- Salir desde Pausa (o cerrar la app a mitad de partida) descarta las monedas de esa partida: solo se suman en Derrota o Victoria.
+- `properties.version` sigue en 0.0.1 (es la que muestra el juego).
+- Antes de publicar: quitar los atajos D1 a D6.

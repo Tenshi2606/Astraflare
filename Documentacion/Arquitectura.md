@@ -56,7 +56,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
   - `HabilidadesDB`, `Fragmentos`, `Idiomas`, `Musica`, `UI`.
 - `Perfil`: **lo único que se guarda**. Contiene Audio, Economia (MonedasTotales, FragmentosTotales), Idioma, Progreso (Bosses, Escenarios, Habilidades, Mejoras) y Version.
 - `Guardado`: estado del sistema de guardado.
-  - `Config.GuardadoActivo=1`, `Config.VersionActual=1`.
+  - `Config.GuardadoActivo=1`, `Config.VersionActual=3`, `Config.AutoguardadoSegundos=5`.
   - También: Estado, Carga, Iter, JSONTexto, SolicitudGuardado.
 - `Escenario`: Mapa, Transiciones, Intro y EscenarioSeleccionado.
 - `Idioma`: Actual, Solicitud y Reconstruir.
@@ -108,6 +108,8 @@ Notas:
   8. Vuelve a guardar si el resultado fue Nuevo, Danado o Migrado.
 - **Inicialización:** después crea en `Perfil.Progreso` los campos que falten, con los valores `*Inicial` de `Datos`, y valida la habilidad equipada.
 - **Escritura:** `Guardado.SolicitudGuardado=1` → `ToJSON(Perfil)` → "PartidaGuardada"/"MiProgreso". Requiere `GuardadoActivo`, que no haya bloqueo y que la carga esté hecha.
+- **Cuándo pedirlo (2026-12-22):** compras, desbloqueos, opciones y descubrimientos → `Guardado.SolicitudGuardado = 1` (se escribe en el siguiente fotograma). Cambios frecuentes, como las bajas → `Guardado.Pendiente = 1` (se escriben juntos cada `AutoguardadoSegundos`; cualquier otro guardado los incluye).
+- **Campo nuevo en `Perfil`:** declararlo, cargarlo en el paso 7 de `Sistema_Guardado` y pedir guardado al cambiarlo. Después, `python3 Herramientas/probar_guardado.py`: ejecuta los eventos reales de guardado y falla si un campo no sobrevive a guardar y cargar.
 - **Desbloqueo de escenarios:** `Escenario.Mapa.Completado` desbloquea las rutas de `SiguienteDesbloqueo`.  Flags `Oculto`/`SoloAviso` en cada entrada de `Escenarios.DB` (2026-12-11): ocultar nodo y aviso sin entrar a Game.
 
 ## Idioma
