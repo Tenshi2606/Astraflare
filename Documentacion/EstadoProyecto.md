@@ -386,3 +386,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Guardado:** campo nuevo opcional `Perfil.Anuncios`; `VersionActual` no cambia.
 - **Límite conocido:** el botón de anuncio del menú principal reaparece tras la espera al volver a entrar en Principal, no estando dentro.
 - **Validado sin jugar:** JSON, referencias, firmas, paridad de textos (286 por idioma), diferencia estructural contra la versión anterior y montaje de las pantallas. Arte y sonidos generados (`Herramientas/generar_mesa_cartas.py`, `generar_sfx_mesa.py`), sustituibles sin tocar eventos.
+
+### Menús sin botones (2026-12-22) — corregido, falta prueba en juego
+- **Reportado por Tenshi:** menú principal, pausa e interfaces rotos. Introducido en la ronda de la mesa de cartas.
+- **Causa (verificada en el archivo y en `GDJS/Runtime/variable.ts` v5.6.250):** `Interfaz_MotorMenus` preguntaba `Botones[I].Anuncio != ""`; 40 de 42 botones no tienen ese campo, se lee `"0"`, la disponibilidad `"0"` vale 0 y se borraba cada botón.
+- **Corrección:** condición `VariableChildExists2` en el motor, en `Sistema_Anuncios` (petición) y en `StatExtra` (mismo patrón, sin efecto visible).

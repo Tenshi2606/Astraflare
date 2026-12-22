@@ -161718,6 +161718,15 @@
                       "conditions": [
                         {
                           "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraElegida)]",
+                            "\"StatExtra\""
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "StringVariable"
                           },
                           "parameters": [
@@ -194246,6 +194255,15 @@
                             {
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2"
+                                  },
+                                  "parameters": [
+                                    "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I]",
+                                    "\"Anuncio\""
+                                  ]
+                                },
                                 {
                                   "type": {
                                     "value": "StringVariable"
@@ -257949,6 +257967,15 @@
                     "Temporal.UI.Menu.PulsoKey",
                     "!=",
                     "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "VariableChildExists2"
+                  },
+                  "parameters": [
+                    "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[ToNumber(SubStr(Temporal.UI.Menu.PulsoKey, 5, 2)) - 1]",
+                    "\"Anuncio\""
                   ]
                 },
                 {

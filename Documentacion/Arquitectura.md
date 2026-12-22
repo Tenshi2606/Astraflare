@@ -298,3 +298,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Proveedor:** `Datos.Anuncios.Proveedor` = "Simulado" (pantalla de prueba de `DuracionSimulada` s). Para anuncios reales: instalar la extensión AdMob, poner el App ID, y añadir en `Sistema_Anuncios` grupo 3 un evento hermano para "AdMob" que cargue y muestre el vídeo y ponga `Estado` en "Completado" solo al recibir la recompensa, o en "Fallido".
 - **Revivir:** `Interfaz_DerrotaVictoria` 0.5, estado `RevivirAnuncio`. Se ofrece cuando ya no quedan resurrecciones de la mejora Revivir y usa su misma reaparición.
 - **Guardado:** `Perfil.Anuncios.<Id>` {Dia, Usos, Ultimo}. Usa el reloj del dispositivo.
+
+## Campos opcionales en datos (2026-12-22)
+- En GDevelop un hijo de variable que no existe se lee como `0` (texto `"0"`), no como `""`. `Campo != ""` sobre un campo que falta sale VERDADERO.
+- Regla: antes de comparar un campo opcional, condición `VariableChildExists2(<entrada>, "Campo")`.
+- Comprobación: `python3 Herramientas/validar_campos_opcionales.py` (desde la raíz; debe decir `OK`).
