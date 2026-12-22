@@ -42,6 +42,9 @@ def retrato(archivo, recorte, anillo, fondo):
     im = im.resize((max(1, round(im.width * esc)), max(1, round(im.height * esc))), Image.NEAREST)
     dentro = disco(LADO / 2 - ANILLO, fondo)
     mascara = dentro.getchannel("A")
+    luz = Image.new("RGBA", dentro.size, anillo + (0,))  # halo del color del anillo detras del personaje
+    luz.putalpha(Image.radial_gradient("L").resize(dentro.size).point(lambda v: max(0, 150 - v)))
+    dentro.alpha_composite(luz)
     dentro.alpha_composite(im, ((LADO - im.width) // 2, (LADO - im.height) // 2))
     dentro.putalpha(mascara)
     sal = disco(LADO / 2, (24, 14, 32))

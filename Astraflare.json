@@ -4862,6 +4862,172 @@
         "name": "Dialogo_Nave.png",
         "smoothed": false,
         "userAdded": true
+      },
+      {
+        "file": "assets/sfx/voz_gato_a.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_gato_a.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_gato_e.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_gato_e.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_gato_i.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_gato_i.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_gato_o.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_gato_o.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_gato_u.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_gato_u.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_arbol_a.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_arbol_a.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_arbol_e.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_arbol_e.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_arbol_i.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_arbol_i.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_arbol_o.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_arbol_o.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_arbol_u.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_arbol_u.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_maquina_a.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_maquina_a.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_maquina_e.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_maquina_e.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_maquina_i.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_maquina_i.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_maquina_o.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_maquina_o.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sfx/voz_maquina_u.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voz_maquina_u.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/DialogoUI/DialogoPanel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DialogoPanel.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/DialogoUI/DialogoPlaca.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DialogoPlaca.png",
+        "smoothed": false,
+        "userAdded": true
       }
     ]
   },
@@ -5202,17 +5368,17 @@
     },
     {
       "assetStoreId": "",
-      "bottomMargin": 40,
-      "height": 32,
-      "leftMargin": 30,
+      "bottomMargin": 32,
+      "height": 96,
+      "leftMargin": 32,
       "name": "DialogoPanel",
       "persistentUuid": "7f5a369b-602e-4624-b97b-8d312d265bdc",
-      "rightMargin": 30,
-      "texture": "Pausa2.png",
+      "rightMargin": 32,
+      "texture": "DialogoPanel.png",
       "tiled": false,
-      "topMargin": 40,
+      "topMargin": 32,
       "type": "PanelSpriteObject::PanelSprite",
-      "width": 32,
+      "width": 96,
       "variables": [],
       "effects": [],
       "behaviors": []
@@ -5375,7 +5541,7 @@
       "behaviors": [],
       "string": "DialogoTexto",
       "font": "KiwiSoda.ttf",
-      "textAlignment": "center",
+      "textAlignment": "left",
       "characterSize": 34,
       "color": {
         "b": 255,
@@ -5398,7 +5564,7 @@
         "underlined": false,
         "text": "DialogoTexto",
         "font": "KiwiSoda.ttf",
-        "textAlignment": "center",
+        "textAlignment": "left",
         "verticalTextAlignment": "top",
         "characterSize": 34,
         "lineHeight": 0,
@@ -5448,6 +5614,23 @@
         "lineHeight": 0,
         "color": "205;195;225"
       }
+    },
+    {
+      "assetStoreId": "",
+      "bottomMargin": 30,
+      "height": 68,
+      "leftMargin": 30,
+      "name": "DialogoPlaca",
+      "persistentUuid": "1bb326e1-18d1-45a3-9813-78946c8644bc",
+      "rightMargin": 30,
+      "texture": "DialogoPlaca.png",
+      "tiled": false,
+      "topMargin": 30,
+      "type": "PanelSpriteObject::PanelSprite",
+      "width": 96,
+      "variables": [],
+      "effects": [],
+      "behaviors": []
     }
   ],
   "objectsFolderStructure": {
@@ -5499,6 +5682,9 @@
                 "objectName": "DialogoPanel"
               },
               {
+                "objectName": "DialogoPlaca"
+              },
+              {
                 "objectName": "DialogoIcono"
               },
               {
@@ -5540,16 +5726,54 @@
                   "value": 360
                 },
                 {
+                  "name": "Continuar",
+                  "persistentUuid": "226123f2-a8b2-4b5f-8fc8-1f8f8256899a",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Y",
+                      "persistentUuid": "bb12deee-76a4-4286-8dc1-881daadf38f9",
+                      "type": "number",
+                      "value": 50
+                    }
+                  ]
+                },
+                {
+                  "name": "Escritura",
+                  "persistentUuid": "366b29c2-d9a7-4046-a04c-0fcc5f406ff0",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "LetrasPorSegundo",
+                      "persistentUuid": "cbb67c1a-efa3-4df7-a846-fe72c3bdcc7c",
+                      "type": "number",
+                      "value": 36
+                    },
+                    {
+                      "name": "PausaCorta",
+                      "persistentUuid": "e0f2aa53-bb62-4e96-8a86-784b60965770",
+                      "type": "number",
+                      "value": 0.14
+                    },
+                    {
+                      "name": "PausaLarga",
+                      "persistentUuid": "56a32683-f435-46eb-9903-51e333aeadff",
+                      "type": "number",
+                      "value": 0.3
+                    },
+                    {
+                      "name": "SubidaPregunta",
+                      "persistentUuid": "29fd5fde-5c2b-4f82-8d2b-388efd69cfef",
+                      "type": "number",
+                      "value": 0.18
+                    }
+                  ]
+                },
+                {
                   "name": "EsperaToque",
                   "persistentUuid": "54e5c106-2d4c-4284-a4b7-e96bc84d152c",
                   "type": "number",
                   "value": 0.35
-                },
-                {
-                  "name": "Fundido",
-                  "persistentUuid": "5578f948-186f-4cfc-bfbd-11a258b6c7ba",
-                  "type": "number",
-                  "value": 0.18
                 },
                 {
                   "name": "Fondo",
@@ -5571,58 +5795,39 @@
                   ]
                 },
                 {
+                  "name": "Fundido",
+                  "persistentUuid": "5578f948-186f-4cfc-bfbd-11a258b6c7ba",
+                  "type": "number",
+                  "value": 0.18
+                },
+                {
                   "name": "Icono",
                   "persistentUuid": "860b170a-2441-4ac8-96bd-5bd730508ee9",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Y",
-                      "persistentUuid": "67b57592-a96e-4609-829b-804233864747",
+                      "persistentUuid": "1ab018d6-3cea-4cf8-881f-0a8ee52c7744",
                       "type": "number",
-                      "value": 200
+                      "value": 288
                     },
                     {
                       "name": "Entrada",
-                      "persistentUuid": "e428efa8-1e85-4134-98aa-101dea7bb3ed",
+                      "persistentUuid": "1062a98b-254f-4678-86f3-4ca807f4f7c5",
                       "type": "number",
                       "value": 0.25
                     },
                     {
                       "name": "EscalaInicio",
-                      "persistentUuid": "c4cd106e-1f61-4368-b162-96f0761b298b",
+                      "persistentUuid": "4c294e3b-7915-4018-bbb5-bfa6c35f0d16",
                       "type": "number",
                       "value": 0.8
-                    }
-                  ]
-                },
-                {
-                  "name": "Panel",
-                  "persistentUuid": "70236fce-3400-4c86-8fda-f694956aafb8",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Y",
-                      "persistentUuid": "4e7463f0-1db0-4676-88b9-e3d4f44ca666",
-                      "type": "number",
-                      "value": 350
                     },
                     {
-                      "name": "Ancho",
-                      "persistentUuid": "a88972fc-d273-4efa-8d60-d45b72ffcb2e",
+                      "name": "Rebote",
+                      "persistentUuid": "f3b85776-5e95-4359-a170-0fc55240e833",
                       "type": "number",
-                      "value": 640
-                    },
-                    {
-                      "name": "AltoMin",
-                      "persistentUuid": "cd61393b-ae40-4612-b499-23becd2ef92c",
-                      "type": "number",
-                      "value": 270
-                    },
-                    {
-                      "name": "Pie",
-                      "persistentUuid": "0ee389af-d007-48d3-8987-584529bf9310",
-                      "type": "number",
-                      "value": 74
+                      "value": 0.07
                     }
                   ]
                 },
@@ -5633,9 +5838,77 @@
                   "children": [
                     {
                       "name": "Y",
-                      "persistentUuid": "d83b77ad-e802-4ab6-a275-525d0035e0b5",
+                      "persistentUuid": "d4153749-6790-4be8-b06d-bae730aaa1c0",
                       "type": "number",
-                      "value": 30
+                      "value": 28
+                    }
+                  ]
+                },
+                {
+                  "name": "Panel",
+                  "persistentUuid": "70236fce-3400-4c86-8fda-f694956aafb8",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Y",
+                      "persistentUuid": "f7ca206f-5be3-44c7-bf63-e372b853ec72",
+                      "type": "number",
+                      "value": 360
+                    },
+                    {
+                      "name": "Ancho",
+                      "persistentUuid": "aaade948-15b1-417d-9c40-7a1bca177b36",
+                      "type": "number",
+                      "value": 660
+                    },
+                    {
+                      "name": "AltoMin",
+                      "persistentUuid": "2b8da69d-4ea0-4652-9328-7c6d2d37efb3",
+                      "type": "number",
+                      "value": 270
+                    },
+                    {
+                      "name": "Pie",
+                      "persistentUuid": "e1a50966-405a-4e33-a8da-41ee74c9a76b",
+                      "type": "number",
+                      "value": 66
+                    },
+                    {
+                      "name": "Deslizar",
+                      "persistentUuid": "ad7880f8-081d-44e2-ba5b-ad9604fd2fcd",
+                      "type": "number",
+                      "value": 60
+                    }
+                  ]
+                },
+                {
+                  "name": "Placa",
+                  "persistentUuid": "22996407-804a-437d-aafa-ff3f21801ddc",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Y",
+                      "persistentUuid": "690481ca-b375-418e-8f0f-a7b01b602e74",
+                      "type": "number",
+                      "value": 20
+                    },
+                    {
+                      "name": "Alto",
+                      "persistentUuid": "9d873273-4363-4e1d-8394-5ad782971ddd",
+                      "type": "number",
+                      "value": 68
+                    },
+                    {
+                      "name": "AnchoMin",
+                      "persistentUuid": "9ba52f88-b155-4009-98aa-468c3f1dd1c2",
+                      "type": "number",
+                      "value": 260
+                    },
+                    {
+                      "name": "Margen",
+                      "persistentUuid": "f3288a0f-b1c9-466b-bdd3-60ba7645748b",
+                      "type": "number",
+                      "value": 40
                     }
                   ]
                 },
@@ -5646,28 +5919,15 @@
                   "children": [
                     {
                       "name": "Y",
-                      "persistentUuid": "ad719fa7-ed31-46a5-a2eb-5888b67bd356",
+                      "persistentUuid": "52122bbc-44e8-4482-8c22-682687ff456f",
                       "type": "number",
-                      "value": 92
+                      "value": 108
                     },
                     {
                       "name": "Margen",
-                      "persistentUuid": "9859ad94-effe-4d4d-818f-c4c055ea1a31",
+                      "persistentUuid": "1d2024d6-0072-4f19-82c1-122acb29fd61",
                       "type": "number",
-                      "value": 46
-                    }
-                  ]
-                },
-                {
-                  "name": "Continuar",
-                  "persistentUuid": "226123f2-a8b2-4b5f-8fc8-1f8f8256899a",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Y",
-                      "persistentUuid": "19afdb11-35db-428a-985d-e6f77fd3e49a",
-                      "type": "number",
-                      "value": 52
+                      "value": 44
                     }
                   ]
                 },
@@ -6003,6 +6263,12 @@
                       "persistentUuid": "ba308c72-843f-4448-9d69-d57ff89acadb",
                       "type": "string",
                       "value": "Personaje_Jugador_Nombre"
+                    },
+                    {
+                      "name": "Voz",
+                      "persistentUuid": "6933b045-ac73-4328-aad6-d0a12b7b30d7",
+                      "type": "string",
+                      "value": "Gato"
                     }
                   ]
                 },
@@ -6028,6 +6294,12 @@
                       "persistentUuid": "8d862a66-98bf-42ff-80e2-af6df03538a7",
                       "type": "string",
                       "value": "Boss_BroteGuardian_Nombre"
+                    },
+                    {
+                      "name": "Voz",
+                      "persistentUuid": "83a5b17d-aee1-4f82-a623-2cd8c0f88a45",
+                      "type": "string",
+                      "value": "Arbol"
                     }
                   ]
                 },
@@ -6053,6 +6325,148 @@
                       "persistentUuid": "690bb857-f5db-4633-b719-47f313c0e001",
                       "type": "string",
                       "value": "Boss_Nave_Nombre"
+                    },
+                    {
+                      "name": "Voz",
+                      "persistentUuid": "bc83e4b4-a265-41cc-9eae-8cbf1fa6b847",
+                      "type": "string",
+                      "value": "Maquina"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Voces",
+              "persistentUuid": "a95d778e-435d-448b-8396-60b442817e35",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Arbol",
+                  "persistentUuid": "05bef5a8-6c3e-4f62-a893-03a5e75422c5",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Sonido",
+                      "persistentUuid": "7781cfbc-7a86-4371-93f9-8177d449f675",
+                      "type": "string",
+                      "value": "voz_arbol_"
+                    },
+                    {
+                      "name": "Tono",
+                      "persistentUuid": "490c615b-9dce-4b80-8bb3-50382c17d6de",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Variacion",
+                      "persistentUuid": "952f15b0-4b2d-4b3e-bfc3-c616267796df",
+                      "type": "number",
+                      "value": 0.07
+                    },
+                    {
+                      "name": "CadaLetras",
+                      "persistentUuid": "083af1ba-300b-4921-80e1-4b69d846cc1b",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "9554905f-8881-42aa-8a0d-71ad2f0a78a4",
+                      "type": "number",
+                      "value": 70
+                    },
+                    {
+                      "name": "LetrasPorSegundo",
+                      "persistentUuid": "87b97e62-c193-44cb-97c5-73ffa70bc859",
+                      "type": "number",
+                      "value": 28
+                    }
+                  ]
+                },
+                {
+                  "name": "Gato",
+                  "persistentUuid": "91a10325-f2e8-4480-89b2-a59748ec25d8",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Sonido",
+                      "persistentUuid": "5762e8bb-7616-4878-a36a-aa569c705d8d",
+                      "type": "string",
+                      "value": "voz_gato_"
+                    },
+                    {
+                      "name": "Tono",
+                      "persistentUuid": "6ea28b3b-ed8d-4c87-85ca-74cbdef14145",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Variacion",
+                      "persistentUuid": "9bc1e218-09a9-4212-b7b6-94412ff2e533",
+                      "type": "number",
+                      "value": 0.12
+                    },
+                    {
+                      "name": "CadaLetras",
+                      "persistentUuid": "0a2c9575-fd53-41d4-85f3-abda9e75d025",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "2d075cb0-df89-4c9a-bd43-45d729043a29",
+                      "type": "number",
+                      "value": 55
+                    },
+                    {
+                      "name": "LetrasPorSegundo",
+                      "persistentUuid": "0c0f3ffd-5ed3-42b6-a06b-d35ad27859a3",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "Maquina",
+                  "persistentUuid": "690f1e73-959c-4ba0-a634-04460905889d",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Sonido",
+                      "persistentUuid": "b3bfe21f-73b6-4e04-ba92-08410ebe6168",
+                      "type": "string",
+                      "value": "voz_maquina_"
+                    },
+                    {
+                      "name": "Tono",
+                      "persistentUuid": "66f5c64b-1066-4f1e-afbd-e5f378d8986e",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Variacion",
+                      "persistentUuid": "ebeae576-e786-4c50-8f57-5589f7b958c8",
+                      "type": "number",
+                      "value": 0.03
+                    },
+                    {
+                      "name": "CadaLetras",
+                      "persistentUuid": "590e6181-0ecd-49c8-85bb-77b9eb736e63",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "Volumen",
+                      "persistentUuid": "89487031-5757-470a-9493-2e677bcf406f",
+                      "type": "number",
+                      "value": 40
+                    },
+                    {
+                      "name": "LetrasPorSegundo",
+                      "persistentUuid": "a7539761-e852-497b-ae83-b32aea566e03",
+                      "type": "number",
+                      "value": 32
                     }
                   ]
                 }
@@ -28518,8 +28932,38 @@
                       "value": ""
                     },
                     {
+                      "name": "Acumulado",
+                      "persistentUuid": "725a01e3-ddab-4e29-b277-3ee39912b1a1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Alfa",
                       "persistentUuid": "c8b17263-7578-4907-96e5-84d00e78a8f1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "AltoTexto",
+                      "persistentUuid": "1f67d26f-9b1b-4485-bcd1-7515352aebcf",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Escrito",
+                      "persistentUuid": "87f8b81c-9f09-4c8f-a484-55875437ef79",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Habla",
+                      "persistentUuid": "aaf5b7da-60dd-41e5-9bb1-05074e7f177d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Letras",
+                      "persistentUuid": "ba0e3b58-965c-4b7f-b860-07c0816b606a",
                       "type": "number",
                       "value": 0
                     },
@@ -28534,6 +28978,24 @@
                       "persistentUuid": "e3eb82dd-1b74-46d2-b9c2-485886470361",
                       "type": "number",
                       "value": -1
+                    },
+                    {
+                      "name": "MenuRetorno",
+                      "persistentUuid": "f6d61090-c23b-4b41-b414-87ceb9c9dcd8",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "PaginaVista",
+                      "persistentUuid": "858dd38e-b94f-41e0-b288-02495e969551",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Pausa",
+                      "persistentUuid": "b6e0eca3-cda7-42a5-8e15-affc90f9eee6",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "Permiso",
@@ -28566,14 +29028,8 @@
                       "value": 0
                     },
                     {
-                      "name": "MenuRetorno",
-                      "persistentUuid": "f6d61090-c23b-4b41-b414-87ceb9c9dcd8",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "PaginaVista",
-                      "persistentUuid": "858dd38e-b94f-41e0-b288-02495e969551",
+                      "name": "TextoLinea",
+                      "persistentUuid": "9927b8c1-f512-4b76-b3b7-d526cc9d602f",
                       "type": "string",
                       "value": ""
                     }
@@ -76531,8 +76987,44 @@
                       "value": ""
                     },
                     {
+                      "name": "Acumulado",
+                      "persistentUuid": "875e9972-eeab-4e15-87c6-822a1639e335",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Alfa",
                       "persistentUuid": "e253f619-db3d-4d25-bb8f-33bf91bc6d9d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "AltoTexto",
+                      "persistentUuid": "edefa878-09bf-4eb5-bfb4-82c22b5d79e0",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "BossVisto",
+                      "persistentUuid": "1213c733-e304-4ba9-95f3-a4fcc04ca445",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Escrito",
+                      "persistentUuid": "f9f6f9be-838b-4138-83c4-1c9d61945ea5",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Habla",
+                      "persistentUuid": "adb437ac-3ca4-41bb-91f7-f186e729b518",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Letras",
+                      "persistentUuid": "bf3e69c3-4992-499e-ac68-ce8012a45dcd",
                       "type": "number",
                       "value": 0
                     },
@@ -76547,6 +77039,12 @@
                       "persistentUuid": "31d0f93f-22e7-46a9-acb2-551f9eb1f7f9",
                       "type": "number",
                       "value": -1
+                    },
+                    {
+                      "name": "Pausa",
+                      "persistentUuid": "2101c663-e901-46b1-b867-5749692f30af",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "Permiso",
@@ -76579,8 +77077,8 @@
                       "value": 0
                     },
                     {
-                      "name": "BossVisto",
-                      "persistentUuid": "1213c733-e304-4ba9-95f3-a4fcc04ca445",
+                      "name": "TextoLinea",
+                      "persistentUuid": "2fffa3ca-7f47-452d-a4e9-177102d6e1eb",
                       "type": "string",
                       "value": ""
                     }
@@ -244831,6 +245329,28 @@
                   },
                   "parameters": [
                     "",
+                    "DialogoPlaca",
+                    "0",
+                    "0",
+                    "\"UI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    "=",
+                    "Datos.Dialogos.Config.Z + 3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
                     "DialogoNombre",
                     "0",
                     "0",
@@ -244844,7 +245364,7 @@
                   "parameters": [
                     "DialogoNombre",
                     "=",
-                    "Datos.Dialogos.Config.Z + 3"
+                    "Datos.Dialogos.Config.Z + 4"
                   ]
                 },
                 {
@@ -244866,7 +245386,7 @@
                   "parameters": [
                     "DialogoTexto",
                     "=",
-                    "Datos.Dialogos.Config.Z + 3"
+                    "Datos.Dialogos.Config.Z + 4"
                   ]
                 },
                 {
@@ -244888,7 +245408,7 @@
                   "parameters": [
                     "DialogoContinuar",
                     "=",
-                    "Datos.Dialogos.Config.Z + 3"
+                    "Datos.Dialogos.Config.Z + 4"
                   ]
                 },
                 {
@@ -244919,6 +245439,16 @@
                     "Text",
                     "=",
                     "Textos.Activo.UI_Dialogo_Continuar"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Habla",
+                    "=",
+                    "0"
                   ]
                 }
               ]
@@ -245069,13 +245599,63 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Letras",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Acumulado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Pausa",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Escrito",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.TextoLinea",
+                        "=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
                         "DialogoTexto",
                         "Text",
                         "=",
-                        "Textos.Activo[Datos.Dialogos.DB[Temporal.UI.Dialogo.Actual].Lineas[Temporal.UI.Dialogo.Linea].Texto]"
+                        "\"\""
                       ]
                     }
                   ]
@@ -245104,7 +245684,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "EsperaToque evita saltar una linea sin querer con el dedo que ya estaba tocando.",
+              "comment": "Primer toque: completa la frase. Segundo: siguiente linea. EsperaToque evita saltar sin querer.",
               "comment2": ""
             },
             {
@@ -245148,6 +245728,16 @@
                     "Escenario.Transiciones.Estado",
                     "=",
                     "\"Reposo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Escrito",
+                    "=",
+                    "1"
                   ]
                 },
                 {
@@ -245251,6 +245841,120 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Abierto",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Linea",
+                    "=",
+                    "Temporal.UI.Dialogo.LineaVista"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Escrito",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.T",
+                    ">=",
+                    "Datos.Dialogos.Config.EsperaToque"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Estado",
+                    "=",
+                    "\"Reposo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HasAnyTouchOrMouseStarted"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Letras",
+                    "=",
+                    "9999"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.Escrito",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Dialogo.T",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "4.5) Escribir la frase y sonar la voz",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": "// Maquina de escribir + voz. Ajustes: Datos.Dialogos.Config.Escritura y Datos.Dialogos.Voces.\nconst gv = runtimeScene.getGame().getVariables();\nconst d = runtimeScene.getVariables().get(\"Temporal\").getChild(\"UI\").getChild(\"Dialogo\");\nconst datos = gv.get(\"Datos\").getChild(\"Dialogos\");\nconst n = (v, k) => v.getChild(k).getAsNumber(), s = (v, k) => v.getChild(k).getAsString();\nconst obj = runtimeScene.getObjects(\"DialogoTexto\")[0];\nif (!obj || n(d, \"Abierto\") !== 1) return;\nconst esc = datos.getChild(\"Config\").getChild(\"Escritura\");\nconst voz = datos.getChild(\"Voces\").getChild(s(datos.getChild(\"Personajes\").getChild(s(d, \"Personaje\")), \"Voz\"));\nconst sonido = s(voz, \"Sonido\");\n\nif (!s(d, \"TextoLinea\")) {\n  // Parte la frase completa en renglones ANTES de escribirla: asi las palabras no saltan de renglon a medias.\n  const linea = datos.getChild(\"DB\").getChild(s(d, \"Actual\")).getChild(\"Lineas\").getChild(String(n(d, \"Linea\")));\n  const clave = s(linea, \"Texto\");\n  const frase = gv.get(\"Textos\").getChild(\"Activo\").getChild(clave).getAsString() || clave;\n  const pixi = obj.getRendererObject();\n  const medida = PIXI.TextMetrics.measureText(frase, pixi.style);\n  d.getChild(\"TextoLinea\").setString(medida.lines.join(\"\\n\"));\n  d.getChild(\"AltoTexto\").setNumber(medida.height);\n  if (sonido) for (const v of \"aeiou\") gdjs.evtTools.sound.preloadSound(runtimeScene, sonido + v + \".wav\");\n}\n\nconst letras = Array.from(s(d, \"TextoLinea\"));\nconst dt = Math.min(runtimeScene.getTimeManager().getElapsedTime() / 1000, 0.05);\nd.getChild(\"Habla\").setNumber(Math.max(0, n(d, \"Habla\") - dt * 9));\nlet i = n(d, \"Letras\");\nif (n(d, \"Escrito\") === 0) {\n  let pausa = n(d, \"Pausa\") - dt, acum = n(d, \"Acumulado\");\n  if (pausa <= 0) {\n    acum += dt * (n(voz, \"LetrasPorSegundo\") || n(esc, \"LetrasPorSegundo\"));\n    while (acum >= 1 && i < letras.length) {\n      acum -= 1;\n      const c = letras[i++];\n      const sigue = letras[i] === undefined || /\\s/.test(letras[i]);\n      if (sigue && /[,;:]/.test(c)) { pausa = n(esc, \"PausaCorta\"); acum = 0; }\n      else if (sigue && /[.!?…]/.test(c)) { pausa = n(esc, \"PausaLarga\"); acum = 0; }\n      if (sonido && /\\p{L}/u.test(c) && i % Math.max(1, n(voz, \"CadaLetras\")) === 0) {\n        // La silaba sigue a la vocal que viene en la frase; las preguntas suben de tono al final.\n        const resto = letras.slice(i - 1, i + 4).join(\"\").normalize(\"NFD\").toLowerCase();\n        const vocal = (resto.match(/[aeiou]/) || [\"a\"])[0];\n        const pregunta = letras[letras.length - 1] === \"?\" && i > letras.length - 8 ? n(esc, \"SubidaPregunta\") : 0;\n        const tono = n(voz, \"Tono\") * (1 + pregunta + (Math.random() * 2 - 1) * n(voz, \"Variacion\"));\n        const sfx = gv.get(\"Perfil\").getChild(\"Audio\").getChild(\"SFX\").getAsNumber();\n        gdjs.evtTools.sound.playSound(runtimeScene, sonido + vocal + \".wav\", false, sfx * n(voz, \"Volumen\") / 100, tono);\n        d.getChild(\"Habla\").setNumber(1);\n      }\n    }\n  }\n  d.getChild(\"Pausa\").setNumber(pausa);\n  d.getChild(\"Acumulado\").setNumber(acum);\n  d.getChild(\"Letras\").setNumber(i);\n  if (i >= letras.length) { d.getChild(\"Escrito\").setNumber(1); d.getChild(\"T\").setNumber(0); }\n}\nobj.setText(letras.slice(0, i).join(\"\"));",
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
             }
           ],
           "parameters": []
@@ -245405,7 +246109,7 @@
                     "DialogoIcono",
                     "Scale",
                     "=",
-                    "Tween::Ease(\"easeOutBack\", Datos.Dialogos.Config.Icono.EscalaInicio, 1, min(1, Temporal.UI.Dialogo.PopT / max(0.01, Datos.Dialogos.Config.Icono.Entrada)))"
+                    "Tween::Ease(\"easeOutBack\", Datos.Dialogos.Config.Icono.EscalaInicio, 1, min(1, Temporal.UI.Dialogo.PopT / max(0.01, Datos.Dialogos.Config.Icono.Entrada))) * (1 + Datos.Dialogos.Config.Icono.Rebote * sin(ToRad(180 * Temporal.UI.Dialogo.Habla)))"
                   ]
                 },
                 {
@@ -245417,7 +246121,7 @@
                     "=",
                     "Datos.Dialogos.Config.CentroX - DialogoIcono.Width() / 2",
                     "=",
-                    "Datos.Dialogos.Config.Icono.Y - DialogoIcono.Height() / 2"
+                    "Datos.Dialogos.Config.Icono.Y - DialogoIcono.Height() / 2 - 8 * sin(ToRad(180 * Temporal.UI.Dialogo.Habla)) - Datos.Dialogos.Config.Panel.Deslizar * (1 - Temporal.UI.Dialogo.Alfa) * (1 - Temporal.UI.Dialogo.Alfa)"
                   ]
                 },
                 {
@@ -245439,7 +246143,7 @@
                     "DialogoPanel",
                     "Resizable",
                     "=",
-                    "max(Datos.Dialogos.Config.Panel.AltoMin, Datos.Dialogos.Config.Texto.Y + DialogoTexto.Height() + Datos.Dialogos.Config.Panel.Pie)"
+                    "max(Datos.Dialogos.Config.Panel.AltoMin, Datos.Dialogos.Config.Texto.Y + Temporal.UI.Dialogo.AltoTexto + Datos.Dialogos.Config.Panel.Pie)"
                   ]
                 },
                 {
@@ -245451,7 +246155,41 @@
                     "=",
                     "Datos.Dialogos.Config.CentroX - Datos.Dialogos.Config.Panel.Ancho / 2",
                     "=",
-                    "Datos.Dialogos.Config.Panel.Y"
+                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Panel.Deslizar * (1 - Temporal.UI.Dialogo.Alfa) * (1 - Temporal.UI.Dialogo.Alfa)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    "Resizable",
+                    "=",
+                    "max(Datos.Dialogos.Config.Placa.AnchoMin, DialogoNombre.Width() + 2 * Datos.Dialogos.Config.Placa.Margen)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    "Resizable",
+                    "=",
+                    "Datos.Dialogos.Config.Placa.Alto"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    "=",
+                    "Datos.Dialogos.Config.CentroX - DialogoPlaca.Width() / 2",
+                    "=",
+                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Placa.Y + Datos.Dialogos.Config.Panel.Deslizar * (1 - Temporal.UI.Dialogo.Alfa) * (1 - Temporal.UI.Dialogo.Alfa)"
                   ]
                 },
                 {
@@ -245463,7 +246201,7 @@
                     "=",
                     "Datos.Dialogos.Config.CentroX - DialogoNombre.Width() / 2",
                     "=",
-                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Nombre.Y"
+                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Nombre.Y + Datos.Dialogos.Config.Panel.Deslizar * (1 - Temporal.UI.Dialogo.Alfa) * (1 - Temporal.UI.Dialogo.Alfa)"
                   ]
                 },
                 {
@@ -245475,7 +246213,7 @@
                     "=",
                     "Datos.Dialogos.Config.CentroX - (Datos.Dialogos.Config.Panel.Ancho - 2 * Datos.Dialogos.Config.Texto.Margen) / 2",
                     "=",
-                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Texto.Y"
+                    "Datos.Dialogos.Config.Panel.Y + Datos.Dialogos.Config.Texto.Y + Datos.Dialogos.Config.Panel.Deslizar * (1 - Temporal.UI.Dialogo.Alfa) * (1 - Temporal.UI.Dialogo.Alfa)"
                   ]
                 },
                 {
@@ -245542,7 +246280,18 @@
                     "DialogoContinuar",
                     "Opacity",
                     "=",
-                    "255 * Temporal.UI.Dialogo.Alfa * clamp((Temporal.UI.Dialogo.T - Datos.Dialogos.Config.EsperaToque) * 4, 0, 1) * (0.7 + 0.3 * sin(Temporal.UI.Dialogo.T * 5))"
+                    "255 * Temporal.UI.Dialogo.Alfa * clamp((Temporal.UI.Dialogo.T - Datos.Dialogos.Config.EsperaToque) * 4, 0, 1) * (0.7 + 0.3 * sin(Temporal.UI.Dialogo.T * 5)) * Temporal.UI.Dialogo.Escrito"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    "Opacity",
+                    "=",
+                    "255 * Temporal.UI.Dialogo.Alfa"
                   ]
                 }
               ]
@@ -245572,6 +246321,15 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "DialogoPlaca",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "Delete"

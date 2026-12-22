@@ -357,3 +357,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Diálogos:** nuevo externo `Sistema_Dialogos` (ver Arquitectura, "Diálogos de personajes"). Los diálogos de ejemplo están solo en el escenario oculto `Test`; el resto de campos están vacíos.
 - **Guardado:** campo nuevo opcional `Perfil.Progreso.Dialogos.<Id>` = 1; las partidas anteriores cargan igual. `VersionActual` no cambia.
 - **Validado sin jugar:** JSON, referencias, número de parámetros, paridad de textos es/en/pt. Pendiente en juego: ritmo de la derrota, giros, y diálogos al inicio, antes y después de jefe y en el mapa.
+
+### Diálogos: máquina de escribir, voces y aspecto (2026-12-22) — prueba en GDevelop/Android pendiente
+- Escritura letra a letra con pausas en puntuación y voz por sílabas (15 WAV generados), configurable en `Datos.Dialogos`. Panel nuevo, placa del nombre sobre el retrato, entrada deslizante y rebote del icono al hablar.
+- Validado sin jugar: JSON, firmas, paridad de textos y el bloque JS con un motor simulado (10 frases). No verificado: medida de texto en el motor real, latencia de audio en Android.
+- Sugerencias sin aplicar: `UnaVez` = 1 en los diálogos de jefe definitivos (con 0 se repiten en cada intento) y botón "Saltar" para conversaciones largas.
+
