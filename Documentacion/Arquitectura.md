@@ -5,7 +5,7 @@ Leyenda: sin marca = verificado en el archivo; **[NV]** = no verificado o deduci
 Comprueba el archivo antes de confiar en esta página: si no coinciden, manda el archivo.
 
 ## Proyecto
-- `Astraflare.json` (~8 MB), versión 0.0.1, paquete `com.prototipe.AstraFlare`, orientación vertical. Resolución de referencia 720x1280 [NV: deducida de `Escenario.Mapa.VistaAncho/VistaAlto`].
+- `Astraflare.json` (~8 MB), versión 0.0.1, paquete `com.prototipe.AstraFlare`, orientación vertical. Resolución de referencia 720x1280 [NV: deducida de `Escenario.Mapa.Vista.Ancho/Alto`].
 - Hay un repositorio git local en la carpeta del proyecto (un solo commit, "Initial commit").
 - Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake, Flash y FlashLayer. Comportamiento Tween en la mayoría de los objetos de interfaz.
 
@@ -110,7 +110,7 @@ Notas:
 - **Escritura:** `Guardado.SolicitudGuardado=1` → `ToJSON(Perfil)` → "PartidaGuardada"/"MiProgreso". Requiere `GuardadoActivo`, que no haya bloqueo y que la carga esté hecha.
 - **Cuándo pedirlo (2026-12-22):** compras, desbloqueos, opciones y descubrimientos → `Guardado.SolicitudGuardado = 1` (se escribe en el siguiente fotograma). Cambios frecuentes, como las bajas → `Guardado.Pendiente = 1` (se escriben juntos cada `AutoguardadoSegundos`; cualquier otro guardado los incluye).
 - **Campo nuevo en `Perfil`:** declararlo, cargarlo en el paso 7 de `Sistema_Guardado` y pedir guardado al cambiarlo. Después, `python3 Herramientas/probar_guardado.py`: ejecuta los eventos reales de guardado y falla si un campo no sobrevive a guardar y cargar.
-- **Desbloqueo de escenarios:** `Escenario.Mapa.Completado` desbloquea las rutas de `SiguienteDesbloqueo`.  Flags `Oculto`/`SoloAviso` en cada entrada de `Escenarios.DB` (2026-12-11): ocultar nodo y aviso sin entrar a Game.
+- **Desbloqueo de escenarios:** `Escenario.Mapa.Progreso.Completado` desbloquea las rutas de `SiguienteDesbloqueo`.  Flags `Oculto`/`SoloAviso` en cada entrada de `Escenarios.DB` (2026-12-11): ocultar nodo y aviso sin entrar a Game.
 
 ## Idioma
 - Para cambiar de idioma: `Idioma.Solicitud = <codigo>`. `Sistema_Idioma` valida que exista `Textos.<codigo>`, reconstruye `Textos.Activo` y guarda el perfil.
@@ -143,7 +143,7 @@ Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
 - **Otras fuentes (sin cambios):** Reacción en Cadena nv2 (`Combate_Enemigos` 1) y carta Enfriamiento Ardiente (`Jugador_HabilidadesMejoras` 5.3).
 
 ## Desbloqueo, alerta de jefe y economía de menú (Fases 4-6, 2026-12-11)
-- **Desbloqueo:** `Sistema_Guardado` 2 → `Escenario.Mapa.NuevoDesbloqueo` (global) → `Menu Principal` 1.3 entra en "Jugar" → `Menu_SelectorMapa` 1.3.2 lo consume y anima con `Temporal.UI.Mapa.Desbloqueo` (cámara en 1.6, aspecto bloqueado en 1.8, pop con `Estados.Escala`). Durante la animación no se puede arrastrar.
+- **Desbloqueo:** `Sistema_Guardado` 2 → `Escenario.Mapa.Progreso.NuevoDesbloqueo` (global) → `Menu Principal` 1.3 entra en "Jugar" → `Menu_SelectorMapa` 1.3.2 lo consume y anima con `Temporal.UI.Mapa.Desbloqueo` (cámara en 1.6, aspecto bloqueado en 1.8, pop con `Estados.Escala`). Durante la animación no se puede arrastrar.
 - **Alerta de jefe:** `Combate_Generador` 3, Fase 2: `Temporal.Generador.Boss.Alerta.Fase` 0→1 (crea `TextoAlertaBoss` en "UI") →2 (borra y deja pedir la entrada). Cubre la cinemática y la entrada directa.
 - **Economía de menú:** posiciones en `ConfigGame.UI.Economia.Menus.<Menu>` (Menu Principal), aplicadas en 7.5 una vez por cambio de menú.
 
@@ -192,7 +192,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Órbitas, opciones y salida al mapa (2026-12-11, prueba pendiente)
 - **Órbitas** (`Habilidad_EsferasIgneas` 2, `Habilidad_HojasHades` 2): cada fotograma un ForEach renumera las instancias vivas con un contador (`Temporal.Combate.<X>.Orden` → `Esfera.Indice`); ya no se depende del índice guardado al crear. Esferas: pares/impares giran en sentidos contrarios y en radios distintos (`Config.OrbitaSepar`). Hojas: reparto uniforme. Nueva variable de objeto `Esfera.Radio`.
 - **Opciones con acción propia:** `Sistema_Opciones` (Link al inicio de `C)` en Menu Principal y en 7.4 de Game, antes del router/EstadosGame). Botón nuevo = entrada en `MenuData.Opciones.Botones` con `Accion` + rama en `Sistema_Opciones` 1. `FiltroCRT` alterna `Perfil.Opciones.FiltroCRT` (se guarda; restaurado en `Sistema_Guardado`) y activa/desactiva el efecto `CRT` en `ConfigGame.UI.Opciones.CRTCapas` de cada escena.
-- **Derrota/Victoria → Volver al menú:** `Sistema_EstadosGame` pone `Escenario.Mapa.VolverAMapa = 1`; el Menu Principal abre el estado `Jugar` (mapa) en `Escenario.EscenarioSeleccionado`. Pausa sigue yendo al menú principal.
+- **Derrota/Victoria → Volver al menú:** `Sistema_EstadosGame` pone `Escenario.Mapa.Progreso.VolverAMapa = 1`; el Menu Principal abre el estado `Jugar` (mapa) en `Escenario.EscenarioSeleccionado`. Pausa sigue yendo al menú principal.
 - **Música** (revisión): `Datos.Musica` (Defecto/Estados/Contextos/Opciones) + JS `gdjs.projectFireMusic` (sin errores a la vista). Solo `MenuAmbiente` tiene `Recurso`; Nivel_*, Boss_*, MenuHabilidades y MenuMejoras están vacíos = silencio (entrar a Habilidades/Mejoras corta la música y al volver reinicia).
 
 - Opciones (2026-12-11): `Perfil.Opciones.{FiltroCRT,Vibracion}` (0/1, guardados; restauración en `Sistema_Guardado`). Opciones tiene Sonido / General / (Créditos) / Volver; el submenú `MenuData.General` (ambas escenas) tiene Filtro CRT, Vibración y Volver (a Opciones). En Menu Principal la navegación es genérica (router); en Game, `Sistema_EstadosGame` tiene Opciones+General → General y General+Volver → Opciones. Toggles y texto en `Sistema_Opciones` (claves `Btn_CRT_`/`Btn_Vib_` + `1|0`, `Btn_General`). La vibración lee `Perfil.Opciones.Vibracion`. Layouts centrados: Menu Principal centro Y 680, Game centro Y 700, separación 130. El modo de control ya no está en Opciones (Jugador.Movimiento.Config.Modo = "Arrastre" por defecto).
@@ -255,7 +255,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 - (2026-12-18) `Combate_PatronPreparar`: helper vía Link que carga familia y datos del patrón elegido (`PatronesDB.*`) antes de `Combate_SpawnPatron`; lo usan `Combate_Generador` y `Combate_Bosses`. Ataques del Brote: solo `BarridoBrazos` es propio; `CanonRoca` usa la primitiva `Disparo`.
 - (2026-12-18) Ambiente: emisores por datos en `Efectos_Parallax` 1.7 (`Ambiente.Emisores` → `Grp_AmbienteParticulas`, objetos `Amb_*` con variable `Amb`). Objeto nuevo de ambiente = añadir al grupo y declarar la estructura `Amb`. `Rafagas` acepta `Aviso`, `Cantidad`, `Cono`, `DesvioPorRafaga`.
-- (2026-12-18) `Combate_Generador` 4.2.6.2: grupos 2.2.1-2.2.4 (reintento por `Patrones.Reintento`). Mapa de niveles: zoom por pellizco (`Zoom`, `Escenario.Mapa.ZoomMin/ZoomMax`). Emisores ambientales: `Patrones`/`PatronEscala` para manadas.
+- (2026-12-18) `Combate_Generador` 4.2.6.2: grupos 2.2.1-2.2.4 (reintento por `Patrones.Reintento`). Mapa de niveles: zoom por pellizco (`Zoom`, `Escenario.Mapa.Zoom.Min/ZoomMax`). Emisores ambientales: `Patrones`/`PatronEscala` para manadas.
 - (2026-12-19) Fusiones: `Mejoras.Fusiones[Id].NivelBase/NivelCatalizador` = umbral exacto (usar el `MaxNivel`). Hojas de Hades: `Config.DistBusquedaJefe`. Onda de Fuego Voraz: `Niveles[].OndaPuntaRel`.
 - (2026-12-20) Hadas: `Variantes[Id].Mod` indica el mod de `Jugador.StatsFinales.Mods` al que suma el efecto (bucle único en `Jugador_HabilidadesMejoras` 6.3). Textos de carta: `ConfigGame.UI.SubidaNivel.AjusteTexto` + JS de ajuste en `Jugador_HabilidadesMejoras` 5.2.4. Mapa: un toque abre la confirmación; arrastre en unidades de mundo (÷ zoom).
 - (2026-12-22) Muerte de jefe: `Bosses.Muerte.Jefes.<Clave>.Pre` (antes de la animación de muerte) y `.Post` (después: `Combate_Generador` 5.11, estado en `Temporal.Combate.Boss.Muerte.Post`). Con `Post`, la recompensa espera a la etapa 4 y el jefe se elimina al salir (etapa 5); la cinemática no se cierra hasta entonces.
@@ -332,7 +332,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - `VFX_LuzUniversal`: no hace falta borrar la luz al borrar su dueño; `Efectos_Luces` limpia las huérfanas.
 
 ## Sprites que se pueden cambiar sin descolocar (2026-12-23, prueba en juego pendiente)
-- **Selector:** `TarjetaUniverso`, `SpriteEscenario` y `FlechaNivel` se colocan por su centro (`SetCenter`). Deben tener el centro automático; el origen no importa. Tamaño del nodo: `Escenario.Mapa.NodoAlto`.
+- **Selector:** `TarjetaUniverso`, `SpriteEscenario` y `FlechaNivel` se colocan por su centro (`SetCenter`). Deben tener el centro automático; el origen no importa. Tamaño del nodo: `Escenario.Mapa.Nodo.Alto`.
 - **Partida:** el origen sí importa en proyectiles y zonas: ponlo en el centro del dibujo. Una animación nueva de `ProyectilesJugador` necesita máscara de colisión (vacía = no golpea).
 
 ## Efectos de curación y crítico (2026-12-23, prueba en juego pendiente)
@@ -342,7 +342,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Líneas de constelación (2026-12-23)
 - Las líneas salen de `Datos.Escenarios.DB.<Id>.SiguienteDesbloqueo` (también deciden qué se desbloquea). Se dibujan activas si el destino está desbloqueado.
-- Aspecto en `Escenario.Mapa.Ruta` (`Grosor*`, `Color*`, `Opacidad*`, `GrosorHalo`, `OpacidadHalo`, `Margen` = hueco alrededor de cada estrella). Niveles apagados: `Mapa.EscalaBloqueado`, `OpacidadBloqueado`, `EscalaEtiquetaAviso`.
+- Aspecto en `Escenario.Mapa.Ruta` (`Grosor*`, `Color*`, `Opacidad*`, `GrosorHalo`, `OpacidadHalo`, `Margen` = hueco alrededor de cada estrella). Niveles apagados: `Escenario.Mapa.Escalas.Bloqueado`, `Nodo.OpacidadBloqueado`, `Escalas.EtiquetaAviso`.
 - Nivel nuevo en la constelación: entrada en la DB, textos `Escenario_<Id>_Nombre/_Descripcion` (es/en/pt) y añadir su Id al `SiguienteDesbloqueo` de la estrella anterior.
 
 ## Fusiones y luces de habilidades (2026-12-23, prueba en juego pendiente)
@@ -383,3 +383,19 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Capa "UI":** avisos sobre la partida 8 (alerta de jefe, cuenta atrás, aviso de esquina, objetivo del tutorial; campo `Z` de cada config), botones y fondo de pausa 9-10, mejoras en pausa 12-13, cartas 25-26, diálogos 2000. Regla: algo que se ve durante la partida va por debajo de 9.
 - **Ley de Interfaces:** esos avisos están en el grupo `UI_HUD_Avisos` y se ven según `ConfigGame.UI.Modos.<Modo>.Avisos`. En Pausa, cartas, Opciones, Victoria y Derrota están ocultos. Aviso nuevo = añadirlo al grupo y darle Z 8.
 - **Capa base:** enemigos y jefes 0, colectables 3, marcas 5, habilidades 4-8, disparos del jugador 8, impactos 11, números 13, efectos de jefe 14, jugador 15, curación 16, disparos enemigos 17, hadas 40, barras de pieza 120. Colectables, números y disparos enemigos salen de `ConfigGame.Combate.Capas`.
+
+## Variables por carpetas (2026-12-23, ronda 37)
+- **Regla:** una estructura con muchos valores sueltos se parte en subestructuras por tema (`Escenario.Mapa.Zoom.Max`, no `ZoomMax`). Las entradas de las DB (`Tiers[]`, `Mejoras.DB`, `Emisores`, presets de VFX...) no se parten: su esquema es plano a propósito.
+- Carpetas actuales:
+  - `Escenario.Mapa`: Vista, Zoom, Escalas, Nodo, Limites, Progreso (`Completado`, `NuevoDesbloqueo`, `Destino`, `VolverAMapa`), Panel, Ruta, Desbloqueo.
+  - `ConfigGame.UI.Combo`: Nacimiento, Hito, Shake, Giro, Onda, Escala, Impulso, Ascenso, Color, Pos, Mostrar, Dorado, Hitos, Sonido. `Temporal.UI.Combo`: Pos, Escalas, Tiempos, Movimiento, Texto, Estado.
+  - `ConfigGame.UI.Confeti`: Canon, Fisica, Pieza, Emision. `ConfigGame.UI.RecompensasFin`: Origen, Destino, Vuelo, Monedas, Pulso.
+  - `ConfigGame.Combate.Zona`: Carril, Lluvia, Marca, Prediccion, Margen. `ConfigGame.Combate.Bosses.Recompensa`: Absorcion, Flotar, Fragmento, Texto.
+  - `Temporal.Combate.Boss.Estado`: Ataque, Apuntado, Marcas, Pieza.
+  - `Temporal.UI.Bestiario`: Lista, Toque, Receta, Iter, Conteo. `Temporal.UI.Dialogo.Escritura` (la usa el bloque JS de `Sistema_Dialogos`). `Temporal.UI.HUD`: Reloj, XP, Boss. `Temporal.UI.RecompensasFin`: Destino, Monedas, Sonido.
+  - `Temporal.Sonido.Ultimo.<Nombre>`: último instante de cada sonido con intervalo; el mismo `<Nombre>` va en `AudioCamara.Sonido.Intervalos`.
+
+## Cinta FUSIÓN / FUSIONABLE y flechas del mapa (2026-12-23, prueba en juego pendiente)
+- **Cinta:** `Jugador_HabilidadesMejoras` 5.2.4 escribe `Temporal.UI.Tarjetas.Fusion.Sello` ("Fusion", "Fusionable" o vacío) y crea `CartaSello` + `CartaSelloTexto`; `Interfaz_Ventanas` 3.9 los pega al borde de arriba de su carta. Ajustes: `ConfigGame.UI.SubidaNivel.Sello`. Cinta nueva = animación en `CartaSello`, texto `UI_<Id>` y línea en `CINTAS` de `Herramientas/generar_cartas_fusion.py`.
+- **Flechas:** `Menu_SelectorMapa` 1.11.4 crea una `FlechaNivel` (variable `Nodo`) en cada nivel visible y desbloqueado que no tenga ya abierto ninguno de sus `SiguienteDesbloqueo`. No hay que configurar nada al añadir niveles.
+- **Música del Bosque:** `Herramientas/generar_musica_5.py` (sustituye a la v4). Sonidos de esta ronda: `Herramientas/generar_sfx_6.py`.

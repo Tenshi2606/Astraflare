@@ -12,8 +12,9 @@ FUSIONES = {
  'JauriaAstral': ('Cazador adaptativo', 'Instinto letal', 'CazadorAdaptativo', 'NucleoReforzado', (110, 170, 255)),
  'SolesRadiactivos': ('Esferas igneas', 'Quemadura radioactiva  (peste infernal)', 'EsferasIgneas', 'PlagaInfernal', (140, 255, 90)),
  'Supernova': ('Exploción nuclear', 'Cosecha de guerra', 'ExplosionNuclear', 'CosechaGuerra', (255, 200, 60)),
- 'HojasTartaro': (None, None, 'HojasHades', 'PerforacionInfernal', (255, 60, 60)),
+ 'HojasTartaro': ('Hoja de  Tártaro ', 'Perforación infernal ', 'HojasHades', 'PerforacionInfernal', (255, 60, 60)),
 }
+CINTAS = {'Fusion': (226, 40, 78), 'Fusionable': (34, 120, 196)}  # sello de las cartas (objeto CartaSello)
 PANEL = (12, 14, 188, 166)
 mezcla = lambda a, b, k: tuple(round(x + (y - x) * k) for x, y in zip(a, b))
 
@@ -49,8 +50,19 @@ def icono(nombre, base, cat, color):
             if r > 180 and 60 < g < 125 and bl < 90: p[x, y] = mezcla(color, (30, 16, 40), .35) + (a,)
     b.alpha_composite(Image.open(I + cat + '.png').convert('RGBA').resize((40, 40), Image.LANCZOS), (55, 55)); b.save(I + nombre + '.png')
 
+def cinta(nombre, color, W=100, H=24):
+    """Cinta de 100x24 (se guarda x2) con puntas dobladas y borde dorado, para el texto FUSION / FUSIONABLE."""
+    im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im); osc, luz = mezcla(color, (20, 10, 30), .55), mezcla(color, (255, 255, 255), .35)
+    for lado in (0, 1):
+        x = lambda v: W - 1 - v if lado else v
+        d.polygon([(x(0), 6), (x(12), 6), (x(12), H - 1), (x(0), H - 1), (x(5), 14)], fill=osc + (255,), outline=(24, 16, 30, 255))
+    d.rectangle((6, 0, W - 7, H - 5), fill=(24, 16, 30, 255)); d.rectangle((7, 1, W - 8, H - 6), fill=(255, 215, 106, 255))
+    d.rectangle((9, 3, W - 10, H - 8), fill=color + (255,)); d.rectangle((9, 3, W - 10, 4), fill=luz + (255,)); d.rectangle((9, H - 9, W - 10, H - 8), fill=osc + (255,))
+    im.resize((W * 2, H * 2), Image.NEAREST).save(C + 'Sello_' + nombre + '.png')
+
 if __name__ == '__main__':
     for n, (b, c, ib, ic, col) in FUSIONES.items():
-        if b: carta(n, b, c, col)
+        carta(n, b, c, col)
         icono(n, ib, ic, col)
+    for n, col in CINTAS.items(): cinta(n, col)
     print(len(FUSIONES), 'fusiones')

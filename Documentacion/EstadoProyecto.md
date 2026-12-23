@@ -496,3 +496,14 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Alerta de jefe por encima de la pausa (vista en juego por Tenshi):** `TextoAlertaBoss` y la cuenta atrás tenían Z 1000 y no estaban en la Ley de Interfaces. También se corrige el aviso de esquina (Z 30). Los disparos enemigos quedan por encima del jugador y de los efectos.
 - Códice: tres pestañas con icono alineadas con la rejilla, Volver en el mismo sitio que en los demás menús y más separación.
 - Mapa: Abismo, Cueva y Tutorial ya no aparecen ni con "Ver niveles"; solo `Test`. Los desbloqueos ya guardados no se borran, pero esos niveles siguen ocultos.
+
+### Fusiones visibles, flechas, orden de variables y música del Bosque (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Hojas del Tártaro:** su carta era la única fusión sin el dibujo del catalizador. Usa ahora `Fusion_HojasTartaro.png`; la imagen original de Tenshi no se ha tocado y ya no la usa ningún objeto.
+- **FUSIÓN / FUSIONABLE:** cinta de color sobre la carta (26 px) en lugar de texto de 14 px junto al nivel.
+- **Flechas del mapa:** antes una sola, en el nivel desbloqueado más alto. Ahora una por cada camino abierto; la cámara se centra en la media.
+- **Códice:** el botón Volver ocupa de y 45 a 126 y las pestañas empezaban en 120 (se pisaban). Pestañas a y 208, lista a 296.
+- **Música del Bosque v5:** 168 pulsaciones, Re menor, 69 s en bucle, −23,0 LUFS (jefes: −22,3 y −22,8), pico −5,5 dB.
+- **Sonidos nuevos:** cambio de fase de jefe, raíz que sale, flor que revienta, objetivo del tutorial, ficha del Códice. El desbloqueo en el mapa usa `sfx_desbloqueo`.
+- **Variables sin uso borradas:** `Escenario.Mapa.{NodoAncho, UnlockIdx, Panel.ColorFondo}`, `MenuData.Layout`, `Temporal.Generador.Patron.Ocupado`, `Temporal.Combate.Eventos.Recogidas`, `Bosses.Ataques.PiezaDisparo`, `NivelPorMejora.Frenesi`, `Impacto.Presets.Mediano`, proyectil `Seguidora` (y su luz), diálogo `Ejemplo_Menu`, densidades `DensEsporas/DensNiebla/DensPolvo`.
+- **Variables por carpetas:** 241 rutas movidas (lista en Arquitectura, "Variables por carpetas"). Comprobado en el archivo: al deshacer los nombres, los eventos quedan iguales a los de antes salvo los cambios de esta ronda; ninguna ruta sin resolver nueva. El guardado no usa ninguna de ellas.
+- **Eventos sueltos a grupos:** Generador, HUD, DerrotaVictoria, PausaMejoras, Créditos, Tutorial, DebugJuego, Drops, HojasHades.
