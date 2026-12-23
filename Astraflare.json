@@ -5852,6 +5852,54 @@
         "name": "icono_HojasTartaro.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceCriaturas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceCriaturas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceCriaturasSel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceCriaturasSel.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceMejoras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceMejoras.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceMejorasSel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceMejorasSel.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceFusiones.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceFusiones.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Bestiario/Pestana_CodiceFusionesSel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pestana_CodiceFusionesSel.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -6830,7 +6878,7 @@
                   "name": "Arriba",
                   "persistentUuid": "1fe8fd43-c0e6-43a8-bfe0-d86f0e644003",
                   "type": "number",
-                  "value": 166
+                  "value": 250
                 },
                 {
                   "name": "Fundido",
@@ -10357,6 +10405,49 @@
               ]
             },
             {
+              "name": "Pestanas",
+              "persistentUuid": "41abdd39-5e92-47b9-995b-b5aec1f98415",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Escala",
+                  "persistentUuid": "9f6dd46a-e3f4-463b-868c-06462d19ffa7",
+                  "type": "number",
+                  "value": 2
+                },
+                {
+                  "name": "MarcaX",
+                  "persistentUuid": "49611b29-31c5-4bec-922f-751920d53b0f",
+                  "type": "number",
+                  "value": 88
+                },
+                {
+                  "name": "MarcaY",
+                  "persistentUuid": "85bcc9a0-4b0b-4c75-868c-56c993e0d36d",
+                  "type": "number",
+                  "value": -40
+                },
+                {
+                  "name": "PasoX",
+                  "persistentUuid": "2caeb79b-8d0a-4374-9335-03a106cd0417",
+                  "type": "number",
+                  "value": 224
+                },
+                {
+                  "name": "X",
+                  "persistentUuid": "2a2b0b36-7c8a-46de-b1c5-4d5e08ad8166",
+                  "type": "number",
+                  "value": 136
+                },
+                {
+                  "name": "Y",
+                  "persistentUuid": "969238cf-508c-432f-acbc-4bb894960164",
+                  "type": "number",
+                  "value": 172
+                }
+              ]
+            },
+            {
               "name": "Rejilla",
               "persistentUuid": "c848066f-6650-4b64-8ee4-6ba0c4e53b66",
               "type": "structure",
@@ -10422,6 +10513,12 @@
                       "value": "UI_BestiarioBajas"
                     },
                     {
+                      "name": "Orden",
+                      "persistentUuid": "a7b0188d-bf69-409b-be08-665fadbdd1fa",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Pista",
                       "persistentUuid": "328a902f-2d92-4b3b-a294-db4be2b174b9",
                       "type": "string",
@@ -10471,6 +10568,12 @@
                       "value": "UI_CodiceElegida"
                     },
                     {
+                      "name": "Orden",
+                      "persistentUuid": "10d1e483-7e09-43c5-8719-116f4e75ea99",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
                       "name": "Pista",
                       "persistentUuid": "cad463e1-ecec-476c-99b1-1dd36b9a5cc4",
                       "type": "string",
@@ -10518,6 +10621,12 @@
                       "persistentUuid": "28ef954f-59a9-4cca-b959-c9323d2565a9",
                       "type": "string",
                       "value": "UI_CodiceElegida"
+                    },
+                    {
+                      "name": "Orden",
+                      "persistentUuid": "cffc54f0-ee7e-4acb-81d9-1b1f35d76409",
+                      "type": "number",
+                      "value": 1
                     },
                     {
                       "name": "Pista",
@@ -10589,6 +10698,18 @@
                       "value": 50
                     }
                   ]
+                },
+                {
+                  "name": "EnemigoMargen",
+                  "persistentUuid": "52ffe4ab-8fbb-4a94-a740-43f1aa9d738a",
+                  "type": "number",
+                  "value": 60
+                },
+                {
+                  "name": "EnemigoVisible",
+                  "persistentUuid": "44424d90-ae8a-4950-a762-b2b166fe45cf",
+                  "type": "number",
+                  "value": 1.5
                 },
                 {
                   "name": "Escritura",
@@ -10968,6 +11089,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "Enemigo",
+                      "persistentUuid": "e42a162d-4784-407a-85f8-0bd6daf2cb2e",
+                      "type": "string",
+                      "value": "Flor_Explosiva"
+                    },
+                    {
                       "name": "Lineas",
                       "persistentUuid": "62ecda57-bc59-433b-aea1-3d42dc80104d",
                       "type": "array",
@@ -11065,6 +11192,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "Enemigo",
+                      "persistentUuid": "6576aa44-a25f-4158-9326-9f5faafd7a22",
+                      "type": "string",
+                      "value": "OjoDelBosque"
+                    },
+                    {
                       "name": "Lineas",
                       "persistentUuid": "cd9cfe59-c555-4aff-a3a7-faa71834dda4",
                       "type": "array",
@@ -11122,6 +11255,12 @@
                   "persistentUuid": "4a8cb55c-4e1e-426a-a255-9dc8d9bbd81a",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "Enemigo",
+                      "persistentUuid": "4eb23a11-d0ee-4442-b747-6dbce11dfc74",
+                      "type": "string",
+                      "value": "RaizDragon"
+                    },
                     {
                       "name": "Lineas",
                       "persistentUuid": "43852242-33f4-4e5d-84ed-2e63970ffe83",
@@ -11577,6 +11716,12 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "Enemigo",
+                      "persistentUuid": "db574205-c48d-49df-aee5-ac1b0e82ae02",
+                      "type": "string",
+                      "value": "Hexaptero_Esmeralda"
+                    },
+                    {
                       "name": "Lineas",
                       "persistentUuid": "9b9bab5a-1c06-42be-a424-d7aacbf8ba90",
                       "type": "array",
@@ -11692,6 +11837,12 @@
                   "persistentUuid": "d20911ff-f1d9-44ef-8241-714abcb14b79",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "Enemigo",
+                      "persistentUuid": "ee097c93-d0e8-4543-9270-7932fc1b9c49",
+                      "type": "string",
+                      "value": "Hexaptero_Esmeralda"
+                    },
                     {
                       "name": "Lineas",
                       "persistentUuid": "fd4104f2-f928-454f-a04a-21db22c154b4",
@@ -15720,6 +15871,12 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "4f12137e-e05d-4242-a7ee-34efdbaffec7",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "folded": true,
@@ -21237,6 +21394,12 @@
                       ]
                     },
                     {
+                      "name": "Prueba",
+                      "persistentUuid": "b2570d5a-be0a-4776-8fd5-fb50ff3e624a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "8da00898-2f50-427a-8be9-7993157ecc3f",
                       "type": "array",
@@ -22988,6 +23151,12 @@
                       ]
                     },
                     {
+                      "name": "Prueba",
+                      "persistentUuid": "4cf9e0d9-599d-4673-ba3d-9da17a4a3a56",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "aa3d43c8-8195-43ca-8025-4a7c1dbd91a3",
                       "type": "array",
@@ -23275,6 +23444,12 @@
                       "children": []
                     },
                     {
+                      "name": "Prueba",
+                      "persistentUuid": "8a25dfe7-0bd7-438f-a8a8-718cf7ce4a48",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "3b293e28-2041-4dee-8b9e-7d4989232fbb",
                       "type": "array",
@@ -23396,6 +23571,12 @@
                       "persistentUuid": "5be4a246-ed1f-42bb-8893-0b8dd75ac635",
                       "type": "array",
                       "children": []
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "6c23e67e-5a0f-4063-a1fc-5f088420967d",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "SiguienteDesbloqueo",
@@ -23521,6 +23702,12 @@
                       "children": []
                     },
                     {
+                      "name": "Prueba",
+                      "persistentUuid": "a6b0c894-fa0c-4359-80f3-c9b665cf3c6c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "229eb9c0-1216-480f-8154-539b72801dad",
                       "type": "array",
@@ -23644,6 +23831,12 @@
                       "children": []
                     },
                     {
+                      "name": "Prueba",
+                      "persistentUuid": "a5cae68d-18bb-40dc-8c2d-eef16f27138f",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "folded": true,
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "6131ffcf-f373-4758-b858-44e8bcc40ac6",
@@ -23759,6 +23952,12 @@
                       "persistentUuid": "2688a6d7-7774-4209-9124-a0679b31b877",
                       "type": "array",
                       "children": []
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "86e8fd50-8f38-4b1c-927d-934243e2b6e1",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "SiguienteDesbloqueo",
@@ -23882,6 +24081,12 @@
                       "persistentUuid": "488aaf74-bdca-408d-beaf-cee8cc745750",
                       "type": "array",
                       "children": []
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "a0af527a-5622-402d-b85f-8e379f36816b",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "SiguienteDesbloqueo",
@@ -25517,6 +25722,12 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "21b193ad-0aac-404d-b979-03be10653e41",
+                      "type": "number",
+                      "value": 1
                     },
                     {
                       "name": "SiguienteDesbloqueo",
@@ -28125,7 +28336,7 @@
                               "name": "LimitePantalla",
                               "persistentUuid": "f808e3f7-1f0b-457e-9b02-d95d139e703a",
                               "type": "number",
-                              "value": 4
+                              "value": 3
                             },
                             {
                               "name": "NombreObjeto",
@@ -28221,6 +28432,12 @@
                       "persistentUuid": "e24c6da0-83cc-4b5e-943a-69ba207db9c7",
                       "type": "array",
                       "children": []
+                    },
+                    {
+                      "name": "Prueba",
+                      "persistentUuid": "4d2a7a03-d4c7-467a-9aa0-56a66041fea7",
+                      "type": "number",
+                      "value": 0
                     },
                     {
                       "name": "SiguienteDesbloqueo",
@@ -28337,7 +28554,7 @@
                                   "name": "Espera",
                                   "persistentUuid": "2b5f88af-31cf-45f1-9d30-0d8233e2b732",
                                   "type": "number",
-                                  "value": 0.5
+                                  "value": 2
                                 },
                                 {
                                   "name": "Tipo",
@@ -28382,7 +28599,7 @@
                               "name": "MaxEnemigosPantalla",
                               "persistentUuid": "005cb5e0-f329-4436-b0ee-f642cc26fecc",
                               "type": "number",
-                              "value": 4
+                              "value": 2
                             },
                             {
                               "name": "MaxPatronesPantalla",
@@ -28405,7 +28622,7 @@
                                   "name": "Espera",
                                   "persistentUuid": "6d2eb2dc-60a1-45e5-9487-39d8d67ca350",
                                   "type": "number",
-                                  "value": 1.5
+                                  "value": 2.5
                                 },
                                 {
                                   "name": "Tipo",
@@ -28425,7 +28642,7 @@
                               "name": "MultiplicadorVida",
                               "persistentUuid": "07f048bc-eff1-4676-a131-1aa1db4ce942",
                               "type": "number",
-                              "value": 0.6
+                              "value": 1
                             },
                             {
                               "name": "ProbabilidadElite",
@@ -28449,7 +28666,7 @@
                               "name": "TimerSpawn",
                               "persistentUuid": "bee4dc70-ddbd-4d9d-9b2a-d637bd2f1a3a",
                               "type": "number",
-                              "value": 1.5
+                              "value": 1.8
                             },
                             {
                               "name": "TimerSpawnPatron",
@@ -28492,7 +28709,7 @@
                               "name": "MaxEnemigosPantalla",
                               "persistentUuid": "0f2ff93f-889c-4b15-ab0a-85b808e51a6b",
                               "type": "number",
-                              "value": 4
+                              "value": 3
                             },
                             {
                               "name": "MaxPatronesPantalla",
@@ -28510,7 +28727,7 @@
                               "name": "MultiplicadorVida",
                               "persistentUuid": "5821de7f-92c1-440f-8c33-e85b44939421",
                               "type": "number",
-                              "value": 0.6
+                              "value": 1
                             },
                             {
                               "name": "ProbabilidadElite",
@@ -28534,7 +28751,7 @@
                               "name": "TimerSpawn",
                               "persistentUuid": "345c12a5-145d-4869-a29b-bf4e46102c7b",
                               "type": "number",
-                              "value": 1.5
+                              "value": 1.6
                             },
                             {
                               "name": "TimerSpawnPatron",
@@ -28569,7 +28786,7 @@
                                   "name": "Espera",
                                   "persistentUuid": "20fb1de4-f271-4f5e-8658-d920fba9fa6d",
                                   "type": "number",
-                                  "value": 1
+                                  "value": 1.5
                                 },
                                 {
                                   "name": "Tipo",
@@ -28608,7 +28825,7 @@
                               "name": "MaxEnemigosPantalla",
                               "persistentUuid": "8245b5fd-3c2b-4228-b035-2da44c2c6f8f",
                               "type": "number",
-                              "value": 4
+                              "value": 3
                             },
                             {
                               "name": "MaxPatronesPantalla",
@@ -28626,7 +28843,7 @@
                               "name": "MultiplicadorVida",
                               "persistentUuid": "36550734-21c5-4634-9b09-3e8e0f1f4a70",
                               "type": "number",
-                              "value": 0.6
+                              "value": 1
                             },
                             {
                               "name": "ProbabilidadElite",
@@ -28650,7 +28867,7 @@
                               "name": "TimerSpawn",
                               "persistentUuid": "8978c428-148d-41d3-8933-8a39634efb56",
                               "type": "number",
-                              "value": 1.5
+                              "value": 1.6
                             },
                             {
                               "name": "TimerSpawnPatron",
@@ -31007,6 +31224,12 @@
               "persistentUuid": "1c94f54b-f0d1-415e-aa1e-f9b6c4e75986",
               "type": "string",
               "value": "Tutorial"
+            },
+            {
+              "name": "XPReserva",
+              "persistentUuid": "02894976-5a8d-4b64-aa97-a936b7157028",
+              "type": "number",
+              "value": 70
             }
           ]
         },
@@ -34828,6 +35051,36 @@
               "value": "Avatar"
             },
             {
+              "name": "Tutorial_Meta_Cumplida",
+              "persistentUuid": "e562ffb6-7a35-4650-bb2f-d0c230aed3d4",
+              "type": "string",
+              "value": "Well done!"
+            },
+            {
+              "name": "Tutorial_Meta_Derrotar",
+              "persistentUuid": "f7e54841-ed73-4376-9c42-0a6a6b8d014e",
+              "type": "string",
+              "value": "Defeat hexapters"
+            },
+            {
+              "name": "Tutorial_Meta_Habilidad",
+              "persistentUuid": "cc607cc5-1567-40e5-80b9-0ea79bdc0dd4",
+              "type": "string",
+              "value": "Tap your ability button"
+            },
+            {
+              "name": "Tutorial_Meta_Mejora",
+              "persistentUuid": "e27585dd-2d98-4942-acbd-666687363965",
+              "type": "string",
+              "value": "Collect orbs and level up"
+            },
+            {
+              "name": "Tutorial_Meta_Mover",
+              "persistentUuid": "415c6d02-c2b1-4199-a4bd-f1f39444a03a",
+              "type": "string",
+              "value": "Drag your finger to move"
+            },
+            {
               "name": "UI_Actual",
               "persistentUuid": "a6d2b0d5-a24f-4b87-867c-c0e110d89d00",
               "type": "string",
@@ -37030,6 +37283,36 @@
               "persistentUuid": "5c49cae4-4d88-43a7-88e6-a9747dc011e4",
               "type": "string",
               "value": "Avatar"
+            },
+            {
+              "name": "Tutorial_Meta_Cumplida",
+              "persistentUuid": "ab88e6de-34f1-48bd-8bd9-2b890cee48fe",
+              "type": "string",
+              "value": "¡Muy bien!"
+            },
+            {
+              "name": "Tutorial_Meta_Derrotar",
+              "persistentUuid": "feabb222-0f31-4529-b819-80be7530ee4b",
+              "type": "string",
+              "value": "Derrota hexápteros"
+            },
+            {
+              "name": "Tutorial_Meta_Habilidad",
+              "persistentUuid": "4a1841fe-e002-4b86-ac4e-8453ab88fc82",
+              "type": "string",
+              "value": "Toca el botón de tu habilidad"
+            },
+            {
+              "name": "Tutorial_Meta_Mejora",
+              "persistentUuid": "b304fcd6-3de2-4826-88e5-db1fae618b38",
+              "type": "string",
+              "value": "Recoge orbes y sube de nivel"
+            },
+            {
+              "name": "Tutorial_Meta_Mover",
+              "persistentUuid": "fa16c93d-0839-41e1-8ab0-01e1e92d9e8d",
+              "type": "string",
+              "value": "Arrastra el dedo para moverte"
             },
             {
               "name": "UI_Actual",
@@ -39236,6 +39519,36 @@
               "value": "Avatar"
             },
             {
+              "name": "Tutorial_Meta_Cumplida",
+              "persistentUuid": "728e33a9-21d7-4197-adf4-95cda3ae728c",
+              "type": "string",
+              "value": "Muito bem!"
+            },
+            {
+              "name": "Tutorial_Meta_Derrotar",
+              "persistentUuid": "f4b6e6e3-ab52-4617-839f-1d8c0ad19e7f",
+              "type": "string",
+              "value": "Derrote hexápteros"
+            },
+            {
+              "name": "Tutorial_Meta_Habilidad",
+              "persistentUuid": "956ec12a-86ce-4e8e-a280-79b5006db339",
+              "type": "string",
+              "value": "Toque no botão da habilidade"
+            },
+            {
+              "name": "Tutorial_Meta_Mejora",
+              "persistentUuid": "062203a5-3983-49a2-92e7-39263dd14af5",
+              "type": "string",
+              "value": "Pegue orbes e suba de nível"
+            },
+            {
+              "name": "Tutorial_Meta_Mover",
+              "persistentUuid": "427e8769-e8e3-4b05-b365-a7f1f730e886",
+              "type": "string",
+              "value": "Arraste o dedo para se mover"
+            },
+            {
               "name": "UI_Actual",
               "persistentUuid": "564e95b3-e1e1-4afe-9645-e2312ee3d056",
               "type": "string",
@@ -40605,6 +40918,18 @@
                           "value": ""
                         }
                       ]
+                    },
+                    {
+                      "name": "Pest",
+                      "persistentUuid": "66baef41-1aa5-4ba6-bb10-bf259b0406fe",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "PestId",
+                      "persistentUuid": "bdc40edc-e07a-4429-9e94-f63e2097e2c7",
+                      "type": "string",
+                      "value": ""
                     },
                     {
                       "name": "PresionY",
@@ -42225,154 +42550,7 @@
                           "name": "PosY",
                           "persistentUuid": "b568b0d3-6d6c-47a2-90ec-f00e73a38a18",
                           "type": "number",
-                          "value": 8
-                        }
-                      ]
-                    },
-                    {
-                      "name": "",
-                      "persistentUuid": "be8f4f30-c910-46a0-89e9-599c3ce964a3",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Accion",
-                          "persistentUuid": "cc9a1485-5ef6-4e88-be8c-1b4c08516878",
-                          "type": "string",
-                          "value": "CodiceCriaturas"
-                        },
-                        {
-                          "name": "Clave",
-                          "persistentUuid": "0fc2d8ea-7084-4a63-812f-31f544cc5d54",
-                          "type": "string",
-                          "value": "Btn_CodiceCriaturas"
-                        },
-                        {
-                          "name": "Destino",
-                          "persistentUuid": "0c2f3d79-31d1-477f-8261-61217b909b49",
-                          "type": "string",
-                          "value": "CodiceCriaturas"
-                        },
-                        {
-                          "name": "Escala",
-                          "persistentUuid": "b7794d5e-9669-4afe-8e1f-11696f32690e",
-                          "type": "number",
-                          "value": 0.7
-                        },
-                        {
-                          "name": "PosManual",
-                          "persistentUuid": "8465050e-0395-4631-af14-26bceaac1bf5",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosX",
-                          "persistentUuid": "1af93cf7-8257-42b0-b76f-017c31378bc6",
-                          "type": "number",
-                          "value": 125
-                        },
-                        {
-                          "name": "PosY",
-                          "persistentUuid": "9567511b-0329-45a3-8e2f-b81dd6de8e7b",
-                          "type": "number",
-                          "value": 96
-                        }
-                      ]
-                    },
-                    {
-                      "name": "",
-                      "persistentUuid": "3923ffbf-66f7-4a11-a738-63ead3a656c5",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Accion",
-                          "persistentUuid": "c5d959a5-0039-4bc2-8bd4-3cc88f277ea0",
-                          "type": "string",
-                          "value": "CodiceMejoras"
-                        },
-                        {
-                          "name": "Clave",
-                          "persistentUuid": "1f2cff20-78d3-4da8-a2d5-cfab921de48e",
-                          "type": "string",
-                          "value": "Btn_CodiceMejoras"
-                        },
-                        {
-                          "name": "Destino",
-                          "persistentUuid": "d6046959-ec73-45cf-a703-16eccdc3e856",
-                          "type": "string",
-                          "value": "CodiceMejoras"
-                        },
-                        {
-                          "name": "Escala",
-                          "persistentUuid": "97d87d6c-1343-4045-8b3a-f1e48b9510fb",
-                          "type": "number",
-                          "value": 0.7
-                        },
-                        {
-                          "name": "PosManual",
-                          "persistentUuid": "0478b14b-ec14-4f8a-9686-f900260b21f5",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosX",
-                          "persistentUuid": "b4632458-8008-43b2-9c3a-06a96c0a8f38",
-                          "type": "number",
-                          "value": 360
-                        },
-                        {
-                          "name": "PosY",
-                          "persistentUuid": "5f7fb371-6b8f-4c7f-8c83-d2cc7e00a4da",
-                          "type": "number",
-                          "value": 96
-                        }
-                      ]
-                    },
-                    {
-                      "name": "",
-                      "persistentUuid": "291f2b16-4eb1-4e85-ac42-62394398eae9",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Accion",
-                          "persistentUuid": "cbd51ff7-6db2-467d-b553-1d9ce339dfef",
-                          "type": "string",
-                          "value": "CodiceFusiones"
-                        },
-                        {
-                          "name": "Clave",
-                          "persistentUuid": "4e651e5c-32bd-4547-a220-12b6e91375d8",
-                          "type": "string",
-                          "value": "Btn_CodiceFusiones"
-                        },
-                        {
-                          "name": "Destino",
-                          "persistentUuid": "c98eb6df-be50-4591-aa44-98570f702f95",
-                          "type": "string",
-                          "value": "CodiceFusiones"
-                        },
-                        {
-                          "name": "Escala",
-                          "persistentUuid": "81e589e2-e175-45b3-84be-bc97a5e6f41d",
-                          "type": "number",
-                          "value": 0.7
-                        },
-                        {
-                          "name": "PosManual",
-                          "persistentUuid": "5b37866d-4f9e-4a0c-a636-f5f87e7178f3",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "PosX",
-                          "persistentUuid": "6f6d4f80-f06e-4a52-83b4-077a701ce7f7",
-                          "type": "number",
-                          "value": 595
-                        },
-                        {
-                          "name": "PosY",
-                          "persistentUuid": "aace7862-1ffe-49d7-8a61-4ef062afeb06",
-                          "type": "number",
-                          "value": 96
+                          "value": 40
                         }
                       ]
                     }
@@ -51557,6 +51735,200 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CodicePestana",
+          "persistentUuid": "59bf0c78-49bf-4069-be78-45d460e22a3f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Seccion",
+              "persistentUuid": "48bdeb61-773c-4bfa-b494-b85ba53a43e3",
+              "type": "string",
+              "value": ""
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "CodiceCriaturas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceCriaturas.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CodiceCriaturasSel",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceCriaturasSel.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CodiceMejoras",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceMejoras.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CodiceMejorasSel",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceMejorasSel.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CodiceFusiones",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceFusiones.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CodiceFusionesSel",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Pestana_CodiceFusionesSel.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 52,
+                        "y": 26
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -51714,6 +52086,9 @@
                   },
                   {
                     "objectName": "BestiarioCelda"
+                  },
+                  {
+                    "objectName": "CodicePestana"
                   },
                   {
                     "objectName": "BestiarioPrevia"
@@ -56295,6 +56670,23 @@
           ]
         },
         {
+          "name": "UI_HUD_Avisos",
+          "objects": [
+            {
+              "name": "TextoAlertaBoss"
+            },
+            {
+              "name": "TextoCuentaRegresiva"
+            },
+            {
+              "name": "AvisoIcono"
+            },
+            {
+              "name": "TextoObjetivo"
+            }
+          ]
+        },
+        {
           "name": "UI_BarrasBoss",
           "objects": [
             {
@@ -57359,6 +57751,12 @@
                                   "persistentUuid": "ba30bc96-6371-4cfc-9560-8ad892a0d164",
                                   "type": "number",
                                   "value": 0.15
+                                },
+                                {
+                                  "name": "Z",
+                                  "persistentUuid": "2f92df67-4cf3-4afa-9e2f-506ce581a503",
+                                  "type": "number",
+                                  "value": 8
                                 }
                               ]
                             },
@@ -63841,6 +64239,31 @@
                           "value": 20
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Capas",
+                  "persistentUuid": "48ef3f28-6cc8-4d1d-8ba0-082820bf4667",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Colectables",
+                      "persistentUuid": "36ab8f8b-02e9-48ed-aa0d-7433b7a2e7d6",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "Numeros",
+                      "persistentUuid": "2a174e23-2a49-4ec9-83b9-937e188d5289",
+                      "type": "number",
+                      "value": 13
+                    },
+                    {
+                      "name": "ProyectilesEnemigos",
+                      "persistentUuid": "a300bfeb-cc4c-497b-a37d-5e7d833a38e6",
+                      "type": "number",
+                      "value": 17
                     }
                   ]
                 },
@@ -83389,6 +83812,12 @@
                       "persistentUuid": "30715344-013e-4afc-a64d-ee076a7d0897",
                       "type": "number",
                       "value": 0.35
+                    },
+                    {
+                      "name": "Z",
+                      "persistentUuid": "77721206-fd68-49e0-b63f-c81f6fb65159",
+                      "type": "number",
+                      "value": 8
                     }
                   ]
                 },
@@ -83437,7 +83866,7 @@
                       "name": "Z",
                       "persistentUuid": "3e2f4a6b-e244-4879-918a-a66873bfb4c3",
                       "type": "number",
-                      "value": 30
+                      "value": 8
                     }
                   ]
                 },
@@ -84306,6 +84735,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "fa038110-f6d5-47b5-8c42-3e91eb7123c3",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "de18faac-a629-4e1a-b402-e6896324db74",
                           "type": "number",
@@ -84344,6 +84779,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "be2c0fc3-98f0-4250-b399-d6f24f7141e8",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "7955f538-c681-4ef1-ae29-b348ba84a0ac",
                           "type": "number",
@@ -84381,6 +84822,12 @@
                       "persistentUuid": "830980fb-1823-4f7c-9da5-2ba4b198674e",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "Avisos",
+                          "persistentUuid": "42dba0c0-5db5-4176-a924-9f4568a5ef93",
+                          "type": "number",
+                          "value": 1
+                        },
                         {
                           "folded": true,
                           "name": "Boss",
@@ -84423,6 +84870,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "367663b8-a821-4e94-bace-42a6d50f9594",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "6fbaa355-b9ce-4772-89c9-028f8a44b0cf",
                           "type": "number",
@@ -84460,6 +84913,12 @@
                       "persistentUuid": "96d64d48-1f8c-473e-ab6e-fbb648951dc1",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "Avisos",
+                          "persistentUuid": "ee4b7943-deff-44f3-8c62-e44b66942ca1",
+                          "type": "number",
+                          "value": 0
+                        },
                         {
                           "name": "Boss",
                           "persistentUuid": "5e8a86c8-08cd-48b9-8528-e7dd4d3544cc",
@@ -84499,6 +84958,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "5df341c3-ca5f-46ae-a225-02e486122745",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "f279efb2-6338-4adb-ab66-c696abda1c9b",
                           "type": "number",
@@ -84536,6 +85001,12 @@
                       "persistentUuid": "b7d7dcd7-9646-42ac-bfca-e91f0cbb0acb",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "Avisos",
+                          "persistentUuid": "f94ae1bb-b63f-4f8e-9c62-04118fe905ef",
+                          "type": "number",
+                          "value": 0
+                        },
                         {
                           "name": "Boss",
                           "persistentUuid": "c67987a4-fcda-4894-87e4-8e6e9209e14e",
@@ -84575,6 +85046,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "43735900-7742-4413-a530-507123d3d783",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "771c2a1d-8751-4a89-9299-a7d831408c3d",
                           "type": "number",
@@ -84612,6 +85089,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "c5da0041-0d66-4b4d-952b-d6a5ba9385c8",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "3c506a15-a442-4ff9-ae07-66d05d4a28fc",
                           "type": "number",
@@ -84648,6 +85131,12 @@
                       "persistentUuid": "dfad70c8-c27f-4315-812e-5f248454fb71",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "Avisos",
+                          "persistentUuid": "2b562555-70e8-4083-8498-33ad2fc0da91",
+                          "type": "number",
+                          "value": 1
+                        },
                         {
                           "name": "Boss",
                           "persistentUuid": "ad627c17-e992-469f-aa31-32d84cf7750e",
@@ -84687,6 +85176,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "032cd9f5-6916-4853-b5f5-e22125d43e53",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "75799956-a3ac-4f84-84e6-f8285161e8d6",
                           "type": "number",
@@ -84725,6 +85220,12 @@
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Avisos",
+                          "persistentUuid": "6d337d9a-244f-4a4c-9f8f-deb12ea30d3c",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Boss",
                           "persistentUuid": "764ad872-1a37-403d-b6eb-f49ed780c11d",
                           "type": "number",
@@ -84762,6 +85263,12 @@
                       "persistentUuid": "2f739dfb-3ee7-4380-9566-7f508277376b",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "Avisos",
+                          "persistentUuid": "2ccf14a2-70f7-49d5-9172-4eeb9d831be2",
+                          "type": "number",
+                          "value": 0
+                        },
                         {
                           "name": "Boss",
                           "persistentUuid": "b570e232-393d-4904-b2a7-8fb6ffc50387",
@@ -86014,6 +86521,25 @@
                           ]
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Objetivo",
+                  "persistentUuid": "45e1b110-c033-42b7-beb7-e8467dc4fa81",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Y",
+                      "persistentUuid": "6e19d07a-b9d2-4d31-b82b-2bf1c2857762",
+                      "type": "number",
+                      "value": 232
+                    },
+                    {
+                      "name": "Z",
+                      "persistentUuid": "b1ed0a84-7291-4119-808a-f539e06d0e82",
+                      "type": "number",
+                      "value": 8
                     }
                   ]
                 },
@@ -93794,6 +94320,31 @@
                   ]
                 },
                 {
+                  "name": "Dialogo",
+                  "persistentUuid": "fead5e1e-9f01-4a43-8b81-82d93c8d41db",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Id",
+                      "persistentUuid": "d7da1906-57d5-459c-a3a6-4b8f2e0af597",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "T",
+                      "persistentUuid": "690f08cd-a596-4ef8-8b82-15d104969132",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Visible",
+                      "persistentUuid": "c1354fa6-e479-4580-921e-f3c6400eba84",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
                   "folded": true,
                   "name": "Dificultad",
                   "persistentUuid": "7895c2ac-0186-45bc-bc05-7a40066fbfbb",
@@ -94969,6 +95520,12 @@
                       "persistentUuid": "586982ee-2992-48e7-9698-35605f4de5f3",
                       "type": "number",
                       "value": 100
+                    },
+                    {
+                      "name": "XPTope",
+                      "persistentUuid": "9812d9fd-4ef5-4765-8102-664965ae96df",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -97367,6 +97924,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Libre",
+                      "persistentUuid": "71e82730-5bfe-4cb5-a504-90b0c5971bd1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Meta",
                       "persistentUuid": "d86765cd-7455-4b87-8af0-72afc179658c",
                       "type": "string",
@@ -97383,6 +97946,18 @@
                       "persistentUuid": "bae2ec22-25e4-477e-83c8-307699f07ae2",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Pendiente",
+                      "persistentUuid": "0b8448d1-d639-4d24-a75c-e713917786f1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Texto",
+                      "persistentUuid": "c8513b7e-0294-4d92-b598-b1add358c518",
+                      "type": "string",
+                      "value": ""
                     },
                     {
                       "name": "Tier",
@@ -139176,6 +139751,50 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TextoObjetivo",
+          "persistentUuid": "9f5ea756-1eb6-49a9-9b22-aa32ec77da19",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "KiwiSoda.ttf",
+          "textAlignment": "center",
+          "characterSize": 36,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 5,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "",
+            "font": "KiwiSoda.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "center",
+            "characterSize": 36,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -139501,6 +140120,9 @@
                   },
                   {
                     "objectName": "TextoCuentaRegresiva"
+                  },
+                  {
+                    "objectName": "TextoObjetivo"
                   },
                   {
                     "objectName": "BarraProgreso"
@@ -154934,7 +155556,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Tiers[i].Dialogo (opcional): Id de Datos.Dialogos.DB que se pide al empezar el tier.",
+                      "comment": "Tiers[i].Dialogo (opcional): Id de Datos.Dialogos.DB. Queda pendiente en Temporal.Generador.Dialogo; lo pide el evento \"Dialogo pendiente\" de abajo.",
                       "comment2": ""
                     },
                     {
@@ -154956,9 +155578,19 @@
                             "value": "SetStringVariable"
                           },
                           "parameters": [
-                            "Temporal.UI.Dialogo.Solicitud",
+                            "Temporal.Generador.Dialogo.Id",
                             "=",
                             "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual].Tiers[Temporal.Generador.Estado.TierActual].Dialogo"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Dialogo.T",
+                            "=",
+                            "0"
                           ]
                         }
                       ]
@@ -155112,6 +155744,276 @@
                             "Temporal.Generador.Dificultad.MultiplicadorDano",
                             "=",
                             "Datos.Escenarios.DB[VariableString(Temporal.Partida.Escenario.Actual)].Tiers[Temporal.Generador.Tier.TierCandidato].MultiplicadorDano"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Dialogo pendiente del tier. Si el dialogo tiene Enemigo (objeto de Grp_Enemigos), espera a que ese enemigo sume Config.EnemigoVisible segundos dentro de la pantalla (EnemigoMargen px desde el borde); sin Enemigo sale al momento.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Dialogo.Id",
+                        "!=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Estado.EstadoFase",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Solicitud",
+                        "=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Abierto",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Cinematicas.Estado.Solicitud",
+                        "=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Dialogo.Visible",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2",
+                            "inverted": true
+                          },
+                          "parameters": [
+                            "Datos.Dialogos.DB[Temporal.Generador.Dialogo.Id]",
+                            "\"Enemigo\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Dialogo.T",
+                            "=",
+                            "Datos.Dialogos.Config.EnemigoVisible"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Datos.Dialogos.DB[Temporal.Generador.Dialogo.Id]",
+                            "\"Enemigo\""
+                          ]
+                        }
+                      ],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::ForEach",
+                          "object": "Grp_Enemigos",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareStrings"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos.ObjectName()",
+                                "=",
+                                "Datos.Dialogos.DB[Temporal.Generador.Dialogo.Id].Enemigo"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Stats.IA.Muriendo",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos.CenterX()",
+                                ">=",
+                                "Datos.Dialogos.Config.EnemigoMargen"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos.CenterX()",
+                                "<=",
+                                "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - Datos.Dialogos.Config.EnemigoMargen"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos.CenterY()",
+                                ">=",
+                                "Datos.Dialogos.Config.EnemigoMargen"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos.CenterY()",
+                                "<=",
+                                "ConfigGame.AudioCamara.Camara.Encuadre.Alto - Datos.Dialogos.Config.EnemigoMargen"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Dialogo.Visible",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Dialogo.Visible",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Dialogo.T",
+                                "+",
+                                "Temporal.Partida.Tiempo.Delta"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Dialogo.T",
+                            ">=",
+                            "Datos.Dialogos.Config.EnemigoVisible"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Dialogo.Solicitud",
+                            "=",
+                            "Temporal.Generador.Dialogo.Id"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Dialogo.Id",
+                            "=",
+                            "\"\""
                           ]
                         }
                       ]
@@ -157145,7 +158047,7 @@
                       "parameters": [
                         "TextoAlertaBoss",
                         "=",
-                        "1000"
+                        "ConfigGame.UI.AlertaBoss.Z"
                       ]
                     },
                     {
@@ -161049,6 +161951,70 @@
                       },
                       "parameters": [
                         "UI_HUD_Boss"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Avisos sobre la partida (alerta de jefe, cuenta atras, aviso de esquina, objetivo): solo se ven jugando, nunca encima de un menu.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "ConfigGame.UI.Modos[Temporal.UI.HUD.Modo].Avisos",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "UI_HUD_Avisos",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "ConfigGame.UI.Modos[Temporal.UI.HUD.Modo].Avisos",
+                        "!=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Hide"
+                      },
+                      "parameters": [
+                        "UI_HUD_Avisos"
                       ]
                     }
                   ]
@@ -168739,6 +169705,16 @@
                             },
                             {
                               "type": {
+                                "value": "SetZOrder"
+                              },
+                              "parameters": [
+                                "TableroCartas",
+                                "=",
+                                "ConfigGame.Combate.Capas.Colectables"
+                              ]
+                            },
+                            {
+                              "type": {
                                 "value": "SetNumberVariable"
                               },
                               "parameters": [
@@ -168914,6 +169890,16 @@
                             "Grp_Enemigos.CenterX()",
                             "Grp_Enemigos.CenterY()",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetZOrder"
+                          },
+                          "parameters": [
+                            "Moneda",
+                            "=",
+                            "ConfigGame.Combate.Capas.Colectables"
                           ]
                         },
                         {
@@ -171572,6 +172558,16 @@
                                     "Gravitator.X()",
                                     "Gravitator.Y()",
                                     ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetZOrder"
+                                  },
+                                  "parameters": [
+                                    "ProyectilesEnemigos",
+                                    "=",
+                                    "ConfigGame.Combate.Capas.ProyectilesEnemigos"
                                   ]
                                 },
                                 {
@@ -175152,6 +176148,16 @@
                                 "=",
                                 "0"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "VariableChildExists2",
+                                "inverted": true
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual]",
+                                "\"Guiado\""
+                              ]
                             }
                           ],
                           "actions": [
@@ -175566,6 +176572,16 @@
                                             "EnemigoDorado.CenterX()",
                                             "EnemigoDorado.CenterY()",
                                             ""
+                                          ]
+                                        },
+                                        {
+                                          "type": {
+                                            "value": "SetZOrder"
+                                          },
+                                          "parameters": [
+                                            "Moneda",
+                                            "=",
+                                            "ConfigGame.Combate.Capas.Colectables"
                                           ]
                                         },
                                         {
@@ -185221,6 +186237,33 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Mejoras.XPTope",
+                                ">",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Mejoras.XPCorriente",
+                                "=",
+                                "min(Temporal.Jugador.Mejoras.XPCorriente, Temporal.Jugador.Mejoras.XPTope)"
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -186959,6 +188002,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Moneda",
+                        "=",
+                        "ConfigGame.Combate.Capas.Colectables"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberObjectVariable"
                       },
                       "parameters": [
@@ -187300,6 +188353,16 @@
                         "Count(Hada)",
                         "<",
                         "ConfigGame.Combate.Colectables.DB.Hada.Max"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2",
+                        "inverted": true
+                      },
+                      "parameters": [
+                        "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual]",
+                        "\"Guiado\""
                       ]
                     }
                   ],
@@ -210710,6 +211773,16 @@
                             },
                             {
                               "type": {
+                                "value": "SetZOrder"
+                              },
+                              "parameters": [
+                                "ProyectilesEnemigos",
+                                "=",
+                                "ConfigGame.Combate.Capas.ProyectilesEnemigos"
+                              ]
+                            },
+                            {
+                              "type": {
                                 "value": "SetStringObjectVariable"
                               },
                               "parameters": [
@@ -221439,9 +222512,9 @@
                                 "value": "NumberVariable"
                               },
                               "parameters": [
-                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].SoloAviso",
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Prueba",
                                 "=",
-                                "0"
+                                "1"
                               ]
                             },
                             {
@@ -230427,6 +231500,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "TextoDañoFlotante",
+                        "=",
+                        "ConfigGame.Combate.Capas.Numeros"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
@@ -233219,7 +234302,7 @@
                       "parameters": [
                         "TextoCuentaRegresiva",
                         "=",
-                        "1000"
+                        "ConfigGame.AudioCamara.Cinematicas.DB.InicioPartida.CuentaRegresiva.Z"
                       ]
                     }
                   ]
@@ -234199,7 +235282,7 @@
                       "parameters": [
                         "TextoCuentaRegresiva",
                         "=",
-                        "1000"
+                        "ConfigGame.AudioCamara.Cinematicas.DB.InicioPartida.CuentaRegresiva.Z"
                       ]
                     }
                   ]
@@ -236302,6 +237385,16 @@
                     "Temporal.Combate.Recompensas.Colectables.PosX",
                     "Temporal.Combate.Recompensas.Colectables.PosY",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Grp_Colectables",
+                    "=",
+                    "ConfigGame.Combate.Capas.Colectables"
                   ]
                 },
                 {
@@ -275845,7 +276938,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "El progreso va en Perfil.Progreso.Bestiario.<Clave>: bajas (Combate_Enemigos 1.2.14, Combate_Generador 5.10.7) o veces elegida (Jugador_HabilidadesMejoras, ApplyMejora). Pestana nueva = una entrada en Secciones + un boton en MenuData.Bestiario con Accion = su clave."
+          "comment": "El progreso va en Perfil.Progreso.Bestiario.<Clave>: bajas (Combate_Enemigos 1.2.14, Combate_Generador 5.10.7) o veces elegida (Jugador_HabilidadesMejoras, ApplyMejora). Pestana nueva = una entrada en Secciones + un boton en MenuData.Bestiario con Accion = su clave. Las pestanas son iconos (objeto CodicePestana: animaciones <Seccion> y <Seccion>Sel, arte de Herramientas/generar_codice_pestanas.py) colocados con Datos.Bestiario.Pestanas y Secciones.<Id>.Orden."
         },
         {
           "colorB": 228,
@@ -276033,7 +277126,7 @@
                     "",
                     "TextoBestiarioTitulo",
                     "36",
-                    "22",
+                    "46",
                     "\"\""
                   ]
                 },
@@ -276165,6 +277258,68 @@
                     "1"
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                  "iterableVariableName": "Datos.Bestiario.Secciones",
+                  "valueIteratorVariableName": "Temporal.UI.Bestiario.Pest",
+                  "keyIteratorVariableName": "Temporal.UI.Bestiario.PestId",
+                  "conditions": [],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "CodicePestana",
+                            "Datos.Bestiario.Pestanas.X + Datos.Bestiario.Pestanas.PasoX * Temporal.UI.Bestiario.Pest.Orden",
+                            "Datos.Bestiario.Pestanas.Y",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetZOrder"
+                          },
+                          "parameters": [
+                            "CodicePestana",
+                            "=",
+                            "4"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "CodicePestana",
+                            "Scale",
+                            "=",
+                            "Datos.Bestiario.Pestanas.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "CodicePestana",
+                            "Seccion",
+                            "=",
+                            "Temporal.UI.Bestiario.PestId"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
               ]
             }
           ],
@@ -276191,6 +277346,94 @@
               },
               "comment": "La pestana elegida vuelve a construir la rejilla (Activo = 1). Corre antes del router del menu, que no debe ver estas Solicitudes.",
               "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Bestiario\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Bestiario.Activo",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Estado",
+                    "=",
+                    "\"Reposo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "HasAnyTouchOrMouseStarted"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "CodicePestana",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "CodicePestana.Seccion"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sfx_ui_toque.wav",
+                    "no",
+                    "Perfil.Audio.SFX",
+                    ""
+                  ]
+                }
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -276428,19 +277671,21 @@
             },
             {
               "type": "BuiltinCommonInstructions::ForEach",
-              "object": "BotonFondo",
-              "conditions": [
+              "object": "CodicePestana",
+              "conditions": [],
+              "actions": [
                 {
                   "type": {
-                    "value": "VariableChildExists2"
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
-                    "Datos.Bestiario.Secciones",
-                    "BotonFondo.Interaccion.Destino"
+                    "CodicePestana",
+                    "Animation",
+                    "=",
+                    "CodicePestana.Seccion"
                   ]
                 }
               ],
-              "actions": [],
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -276450,76 +277695,23 @@
                         "value": "StringObjectVariable"
                       },
                       "parameters": [
-                        "TextoBoton",
-                        "Estados.BotonKey",
+                        "CodicePestana",
+                        "Seccion",
                         "=",
-                        "BotonFondo.Estados.BotonKey"
+                        "Temporal.UI.Bestiario.Seccion"
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "BotonFondo",
-                        "Opacity",
+                        "CodicePestana",
+                        "Animation",
                         "=",
-                        "130"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "OpacityCapability::OpacityBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "TextoBoton",
-                        "Opacity",
-                        "=",
-                        "130"
-                      ]
-                    }
-                  ],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "StringObjectVariable"
-                          },
-                          "parameters": [
-                            "BotonFondo",
-                            "Interaccion.Destino",
-                            "=",
-                            "Temporal.UI.Bestiario.Seccion"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "OpacityCapability::OpacityBehavior::SetValue"
-                          },
-                          "parameters": [
-                            "BotonFondo",
-                            "Opacity",
-                            "=",
-                            "255"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "OpacityCapability::OpacityBehavior::SetValue"
-                          },
-                          "parameters": [
-                            "TextoBoton",
-                            "Opacity",
-                            "=",
-                            "255"
-                          ]
-                        }
+                        "CodicePestana.Seccion + \"Sel\""
                       ]
                     }
                   ]
@@ -277130,10 +278322,75 @@
                         "TextoBestiarioTitulo",
                         "Text",
                         "=",
-                        "Textos.Activo.Btn_Bestiario + \"  \" + ToString(Temporal.UI.Bestiario.Descubiertos) + \"/\" + ToString(Temporal.UI.Bestiario.Cuenta)"
+                        "Textos.Activo[\"Btn_\" + Temporal.UI.Bestiario.Seccion] + \"  \" + ToString(Temporal.UI.Bestiario.Descubiertos) + \"/\" + ToString(Temporal.UI.Bestiario.Cuenta)"
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Marca de novedad de cada pestana: MarcaNuevo con Clave = seccion.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "CodicePestana",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Novedades.Cuenta[CodicePestana.Seccion]",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "MarcaNuevo",
+                        "CodicePestana.X() + Datos.Bestiario.Pestanas.MarcaX",
+                        "CodicePestana.Y() + Datos.Bestiario.Pestanas.MarcaY",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "=",
+                        "5"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "MarcaNuevo",
+                        "Clave",
+                        "=",
+                        "CodicePestana.Seccion"
+                      ]
+                    }
+                  ],
+                  "events": []
                 }
               ]
             }
@@ -278177,25 +279434,14 @@
                                 "value": "StringObjectVariable"
                               },
                               "parameters": [
-                                "BotonFondo",
-                                "Interaccion.Destino",
+                                "MarcaNuevo",
+                                "Clave",
                                 "=",
                                 "Temporal.UI.Bestiario.Seccion"
                               ]
                             }
                           ],
                           "actions": [
-                            {
-                              "type": {
-                                "value": "LinkedObjects::PickObjectsLinkedTo"
-                              },
-                              "parameters": [
-                                "",
-                                "MarcaNuevo",
-                                "BotonFondo",
-                                ""
-                              ]
-                            },
                             {
                               "type": {
                                 "value": "Delete"
@@ -278874,6 +280120,15 @@
                     "Temporal.UI.Ventanas.Bestiario.Fase",
                     "=",
                     "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "CodicePestana",
+                    ""
                   ]
                 }
               ],
@@ -281802,7 +283057,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Niveles guiados (Datos.Escenarios.DB.<Nivel>.Guiado = 1). Cada paso es un tier: su texto va en Tiers[i].Dialogo y su objetivo en Tiers[i].Meta {Tipo, Cantidad, Espera}. Espera = segundos de juego entre cumplir el objetivo y el paso siguiente. Paso nuevo = un tier; objetivo nuevo = una rama en \"2) Objetivos\" que ponga Meta = \"Cumplida\". KillsRequeridas 9999 frena el tier hasta cumplirlo; el ultimo tier es \"Fin\".",
+          "comment": "Niveles guiados (Datos.Escenarios.DB.<Nivel>.Guiado = 1). Cada paso es un tier: su texto va en Tiers[i].Dialogo y su objetivo en Tiers[i].Meta {Tipo, Cantidad, Espera}. Espera = segundos de juego entre cumplir el objetivo y el paso siguiente. Paso nuevo = un tier; objetivo nuevo = una rama en \"2) Objetivos\" que ponga Meta = \"Cumplida\". KillsRequeridas 9999 frena el tier hasta cumplirlo; el ultimo tier es \"Fin\". El objetivo se escribe arriba con Textos.Tutorial_Meta_<Tipo>.",
           "comment2": ""
         },
         {
@@ -282088,6 +283343,97 @@
                         },
                         {
                           "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Meta",
+                            "=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Pendiente",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "events": []
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "El objetivo empieza cuando ya ha salido el dialogo del paso, y ese dialogo espera a que se vea al enemigo (Combate_Generador, \"Dialogo pendiente\").",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Pendiente",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Dialogo.Id",
+                            "=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Dialogo.Solicitud",
+                            "=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Dialogo.Abierto",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Pendiente",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
@@ -282104,16 +283450,6 @@
                             "Temporal.UI.Tutorial.PY",
                             "=",
                             "Jugador.Y()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.UI.Tutorial.Meta",
-                            "=",
-                            "\"\""
                           ]
                         }
                       ],
@@ -282174,8 +283510,35 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Mejora: deja la barra de XP a falta de Cantidad. Habilidad: la deja cargada.",
+                          "comment": "Derrotar: cuenta desde aqui. Mejora: deja la barra de XP a falta de Cantidad. Habilidad: la deja cargada.",
                           "comment2": ""
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tutorial.Meta",
+                                "=",
+                                "\"Derrotar\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tutorial.Base",
+                                "=",
+                                "Temporal.Generador.Tier.KillsActuales"
+                              ]
+                            }
+                          ]
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -282249,7 +283612,101 @@
                                 "=",
                                 "Jugador.Barra.EnergiaMaxima"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tutorial.Libre",
+                                "=",
+                                "1"
+                              ]
                             }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Nada antes de tiempo: la XP se queda a XPReserva de subir de nivel hasta el paso Mejora, y la habilidad sin energia hasta el paso Habilidad.",
+                      "comment2": ""
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Mejoras.XPTope",
+                            "=",
+                            "Temporal.Jugador.Mejoras.XPRequerido - Datos.Tutorial.XPReserva"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Meta",
+                            "=",
+                            "\"Mejora\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Mejoras.XPTope",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tutorial.Libre",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Jugador",
+                            "Barra.Energia",
+                            "=",
+                            "0"
                           ]
                         }
                       ]
@@ -282350,7 +283807,7 @@
                           "parameters": [
                             "Temporal.Generador.Tier.KillsActuales",
                             ">=",
-                            "Temporal.UI.Tutorial.Cantidad"
+                            "Temporal.UI.Tutorial.Base + Temporal.UI.Tutorial.Cantidad"
                           ]
                         }
                       ],
@@ -282639,7 +284096,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Objetivo cumplido: tras Meta.Espera segundos salta al umbral del tier siguiente (para ver la explosion, recoger orbes...).",
+                      "comment": "Objetivo cumplido: tras Meta.Espera segundos salta al umbral del tier siguiente (para ver la explosion, recoger orbes...). Mientras tanto no salen enemigos nuevos.",
                       "comment2": ""
                     },
                     {
@@ -282675,6 +284132,16 @@
                             "Temporal.UI.Tutorial.Espera",
                             "-",
                             "Temporal.Partida.Tiempo.Delta"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Enemigos.Normales.ProbabilidadEnemigo",
+                            "=",
+                            "0"
                           ]
                         }
                       ],
@@ -282716,6 +284183,192 @@
                             }
                           ]
                         }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Group",
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "3) Objetivo en pantalla (Textos.Tutorial_Meta_<Tipo>)",
+              "source": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "TextoObjetivo",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "TextoObjetivo",
+                        "0",
+                        "ConfigGame.UI.Objetivo.Y",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "TextoObjetivo",
+                        "=",
+                        "ConfigGame.UI.Objetivo.Z"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Texto",
+                        "=",
+                        "\"\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Meta",
+                        "!=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Meta",
+                        "!=",
+                        "\"Fin\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Texto",
+                        "=",
+                        "Textos.Activo[\"Tutorial_Meta_\" + Temporal.UI.Tutorial.Meta]"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Meta",
+                        "=",
+                        "\"Mover\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Texto",
+                        "+",
+                        "\"  \" + ToString(min(100, floor(100 * Temporal.UI.Tutorial.Avance / Temporal.UI.Tutorial.Cantidad))) + \"%\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Meta",
+                        "=",
+                        "\"Derrotar\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tutorial.Texto",
+                        "+",
+                        "\"  \" + ToString(min(Temporal.UI.Tutorial.Cantidad, Temporal.Generador.Tier.KillsActuales - Temporal.UI.Tutorial.Base)) + \"/\" + ToString(Temporal.UI.Tutorial.Cantidad)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoObjetivo",
+                        "Text",
+                        "=",
+                        "Temporal.UI.Tutorial.Texto"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetX"
+                      },
+                      "parameters": [
+                        "TextoObjetivo",
+                        "=",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho / 2 - TextoObjetivo.Width() / 2"
                       ]
                     }
                   ]
@@ -283046,9 +284699,9 @@
                                 "value": "NumberVariable"
                               },
                               "parameters": [
-                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].SoloAviso",
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Prueba",
                                 "=",
-                                "0"
+                                "1"
                               ]
                             }
                           ],

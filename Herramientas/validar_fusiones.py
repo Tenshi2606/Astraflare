@@ -39,6 +39,8 @@ pide(len(claves) == len(set(claves)), 'Codice: claves repetidas', {c for c in cl
 esperadas = {k for k, m in mej['DB'].items() if m['Categoria'] == 'Fusion' or float(m['Peso']) > 0}
 en_codice = {e['Clave'] for e in lista if e['Seccion'] != 'CodiceCriaturas'}
 pide(esperadas == en_codice, 'Codice: mejoras sin entrada o entradas sin mejora', esperadas ^ en_codice)
+for x, sec in secciones.items():
+    pide({x, x + 'Sel'} <= menu['CodicePestana'] and 'Orden' in sec, 'Codice: pestana sin icono u Orden', x)
 for e in lista:
     i = 'Codice ' + e['Clave']
     pide(set(e) == set(lista[0]), i, 'campos distintos')
@@ -50,10 +52,14 @@ for e in lista:
     pide((e['Seccion'] == 'CodiceFusiones') == bool(receta['Base']), i, 'en la pestana equivocada')
     for l, t in textos.items():
         if l != 'Activo': pide(all(t.get(e[x]) for x in ('Nombre', 'Descripcion', 'Detalle') if e[x]), i, 'sin textos en', l)
+pide(len({tuple(sorted(m)) for m in cfg['UI']['Modos'].values()}) == 1, 'ConfigGame.UI.Modos: filas con campos distintos')
 # Dialogos pedidos por los niveles y sus tiers
 for n, e in datos['Escenarios']['DB'].items():
     for d in [e.get('DialogoInicio')] + [t.get('Dialogo') for t in e.get('Tiers', [])]:
         pide(not d or d in datos['Dialogos']['DB'], 'Nivel', n, 'pide un dialogo que no existe:', d)
+    for i, t in enumerate(e.get('Tiers', [])):  # el enemigo del que habla el dialogo tiene que salir en ese tier
+        x = datos['Dialogos']['DB'].get(t.get('Dialogo'), {}).get('Enemigo')
+        pide(not x or any(q['NombreObjeto'] == x and q['TierMinimo'] <= i <= q['TierMaximo'] for q in e['Enemigos']), 'Nivel', n, 'tier', i, 'su dialogo espera a', x, 'y no aparece')
     if 'Guiado' in e:
         metas = [t.get('Meta', {}) for t in e['Tiers']]
         pide(all(set(m) == {'Tipo', 'Cantidad', 'Espera'} for m in metas), 'Nivel', n, 'tiene un paso sin Meta {Tipo, Cantidad, Espera}')

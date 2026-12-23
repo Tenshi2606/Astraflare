@@ -355,7 +355,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - El menú `Bestiario` (nombre interno sin cambiar, por el guardado) se muestra como "Códice". Sus pestañas son `Datos.Bestiario.Secciones`: `CodiceCriaturas`, `CodiceMejoras`, `CodiceFusiones`, cada una con {Conteo y Pista (claves de `Textos`), Progreso (1 = enseña "x/y" en la celda), Silueta (tinte de lo no descubierto), tamaños de texto}.
 - **Una sola lista:** `Datos.Bestiario.Lista[]` lleva también {Seccion, Descripcion, Detalle, Base, Catalizador}. Todas las entradas tienen todos los campos (vacíos si no aplican).
 - **Mejora o fusión nueva:** 1) línea en `Lista` con `Clave` = Id en `Mejoras.DB`, `Tipo` Mejora/Fusion y, si es fusión, `Base` y `Catalizador` iguales a `Mejoras.Fusiones`; 2) animación con esa Clave en `BestiarioPrevia` (su icono); 3) `Herramientas/validar_fusiones.py` debe decir OK (avisa si falta alguna).
-- **Pestaña nueva:** entrada en `Secciones` + botón en `MenuData.Bestiario` con `Accion` = su clave + texto `Btn_<clave>` + una línea a 0 en `Interfaz_Indicadores` 3.2.7.
+- **Pestañas con icono:** objeto `CodicePestana` (animaciones `<Clave>` y `<Clave>Sel`), colocado con `Datos.Bestiario.Pestanas` {X, Y, PasoX, Escala, MarcaX, MarcaY} y `Secciones.<Clave>.Orden`. El título dice la pestaña abierta.
+- **Pestaña nueva:** entrada en `Secciones` (con `Orden`) + línea en `Herramientas/generar_codice_pestanas.py` y sus 2 animaciones + texto `Btn_<Clave>` + una línea a 0 en `Interfaz_Indicadores` 3.2.7. Con 4 o más hay que bajar `PasoX` y la escala.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Id>` suma 1 cada vez que se elige (`Jugador_HabilidadesMejoras`, ApplyMejora). Mismo campo que las bajas: una mejora no puede llamarse igual que una criatura.
 - Una fusión sin descubrir enseña su receta; cada ingrediente sale como "???" hasta haberlo elegido alguna vez.
 
@@ -365,12 +366,20 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Saltar pone `MenuEstado` = "Saliendo" (`Combate.Tiempo.Escalas.Saliendo` 0, HUD como en Jugando): la partida queda congelada durante la transición.
 - `MenuData.Jugando.Botones` son botones durante la partida: solo se arman si el toque empieza encima. `Sistema_EstadosGame` 1.6 los borra al pasar a Victoria o Derrota.
 - `Datos.Tutorial.Nivel` = nivel que abren "Comenzar" y Opciones > Tutorial. Se abre con "Comenzar" mientras no exista `Perfil.Progreso.Dialogos.Tutorial`; siempre desde Opciones > Tutorial (`Menu_SelectorMapa` 1.3). Terminar, saltar o salir lo marca como visto.
+- **Nada antes de tiempo:** el objetivo (`Meta`) se carga cuando ya ha salido el diálogo del paso. Hasta el paso Mejora la XP se queda a `Datos.Tutorial.XPReserva` de subir de nivel (`Temporal.Jugador.Mejoras.XPTope`, 0 = sin tope, se aplica en `Recompensas_Colectables` al sumar XP); hasta el paso Habilidad la energía se queda en 0. Al cumplir un objetivo dejan de salir enemigos hasta el paso siguiente. En niveles guiados no salen hadas ni el enemigo dorado.
+- **Objetivo en pantalla:** `TextoObjetivo` con `Textos.Tutorial_Meta_<Tipo>` y el progreso. Posición en `ConfigGame.UI.Objetivo`.
 - **`Tiers[i].Dialogo`** es un campo opcional para cualquier nivel (`Combate_Generador` 3.2.6). El Bosque lo usa en los tiers 2, 3 y 6.
+- **Primero el enemigo, luego el diálogo:** si `Datos.Dialogos.DB.<Id>` tiene `Enemigo` (nombre del objeto), el diálogo del tier espera en `Temporal.Generador.Dialogo` a que ese enemigo sume `Datos.Dialogos.Config.EnemigoVisible` (1,5 s) dentro de la pantalla, a más de `EnemigoMargen` px del borde (`Combate_Generador` 3.2.8). Sin `Enemigo` sale al momento.
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 
 ## Menú de prueba (2026-12-23, TEMPORAL)
-- Se activa y se apaga tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña los ocultos y desbloquea los demás; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
+- Se activa y se apaga tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
 - **Quitar:** `Sistema_DebugMenu` y `Sistema_DebugJuego` con sus enlaces, `Escenario.Debug`, los botones con `SiDebug` en `MenuData`, sus textos `Btn_Debug*`, el evento `SiDebug` de `Interfaz_MotorMenus` y el de `Escenario.Debug.Niveles` en `Menu_SelectorMapa`.
 
 ## Racha de experiencia (2026-12-23, prueba en juego pendiente)
 - `ConfigGame.AudioCamara.Sonido.RachaXP` {PasosMax, Semitonos, Ventana}: cada orbe seguido suena un paso más agudo; tras `Ventana` segundos sin orbes vuelve al tono base.
+
+## Orden de capas en `Game` (2026-12-23, prueba en juego pendiente)
+- **Capa "UI":** avisos sobre la partida 8 (alerta de jefe, cuenta atrás, aviso de esquina, objetivo del tutorial; campo `Z` de cada config), botones y fondo de pausa 9-10, mejoras en pausa 12-13, cartas 25-26, diálogos 2000. Regla: algo que se ve durante la partida va por debajo de 9.
+- **Ley de Interfaces:** esos avisos están en el grupo `UI_HUD_Avisos` y se ven según `ConfigGame.UI.Modos.<Modo>.Avisos`. En Pausa, cartas, Opciones, Victoria y Derrota están ocultos. Aviso nuevo = añadirlo al grupo y darle Z 8.
+- **Capa base:** enemigos y jefes 0, colectables 3, marcas 5, habilidades 4-8, disparos del jugador 8, impactos 11, números 13, efectos de jefe 14, jugador 15, curación 16, disparos enemigos 17, hadas 40, barras de pieza 120. Colectables, números y disparos enemigos salen de `ConfigGame.Combate.Capas`.

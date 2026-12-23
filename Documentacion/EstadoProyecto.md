@@ -488,3 +488,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Los buscadores de Explosión Nuclear nivel 3 pedían la animación `Orbital`, que no existe: ahora `Niveles[].SeekAnim` = "Perseguidor".
 - El jugador se llama **Avatar** en es/en/pt. "Astraflare" es solo el título del juego.
 - **Sin localizar:** aviso `Unknown easing identifier: 0` de la consola.
+
+### Tutorial guiado, Códice con iconos y orden de capas (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Subir de nivel antes de tiempo (visto en juego por Tenshi):** los hexápteros del paso 2 sueltan 70 de XP cada uno y el nivel 1 pide 224; con 4 bajas ya se subía. Ahora hay tope de XP hasta el paso Mejora y la habilidad no se carga hasta su paso.
+- Hexápteros del tutorial: máximo 2 en el primer combate y 3 después, más espaciados (1,8 y 1,6 s) y sin salir entre pasos. Vida normal (antes ×0,6). Sin hadas ni dorado.
+- Los diálogos sobre un enemigo (tutorial y Bosque: ojo, raíz, flor) esperan a que lleve 1,5 s en pantalla. Los de jefe ya salían con el jefe colocado.
+- **Alerta de jefe por encima de la pausa (vista en juego por Tenshi):** `TextoAlertaBoss` y la cuenta atrás tenían Z 1000 y no estaban en la Ley de Interfaces. También se corrige el aviso de esquina (Z 30). Los disparos enemigos quedan por encima del jugador y de los efectos.
+- Códice: tres pestañas con icono alineadas con la rejilla, Volver en el mismo sitio que en los demás menús y más separación.
+- Mapa: Abismo, Cueva y Tutorial ya no aparecen ni con "Ver niveles"; solo `Test`. Los desbloqueos ya guardados no se borran, pero esos niveles siguen ocultos.
