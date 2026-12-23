@@ -338,3 +338,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Curación:** `Temporal.Combate.Curacion.VFX = 1` pide el efecto; lo pide `Jugador_HabilidadesMejoras` 5.4 junto al número verde, así que toda fuente que sume a `Curacion.Pendiente` lo tiene. Ajustes en `ConfigGame.AudioCamara.Feedback.Curacion` (`Activo, Duracion, Escala, Fundido, Opacidad, Z`). Una sola instancia.
 - **Crítico:** `Combate_DanoPeticion` publica `PeticionDano.UltimoCritico` (0/1) como `UltimoTotal`; quien crea el impacto lo lee después del Link. Animación en `ConfigGame.Combate.Critico.AnimImpacto`.
 - **HojaHades:** animación por nivel en `Mejoras.DB.HojasHades.Niveles[].Animacion`.
+
+## Líneas de constelación (2026-12-23)
+- Las líneas salen de `Datos.Escenarios.DB.<Id>.SiguienteDesbloqueo` (también deciden qué se desbloquea). Se dibujan activas si el destino está desbloqueado.
+- Aspecto en `Escenario.Mapa.Ruta` (`Grosor*`, `Color*`, `Opacidad*`, `GrosorHalo`, `OpacidadHalo`, `Margen` = hueco alrededor de cada estrella). Niveles apagados: `Mapa.EscalaBloqueado`, `OpacidadBloqueado`, `EscalaEtiquetaAviso`.
+- Nivel nuevo en la constelación: entrada en la DB, textos `Escenario_<Id>_Nombre/_Descripcion` (es/en/pt) y añadir su Id al `SiguienteDesbloqueo` de la estrella anterior.

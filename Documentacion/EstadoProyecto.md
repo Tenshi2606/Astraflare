@@ -456,3 +456,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Crítico:** `VFX_MiniExplosion` usa la animación `Critico`, también si la bala perfora.
 - **Avisos de la consola:** la textura vacía es `VFX_LuzUniversal`, una luz sin textura (normal). El origen de `Unknown easing identifier: 0` sigue sin localizar: los presets y tipos con easing revisados tienen valor.
 - **Sin tocar:** archivos sin uso en la raíz (`Barra.png`, `Explosión .png`, `Lansallamas .png`, `Lansallamas1.png`, `Cañon .png`, `Nave.png`, `595 sin título_20261215163809.png`); el hada de regeneración conserva su arte anterior.
+
+### Constelación del primer universo (2026-12-23) — prueba en GDevelop/Android pendiente
+- Bosque + `Proximamente`…`Proximamente6` (todos "Próximamente", solo aviso) dibujan una cabeza de gato. Líneas finas que no tocan las estrellas, con halo en las activas.
+- Ganar el Bosque enciende las dos estrellas vecinas. Una partida que ya lo ganó ve `Proximamente6` apagado hasta ganarlo otra vez.
+- `Test` se movió a (1180, 2150) y se quitó de `Bosque.SiguienteDesbloqueo` (ya empieza desbloqueado) para no cruzar la constelación.

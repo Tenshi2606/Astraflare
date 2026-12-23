@@ -17314,23 +17314,25 @@
                       ]
                     },
                     {
-                      "folded": true,
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "8da00898-2f50-427a-8be9-7993157ecc3f",
                       "type": "array",
                       "children": [
                         {
-                          "persistentUuid": "2525c6d6-3260-4d60-abe0-1a0bb23b6a21",
+                          "name": "",
+                          "persistentUuid": "3221da9f-8072-4683-b3dd-611aff923422",
                           "type": "string",
                           "value": "Cueva"
                         },
                         {
-                          "persistentUuid": "fdad55af-490f-4236-83ee-0ba28c8e07e5",
+                          "name": "",
+                          "persistentUuid": "cf876f67-b91b-4c18-8553-ac3926be0e8a",
                           "type": "string",
-                          "value": "Test"
+                          "value": "Proximamente6"
                         },
                         {
-                          "persistentUuid": "e0fabb15-1c70-4158-af44-8afae0e56b00",
+                          "name": "",
+                          "persistentUuid": "4394c111-0fa7-4d74-b050-9487e28af294",
                           "type": "string",
                           "value": "Proximamente"
                         }
@@ -19290,13 +19292,13 @@
                           "name": "X",
                           "persistentUuid": "7765c44f-6431-4a1d-a737-b092d2b95cc9",
                           "type": "number",
-                          "value": 720
+                          "value": 500
                         },
                         {
                           "name": "Y",
                           "persistentUuid": "e0b8c0a3-9556-496d-aff9-3c53bc92efa4",
                           "type": "number",
-                          "value": 1365
+                          "value": 1770
                         }
                       ]
                     },
@@ -19332,11 +19334,17 @@
                       "children": []
                     },
                     {
-                      "folded": true,
                       "name": "SiguienteDesbloqueo",
                       "persistentUuid": "3b293e28-2041-4dee-8b9e-7d4989232fbb",
                       "type": "array",
-                      "children": []
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "ff73a639-373a-4e1e-86b0-d8080e0701b9",
+                          "type": "string",
+                          "value": "Proximamente2"
+                        }
+                      ]
                     },
                     {
                       "name": "SoloAviso",
@@ -19348,6 +19356,615 @@
                       "folded": true,
                       "name": "Tiers",
                       "persistentUuid": "fe9bab63-e100-444d-ab22-89a7b9b36f7f",
+                      "type": "array",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Proximamente2",
+                  "persistentUuid": "52e4c14d-cf3a-4eff-9b61-7c58c129fde2",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "folded": true,
+                      "name": "Bosses",
+                      "persistentUuid": "c64428fd-4dd2-4384-b0c5-2506a73d1d77",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "CostoFragmentos",
+                      "persistentUuid": "9d2ac4b0-7aab-4000-9e4d-1fc8813fe16f",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DesbloqueadoInicial",
+                      "persistentUuid": "a0fa94c8-32e2-4756-9dd3-25ad56fa8d75",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DialogoInicio",
+                      "persistentUuid": "3a2ec459-518a-4a04-b729-9624340842b7",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "folded": true,
+                      "name": "Enemigos",
+                      "persistentUuid": "cdc18db8-311a-442a-9b2d-7f392093ae04",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Icono",
+                      "persistentUuid": "a53b1e10-ea5e-4452-ab1a-7f2e164697e1",
+                      "type": "string",
+                      "value": "Bosque"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Mapa",
+                      "persistentUuid": "5efb30c2-e577-4639-9b64-26049cb1da40",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "eb025770-60f8-488d-a79d-470312e971d2",
+                          "type": "number",
+                          "value": 470
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "bfa257a9-8647-48fe-b8fb-9e0787856e5e",
+                          "type": "number",
+                          "value": 1400
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Musica",
+                      "persistentUuid": "e93ab0a9-2d3d-4834-8f35-369536845447",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Oculto",
+                      "persistentUuid": "150da9f9-7c85-4b7d-8ec0-1064bc7c4512",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "5743349c-44d2-4c8f-af8e-da4683c23a01",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "cba32674-49b9-49c6-9ee8-70e51dc4f037",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Patrones",
+                      "persistentUuid": "5be4a246-ed1f-42bb-8893-0b8dd75ac635",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "SiguienteDesbloqueo",
+                      "persistentUuid": "c2845300-0c86-4829-a119-8f7a4bb4c34f",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "8aa9f022-bb6f-42d4-ae26-58a96d938ec8",
+                          "type": "string",
+                          "value": "Proximamente3"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "SoloAviso",
+                      "persistentUuid": "26069d2d-9010-4b47-9184-06faf5889f70",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "folded": true,
+                      "name": "Tiers",
+                      "persistentUuid": "f0e848d1-8738-4a05-b574-ec283ad64c66",
+                      "type": "array",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Proximamente3",
+                  "persistentUuid": "19a92c4d-d10f-4281-ba63-a1c05e992136",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "folded": true,
+                      "name": "Bosses",
+                      "persistentUuid": "f18aaa48-65b7-4e83-81a8-59f185971a32",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "CostoFragmentos",
+                      "persistentUuid": "e02cb5e5-fac6-49c6-afb5-a6b48e773665",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DesbloqueadoInicial",
+                      "persistentUuid": "6ec58b1e-9d58-459a-bf3c-b33fc586d4d9",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DialogoInicio",
+                      "persistentUuid": "968614b8-d273-4497-a945-623c3e7b51aa",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "folded": true,
+                      "name": "Enemigos",
+                      "persistentUuid": "42847ee3-8f12-46e2-be27-3452344c5b27",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Icono",
+                      "persistentUuid": "87cbd664-9c70-4433-96bd-428474314452",
+                      "type": "string",
+                      "value": "Bosque"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Mapa",
+                      "persistentUuid": "a77d699a-93cf-462a-9d2d-f970fd3748c3",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "907e6a8a-2924-491a-aef2-60e026e9e10d",
+                          "type": "number",
+                          "value": 620
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "84617ef1-786a-4475-9e89-147ff0909acb",
+                          "type": "number",
+                          "value": 1550
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Musica",
+                      "persistentUuid": "a5c83310-0063-412a-9873-e4f4e2c5f6d8",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Oculto",
+                      "persistentUuid": "d47dfda8-072a-415d-a4d7-49904e42f354",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "55155ca2-648b-4f21-b6a0-d49dd14830ab",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "97ac9004-0625-481a-aa39-02940716202c",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Patrones",
+                      "persistentUuid": "64bb9e97-a26e-4a17-add0-0aaa16f6e5be",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "SiguienteDesbloqueo",
+                      "persistentUuid": "229eb9c0-1216-480f-8154-539b72801dad",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "4ce9cf6e-4c60-49bb-9c66-bb0f30922bd5",
+                          "type": "string",
+                          "value": "Proximamente4"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "SoloAviso",
+                      "persistentUuid": "777366bf-d226-4bc8-8493-fe7359b06b14",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "folded": true,
+                      "name": "Tiers",
+                      "persistentUuid": "204cbe00-5889-4b6e-a9f7-e592f101ea0d",
+                      "type": "array",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Proximamente4",
+                  "persistentUuid": "20c43bde-ec12-47b6-8351-c109683cdfbc",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "folded": true,
+                      "name": "Bosses",
+                      "persistentUuid": "d267bd3b-219b-498c-b62a-61c1ee47f0d7",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "CostoFragmentos",
+                      "persistentUuid": "237d1c97-f227-4469-8293-b2a60c2cfa08",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DesbloqueadoInicial",
+                      "persistentUuid": "814db72f-a599-4da7-8466-ff31ae0c9537",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DialogoInicio",
+                      "persistentUuid": "7f10207d-18cd-470d-b62d-094b55057ccc",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "folded": true,
+                      "name": "Enemigos",
+                      "persistentUuid": "2d341164-239b-42cf-ac5f-dbdbda2d0dae",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Icono",
+                      "persistentUuid": "725e0c02-27e5-4198-a3f1-c97a7c7262ec",
+                      "type": "string",
+                      "value": "Bosque"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Mapa",
+                      "persistentUuid": "f1a8d324-120e-45a9-991e-0030effe9a7c",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "082e8bce-2269-47f6-a354-3394fd5af2b4",
+                          "type": "number",
+                          "value": 820
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "06e63c04-bfb9-48d0-8cb0-887eef3e8feb",
+                          "type": "number",
+                          "value": 1550
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Musica",
+                      "persistentUuid": "4527d97d-834f-4fa3-a658-2ca2ae555570",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Oculto",
+                      "persistentUuid": "ea576cf4-7d13-466d-bb14-71503d2b9cc9",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "7eab6613-8a57-4c8d-87f5-48ebd8001e52",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "89a7be9b-c1aa-4e9f-a7e5-1e6ffd109a5d",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Patrones",
+                      "persistentUuid": "eb75abbd-3f29-4f89-a66a-69ea9b1a889d",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "folded": true,
+                      "name": "SiguienteDesbloqueo",
+                      "persistentUuid": "6131ffcf-f373-4758-b858-44e8bcc40ac6",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "SoloAviso",
+                      "persistentUuid": "11ef3834-a46c-479b-8d80-f4d2078cf56c",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "folded": true,
+                      "name": "Tiers",
+                      "persistentUuid": "81a9c9f2-c854-43b5-b807-2470bdb11049",
+                      "type": "array",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Proximamente5",
+                  "persistentUuid": "e2e4ae0e-7199-44d2-8a6f-49b93a129600",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "folded": true,
+                      "name": "Bosses",
+                      "persistentUuid": "38150898-f8a3-4e1a-aada-2ee2680ff9ea",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "CostoFragmentos",
+                      "persistentUuid": "bde6addd-8da8-4790-9d6f-4a55a57537a1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DesbloqueadoInicial",
+                      "persistentUuid": "37c9b446-103b-4699-87dc-ae83bc66c979",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DialogoInicio",
+                      "persistentUuid": "b9065d6c-c5b7-4252-ac6c-17ad32e0bb93",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "folded": true,
+                      "name": "Enemigos",
+                      "persistentUuid": "b041dc16-cebd-4b4d-a7ea-7d0a16baa218",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Icono",
+                      "persistentUuid": "238879d8-a6d3-49e2-ae65-21d614a8ae76",
+                      "type": "string",
+                      "value": "Bosque"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Mapa",
+                      "persistentUuid": "e6cfe508-f2e0-4912-beb4-518fa839f343",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "f7114401-e205-4dd0-af61-759de76f4a1e",
+                          "type": "number",
+                          "value": 970
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "9bf18079-5c0a-4f35-a996-f47b549476c9",
+                          "type": "number",
+                          "value": 1400
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Musica",
+                      "persistentUuid": "cfb36237-948c-44b7-8b07-39a82ab33fb7",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Oculto",
+                      "persistentUuid": "8c6eab1c-0d5a-46c2-9628-0cc4d9b0c18e",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "c3e6f8da-e825-4dec-99be-edc8b5ff732b",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "2e7e7301-48df-4aff-bdd9-2dd48b0a3a4c",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Patrones",
+                      "persistentUuid": "2688a6d7-7774-4209-9124-a0679b31b877",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "SiguienteDesbloqueo",
+                      "persistentUuid": "ffed9c72-720b-45de-b7ae-10e4a60fdeb6",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "ce2fd191-536d-4793-8c6d-214bf8e77361",
+                          "type": "string",
+                          "value": "Proximamente4"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "SoloAviso",
+                      "persistentUuid": "6a667aaf-e9df-42bf-933a-fc04183edb83",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "folded": true,
+                      "name": "Tiers",
+                      "persistentUuid": "877f7a9c-81eb-49ab-a69e-b6071ee69a5e",
+                      "type": "array",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Proximamente6",
+                  "persistentUuid": "1b559001-aa54-4d4a-9e39-94d5c6625faf",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "folded": true,
+                      "name": "Bosses",
+                      "persistentUuid": "bd4080bd-8e4b-4efa-8751-2c687f1c706e",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "CostoFragmentos",
+                      "persistentUuid": "3807a6d6-9774-4035-a29a-e9992a8c1350",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DesbloqueadoInicial",
+                      "persistentUuid": "7eef9a08-9249-45cc-bd03-52fedb864937",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "DialogoInicio",
+                      "persistentUuid": "b4ed48bd-301c-4366-bdf9-7b0e29e71b91",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "folded": true,
+                      "name": "Enemigos",
+                      "persistentUuid": "4c27eda8-17f8-4d55-8756-a8e1c5b0dc22",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Icono",
+                      "persistentUuid": "d8e89f51-f473-435d-9632-d0dec7ddf682",
+                      "type": "string",
+                      "value": "Bosque"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Mapa",
+                      "persistentUuid": "b2fc2c72-d375-46c7-be25-1132a7600fbc",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "9261709e-23a5-44af-8f77-8b589dc3d529",
+                          "type": "number",
+                          "value": 940
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "121408b1-c237-46e6-8990-09d23c44f3f1",
+                          "type": "number",
+                          "value": 1770
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Musica",
+                      "persistentUuid": "4c2ac70a-5114-4c58-9f13-9e253a208431",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Oculto",
+                      "persistentUuid": "b49e6d6f-1b23-4085-937c-ad85ebba4af0",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "OcultoBase",
+                      "persistentUuid": "176a6196-a6a1-4e1f-9a74-939899624886",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Pagina",
+                      "persistentUuid": "0cebd1bb-23cf-48d6-a02e-8109559a0edb",
+                      "type": "string",
+                      "value": "Mundo1"
+                    },
+                    {
+                      "folded": true,
+                      "name": "Patrones",
+                      "persistentUuid": "488aaf74-bdca-408d-beaf-cee8cc745750",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "SiguienteDesbloqueo",
+                      "persistentUuid": "b7b17d0d-92a0-4a0d-9bdb-4f64f2157cec",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "207ee236-7432-4630-a9da-9a8e97f70f60",
+                          "type": "string",
+                          "value": "Proximamente5"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "SoloAviso",
+                      "persistentUuid": "32c815de-1d16-421f-8908-dcbaac544462",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "folded": true,
+                      "name": "Tiers",
+                      "persistentUuid": "ad8dc474-d7bc-4f4a-843d-1b9446540e4d",
                       "type": "array",
                       "children": []
                     }
@@ -20782,13 +21399,13 @@
                           "name": "X",
                           "persistentUuid": "0a94d27a-d2ba-4ed9-9ee1-e6a56aed2456",
                           "type": "number",
-                          "value": 1010
+                          "value": 1180
                         },
                         {
                           "name": "Y",
                           "persistentUuid": "9e54f410-ea58-4257-aac3-34069446db90",
                           "type": "number",
-                          "value": 1515
+                          "value": 2150
                         }
                       ]
                     },
@@ -24688,7 +25305,13 @@
               "name": "EscalaBloqueado",
               "persistentUuid": "07f534ce-2311-46d2-8c52-e3088e95c848",
               "type": "number",
-              "value": 0.9
+              "value": 0.65
+            },
+            {
+              "name": "EscalaEtiquetaAviso",
+              "persistentUuid": "2a87913b-8ffc-4268-ae1d-58bfa2cc3c48",
+              "type": "number",
+              "value": 0.6
             },
             {
               "name": "EscalaSeleccion",
@@ -24730,7 +25353,7 @@
               "name": "OpacidadBloqueado",
               "persistentUuid": "1ebc9f05-48e4-4f29-ad4c-8da56fbc6b03",
               "type": "number",
-              "value": 110
+              "value": 165
             },
             {
               "name": "Pagina",
@@ -24834,37 +25457,55 @@
                   "name": "ColorActiva",
                   "persistentUuid": "53bffe0a-1637-4949-9e8a-687836a3c7d1",
                   "type": "string",
-                  "value": "255;190;70"
+                  "value": "200;220;255"
                 },
                 {
                   "name": "ColorBloqueada",
                   "persistentUuid": "fa0824c4-7892-421f-b54f-c031e02df2f5",
                   "type": "string",
-                  "value": "90;90;100"
+                  "value": "150;165;215"
                 },
                 {
                   "name": "GrosorActiva",
                   "persistentUuid": "bb336c19-70b1-438e-a10c-5760a89590fa",
                   "type": "number",
-                  "value": 10
+                  "value": 3
                 },
                 {
                   "name": "GrosorBloqueada",
                   "persistentUuid": "bb7672b3-d2d0-47c8-bb88-fb24f2eaaea5",
                   "type": "number",
-                  "value": 6
+                  "value": 2
+                },
+                {
+                  "name": "GrosorHalo",
+                  "persistentUuid": "954e18d7-9a87-40b3-8a73-450064ea2452",
+                  "type": "number",
+                  "value": 10
+                },
+                {
+                  "name": "Margen",
+                  "persistentUuid": "7133223b-715b-4462-9e1e-976f7ad6411a",
+                  "type": "number",
+                  "value": 34
                 },
                 {
                   "name": "OpacidadActiva",
                   "persistentUuid": "8d392f1c-4f4d-4fc0-b103-df11dee14db6",
                   "type": "number",
-                  "value": 255
+                  "value": 235
                 },
                 {
                   "name": "OpacidadBloqueada",
                   "persistentUuid": "7f18b2e3-6851-4d88-b423-a40dd8d33c56",
                   "type": "number",
-                  "value": 170
+                  "value": 150
+                },
+                {
+                  "name": "OpacidadHalo",
+                  "persistentUuid": "001b5bff-3f01-49db-9c78-bef15bb19b2a",
+                  "type": "number",
+                  "value": 45
                 }
               ]
             },
@@ -26035,6 +26676,66 @@
               "persistentUuid": "516ba68b-a017-4bf7-841a-0a3bca6e5321",
               "type": "string",
               "value": "Test Cueva"
+            },
+            {
+              "name": "Escenario_Proximamente2_Descripcion",
+              "persistentUuid": "fe68cea5-536f-4383-bbdf-10fbe52f740d",
+              "type": "string",
+              "value": "This level is not available yet. Stay tuned!"
+            },
+            {
+              "name": "Escenario_Proximamente2_Nombre",
+              "persistentUuid": "f8533934-5084-4505-8632-0215360e017b",
+              "type": "string",
+              "value": "Coming soon"
+            },
+            {
+              "name": "Escenario_Proximamente3_Descripcion",
+              "persistentUuid": "883c0d03-940a-439a-888a-563a07076b1b",
+              "type": "string",
+              "value": "This level is not available yet. Stay tuned!"
+            },
+            {
+              "name": "Escenario_Proximamente3_Nombre",
+              "persistentUuid": "3963168d-a094-4356-9577-e09888231c48",
+              "type": "string",
+              "value": "Coming soon"
+            },
+            {
+              "name": "Escenario_Proximamente4_Descripcion",
+              "persistentUuid": "8d798c36-d253-434a-a2e5-5f28b748a66e",
+              "type": "string",
+              "value": "This level is not available yet. Stay tuned!"
+            },
+            {
+              "name": "Escenario_Proximamente4_Nombre",
+              "persistentUuid": "473c64d0-cc86-40f6-a376-1c43edf497be",
+              "type": "string",
+              "value": "Coming soon"
+            },
+            {
+              "name": "Escenario_Proximamente5_Descripcion",
+              "persistentUuid": "b8033c3f-7b82-41f3-ba12-a528e27ad14d",
+              "type": "string",
+              "value": "This level is not available yet. Stay tuned!"
+            },
+            {
+              "name": "Escenario_Proximamente5_Nombre",
+              "persistentUuid": "0da491f9-aeeb-4238-89aa-025dfb4ee0f0",
+              "type": "string",
+              "value": "Coming soon"
+            },
+            {
+              "name": "Escenario_Proximamente6_Descripcion",
+              "persistentUuid": "67ce5401-b7b9-47a5-8f23-c882fd9a9fea",
+              "type": "string",
+              "value": "This level is not available yet. Stay tuned!"
+            },
+            {
+              "name": "Escenario_Proximamente6_Nombre",
+              "persistentUuid": "cf04283a-4bf9-4e1e-9a07-5963cbe9217f",
+              "type": "string",
+              "value": "Coming soon"
             },
             {
               "name": "Escenario_Proximamente_Descripcion",
@@ -27767,6 +28468,66 @@
               "value": "Test Cueva"
             },
             {
+              "name": "Escenario_Proximamente2_Descripcion",
+              "persistentUuid": "efc8ac6a-2f26-4047-bb0e-cb3044f33d10",
+              "type": "string",
+              "value": "Este nivel todavía no está disponible. ¡Muy pronto!"
+            },
+            {
+              "name": "Escenario_Proximamente2_Nombre",
+              "persistentUuid": "6aa950ba-c27c-427f-8028-cf414669fc0e",
+              "type": "string",
+              "value": "Próximamente"
+            },
+            {
+              "name": "Escenario_Proximamente3_Descripcion",
+              "persistentUuid": "4fa04692-98ed-4c7a-b272-f537c83b940d",
+              "type": "string",
+              "value": "Este nivel todavía no está disponible. ¡Muy pronto!"
+            },
+            {
+              "name": "Escenario_Proximamente3_Nombre",
+              "persistentUuid": "ec0e4198-1db5-481a-94a2-1f297438fb00",
+              "type": "string",
+              "value": "Próximamente"
+            },
+            {
+              "name": "Escenario_Proximamente4_Descripcion",
+              "persistentUuid": "b01e3a44-5651-4c4f-abcd-54f98b17bd31",
+              "type": "string",
+              "value": "Este nivel todavía no está disponible. ¡Muy pronto!"
+            },
+            {
+              "name": "Escenario_Proximamente4_Nombre",
+              "persistentUuid": "4cc6cc16-fc1f-4d5e-8a1a-f615268cca40",
+              "type": "string",
+              "value": "Próximamente"
+            },
+            {
+              "name": "Escenario_Proximamente5_Descripcion",
+              "persistentUuid": "157e0297-3bc0-46b6-b14d-321e99c23034",
+              "type": "string",
+              "value": "Este nivel todavía no está disponible. ¡Muy pronto!"
+            },
+            {
+              "name": "Escenario_Proximamente5_Nombre",
+              "persistentUuid": "debbcc16-c18c-4dc2-b859-fb8519f297ed",
+              "type": "string",
+              "value": "Próximamente"
+            },
+            {
+              "name": "Escenario_Proximamente6_Descripcion",
+              "persistentUuid": "42724d4f-377f-4bb0-b4db-0a7d66131754",
+              "type": "string",
+              "value": "Este nivel todavía no está disponible. ¡Muy pronto!"
+            },
+            {
+              "name": "Escenario_Proximamente6_Nombre",
+              "persistentUuid": "8c0b8abe-5d3d-48b8-a273-4d6b06363e40",
+              "type": "string",
+              "value": "Próximamente"
+            },
+            {
               "name": "Escenario_Proximamente_Descripcion",
               "persistentUuid": "886aacbb-6795-4d9b-8acc-ed5836b41896",
               "type": "string",
@@ -29495,6 +30256,66 @@
               "persistentUuid": "fb6048e1-c74d-4dbf-abe9-9b0ac67df1c8",
               "type": "string",
               "value": "Test Cueva"
+            },
+            {
+              "name": "Escenario_Proximamente2_Descripcion",
+              "persistentUuid": "cd0b6bcd-0053-4d3a-9322-0f8dd059234c",
+              "type": "string",
+              "value": "Este nível ainda não está disponível. Em breve!"
+            },
+            {
+              "name": "Escenario_Proximamente2_Nombre",
+              "persistentUuid": "fc989ecb-51fa-4999-9dc1-d765fb68aee2",
+              "type": "string",
+              "value": "Em breve"
+            },
+            {
+              "name": "Escenario_Proximamente3_Descripcion",
+              "persistentUuid": "2b683ed3-051c-4142-8aff-88c50af6cbf9",
+              "type": "string",
+              "value": "Este nível ainda não está disponível. Em breve!"
+            },
+            {
+              "name": "Escenario_Proximamente3_Nombre",
+              "persistentUuid": "ffa8cbe6-ebfe-4cf9-a847-755261731b61",
+              "type": "string",
+              "value": "Em breve"
+            },
+            {
+              "name": "Escenario_Proximamente4_Descripcion",
+              "persistentUuid": "5f43757c-6869-4fe8-9df6-056e419a630d",
+              "type": "string",
+              "value": "Este nível ainda não está disponível. Em breve!"
+            },
+            {
+              "name": "Escenario_Proximamente4_Nombre",
+              "persistentUuid": "ffeb70d9-6f01-4aee-9499-80b96f4dc080",
+              "type": "string",
+              "value": "Em breve"
+            },
+            {
+              "name": "Escenario_Proximamente5_Descripcion",
+              "persistentUuid": "e21cb41b-11c5-4483-a2ee-801cfa201481",
+              "type": "string",
+              "value": "Este nível ainda não está disponível. Em breve!"
+            },
+            {
+              "name": "Escenario_Proximamente5_Nombre",
+              "persistentUuid": "75a9062a-993a-4ceb-96fc-37715d622c1d",
+              "type": "string",
+              "value": "Em breve"
+            },
+            {
+              "name": "Escenario_Proximamente6_Descripcion",
+              "persistentUuid": "b6706bc8-4140-47d7-8d48-3609d70bb96d",
+              "type": "string",
+              "value": "Este nível ainda não está disponível. Em breve!"
+            },
+            {
+              "name": "Escenario_Proximamente6_Nombre",
+              "persistentUuid": "ceddf5c4-bd5d-4f91-b679-e2b54820f8be",
+              "type": "string",
+              "value": "Em breve"
             },
             {
               "name": "Escenario_Proximamente_Descripcion",
@@ -32398,6 +33219,12 @@
                       "persistentUuid": "19d683b6-ce34-4de3-8278-009b3c34c6f6",
                       "type": "structure",
                       "children": [
+                        {
+                          "name": "K",
+                          "persistentUuid": "1d8f66c5-9cae-4add-826f-8d28d9f12d6a",
+                          "type": "number",
+                          "value": 0
+                        },
                         {
                           "name": "X1",
                           "persistentUuid": "b8d83487-d0fb-4557-834b-0ef203f85120",
@@ -204896,6 +205723,16 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Mapa.Ruta.K",
+                                    "=",
+                                    "min(0.45, Escenario.Mapa.Ruta.Margen / max(1, DistanceBetweenPositions(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.X2, Temporal.UI.Mapa.Ruta.Y2)))"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "PrimitiveDrawing::OutlineColor"
                                   },
                                   "parameters": [
@@ -204919,10 +205756,10 @@
                                   },
                                   "parameters": [
                                     "MapaRutas",
-                                    "Temporal.UI.Mapa.Ruta.X1",
-                                    "Temporal.UI.Mapa.Ruta.Y1",
-                                    "Temporal.UI.Mapa.Ruta.X2",
-                                    "Temporal.UI.Mapa.Ruta.Y2",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, 1 - Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, 1 - Temporal.UI.Mapa.Ruta.K)",
                                     "Escenario.Mapa.Ruta.GrosorBloqueada"
                                   ]
                                 }
@@ -205024,11 +205861,44 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Mapa.Ruta.K",
+                                    "=",
+                                    "min(0.45, Escenario.Mapa.Ruta.Margen / max(1, DistanceBetweenPositions(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.X2, Temporal.UI.Mapa.Ruta.Y2)))"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "PrimitiveDrawing::OutlineColor"
                                   },
                                   "parameters": [
                                     "MapaRutas",
                                     "Escenario.Mapa.Ruta.ColorActiva"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PrimitiveDrawing::OutlineOpacity"
+                                  },
+                                  "parameters": [
+                                    "MapaRutas",
+                                    "=",
+                                    "Escenario.Mapa.Ruta.OpacidadHalo"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PrimitiveDrawing::LineV2"
+                                  },
+                                  "parameters": [
+                                    "MapaRutas",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, 1 - Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, 1 - Temporal.UI.Mapa.Ruta.K)",
+                                    "Escenario.Mapa.Ruta.GrosorHalo"
                                   ]
                                 },
                                 {
@@ -205047,10 +205917,10 @@
                                   },
                                   "parameters": [
                                     "MapaRutas",
-                                    "Temporal.UI.Mapa.Ruta.X1",
-                                    "Temporal.UI.Mapa.Ruta.Y1",
-                                    "Temporal.UI.Mapa.Ruta.X2",
-                                    "Temporal.UI.Mapa.Ruta.Y2",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.X1, Temporal.UI.Mapa.Ruta.X2, 1 - Temporal.UI.Mapa.Ruta.K)",
+                                    "lerp(Temporal.UI.Mapa.Ruta.Y1, Temporal.UI.Mapa.Ruta.Y2, 1 - Temporal.UI.Mapa.Ruta.K)",
                                     "Escenario.Mapa.Ruta.GrosorActiva"
                                   ]
                                 }
@@ -205292,6 +206162,36 @@
                             "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Mapa.X - TextoNodoMapa.Width() / 2",
                             "=",
                             "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].Mapa.Y + Escenario.Mapa.NodoAlto / 2 + 10"
+                          ]
+                        }
+                      ],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.UI.Mapa.Iteracion.Nombre].SoloAviso",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "ScalableCapability::ScalableBehavior::SetValue"
+                              },
+                              "parameters": [
+                                "TextoNodoMapa",
+                                "Scale",
+                                "=",
+                                "Escenario.Mapa.EscalaEtiquetaAviso"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -207859,6 +208759,16 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Ruta.K",
+                        "=",
+                        "min(0.45, Escenario.Mapa.Ruta.Margen / max(1, DistanceBetweenPositions(Temporal.UI.Mapa.Desbloqueo.X1, Temporal.UI.Mapa.Desbloqueo.Y1, Temporal.UI.Mapa.Desbloqueo.X2, Temporal.UI.Mapa.Desbloqueo.Y2)))"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "PrimitiveDrawing::OutlineColor"
                       },
                       "parameters": [
@@ -207873,7 +208783,7 @@
                       "parameters": [
                         "MapaRutasAnim",
                         "=",
-                        "80"
+                        "Escenario.Mapa.Ruta.OpacidadHalo"
                       ]
                     },
                     {
@@ -207882,11 +208792,11 @@
                       },
                       "parameters": [
                         "MapaRutasAnim",
-                        "Temporal.UI.Mapa.Desbloqueo.X1",
-                        "Temporal.UI.Mapa.Desbloqueo.Y1",
-                        "Temporal.UI.Mapa.Desbloqueo.X1 + (Temporal.UI.Mapa.Desbloqueo.X2 - Temporal.UI.Mapa.Desbloqueo.X1) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1)",
-                        "Temporal.UI.Mapa.Desbloqueo.Y1 + (Temporal.UI.Mapa.Desbloqueo.Y2 - Temporal.UI.Mapa.Desbloqueo.Y1) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1)",
-                        "Escenario.Mapa.Ruta.GrosorActiva * 2.4"
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.X1, Temporal.UI.Mapa.Desbloqueo.X2, Temporal.UI.Mapa.Ruta.K)",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.Y1, Temporal.UI.Mapa.Desbloqueo.Y2, Temporal.UI.Mapa.Ruta.K)",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.X1, Temporal.UI.Mapa.Desbloqueo.X2, Temporal.UI.Mapa.Ruta.K + (1 - 2 * Temporal.UI.Mapa.Ruta.K) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1))",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.Y1, Temporal.UI.Mapa.Desbloqueo.Y2, Temporal.UI.Mapa.Ruta.K + (1 - 2 * Temporal.UI.Mapa.Ruta.K) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1))",
+                        "Escenario.Mapa.Ruta.GrosorHalo"
                       ]
                     },
                     {
@@ -207905,10 +208815,10 @@
                       },
                       "parameters": [
                         "MapaRutasAnim",
-                        "Temporal.UI.Mapa.Desbloqueo.X1",
-                        "Temporal.UI.Mapa.Desbloqueo.Y1",
-                        "Temporal.UI.Mapa.Desbloqueo.X1 + (Temporal.UI.Mapa.Desbloqueo.X2 - Temporal.UI.Mapa.Desbloqueo.X1) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1)",
-                        "Temporal.UI.Mapa.Desbloqueo.Y1 + (Temporal.UI.Mapa.Desbloqueo.Y2 - Temporal.UI.Mapa.Desbloqueo.Y1) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1)",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.X1, Temporal.UI.Mapa.Desbloqueo.X2, Temporal.UI.Mapa.Ruta.K)",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.Y1, Temporal.UI.Mapa.Desbloqueo.Y2, Temporal.UI.Mapa.Ruta.K)",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.X1, Temporal.UI.Mapa.Desbloqueo.X2, Temporal.UI.Mapa.Ruta.K + (1 - 2 * Temporal.UI.Mapa.Ruta.K) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1))",
+                        "lerp(Temporal.UI.Mapa.Desbloqueo.Y1, Temporal.UI.Mapa.Desbloqueo.Y2, Temporal.UI.Mapa.Ruta.K + (1 - 2 * Temporal.UI.Mapa.Ruta.K) * clamp(Temporal.UI.Mapa.Desbloqueo.T / max(Escenario.Mapa.Desbloqueo.Duracion, 0.01), 0, 1))",
                         "Escenario.Mapa.Ruta.GrosorActiva"
                       ]
                     }
