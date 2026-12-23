@@ -445,3 +445,14 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Causa (reportado por Tenshi, leída en los eventos):** Bestiario, Habilidades y Mejoras contaban en el grupo B, antes de "Aplicacion de Transiciones" (grupo C). En el fotograma del cambio de menú el botón nuevo se marcaba con el dato del menú anterior y `Novedades.Menu` se actualizaba al final, así que no se volvía a contar hasta reiniciar la escena.
 - **Cambio:** los tres conteos pasan sin modificar sus instrucciones a `Interfaz_Indicadores` 3.1; el dibujo queda en 3.2.
 - **Comportamiento que se mantiene:** la marca del Bestiario sigue mientras quede alguna ficha descubierta sin abrir.
+
+### Texturas nuevas del selector, curación y crítico (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Selector descentrado (causa leída en el archivo):** los eventos colocaban cada sprite por su origen, y las imágenes nuevas tienen otro tamaño y otro origen (tarjeta 420×420 → 380×468, nodo 53×53 → 157×157 y 63×73, flecha con el origen en el centro en lugar de en la punta). Ahora tarjetas, nodos y flecha se colocan con `SetCenter`; los nodos miden `NodoAlto` y conservan su proporción. Ningún PNG modificado.
+- **Nodo `Seleccionado`:** usaba el punto de "bloqueado"; ahora usa la estrella (solo aparece en el nivel recién desbloqueado).
+- **Balas de Salva Prismática y Dispersión Nuclear (bug potencial, corregido):** las animaciones `Prismatico` y `Nuclear` tenían la máscara de colisión personalizada vacía. En el motor v5.6.250 eso deja el objeto sin zona de choque, así que no harían daño. Se añadió máscara y origen centrado.
+- **Orígenes centrados:** `Perseguidor`, `EnemigoDorado`, `PlagaZona`, `Hada`. El Bestiario muestra el dorado nuevo.
+- **HojaHades:** la animación sale de `Niveles[].Animacion`; la fusión usa `Tartaro`.
+- **Curación:** `VFX_Curacion` sigue al jugador al salir el número verde (Efectos_Feedback 7).
+- **Crítico:** `VFX_MiniExplosion` usa la animación `Critico`, también si la bala perfora.
+- **Avisos de la consola:** la textura vacía es `VFX_LuzUniversal`, una luz sin textura (normal). El origen de `Unknown easing identifier: 0` sigue sin localizar: los presets y tipos con easing revisados tienen valor.
+- **Sin tocar:** archivos sin uso en la raíz (`Barra.png`, `Explosión .png`, `Lansallamas .png`, `Lansallamas1.png`, `Cañon .png`, `Nave.png`, `595 sin título_20261215163809.png`); el hada de regeneración conserva su arte anterior.

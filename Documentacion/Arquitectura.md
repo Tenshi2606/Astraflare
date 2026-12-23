@@ -329,3 +329,12 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Elegir enlazados sin origen (2026-12-22)
 - `Elegir los objetos enlazados a X` no filtra nada si no hay ningún X en escena, y un `Borrar` detrás borra TODAS las instancias. Antes hay que tener X elegido (Para cada objeto, colisión, Crear o una condición sobre X). Lo comprueba también `validar_campos_opcionales.py`.
 - `VFX_LuzUniversal`: no hace falta borrar la luz al borrar su dueño; `Efectos_Luces` limpia las huérfanas.
+
+## Sprites que se pueden cambiar sin descolocar (2026-12-23, prueba en juego pendiente)
+- **Selector:** `TarjetaUniverso`, `SpriteEscenario` y `FlechaNivel` se colocan por su centro (`SetCenter`). Deben tener el centro automático; el origen no importa. Tamaño del nodo: `Escenario.Mapa.NodoAlto`.
+- **Partida:** el origen sí importa en proyectiles y zonas: ponlo en el centro del dibujo. Una animación nueva de `ProyectilesJugador` necesita máscara de colisión (vacía = no golpea).
+
+## Efectos de curación y crítico (2026-12-23, prueba en juego pendiente)
+- **Curación:** `Temporal.Combate.Curacion.VFX = 1` pide el efecto; lo pide `Jugador_HabilidadesMejoras` 5.4 junto al número verde, así que toda fuente que sume a `Curacion.Pendiente` lo tiene. Ajustes en `ConfigGame.AudioCamara.Feedback.Curacion` (`Activo, Duracion, Escala, Fundido, Opacidad, Z`). Una sola instancia.
+- **Crítico:** `Combate_DanoPeticion` publica `PeticionDano.UltimoCritico` (0/1) como `UltimoTotal`; quien crea el impacto lo lee después del Link. Animación en `ConfigGame.Combate.Critico.AnimImpacto`.
+- **HojaHades:** animación por nivel en `Mejoras.DB.HojasHades.Niveles[].Animacion`.
