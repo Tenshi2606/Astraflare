@@ -461,3 +461,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Bosque + `Proximamente`…`Proximamente6` (todos "Próximamente", solo aviso) dibujan una cabeza de gato. Líneas finas que no tocan las estrellas, con halo en las activas.
 - Ganar el Bosque enciende las dos estrellas vecinas. Una partida que ya lo ganó ve `Proximamente6` apagado hasta ganarlo otra vez.
 - `Test` se movió a (1180, 2150) y se quitó de `Bosque.SiguienteDesbloqueo` (ya empieza desbloqueado) para no cruzar la constelación.
+
+### Fusiones, luces, textos y limpieza (2026-12-23) — prueba en GDevelop/Android pendiente
+- Luz propia en Hojas de Hades, Hojas del Tártaro, Esferas Ígneas y todas las fusiones con objeto. Las luces se borran con su habilidad (`Habilidades_Limpieza`).
+- 8 fusiones: Jauría Astral, Aurora Prismática, Fisión en Cadena, Infierno Eterno, Supernova, Gatos Radiactivos (`SolesRadiactivos`), Festín de la Plaga, Agujero Negro. Arte generado (placeholder) a partir del existente. Balance sin probar.
+- Calidad de vida: la carta dice con qué se fusiona; la pausa muestra "MÁX" en las mejoras completas; iconos propios para Detonador Abisal y Hojas del Tártaro (salía el genérico).
+- Textos: Bosque Hexa habla de hexápteros; mejoras permanentes sin cifras fijas (Daño decía +8 % y el dato es 5 %; XP decía +5 % y es 10 %); porcentajes de Salva Prismática y Dispersión Nuclear igualados a los datos.
+- Limpieza: 31 recursos sin referencia y sus archivos, 2 duplicados (`Fondo2`, `Espejo (nivel)2`) y 41 imágenes de la raíz movidas a `assets/sprites/<Objeto>/`. Los nombres de recurso no cambian. `Astraflare.json.autosave` se conserva (lo crea GDevelop).
+- Anotado, sin tocar: las esferas buscadoras de Explosión Nuclear piden la animación `Orbital`, que no existe en `ProyectilesJugador`, y se ven con la primera.
