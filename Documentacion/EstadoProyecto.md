@@ -476,6 +476,15 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - `Test`: oculto; tiers por tipo de enemigo (Zafiro, Gravitator, Phantasma, meteoros, abrojos y ojos, flor y raíz) y los dos jefes. Sin Hexaptero_Esmeralda.
 - Las mejoras empiezan a contar desde esta versión: un guardado anterior las ve todas por descubrir.
 - **Placeholder:** Congelación Temporal, Enfriamiento Ardiente, Recompensa, Curación y Sobrecarga usan `icono_Generico.png` en el Códice.
-- **Riesgo menor:** arrastrar el dedo y soltarlo encima de "Saltar" termina el tutorial.
 - **Antes de publicar:** quitar el menú de prueba.
 - **Comprobado solo de forma estática:** referencias, textos es/en/pt, campos opcionales, guardado y recetas (`validar_fusiones.py` ampliado). El balance del tutorial y el ritmo de los diálogos están sin probar.
+
+### Arreglos del tutorial y repaso (2026-12-23) — prueba en GDevelop/Android pendiente
+- **"Saltar tutorial" seguía en la Victoria (visto en juego por Tenshi):** `Sistema_EstadosGame` 1.6 fija `EstadoUI` = "Victoria"/"Derrota", así que `Interfaz_MotorMenus` 1.6 no veía el cambio de estado y no borraba los botones de la partida. CONTINUAR usa la misma clave "Boton1" y se mezclaban. Ahora los borra 1.6; además el tutorial quita el botón al terminar.
+- **El tutorial acababa antes de ver la esfera (visto en juego por Tenshi):** la Esfera de Fuego no usa `Habilidades.Extra.Activa`, y el objetivo se cumplía en el fotograma del lanzamiento. Ahora cada paso tiene `Meta.Espera`.
+- Al saltar, la partida seguía viva durante la transición (se podía morir o subir de nivel): ahora se congela.
+- Arrastrar el dedo por encima de "Saltar" ya no lo pulsa.
+- `VistaPreviaNivel` no tenía animación `Tutorial` (solo se veía con "Ver niveles"): usa la del Bosque.
+- Los buscadores de Explosión Nuclear nivel 3 pedían la animación `Orbital`, que no existe: ahora `Niveles[].SeekAnim` = "Perseguidor".
+- El jugador se llama **Avatar** en es/en/pt. "Astraflare" es solo el título del juego.
+- **Sin localizar:** aviso `Unknown easing identifier: 0` de la consola.

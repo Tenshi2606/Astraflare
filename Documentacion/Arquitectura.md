@@ -360,8 +360,11 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Una fusión sin descubrir enseña su receta; cada ingrediente sale como "???" hasta haberlo elegido alguna vez.
 
 ## Tutorial (2026-12-23, prueba en juego pendiente)
-- Nivel `Datos.Escenarios.DB.Tutorial` (fondo del Bosque, sin jefes). Cada paso es un tier: `Tiers[i].Dialogo` (texto) y `Tiers[i].Meta` {Tipo: Mover/Mejora/Habilidad/Fin, Cantidad}; sin `Meta` manda `KillsRequeridas`. Lógica en `Sistema_Tutorial` (antes de `Sistema_EstadosGame`).
-- Se abre con "Comenzar" mientras no exista `Perfil.Progreso.Dialogos.Tutorial`; siempre desde Opciones > Tutorial (`Menu_SelectorMapa` 1.3). Terminar, saltar o salir lo marca como visto.
+- Nivel `Datos.Escenarios.DB.Tutorial` (fondo del Bosque, sin jefes). Es un **nivel guiado**: campo `Guiado` = 1. Cada paso es un tier: `Tiers[i].Dialogo` (texto) y `Tiers[i].Meta` {Tipo: Mover/Derrotar/Mejora/Habilidad/Fin, Cantidad, Espera}. `Espera` = segundos de juego entre cumplir el objetivo y el paso siguiente (Habilidad 4, para ver volar y explotar la esfera). Lógica en `Sistema_Tutorial` (antes de `Sistema_EstadosGame`).
+- Paso nuevo = un tier con `Meta` y `KillsRequeridas` 9999. Objetivo nuevo = una rama que ponga `Temporal.UI.Tutorial.Meta` = "Cumplida". Otro nivel guiado = `Guiado` 1 y sus tiers, sin tocar eventos; `validar_fusiones.py` lo comprueba.
+- Saltar pone `MenuEstado` = "Saliendo" (`Combate.Tiempo.Escalas.Saliendo` 0, HUD como en Jugando): la partida queda congelada durante la transición.
+- `MenuData.Jugando.Botones` son botones durante la partida: solo se arman si el toque empieza encima. `Sistema_EstadosGame` 1.6 los borra al pasar a Victoria o Derrota.
+- `Datos.Tutorial.Nivel` = nivel que abren "Comenzar" y Opciones > Tutorial. Se abre con "Comenzar" mientras no exista `Perfil.Progreso.Dialogos.Tutorial`; siempre desde Opciones > Tutorial (`Menu_SelectorMapa` 1.3). Terminar, saltar o salir lo marca como visto.
 - **`Tiers[i].Dialogo`** es un campo opcional para cualquier nivel (`Combate_Generador` 3.2.6). El Bosque lo usa en los tiers 2, 3 y 6.
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 

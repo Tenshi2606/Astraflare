@@ -1,6 +1,6 @@
 """Comprueba que cada receta de Mejoras.Fusiones esta completa: base y catalizador alcanzables, nivel 4 de datos,
 carta, icono, perfiles de luz, animaciones y textos en todos los idiomas. Tambien el Codice (Datos.Bestiario.Lista:
-una entrada por mejora, seccion, receta, animaciones y textos) y los dialogos que piden los niveles.
+una entrada por mejora, seccion, receta, animaciones y textos), los dialogos que piden los niveles, los pasos de los niveles guiados y las vistas previas.
 Uso (desde la raiz): python3 Herramientas/validar_fusiones.py [proyecto.json]"""
 import json, sys
 p = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
@@ -54,4 +54,12 @@ for e in lista:
 for n, e in datos['Escenarios']['DB'].items():
     for d in [e.get('DialogoInicio')] + [t.get('Dialogo') for t in e.get('Tiers', [])]:
         pide(not d or d in datos['Dialogos']['DB'], 'Nivel', n, 'pide un dialogo que no existe:', d)
+    if 'Guiado' in e:
+        metas = [t.get('Meta', {}) for t in e['Tiers']]
+        pide(all(set(m) == {'Tipo', 'Cantidad', 'Espera'} for m in metas), 'Nivel', n, 'tiene un paso sin Meta {Tipo, Cantidad, Espera}')
+        pide([i for i, m in enumerate(metas) if m.get('Tipo') == 'Fin'] == [len(metas) - 1], 'Nivel', n, 'debe acabar en un unico paso Fin')
+    pide(float(e.get('SoloAviso', 0)) or n in menu['VistaPreviaNivel'], 'Nivel', n, 'sin animacion en VistaPreviaNivel')
+pide('Guiado' in datos['Escenarios']['DB'].get(datos['Tutorial']['Nivel'], {}), 'Datos.Tutorial.Nivel no es un nivel guiado')
+for i, n in enumerate(mej['DB']['ExplosionNuclear']['Niveles']):
+    pide(n['SeekAnim'] in anims['ProyectilesJugador'], 'Explosion Nuclear', i, 'animacion', n['SeekAnim'])
 print('\n'.join(errores) or f'OK ({len(mej["Fusiones"])} fusiones, {len(lista)} entradas del Codice)'); sys.exit(bool(errores))
