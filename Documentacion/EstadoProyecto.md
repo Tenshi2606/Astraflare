@@ -469,3 +469,13 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Textos: Bosque Hexa habla de hexápteros; mejoras permanentes sin cifras fijas (Daño decía +8 % y el dato es 5 %; XP decía +5 % y es 10 %); porcentajes de Salva Prismática y Dispersión Nuclear igualados a los datos.
 - Limpieza: 31 recursos sin referencia y sus archivos, 2 duplicados (`Fondo2`, `Espejo (nivel)2`) y 41 imágenes de la raíz movidas a `assets/sprites/<Objeto>/`. Los nombres de recurso no cambian. `Astraflare.json.autosave` se conserva (lo crea GDevelop).
 - Anotado, sin tocar: las esferas buscadoras de Explosión Nuclear piden la animación `Orbital`, que no existe en `ProyectilesJugador`, y se ven con la primera.
+
+### Tutorial, Códice, mapa de prueba y sonido de XP (2026-12-23) — prueba en GDevelop/Android pendiente
+- Recetas en Arquitectura.md: "Tutorial", "Códice: mejoras y fusiones", "Menú de prueba" y "Racha de experiencia".
+- Bosque: diálogos cortos al empezar, en los tiers 2, 3 y 6 y con los dos jefes. Se ven una vez.
+- `Test`: oculto; tiers por tipo de enemigo (Zafiro, Gravitator, Phantasma, meteoros, abrojos y ojos, flor y raíz) y los dos jefes. Sin Hexaptero_Esmeralda.
+- Las mejoras empiezan a contar desde esta versión: un guardado anterior las ve todas por descubrir.
+- **Placeholder:** Congelación Temporal, Enfriamiento Ardiente, Recompensa, Curación y Sobrecarga usan `icono_Generico.png` en el Códice.
+- **Riesgo menor:** arrastrar el dedo y soltarlo encima de "Saltar" termina el tutorial.
+- **Antes de publicar:** quitar el menú de prueba.
+- **Comprobado solo de forma estática:** referencias, textos es/en/pt, campos opcionales, guardado y recetas (`validar_fusiones.py` ampliado). El balance del tutorial y el ritmo de los diálogos están sin probar.

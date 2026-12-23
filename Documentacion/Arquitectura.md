@@ -51,7 +51,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 ## Variables
 ### Globales
 - `Datos`: configuración persistente de solo lectura.
-  - `Escenarios.DB`: Bosque, Cueva, Test. Cada escenario tiene Tiers, Bosses, Ambiente, Musica y Mapa.
+  - `Escenarios.DB`: Bosque, Cueva, Test, Tutorial (los dos últimos con `OcultoBase` 1). Cada escenario tiene Tiers, Bosses, Ambiente, Musica y Mapa.
   - `MejorasPermanentes.DB`: Dano, Iman, Regeneracion, Revivir, Suerte, VidaMax, XP.
   - `HabilidadesDB`, `Fragmentos`, `Idiomas`, `Musica`, `UI`.
 - `Perfil`: **lo único que se guarda**. Contiene Audio, Economia (MonedasTotales, FragmentosTotales), Idioma, Progreso (Bosses, Escenarios, Habilidades, Mejoras) y Version.
@@ -278,6 +278,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Bestiario (2026-12-22, prueba en juego pendiente)
 - **Lógica:** `Menu_Bestiario` (enlazado en Menu Principal B > 6.7, antes del motor de menús); estado `Bestiario` en `MenuData`. Crea sus objetos al entrar y los borra al salir; estado en `Temporal.UI.Bestiario`.
+- **Códice (2026-12-23):** este menú es ahora el Códice, con pestañas. Ver "Códice: mejoras y fusiones". `Silueta` pasó a `Secciones.<Pestaña>`.
 - **Datos (`Datos.Bestiario`):** `Lista[]` {Clave, Tipo (Enemigo/Jefe), Nombre (clave de `Textos`), Requeridas, Oculto, Escala}, `Rejilla` (columnas, posición, paso, caja de la previa, texto; las filas se calculan solas), `Desliz` (Arriba/Abajo = zona visible, Fundido, Suavizado, Inercia), `Detalle` y `Silueta` (tinte de lo no descubierto). Es una lista y no una estructura para conservar el orden.
 - **Criatura nueva:** 1) entrada en `Lista` con `Clave` = nombre del objeto en Game (o `Stats.General.Clave` si es jefe); 2) animación con ese nombre en `BestiarioPrevia` (sus fotogramas Idle); 3) textos `Bestiario_<Clave>_Nombre` y `_Descripcion` en es/en/pt. La celda nueva sale sola en la siguiente posición.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Clave>` = bajas. Suman `Combate_Enemigos` 1.2.14 (todos los enemigos, estén o no en la lista), `Combate_Generador` 5.10.7 (jefes) y la huida del dorado si recibió golpes (no puede morir). Descubierto = bajas >= `Requeridas`.
@@ -349,3 +350,24 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Fusión nueva:** receta en `Fusiones`, entrada en `Mejoras.DB` (mismos `Stat` y `HabilidadReq` que la base), cuarto nivel en los datos de la base, textos es/en/pt, y una línea en `Herramientas/generar_cartas_fusion.py` (carta e icono) y, si cambia de aspecto, en `generar_variantes_fusion.py`. Después `python3 Herramientas/validar_fusiones.py`.
 - Campos nuevos en `Niveles[]`: disparos `Animaciones` (lista; cada bala del abanico usa la siguiente; vacía = la del patrón); Esferas `Animacion`, `Estado`; Plaga `Animacion`, `NubeEscala`, `NubePotencia`, `NubeCura`; Detonador `Animacion`, `AtraccionRadio`, `Mecha`.
 - **Luz de habilidades** (`Efectos_Luces` 1.4b): la habilidad escribe `Luz.Perfil` desde `Niveles[].LuzPerfil`, clave de `Luces.Habilidades`. Cambiar de perfil rehace la luz. Objeto nuevo: variable `Luz`, grupos `Grp_ConLuz` y `Grp_PerfilLuzHabilidad`. Las balas usan el perfil con el nombre de su animación si existe en `Luces.Proyectiles.Jugador`; si no, el de `Patron.Tipo`.
+
+## Códice: mejoras y fusiones (2026-12-23, prueba en juego pendiente)
+- El menú `Bestiario` (nombre interno sin cambiar, por el guardado) se muestra como "Códice". Sus pestañas son `Datos.Bestiario.Secciones`: `CodiceCriaturas`, `CodiceMejoras`, `CodiceFusiones`, cada una con {Conteo y Pista (claves de `Textos`), Progreso (1 = enseña "x/y" en la celda), Silueta (tinte de lo no descubierto), tamaños de texto}.
+- **Una sola lista:** `Datos.Bestiario.Lista[]` lleva también {Seccion, Descripcion, Detalle, Base, Catalizador}. Todas las entradas tienen todos los campos (vacíos si no aplican).
+- **Mejora o fusión nueva:** 1) línea en `Lista` con `Clave` = Id en `Mejoras.DB`, `Tipo` Mejora/Fusion y, si es fusión, `Base` y `Catalizador` iguales a `Mejoras.Fusiones`; 2) animación con esa Clave en `BestiarioPrevia` (su icono); 3) `Herramientas/validar_fusiones.py` debe decir OK (avisa si falta alguna).
+- **Pestaña nueva:** entrada en `Secciones` + botón en `MenuData.Bestiario` con `Accion` = su clave + texto `Btn_<clave>` + una línea a 0 en `Interfaz_Indicadores` 3.2.7.
+- **Progreso:** `Perfil.Progreso.Bestiario.<Id>` suma 1 cada vez que se elige (`Jugador_HabilidadesMejoras`, ApplyMejora). Mismo campo que las bajas: una mejora no puede llamarse igual que una criatura.
+- Una fusión sin descubrir enseña su receta; cada ingrediente sale como "???" hasta haberlo elegido alguna vez.
+
+## Tutorial (2026-12-23, prueba en juego pendiente)
+- Nivel `Datos.Escenarios.DB.Tutorial` (fondo del Bosque, sin jefes). Cada paso es un tier: `Tiers[i].Dialogo` (texto) y `Tiers[i].Meta` {Tipo: Mover/Mejora/Habilidad/Fin, Cantidad}; sin `Meta` manda `KillsRequeridas`. Lógica en `Sistema_Tutorial` (antes de `Sistema_EstadosGame`).
+- Se abre con "Comenzar" mientras no exista `Perfil.Progreso.Dialogos.Tutorial`; siempre desde Opciones > Tutorial (`Menu_SelectorMapa` 1.3). Terminar, saltar o salir lo marca como visto.
+- **`Tiers[i].Dialogo`** es un campo opcional para cualquier nivel (`Combate_Generador` 3.2.6). El Bosque lo usa en los tiers 2, 3 y 6.
+- Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
+
+## Menú de prueba (2026-12-23, TEMPORAL)
+- Se activa y se apaga tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña los ocultos y desbloquea los demás; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
+- **Quitar:** `Sistema_DebugMenu` y `Sistema_DebugJuego` con sus enlaces, `Escenario.Debug`, los botones con `SiDebug` en `MenuData`, sus textos `Btn_Debug*`, el evento `SiDebug` de `Interfaz_MotorMenus` y el de `Escenario.Debug.Niveles` en `Menu_SelectorMapa`.
+
+## Racha de experiencia (2026-12-23, prueba en juego pendiente)
+- `ConfigGame.AudioCamara.Sonido.RachaXP` {PasosMax, Semitonos, Ventana}: cada orbe seguido suena un paso más agudo; tras `Ventana` segundos sin orbes vuelve al tono base.

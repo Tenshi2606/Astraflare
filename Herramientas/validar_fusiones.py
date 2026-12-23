@@ -1,5 +1,6 @@
 """Comprueba que cada receta de Mejoras.Fusiones esta completa: base y catalizador alcanzables, nivel 4 de datos,
-carta, icono, perfiles de luz, animaciones y textos en todos los idiomas.
+carta, icono, perfiles de luz, animaciones y textos en todos los idiomas. Tambien el Codice (Datos.Bestiario.Lista:
+una entrada por mejora, seccion, receta, animaciones y textos) y los dialogos que piden los niveles.
 Uso (desde la raiz): python3 Herramientas/validar_fusiones.py [proyecto.json]"""
 import json, sys
 p = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
@@ -8,7 +9,7 @@ def val(v):
     if v['type'] == 'array': return [val(c) for c in v.get('children', [])]
     return v.get('value')
 game = next(l for l in p['layouts'] if l['name'] == 'Game')
-cfg = val(next(v for v in game['variables'] if v['name'] == 'ConfigGame')); textos = val(next(v for v in p['variables'] if v['name'] == 'Textos'))
+cfg = val(next(v for v in game['variables'] if v['name'] == 'ConfigGame')); textos = val(next(v for v in p['variables'] if v['name'] == 'Textos')); datos = val(next(v for v in p['variables'] if v['name'] == 'Datos'))
 anims = {o['name']: {a['name'] for a in o.get('animations', [])} for o in game['objects'] + p['objects']}
 mej, luces, errores, bases = cfg['Combate']['Mejoras'], cfg['AudioCamara']['Luces'], [], set()
 pide = lambda ok, *que: ok or errores.append(' '.join(map(str, que)))
@@ -29,4 +30,28 @@ for i, r in mej['Fusiones'].items():
     for o in ('CartaMejora', 'IconoMejora'): pide(f['Icono'] in anims[o], i, 'sin animacion en', o)
     for l, t in textos.items():
         if l != 'Activo': pide(all(t.get(f'Mejora_{i}_{x}') for x in ('Nombre', 'Descripcion', 'Nivel1')), i, 'sin textos en', l)
-print('\n'.join(errores) or f'OK ({len(mej["Fusiones"])} fusiones)'); sys.exit(bool(errores))
+# Codice
+menu = {o['name']: {a['name'] for a in o.get('animations', [])} for l in p['layouts'] if l['name'] == 'Menu Principal' for o in l['objects']}
+lista, secciones = datos['Bestiario']['Lista'], datos['Bestiario']['Secciones']
+claves = [e['Clave'] for e in lista]
+pide(len(claves) == len(set(claves)), 'Codice: claves repetidas', {c for c in claves if claves.count(c) > 1})
+# Una mejora con Peso 0 que no sea fusion esta desactivada: no se puede descubrir.
+esperadas = {k for k, m in mej['DB'].items() if m['Categoria'] == 'Fusion' or float(m['Peso']) > 0}
+en_codice = {e['Clave'] for e in lista if e['Seccion'] != 'CodiceCriaturas'}
+pide(esperadas == en_codice, 'Codice: mejoras sin entrada o entradas sin mejora', esperadas ^ en_codice)
+for e in lista:
+    i = 'Codice ' + e['Clave']
+    pide(set(e) == set(lista[0]), i, 'campos distintos')
+    pide(e['Seccion'] in secciones, i, 'seccion', e['Seccion'])
+    pide(e['Clave'] in menu['BestiarioPrevia'], i, 'sin animacion en BestiarioPrevia')
+    pide({e['Tipo'], e['Tipo'] + 'Sel'} <= menu['BestiarioCelda'], i, 'sin celda', e['Tipo'])
+    receta = mej['Fusiones'].get(e['Clave'], {'Base': '', 'Catalizador': ''})
+    pide((e['Base'], e['Catalizador']) == (receta['Base'], receta['Catalizador']), i, 'receta distinta de Mejoras.Fusiones')
+    pide((e['Seccion'] == 'CodiceFusiones') == bool(receta['Base']), i, 'en la pestana equivocada')
+    for l, t in textos.items():
+        if l != 'Activo': pide(all(t.get(e[x]) for x in ('Nombre', 'Descripcion', 'Detalle') if e[x]), i, 'sin textos en', l)
+# Dialogos pedidos por los niveles y sus tiers
+for n, e in datos['Escenarios']['DB'].items():
+    for d in [e.get('DialogoInicio')] + [t.get('Dialogo') for t in e.get('Tiers', [])]:
+        pide(not d or d in datos['Dialogos']['DB'], 'Nivel', n, 'pide un dialogo que no existe:', d)
+print('\n'.join(errores) or f'OK ({len(mej["Fusiones"])} fusiones, {len(lista)} entradas del Codice)'); sys.exit(bool(errores))
