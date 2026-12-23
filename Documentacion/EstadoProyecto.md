@@ -445,3 +445,65 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Causa (reportado por Tenshi, leída en los eventos):** Bestiario, Habilidades y Mejoras contaban en el grupo B, antes de "Aplicacion de Transiciones" (grupo C). En el fotograma del cambio de menú el botón nuevo se marcaba con el dato del menú anterior y `Novedades.Menu` se actualizaba al final, así que no se volvía a contar hasta reiniciar la escena.
 - **Cambio:** los tres conteos pasan sin modificar sus instrucciones a `Interfaz_Indicadores` 3.1; el dibujo queda en 3.2.
 - **Comportamiento que se mantiene:** la marca del Bestiario sigue mientras quede alguna ficha descubierta sin abrir.
+
+### Texturas nuevas del selector, curación y crítico (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Selector descentrado (causa leída en el archivo):** los eventos colocaban cada sprite por su origen, y las imágenes nuevas tienen otro tamaño y otro origen (tarjeta 420×420 → 380×468, nodo 53×53 → 157×157 y 63×73, flecha con el origen en el centro en lugar de en la punta). Ahora tarjetas, nodos y flecha se colocan con `SetCenter`; los nodos miden `NodoAlto` y conservan su proporción. Ningún PNG modificado.
+- **Nodo `Seleccionado`:** usaba el punto de "bloqueado"; ahora usa la estrella (solo aparece en el nivel recién desbloqueado).
+- **Balas de Salva Prismática y Dispersión Nuclear (bug potencial, corregido):** las animaciones `Prismatico` y `Nuclear` tenían la máscara de colisión personalizada vacía. En el motor v5.6.250 eso deja el objeto sin zona de choque, así que no harían daño. Se añadió máscara y origen centrado.
+- **Orígenes centrados:** `Perseguidor`, `EnemigoDorado`, `PlagaZona`, `Hada`. El Bestiario muestra el dorado nuevo.
+- **HojaHades:** la animación sale de `Niveles[].Animacion`; la fusión usa `Tartaro`.
+- **Curación:** `VFX_Curacion` sigue al jugador al salir el número verde (Efectos_Feedback 7).
+- **Crítico:** `VFX_MiniExplosion` usa la animación `Critico`, también si la bala perfora.
+- **Avisos de la consola:** la textura vacía es `VFX_LuzUniversal`, una luz sin textura (normal). El origen de `Unknown easing identifier: 0` sigue sin localizar: los presets y tipos con easing revisados tienen valor.
+- **Sin tocar:** archivos sin uso en la raíz (`Barra.png`, `Explosión .png`, `Lansallamas .png`, `Lansallamas1.png`, `Cañon .png`, `Nave.png`, `595 sin título_20261215163809.png`); el hada de regeneración conserva su arte anterior.
+
+### Constelación del primer universo (2026-12-23) — prueba en GDevelop/Android pendiente
+- Bosque + `Proximamente`…`Proximamente6` (todos "Próximamente", solo aviso) dibujan una cabeza de gato. Líneas finas que no tocan las estrellas, con halo en las activas.
+- Ganar el Bosque enciende las dos estrellas vecinas. Una partida que ya lo ganó ve `Proximamente6` apagado hasta ganarlo otra vez.
+- `Test` se movió a (1180, 2150) y se quitó de `Bosque.SiguienteDesbloqueo` (ya empieza desbloqueado) para no cruzar la constelación.
+
+### Fusiones, luces, textos y limpieza (2026-12-23) — prueba en GDevelop/Android pendiente
+- Luz propia en Hojas de Hades, Hojas del Tártaro, Esferas Ígneas y todas las fusiones con objeto. Las luces se borran con su habilidad (`Habilidades_Limpieza`).
+- 8 fusiones: Jauría Astral, Aurora Prismática, Fisión en Cadena, Infierno Eterno, Supernova, Gatos Radiactivos (`SolesRadiactivos`), Festín de la Plaga, Agujero Negro. Arte generado (placeholder) a partir del existente. Balance sin probar.
+- Calidad de vida: la carta dice con qué se fusiona; la pausa muestra "MÁX" en las mejoras completas; iconos propios para Detonador Abisal y Hojas del Tártaro (salía el genérico).
+- Textos: Bosque Hexa habla de hexápteros; mejoras permanentes sin cifras fijas (Daño decía +8 % y el dato es 5 %; XP decía +5 % y es 10 %); porcentajes de Salva Prismática y Dispersión Nuclear igualados a los datos.
+- Limpieza: 31 recursos sin referencia y sus archivos, 2 duplicados (`Fondo2`, `Espejo (nivel)2`) y 41 imágenes de la raíz movidas a `assets/sprites/<Objeto>/`. Los nombres de recurso no cambian. `Astraflare.json.autosave` se conserva (lo crea GDevelop).
+- Anotado, sin tocar: las esferas buscadoras de Explosión Nuclear piden la animación `Orbital`, que no existe en `ProyectilesJugador`, y se ven con la primera.
+
+### Tutorial, Códice, mapa de prueba y sonido de XP (2026-12-23) — prueba en GDevelop/Android pendiente
+- Recetas en Arquitectura.md: "Tutorial", "Códice: mejoras y fusiones", "Menú de prueba" y "Racha de experiencia".
+- Bosque: diálogos cortos al empezar, en los tiers 2, 3 y 6 y con los dos jefes. Se ven una vez.
+- `Test`: oculto; tiers por tipo de enemigo (Zafiro, Gravitator, Phantasma, meteoros, abrojos y ojos, flor y raíz) y los dos jefes. Sin Hexaptero_Esmeralda.
+- Las mejoras empiezan a contar desde esta versión: un guardado anterior las ve todas por descubrir.
+- **Placeholder:** Congelación Temporal, Enfriamiento Ardiente, Recompensa, Curación y Sobrecarga usan `icono_Generico.png` en el Códice.
+- **Antes de publicar:** quitar el menú de prueba.
+- **Comprobado solo de forma estática:** referencias, textos es/en/pt, campos opcionales, guardado y recetas (`validar_fusiones.py` ampliado). El balance del tutorial y el ritmo de los diálogos están sin probar.
+
+### Arreglos del tutorial y repaso (2026-12-23) — prueba en GDevelop/Android pendiente
+- **"Saltar tutorial" seguía en la Victoria (visto en juego por Tenshi):** `Sistema_EstadosGame` 1.6 fija `EstadoUI` = "Victoria"/"Derrota", así que `Interfaz_MotorMenus` 1.6 no veía el cambio de estado y no borraba los botones de la partida. CONTINUAR usa la misma clave "Boton1" y se mezclaban. Ahora los borra 1.6; además el tutorial quita el botón al terminar.
+- **El tutorial acababa antes de ver la esfera (visto en juego por Tenshi):** la Esfera de Fuego no usa `Habilidades.Extra.Activa`, y el objetivo se cumplía en el fotograma del lanzamiento. Ahora cada paso tiene `Meta.Espera`.
+- Al saltar, la partida seguía viva durante la transición (se podía morir o subir de nivel): ahora se congela.
+- Arrastrar el dedo por encima de "Saltar" ya no lo pulsa.
+- `VistaPreviaNivel` no tenía animación `Tutorial` (solo se veía con "Ver niveles"): usa la del Bosque.
+- Los buscadores de Explosión Nuclear nivel 3 pedían la animación `Orbital`, que no existe: ahora `Niveles[].SeekAnim` = "Perseguidor".
+- El jugador se llama **Avatar** en es/en/pt. "Astraflare" es solo el título del juego.
+- **Sin localizar:** aviso `Unknown easing identifier: 0` de la consola.
+
+### Tutorial guiado, Códice con iconos y orden de capas (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Subir de nivel antes de tiempo (visto en juego por Tenshi):** los hexápteros del paso 2 sueltan 70 de XP cada uno y el nivel 1 pide 224; con 4 bajas ya se subía. Ahora hay tope de XP hasta el paso Mejora y la habilidad no se carga hasta su paso.
+- Hexápteros del tutorial: máximo 2 en el primer combate y 3 después, más espaciados (1,8 y 1,6 s) y sin salir entre pasos. Vida normal (antes ×0,6). Sin hadas ni dorado.
+- Los diálogos sobre un enemigo (tutorial y Bosque: ojo, raíz, flor) esperan a que lleve 1,5 s en pantalla. Los de jefe ya salían con el jefe colocado.
+- **Alerta de jefe por encima de la pausa (vista en juego por Tenshi):** `TextoAlertaBoss` y la cuenta atrás tenían Z 1000 y no estaban en la Ley de Interfaces. También se corrige el aviso de esquina (Z 30). Los disparos enemigos quedan por encima del jugador y de los efectos.
+- Códice: tres pestañas con icono alineadas con la rejilla, Volver en el mismo sitio que en los demás menús y más separación.
+- Mapa: Abismo, Cueva y Tutorial ya no aparecen ni con "Ver niveles"; solo `Test`. Los desbloqueos ya guardados no se borran, pero esos niveles siguen ocultos.
+
+### Fusiones visibles, flechas, orden de variables y música del Bosque (2026-12-23) — prueba en GDevelop/Android pendiente
+- **Hojas del Tártaro:** su carta era la única fusión sin el dibujo del catalizador. Usa ahora `Fusion_HojasTartaro.png`; la imagen original de Tenshi no se ha tocado y ya no la usa ningún objeto.
+- **FUSIÓN / FUSIONABLE:** cinta de color sobre la carta (26 px) en lugar de texto de 14 px junto al nivel.
+- **Flechas del mapa:** antes una sola, en el nivel desbloqueado más alto. Ahora una por cada camino abierto; la cámara se centra en la media.
+- **Códice:** el botón Volver ocupa de y 45 a 126 y las pestañas empezaban en 120 (se pisaban). Pestañas a y 208, lista a 296.
+- **Música del Bosque v5:** 168 pulsaciones, Re menor, 69 s en bucle, −23,0 LUFS (jefes: −22,3 y −22,8), pico −5,5 dB.
+- **Sonidos nuevos:** cambio de fase de jefe, raíz que sale, flor que revienta, objetivo del tutorial, ficha del Códice. El desbloqueo en el mapa usa `sfx_desbloqueo`.
+- **Variables sin uso borradas:** `Escenario.Mapa.{NodoAncho, UnlockIdx, Panel.ColorFondo}`, `MenuData.Layout`, `Temporal.Generador.Patron.Ocupado`, `Temporal.Combate.Eventos.Recogidas`, `Bosses.Ataques.PiezaDisparo`, `NivelPorMejora.Frenesi`, `Impacto.Presets.Mediano`, proyectil `Seguidora` (y su luz), diálogo `Ejemplo_Menu`, densidades `DensEsporas/DensNiebla/DensPolvo`.
+- **Variables por carpetas:** 241 rutas movidas (lista en Arquitectura, "Variables por carpetas"). Comprobado en el archivo: al deshacer los nombres, los eventos quedan iguales a los de antes salvo los cambios de esta ronda; ninguna ruta sin resolver nueva. El guardado no usa ninguna de ellas.
+- **Eventos sueltos a grupos:** Generador, HUD, DerrotaVictoria, PausaMejoras, Créditos, Tutorial, DebugJuego, Drops, HojasHades.

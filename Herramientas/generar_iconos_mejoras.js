@@ -5,7 +5,7 @@ const fs=require('fs'),path=require('path');const out=process.argv[2]||'.';fs.mk
 const P='#2f6fd6',H='#d9601a';
 const ICONOS={Generico:['#6b6b75','estrella'],
  AdaptacionBiologica:[P,'escudo'],AtraccionGravitatoria:[P,'iman'],Cadencia:[P,'doble'],CosechaGuerra:[P,'moneda'],NucleoReforzado:[P,'mira'],InstintoSupervivencia:[P,'corazon'],PerforacionInfernal:[P,'flecha'],ReaccionCadena:[P,'cadena'],Resonancia:[P,'ondas'],VenganzaIgnea:[P,'explosion'],
- CazadorAdaptativo:[H,'ojo'],EsferaNucleoInestable:[H,'mina'],DispersionNuclear:[H,'tres'],EsferasIgneas:[H,'orbita'],ExplosionNuclear:[H,'explosion'],FuegoVoraz:[H,'llama'],HojasHades:[H,'hojas'],PlagaInfernal:[H,'gota'],SalvaPrismatica:[H,'abanico']};
+ CazadorAdaptativo:[H,'ojo'],DetonadorAbisal:[H,'mina'],DispersionNuclear:[H,'tres'],EsferasIgneas:[H,'orbita'],ExplosionNuclear:[H,'explosion'],FuegoVoraz:[H,'llama'],HojasHades:[H,'hojas'],PlagaInfernal:[H,'gota'],SalvaPrismatica:[H,'abanico']};
 (async()=>{const {chromium}=require(process.env.PLAYWRIGHT||'playwright');const b=await chromium.launch({channel:'msedge'});const pg=await b.newPage();
  for(const [name,[bg,sym]] of Object.entries(ICONOS)){const data=await pg.evaluate(([bg,sym])=>{const c=document.createElement('canvas');c.width=c.height=96;const x=c.getContext('2d');
   const circ=(cx,cy,r,fill=true)=>{x.beginPath();x.arc(cx,cy,r,0,7);fill?x.fill():x.stroke()};const poly=(pts)=>{x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.closePath();x.fill()};
