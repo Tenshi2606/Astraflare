@@ -399,3 +399,9 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Cinta:** `Jugador_HabilidadesMejoras` 5.2.4 escribe `Temporal.UI.Tarjetas.Fusion.Sello` ("Fusion", "Fusionable" o vacío) y crea `CartaSello` + `CartaSelloTexto`; `Interfaz_Ventanas` 3.9 los pega al borde de arriba de su carta. Ajustes: `ConfigGame.UI.SubidaNivel.Sello`. Cinta nueva = animación en `CartaSello`, texto `UI_<Id>` y línea en `CINTAS` de `Herramientas/generar_cartas_fusion.py`.
 - **Flechas:** `Menu_SelectorMapa` 1.11.4 crea una `FlechaNivel` (variable `Nodo`) en cada nivel visible y desbloqueado que no tenga ya abierto ninguno de sus `SiguienteDesbloqueo`. No hay que configurar nada al añadir niveles.
 - **Música del Bosque:** `Herramientas/generar_musica_5.py` (sustituye a la v4). Sonidos de esta ronda: `Herramientas/generar_sfx_6.py`.
+
+## Ventana de pausa y resultados (2026-12-23, prueba en juego pendiente)
+- **Pausa:** `Interfaz_Ventanas` 1 ajusta alto y centro de `PausaFondo` a los botones sin `PosManual` del estado (Pausa, Opciones, General, Sonidos o uno nuevo). `ConfigGame.UI.PanelPausa` {Margen, Suavizado}; `MenuData.<Estado>.Layout.PanelArriba` = contenido por encima del primer botón (Sonidos: 458). Límite: no hay desplazamiento; caben unos 8 botones con separación 120.
+- `PausaFondo` usa `Marco_Panel.png` en nueve partes (esquinas fijas).
+- **Resultados:** fondo `Panel_Resultados.png` (720x1280, cajas pintadas, sin texto). Centros de cada texto en `ConfigGame.UI.Resultados`; si se mueve una caja, cambiar también `Herramientas/generar_paneles.py`. El título sale de `Datos.UI.FinPresentacion.Resultados[Tipo]`.
+- **Ventana nueva** (`Temporal.UI.Ventanas.<Id>`): necesita `Preset` = `Datos.UI.Ventanas.Config.<Id>.Preset`. Sin él, GDevelop escribe "Unknown easing identifier: 0".

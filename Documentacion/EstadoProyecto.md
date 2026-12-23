@@ -507,3 +507,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Variables sin uso borradas:** `Escenario.Mapa.{NodoAncho, UnlockIdx, Panel.ColorFondo}`, `MenuData.Layout`, `Temporal.Generador.Patron.Ocupado`, `Temporal.Combate.Eventos.Recogidas`, `Bosses.Ataques.PiezaDisparo`, `NivelPorMejora.Frenesi`, `Impacto.Presets.Mediano`, proyectil `Seguidora` (y su luz), diálogo `Ejemplo_Menu`, densidades `DensEsporas/DensNiebla/DensPolvo`.
 - **Variables por carpetas:** 241 rutas movidas (lista en Arquitectura, "Variables por carpetas"). Comprobado en el archivo: al deshacer los nombres, los eventos quedan iguales a los de antes salvo los cambios de esta ronda; ninguna ruta sin resolver nueva. El guardado no usa ninguna de ellas.
 - **Eventos sueltos a grupos:** Generador, HUD, DerrotaVictoria, PausaMejoras, Créditos, Tutorial, DebugJuego, Drops, HojasHades.
+
+### Pausa, resultados, consola y comentarios (2026-12-23) — prueba en GDevelop/Android pendiente
+- **"Unknown easing identifier: 0":** causa hallada en el archivo: la ficha del Códice abría su ventana sin preset. Corregido en `Menu_Bestiario`; falta comprobar la consola en el juego.
+- **Resultados:** el texto era negro sobre el panel oscuro y el título decía siempre "Resultados" sin traducir. Ahora texto blanco en cajas y título VICTORIA / GAME OVER.
+- **Pausa:** la ventana se ajusta a sus botones.
+- **Comentarios:** unos 200 que solo repetían el evento, borrados; 17 reescritos (historial, valores de prueba viejos). Los números de evento citados en apuntes anteriores pueden haberse desplazado.
