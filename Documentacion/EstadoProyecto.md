@@ -555,5 +555,6 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
 
 ### Fondo del menú principal animado (2026-12-24) — prueba en GDevelop/Android pendiente
-- `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo y polen en las flores.
+- `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo en las flores y luciérnagas que cruzan el prado de lado.
+- `MenuData.Principal/Inicio.Luciernagas` = 0 (la capa a pantalla completa ya no se usa en ningún menú; sus eventos siguen en `Menu Principal` 3.5).
 - `Fondo` (animación `Principal`) usa ahora `FondoVivo/Principal_Base.png`; el dibujo original `Fondo/Fondo de menu principal .png` es la fuente de `Herramientas/generar_menu_principal.py` (no borrar).

@@ -1,4 +1,4 @@
-"""Separa por capas el fondo del menu principal: estrellas, halo de luna, personajes, brillo y polen de las flores.
+"""Separa por capas el fondo del menu principal: estrellas, halo de luna, personajes, brillo de las flores y luciernagas.
 Lee el arte original (no lo modifica). Uso: python3 Herramientas/generar_menu_principal.py
 Imprime en JSON las capas (centro y tamano en pantalla) y sus animaciones."""
 import json, math, os, random
@@ -46,6 +46,11 @@ def flor(c):  # cabezas, tallos y halo fuerte: van por delante de los personajes
 
 figuras = {n: {(x, y) for x in range(a, c) for y in range(b, d)
                if O[x, y][1] - O[x, y][0] <= 22 and O[x, y][2] - O[x, y][0] <= 22} for n, (a, b, c, d) in CAJAS.items()}
+for f in figuras.values():  # huecos tintados por el brillo de las flores: se mueven con el cuerpo
+    for _ in range(2):
+        f |= {(x, y) for x in range(1, W - 1) for y in range(1, H - 1)
+              if (x, y) not in f and not flor(O[x, y])
+              and sum((x + i, y + j) in f for i in (-1, 0, 1) for j in (-1, 0, 1)) >= 5}
 ocupado = set().union(*figuras.values())
 estrellas = [(x, y) for y in range(150) for x in range(W)
              if min(O[x, y]) > 150 and (x, y) not in ocupado and not cerca_luna(x, y, 2.5)]
@@ -66,32 +71,25 @@ for x, y in sorted(huecos):
     B[x, y] = tuple(round(sum(c[k] / d for d, c in lados) / total) for k in range(3))
 base.save(os.path.join(VIVO, 'Principal_Base.png'))
 
-# ---------- estrellas en tres ritmos; las ultimas llevan un destello en cruz ----------
+# ---------- estrellas en tres ritmos ----------
 orden = estrellas[:]
 random.Random(5).shuffle(orden)
 n = len(orden)
-for nombre, grupo, cruz in (('CieloA', orden[:int(n * .42)], False), ('CieloB', orden[int(n * .42):int(n * .84)], False),
-                            ('CieloC', orden[int(n * .84):], True)):
+for nombre, grupo in (('CieloA', orden[:int(n * .42)]), ('CieloB', orden[int(n * .42):int(n * .84)]),
+                      ('CieloC', orden[int(n * .84):])):
     im = vacia()
     for x, y in grupo:
         im.putpixel((x, y), O[x, y] + (255,))
-        if cruz:
-            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                if 0 <= x + dx < W and 0 <= y + dy < H:
-                    im.putpixel((x + dx, y + dy), (175, 215, 255, 105))
     capa(nombre, (0, 0, W, 150), {nombre: [im]})
 
-# ---------- halo de la luna: anillos tramados, igual que el resto del pixel art ----------
-TRAMA = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
-for nombre, alcance, fuerza in (('HaloLuna', 11, 90), ('HaloLejano', 25, 42)):
+# ---------- halo de la luna: degradado liso, como el resplandor del dibujo ----------
+for nombre, alcance, fuerza in (('HaloLuna', 10, 70), ('HaloLejano', 24, 32)):
     im = vacia()
     for y in range(H):
         for x in range(W):
-            t = (math.hypot(x + .5 - LUNA[0], y + .5 - LUNA[1]) - RADIO) / alcance
-            if 0 <= t < 1:
-                a = math.floor((1 - t) ** 1.7 * 6 + TRAMA[y % 4][x % 4] / 16) / 6
-                if a > 0:
-                    im.putpixel((x, y), (205, 238, 245, round(fuerza * min(1, a))))
+            t = (math.hypot(x + .5 - LUNA[0], y + .5 - LUNA[1]) - RADIO + 2) / (alcance + 2)
+            if t < 1 and not cerca_luna(x, y, -1):
+                im.putpixel((x, y), (205, 238, 245, round(fuerza * (1 - max(0, t)) ** 2)))
     r = int(RADIO + alcance) + 1
     capa(nombre, (int(LUNA[0]) - r, max(0, int(LUNA[1]) - r), int(LUNA[0]) + r, int(LUNA[1]) + r), {nombre: [im]})
 
@@ -107,13 +105,9 @@ def pose(nombre, mover):
     return im
 
 
-def segador(k):  # 32 cuadros: hombros y sombrero bajan al soltar el aire; los tentaculos se mecen despues
+def segador(k):  # 32 cuadros: el cuerpo de cintura para arriba baja un pixel al soltar el aire
     baja = 1 if k >= 17 else 0
-    abre = 1 if 6 <= k < 20 else 0
-    def mover(x, y):
-        punta = y >= 124 and abs(x - 41) > 13
-        return ((abre if x > 41 else -abre) if punta else 0, baja if y < 137 else 0)
-    return pose('Segador', mover)
+    return pose('Segador', lambda x, y: (0, baja if y < 137 else 0))
 
 
 def gatito(k, oreja=0):  # 24 cuadros: cabeceo al respirar y la punta de la cola
@@ -153,31 +147,28 @@ for i, nombre in enumerate(('PradoA', 'PradoB', 'PradoC')):
             for dy in range(-5, 6):
                 d, x, y = math.hypot(dx, dy), round(cx) + dx, round(cy) + dy
                 if d <= 5 and 0 <= x < W and 0 <= y < H:
-                    a = int(95 * (1 - d / 5.5) ** 1.3)
-                    if a > p[x, y][3]:
+                    a = int(70 * (1 - d / 5.5) ** 1.3)
+                    if a > p[x, y][3] and not flor(O[x, y]):
                         p[x, y] = (90, 255, 235, a)
-        for q in g:
-            p[q] = (205, 255, 248, 210)
     capa(nombre, (0, 120, W, H), {nombre: [im]})
 
-N, TOPE = 48, 95
-for nombre, semilla in (('PolenA', 3), ('PolenB', 5)):
-    rnd = random.Random(semilla)
-    datos = [(cx, cy, rnd.random(), rnd.uniform(26, 52), rnd.uniform(1.2, 3.2), rnd.random() * 6.28)
-             for cx, cy, _ in rnd.sample(flores, 13)]
-    fr = []
-    for k in range(N):
-        im = vacia()
-        p = im.load()
-        for cx, cy, fase, subida, vaiven, f2 in datos:
-            t = (k / N + fase) % 1
-            x = round(cx + vaiven * math.sin(t * 6.28 + f2))
-            y = round(cy - 2 - t * subida)
-            a = int(235 * min(1, t * 5) * (1 - t) ** 0.7)
-            for dx, dy, m in ((0, 0, 1), (1, 0, .3), (-1, 0, .3), (0, 1, .3), (0, -1, .3)):
-                if 0 <= x + dx < W and 0 <= y + dy < H and a * m > p[x + dx, y + dy][3]:
-                    p[x + dx, y + dy] = (190, 255, 240, int(a * m))
-        fr.append(im)
-    capa(nombre, (0, TOPE, W, H), {nombre: fr})
+N, TOPE = 96, 118  # 12 s de vuelta; solo sobre el prado
+rnd = random.Random(21)
+bichos = [(rnd.uniform(0, W), rnd.uniform(TOPE + 8, H - 12), (i + rnd.random() * .5) / 11, rnd.choice((-1, 1)) * rnd.uniform(16, 30),
+           rnd.random() * 6.28) for i in range(11)]
+fr = []
+for k in range(N):
+    im = vacia()
+    p = im.load()
+    for x0, y0, fase, avance, f2 in bichos:
+        t = (k / N + fase) % 1
+        x = round(x0 + avance * t) % W
+        y = round(y0 + 2 * math.sin(t * 12.57 + f2))
+        luz = math.sin(math.pi * t) * (.75 + .25 * math.sin(t * 50 + f2))
+        for dx, dy, m in ((0, 0, 1), (1, 0, .25), (-1, 0, .25), (0, 1, .25), (0, -1, .25)):
+            if 0 <= x + dx < W and 0 <= y + dy < H and m * luz > 0:
+                p[x + dx, y + dy] = (255, 232, 120, int(235 * m * luz))
+    fr.append(im)
+capa('Luciernaga', (0, TOPE, W, H), {'Luciernaga': fr})
 
 print(json.dumps({'capas': capas, 'anims': anims}, ensure_ascii=False))
