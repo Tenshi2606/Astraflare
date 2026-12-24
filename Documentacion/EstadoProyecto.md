@@ -553,3 +553,7 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - `Colectables.DB.TableroCartas.Chance` 20 → 45 (por élite, × Suerte; tope `MaxPorPartida` 3 sin cambiar).
 - Borrado: texturas `Estrella de nivel.png`, `Nivel bloqueado .png`, `Fondo_Espacio.png` y el duplicado `Fondo.png` de la raíz; 6 recursos sin uso; layouts externos vacíos `Menu/Principal`, `Menu/Escenarios`, `Menu/Opciones`; el evento deshabilitado de separación de enemigos y su grupo `Grp_EnemigosSeparables`. `Menu_FondosVivos` queda con los demás menús.
 - Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
+
+### Fondo del menú principal animado (2026-12-24) — prueba en GDevelop/Android pendiente
+- `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo y polen en las flores.
+- `Fondo` (animación `Principal`) usa ahora `FondoVivo/Principal_Base.png`; el dibujo original `Fondo/Fondo de menu principal .png` es la fuente de `Herramientas/generar_menu_principal.py` (no borrar).

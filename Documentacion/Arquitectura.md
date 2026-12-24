@@ -429,3 +429,4 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Capas: `Datos.Paginas.DB.<Universo>.CapasBrillo` (0 = ninguna) → `DecoUniverso` Tipo 5; ritmo en `Paginas.Config.Movimiento.Brillo`.
 - Fusión sin descubrir: la carta muestra cinta, icono "?" y `UI_FusionPista` (sin nombrar la pareja) en la base si `Fusiones[Id].Pista` = 1, o si ya llevas el otro ingrediente. Fusión nueva: poner `Pista` 0 o 1.
 - Botones: los apilados (sin `PosManual`) miden al menos `Datos.UI.Boton.AnchoColumna`; `Botones[i].AnchoMin` opcional para los colocados a mano.
+- 2026-12-24: estado `Principal` (vale para Principal, Inicio e Intro). Capas generadas por `Herramientas/generar_menu_principal.py`; si cambia el dibujo del menú, volver a ejecutarlo (las cajas de los personajes y el centro de la luna están al principio del script).
