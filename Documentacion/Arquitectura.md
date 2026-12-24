@@ -153,7 +153,7 @@ Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
   - Joystick flotante: `VelocidadMax` 750, `Saturacion` 0.6, `Aceleracion` 24, `Frenado` 30.
 - **Delta del jugador:** `Temporal.Partida.Tiempo.DeltaJugador` = `TimeDelta() × Escala.Estado` (sin hitstop), calculado en `Sistema_EstadosGame` 1.5. Lo usa solo `Jugador_Control` 1 (movimiento y empuje). El resto del gameplay sigue con `Delta`.
 - **Suavizado:** `lerp(v, objetivo, 1 - exp(-k × DeltaJugador))`, igual a cualquier FPS.
-- **Gracia al reanudar:** al volver a Jugando (pausa, mejora, cinemática) `Sistema_EstadosGame` 3 da inmunidad de `ConfigGame.Combate.Jugador.GraciaReanudar` s (Estado 1, con parpadeo), si el jugador estaba en Estado 0.
+- **Gracia al reanudar:** solo al volver de SubidaNivel (mejora de nivel o mesa de cartas; desde 2026-12-24, ni pausa ni cinemática) `Sistema_EstadosGame` 3 da inmunidad de `ConfigGame.Combate.Jugador.GraciaReanudar` s (Estado 1, con parpadeo), si el jugador estaba en Estado 0.
 - **Pausa automática:** listener `visibilitychange` en `Sistema_ReferenciasJs` (`pausaAutoPaso`) → `Temporal.Partida.Flujo.PausaAuto = 1` → entra en la condición Or de la entrada física a Pausa (`Sistema_EstadosGame` 4) y se pone a 0 en el evento siguiente.
 
 ## Patrón para crear un jefe (2026-12-11)
