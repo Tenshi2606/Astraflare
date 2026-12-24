@@ -513,3 +513,12 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Resultados:** el texto era negro sobre el panel oscuro y el título decía siempre "Resultados" sin traducir. Ahora texto blanco en cajas y título VICTORIA / GAME OVER.
 - **Pausa:** la ventana se ajusta a sus botones.
 - **Comentarios:** unos 200 que solo repetían el evento, borrados; 17 reescritos (historial, valores de prueba viejos). Los números de evento citados en apuntes anteriores pueden haberse desplazado.
+
+### Resultados centrados, fondos por capas y portales del Brote (2026-12-24) — prueba en GDevelop/Android pendiente
+- **Resultados:** los textos tenían anclaje vertical "center" y los eventos ya restaban media altura: subían media altura de más (comprobado en `getDrawableY` de GDevelop v5.6.250). Los 7 textos usan ahora anclaje superior.
+- **Mejoras:** mismo dibujo separado en estrellas lejanas, cercanas, brillos, constelación con destello y dos estrellas fugaces; neblina tenue añadida en la base.
+- **Habilidades:** parpadean vendedor, planta, gato y caballero; teléfono, tele, armas y figuras reaccionan al toque.
+- **Título:** tiembla al tocarlo (`ConfigGame.UI.Titulo.Temblor`).
+- **Modo de prueba:** un toque en la ventana del fondo de Opciones lo alterna. TEMPORAL, quitar antes de publicar.
+- **Brote Guardián:** Idle con runas en onda y parpadeo, Invocacion con carga de luz, portales que avisan 0,75 s dónde entra cada oleada. Mismos patrones, velocidad y número de oleadas; `MaxVivos` 10 → 12 y `Duracion` 8 → 6 (balance sin probar).
+- Comprobado solo en el archivo: referencias, firmas, textos, recursos, guardado y campos opcionales. En reposo las capas de Habilidades dan la misma imagen que el fondo original.

@@ -373,7 +373,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 
 ## Menú de prueba (2026-12-23, TEMPORAL)
-- Se activa y se apaga tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
+- Se activa y se apaga con un toque en la ventana dibujada en el fondo de Opciones (`Escenario.Debug.Ventana`, los botones tienen prioridad) o tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`); ambos ponen `Escenario.Debug.Alternar` = 1. No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
 - **Quitar:** `Sistema_DebugMenu` y `Sistema_DebugJuego` con sus enlaces, `Escenario.Debug`, los botones con `SiDebug` en `MenuData`, sus textos `Btn_Debug*`, el evento `SiDebug` de `Interfaz_MotorMenus` y el de `Escenario.Debug.Niveles` en `Menu_SelectorMapa`.
 
 ## Racha de experiencia (2026-12-23, prueba en juego pendiente)
@@ -405,3 +405,12 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - `PausaFondo` usa `Marco_Panel.png` en nueve partes (esquinas fijas).
 - **Resultados:** fondo `Panel_Resultados.png` (720x1280, cajas pintadas, sin texto). Centros de cada texto en `ConfigGame.UI.Resultados`; si se mueve una caja, cambiar también `Herramientas/generar_paneles.py`. El título sale de `Datos.UI.FinPresentacion.Resultados[Tipo]`.
 - **Ventana nueva** (`Temporal.UI.Ventanas.<Id>`): necesita `Preset` = `Datos.UI.Ventanas.Config.<Id>.Preset`. Sin él, GDevelop escribe "Unknown easing identifier: 0".
+
+## Fondos por capas de los menús (2026-12-24, prueba en juego pendiente)
+- `Menu_FondosVivos` + objeto `FondoObjeto` (Menu Principal). Datos: `ConfigGame.UI.FondosVivos.Estados.<MenuEstado>.<Id>`; se crean al entrar en el menú y se borran al salir. Hoy: Habilidades (12) y Mejoras (7).
+- Objeto nuevo = una entrada con todos los campos + animación `<Anim>`; opcionales `<Anim>_Gesto` (al azar cada `EsperaMin`-`EsperaMax` s) y `<Anim>_Toque`. `Bucle` > 0 = capa que se desplaza sin fin (con `Copias` 2). `Sonido`: Objeto, Maquina, Arbol o Gato.
+- Las capas y su posición salen de `Herramientas/generar_fondos_vivos.py`, que lee `Fondo/Tienda.png` y `Fondo/A-Menu de mejoras.png`: ya no se cargan en el juego, pero son el original. No borrarlos.
+
+## Portales de invocación (2026-12-24, prueba en juego pendiente)
+- Primitiva `Invocacion`: S2a elige patrón (sin repetir familia seguida), fija X/lado/altura en `Temporal.Combate.Boss.Invocar` y llama a `Combate_SpawnPatron` con `EsInvocacion` = 2 (solo abre portales); S2b, tras `AvisoPortal` s, lo llama con 1 y la formación sale por esos mismos sitios.
+- `PortalInvocacion`: semilla que sale del jefe, portal en el borde y cierre. Config: `ConfigGame.Combate.Bosses.PortalInvocacion`. Un jefe nuevo con `Invocacion` lo usa sin más; necesita el campo `AvisoPortal`.
