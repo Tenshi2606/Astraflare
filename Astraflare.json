@@ -8750,6 +8750,230 @@
         "name": "Deco_Anillo.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Estrella_Sel_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Estrella_Sel_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/SpriteEscenario/Nivel_Bloqueado_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Nivel_Bloqueado_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Universos/Deco_Brillo_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Deco_Brillo_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Universos/Deco_Brillo_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Deco_Brillo_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Universos/Deco_Brillo_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Deco_Brillo_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_Incognita.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_Incognita.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -8856,6 +9080,12 @@
             {
               "name": "RespiraActivo",
               "persistentUuid": "d563ca5b-3d9a-42fb-b6ad-54eed1fd3a1b",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "AnchoMin",
+              "persistentUuid": "d4434597-d648-41b7-a8be-7d444ec78116",
               "type": "number",
               "value": 0
             }
@@ -33079,7 +33309,7 @@
                           "name": "Brillo",
                           "persistentUuid": "f089cb12-fa05-4d41-8905-3d0e0b46b83a",
                           "type": "number",
-                          "value": 70
+                          "value": 30
                         },
                         {
                           "name": "Vel",
@@ -33123,6 +33353,25 @@
                           "persistentUuid": "b16aa3ae-58e1-44a6-bc8b-515e75bf8c19",
                           "type": "number",
                           "value": 170
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Brillo",
+                      "persistentUuid": "786799dc-1bcb-4323-a556-84297e315365",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Vel",
+                          "persistentUuid": "9167fded-f568-4218-88a9-8cba129bc4ad",
+                          "type": "number",
+                          "value": 1.7
+                        },
+                        {
+                          "name": "Desfase",
+                          "persistentUuid": "13fea0b0-714f-4ccc-921b-2ad60295ade1",
+                          "type": "number",
+                          "value": 2.1
                         }
                       ]
                     }
@@ -33723,7 +33972,7 @@
                           "name": "Brillantes",
                           "persistentUuid": "e450a87b-2ff8-4530-9db1-bf6874773350",
                           "type": "number",
-                          "value": 14
+                          "value": 22
                         },
                         {
                           "name": "Estrellas",
@@ -33732,6 +33981,12 @@
                           "value": 80
                         }
                       ]
+                    },
+                    {
+                      "name": "CapasBrillo",
+                      "persistentUuid": "3ea5488c-a0ac-40e3-b679-61148ad31a42",
+                      "type": "number",
+                      "value": 3
                     }
                   ]
                 },
@@ -33807,6 +34062,12 @@
                           "value": 60
                         }
                       ]
+                    },
+                    {
+                      "name": "CapasBrillo",
+                      "persistentUuid": "7e058536-17a8-4ad2-85b3-dbc75c2be74a",
+                      "type": "number",
+                      "value": 3
                     }
                   ]
                 }
@@ -33886,6 +34147,12 @@
                   "persistentUuid": "edcfb32f-eb50-4cd9-a012-d62650eecd58",
                   "type": "number",
                   "value": 32
+                },
+                {
+                  "name": "AnchoColumna",
+                  "persistentUuid": "9257c7c6-4de7-4ec4-94bd-5a817d06736f",
+                  "type": "number",
+                  "value": 360
                 }
               ]
             },
@@ -36005,49 +36272,49 @@
               "name": "BtnG_Continuar",
               "persistentUuid": "7cf101c3-ef0f-49ff-889a-3b96297a6f5e",
               "type": "string",
-              "value": "[Continue]"
+              "value": "Continue"
             },
             {
               "name": "BtnG_Opciones",
               "persistentUuid": "a3ab13c6-105f-48b3-8587-6d7b7676996f",
               "type": "string",
-              "value": "[Options]"
+              "value": "Options"
             },
             {
               "name": "BtnG_Reanudar",
               "persistentUuid": "e15a9847-7446-43a4-bd72-93481c73253e",
               "type": "string",
-              "value": "[Resume]"
+              "value": "Resume"
             },
             {
               "name": "BtnG_Rendirse",
               "persistentUuid": "32d8ab3d-9e50-4046-aa1e-cbc2627c76ca",
               "type": "string",
-              "value": "[Give up]"
+              "value": "Give up"
             },
             {
               "name": "BtnG_Sonido",
               "persistentUuid": "8e3f8d8d-07a9-4c11-bc12-b61d2075a198",
               "type": "string",
-              "value": "[Sound]"
+              "value": "Sound"
             },
             {
               "name": "BtnG_VerAnuncio",
               "persistentUuid": "09c6ace4-2f69-48c9-80ee-085ee619b56d",
               "type": "string",
-              "value": "[Watch ad]"
+              "value": "Watch ad"
             },
             {
               "name": "BtnG_Volver",
               "persistentUuid": "e6672dda-62ae-417c-8ed4-d0dabd8204ec",
               "type": "string",
-              "value": "[Back]"
+              "value": "Back"
             },
             {
               "name": "BtnG_VolverMenu",
               "persistentUuid": "f86bb0ee-a534-47de-a45f-470831d5e0cc",
               "type": "string",
-              "value": "[Back to menu]"
+              "value": "Back to menu"
             },
             {
               "name": "Btn_Aceptar",
@@ -37868,6 +38135,12 @@
               "value": "NEW FUSION"
             },
             {
+              "name": "UI_FusionPista",
+              "persistentUuid": "98666546-f963-456c-bb84-217cacce2ef8",
+              "type": "string",
+              "value": "It can fuse with something…"
+            },
+            {
               "name": "UI_GameOver",
               "persistentUuid": "57bb5bd3-a082-483f-b3f8-735e3012da13",
               "type": "string",
@@ -38233,49 +38506,49 @@
               "name": "BtnG_Continuar",
               "persistentUuid": "fe6480ba-9e3a-47da-8719-97ab544f0d10",
               "type": "string",
-              "value": "[Continuar]"
+              "value": "Continuar"
             },
             {
               "name": "BtnG_Opciones",
               "persistentUuid": "479053ce-b855-45ef-80a2-739644af47c4",
               "type": "string",
-              "value": "[Opciones]"
+              "value": "Opciones"
             },
             {
               "name": "BtnG_Reanudar",
               "persistentUuid": "92da01a1-10ee-434b-b390-90f7108e26c6",
               "type": "string",
-              "value": "[Reanudar]"
+              "value": "Reanudar"
             },
             {
               "name": "BtnG_Rendirse",
               "persistentUuid": "9b023423-deaa-48a7-91ba-c1c0b7e0483c",
               "type": "string",
-              "value": "[Terminar]"
+              "value": "Terminar"
             },
             {
               "name": "BtnG_Sonido",
               "persistentUuid": "0a4674f7-2d11-444e-b597-366c1edc434e",
               "type": "string",
-              "value": "[Sonido]"
+              "value": "Sonido"
             },
             {
               "name": "BtnG_VerAnuncio",
               "persistentUuid": "86c66308-5ded-4ac2-b8f7-93152fbe4e14",
               "type": "string",
-              "value": "[Ver anuncio]"
+              "value": "Ver anuncio"
             },
             {
               "name": "BtnG_Volver",
               "persistentUuid": "203c30f3-10c2-4848-8b1c-a8d8418545d1",
               "type": "string",
-              "value": "[Volver]"
+              "value": "Volver"
             },
             {
               "name": "BtnG_VolverMenu",
               "persistentUuid": "6bdf998a-a683-4456-ab88-2a572d262bf2",
               "type": "string",
-              "value": "[Volver al menú]"
+              "value": "Volver al menú"
             },
             {
               "name": "Btn_Aceptar",
@@ -40096,6 +40369,12 @@
               "value": "NUEVA FUSIÓN"
             },
             {
+              "name": "UI_FusionPista",
+              "persistentUuid": "7d06bc76-661f-4e23-9820-0912fbcaa275",
+              "type": "string",
+              "value": "Puede fusionarse con algo…"
+            },
+            {
               "name": "UI_GameOver",
               "persistentUuid": "8aa67a11-546c-4da7-9d57-a1134e7d84ff",
               "type": "string",
@@ -40461,49 +40740,49 @@
               "name": "BtnG_Continuar",
               "persistentUuid": "3307ebf7-020c-45ad-bc29-c5265ed1b5f2",
               "type": "string",
-              "value": "[Continuar]"
+              "value": "Continuar"
             },
             {
               "name": "BtnG_Opciones",
               "persistentUuid": "c8b104c3-c084-47cc-81cb-378509cb2411",
               "type": "string",
-              "value": "[Opções]"
+              "value": "Opções"
             },
             {
               "name": "BtnG_Reanudar",
               "persistentUuid": "eaeb0ee9-7d3f-4c1c-a033-301d989c13c1",
               "type": "string",
-              "value": "[Retomar]"
+              "value": "Retomar"
             },
             {
               "name": "BtnG_Rendirse",
               "persistentUuid": "f45ce1ce-1924-472c-9eb0-719d141688ce",
               "type": "string",
-              "value": "[Terminar]"
+              "value": "Terminar"
             },
             {
               "name": "BtnG_Sonido",
               "persistentUuid": "20e414fb-ae80-4dac-aaf6-b6f6f1199223",
               "type": "string",
-              "value": "[Som]"
+              "value": "Som"
             },
             {
               "name": "BtnG_VerAnuncio",
               "persistentUuid": "c29e12f9-d431-4de7-95e6-92ac71fbde4b",
               "type": "string",
-              "value": "[Ver anúncio]"
+              "value": "Ver anúncio"
             },
             {
               "name": "BtnG_Volver",
               "persistentUuid": "bbcea57b-7f30-4075-a0e4-4ce4d399856d",
               "type": "string",
-              "value": "[Voltar]"
+              "value": "Voltar"
             },
             {
               "name": "BtnG_VolverMenu",
               "persistentUuid": "ea13ab54-410f-4259-8401-b90bccf99725",
               "type": "string",
-              "value": "[Voltar ao menu]"
+              "value": "Voltar ao menu"
             },
             {
               "name": "Btn_Aceptar",
@@ -42322,6 +42601,12 @@
               "persistentUuid": "fa1d368c-ccb7-4858-b967-5f81b69d8c96",
               "type": "string",
               "value": "NOVA FUSÃO"
+            },
+            {
+              "name": "UI_FusionPista",
+              "persistentUuid": "aa074106-7f73-4fcf-8b16-000ff35f7640",
+              "type": "string",
+              "value": "Pode se fundir com algo…"
             },
             {
               "name": "UI_GameOver",
@@ -49419,6 +49704,12 @@
                           "value": 1
                         }
                       ]
+                    },
+                    {
+                      "name": "CapaBrillo",
+                      "persistentUuid": "fea8ebbe-35cf-4638-bd60-7840d693571e",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -52389,6 +52680,12 @@
                           "persistentUuid": "8e0e251d-26a8-42a7-a205-253f9210bc77",
                           "type": "number",
                           "value": 1050
+                        },
+                        {
+                          "name": "AnchoMin",
+                          "persistentUuid": "5b3e4a9a-4e8d-4783-8189-79ee7db30c8f",
+                          "type": "number",
+                          "value": 290
                         }
                       ]
                     },
@@ -52438,6 +52735,12 @@
                           "persistentUuid": "2f3d685d-b216-4861-af03-a4cd967d2f36",
                           "type": "number",
                           "value": 1050
+                        },
+                        {
+                          "name": "AnchoMin",
+                          "persistentUuid": "3fd3b9dd-bb9d-48d3-b507-a08234b5bd38",
+                          "type": "number",
+                          "value": 290
                         }
                       ]
                     },
@@ -52486,6 +52789,12 @@
                           "persistentUuid": "98122e69-57ce-4f6d-910d-ff399d19d1c0",
                           "type": "number",
                           "value": 1170
+                        },
+                        {
+                          "name": "AnchoMin",
+                          "persistentUuid": "26cd2a47-c551-409b-b84f-53b77cae36f7",
+                          "type": "number",
+                          "value": 290
                         }
                       ]
                     },
@@ -52535,6 +52844,12 @@
                           "persistentUuid": "ed20a548-98bf-4260-aa05-988cc52d631a",
                           "type": "number",
                           "value": 1170
+                        },
+                        {
+                          "name": "AnchoMin",
+                          "persistentUuid": "1ce3943c-de87-4974-bffc-a44728898a7d",
+                          "type": "number",
+                          "value": 290
                         }
                       ]
                     },
@@ -53628,17 +53943,17 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
+                  "looping": true,
+                  "timeBetweenFrames": 0.16,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "Estrella de nivel.png",
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_0.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 30,
-                        "y": 36
+                        "x": 78,
+                        "y": 78
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -53646,26 +53961,126 @@
                         "x": 0,
                         "y": 0
                       },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 34,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 124
-                          },
-                          {
-                            "x": 34,
-                            "y": 124
-                          }
-                        ]
-                      ]
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -53676,17 +54091,17 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
+                  "looping": true,
+                  "timeBetweenFrames": 0.2,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "Nivel bloqueado .png",
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_0.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 30,
-                        "y": 36
+                        "x": 42,
+                        "y": 42
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -53694,26 +54109,126 @@
                         "x": 0,
                         "y": 0
                       },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 34,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 124
-                          },
-                          {
-                            "x": 34,
-                            "y": 124
-                          }
-                        ]
-                      ]
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Bloqueado_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 42,
+                        "y": 42
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -53724,17 +54239,17 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
                   "sprites": [
                     {
-                      "hasCustomCollisionMask": true,
-                      "image": "Estrella de nivel.png",
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_0.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 30,
-                        "y": 36
+                        "x": 78,
+                        "y": 78
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -53742,26 +54257,126 @@
                         "x": 0,
                         "y": 0
                       },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 34,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 29
-                          },
-                          {
-                            "x": 127,
-                            "y": 124
-                          },
-                          {
-                            "x": 34,
-                            "y": 124
-                          }
-                        ]
-                      ]
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Nivel_Estrella_Sel_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 78,
+                        "y": 78
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -56780,6 +57395,93 @@
                         "name": "origine",
                         "x": 24,
                         "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Brillo0",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Deco_Brillo_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Brillo1",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Deco_Brillo_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Brillo2",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Deco_Brillo_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -99392,6 +100094,12 @@
                               "persistentUuid": "9c360e4a-1ab8-44bf-b0ce-d4b346da9ba8",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "2d449c2a-8ba1-4b99-b860-9f2933b0b4f7",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99423,6 +100131,12 @@
                               "persistentUuid": "faf3a0c6-6cb2-4711-a791-692e95942c94",
                               "type": "number",
                               "value": 4
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "23003eae-1e39-4edb-ad7e-94393d100845",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99454,6 +100168,12 @@
                               "persistentUuid": "62f4d897-02ca-40ff-a8db-9e6a1f92e3d6",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "69132180-e4e9-467e-9a45-956e8477d3f1",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99485,6 +100205,12 @@
                               "persistentUuid": "b9a11010-6543-413a-a446-f496c0a37dd4",
                               "type": "number",
                               "value": 2
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "d39fe24b-f412-4b38-9d66-a290656bea59",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99517,6 +100243,12 @@
                               "persistentUuid": "c2792ec7-454e-435f-881e-efdb46268d5d",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "3e435a37-dc34-4acf-b27d-c4233dd236b3",
+                              "type": "number",
+                              "value": 1
                             }
                           ]
                         },
@@ -99548,6 +100280,12 @@
                               "persistentUuid": "3a75dfd3-345b-4048-8747-1742ea344f1d",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "64f7e82b-9ade-487e-93f5-b151cdba5b82",
+                              "type": "number",
+                              "value": 1
                             }
                           ]
                         },
@@ -99579,6 +100317,12 @@
                               "persistentUuid": "1fcf060c-bf7d-491d-b377-95357ef92c1a",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "2673c411-a7a5-4acf-8cb7-e2eff56c07cf",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99610,6 +100354,12 @@
                               "persistentUuid": "01d64780-9dbd-4e5b-ba82-3e0f45df4bef",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "0ce06c00-48ed-4f9d-a34b-56f03c82b4c0",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -99641,6 +100391,12 @@
                               "persistentUuid": "368752e7-af95-45e0-ab06-57de69e6d16b",
                               "type": "number",
                               "value": 3
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "b47c4ac1-549c-4166-9639-6f5d0dd899ea",
+                              "type": "number",
+                              "value": 1
                             }
                           ]
                         }
@@ -101846,13 +102602,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "350c4540-bce3-46b7-a115-c2c5d637704b",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "fec1b5e3-be0b-4df3-ac27-0da7fe89ddf1",
                                           "type": "number",
-                                          "value": 60
+                                          "value": 72
                                         }
                                       ]
                                     },
@@ -101876,13 +102632,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "092db1b7-e8e0-4b77-9336-ad8760f6b0dd",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "e33ca2aa-1368-4f96-8cd2-9a014059d29b",
                                           "type": "number",
-                                          "value": -60
+                                          "value": -72
                                         }
                                       ]
                                     },
@@ -101906,7 +102662,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "35215395-aa39-47d9-80c1-038bf4f12d4e",
                                           "type": "number",
-                                          "value": -200
+                                          "value": -240
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102024,7 +102780,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "d8fec92c-3338-479f-b045-3c57943f03a4",
                                           "type": "number",
-                                          "value": -130
+                                          "value": -156
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102054,7 +102810,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "0fbfd8be-0b74-49ac-930e-256535a86e5c",
                                           "type": "number",
-                                          "value": -260
+                                          "value": -312
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102084,13 +102840,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "3bace15a-1c35-49a0-92d7-5c69c6f7baa1",
                                           "type": "number",
-                                          "value": -65
+                                          "value": -78
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "1201d2ce-3d6e-4c9b-83cf-52d1eb041bed",
                                           "type": "number",
-                                          "value": 260
+                                          "value": 312
                                         }
                                       ]
                                     },
@@ -102114,13 +102870,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "0e1e101d-82c5-427a-b47e-0ffbb51bc9d4",
                                           "type": "number",
-                                          "value": -195
+                                          "value": -234
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "84f78839-fae7-419a-8ab1-8ae0babe757a",
                                           "type": "number",
-                                          "value": 260
+                                          "value": 312
                                         }
                                       ]
                                     }
@@ -102231,13 +102987,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "91c4e98f-f3da-4112-8a11-d648c52bfb80",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "a1d44efb-fd58-4144-baa7-566ea4c24342",
                                           "type": "number",
-                                          "value": 70
+                                          "value": 84
                                         }
                                       ]
                                     },
@@ -102261,13 +103017,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "19ad5bce-4a05-4ccd-9695-ba8760e07da8",
                                           "type": "number",
-                                          "value": -200
+                                          "value": -240
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "51f2ec34-9fb8-4fb1-8c8c-4d2a4916414c",
                                           "type": "number",
-                                          "value": 140
+                                          "value": 168
                                         }
                                       ]
                                     },
@@ -102291,13 +103047,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "0dd2030f-807f-42a1-9137-1849fa4ceeeb",
                                           "type": "number",
-                                          "value": -300
+                                          "value": -360
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "17fba2da-f758-4a6a-9824-c9db522fbd7f",
                                           "type": "number",
-                                          "value": 210
+                                          "value": 252
                                         }
                                       ]
                                     }
@@ -102408,7 +103164,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "9feda09b-385e-4f6d-9008-ec49148e9be9",
                                           "type": "number",
-                                          "value": -110
+                                          "value": -132
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102438,7 +103194,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "df5c162f-dc9b-4c4d-b410-3f47df130d83",
                                           "type": "number",
-                                          "value": -220
+                                          "value": -264
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102468,7 +103224,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "ac02e9bb-8b2c-433e-a513-8b4246dab0c5",
                                           "type": "number",
-                                          "value": -330
+                                          "value": -396
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102585,7 +103341,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "8b45f0e1-73b7-418e-a7b1-f7476745dfa0",
                                           "type": "number",
-                                          "value": -110
+                                          "value": -132
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102615,7 +103371,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "f272a7d4-8007-4abb-a8b9-58403ba43e2a",
                                           "type": "number",
-                                          "value": -220
+                                          "value": -264
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102747,7 +103503,7 @@
                                           "name": "OffsetY",
                                           "persistentUuid": "f2e739ae-2c47-4984-9ee8-fad7d2b03d6b",
                                           "type": "number",
-                                          "value": -110
+                                          "value": -132
                                         }
                                       ]
                                     },
@@ -102777,7 +103533,7 @@
                                           "name": "OffsetY",
                                           "persistentUuid": "d75c9105-bb8d-476e-9d8b-203555ab8de3",
                                           "type": "number",
-                                          "value": -220
+                                          "value": -264
                                         }
                                       ]
                                     },
@@ -102831,7 +103587,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "829056da-5262-4efd-8a60-0c7fb8862345",
                                           "type": "number",
-                                          "value": -150
+                                          "value": -180
                                         },
                                         {
                                           "name": "OffsetY",
@@ -102861,7 +103617,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "fbca2a31-d06b-418d-95c3-2ee6de513aeb",
                                           "type": "number",
-                                          "value": -300
+                                          "value": -360
                                         },
                                         {
                                           "name": "OffsetY",
@@ -103429,13 +104185,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "6e9dcf51-931d-475d-8f64-8368e459dbb7",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "5a84ab4b-ed1c-4d8a-8475-66699dbd1285",
                                           "type": "number",
-                                          "value": -75
+                                          "value": -90
                                         }
                                       ]
                                     },
@@ -103459,13 +104215,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "639c9b98-e5c6-4552-9bc3-a23e29c1e7e8",
                                           "type": "number",
-                                          "value": 100
+                                          "value": 120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "978257b9-30a8-4635-a4be-8ac08fa5a7f2",
                                           "type": "number",
-                                          "value": -75
+                                          "value": -90
                                         }
                                       ]
                                     },
@@ -103489,13 +104245,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "f8800ba5-13de-4072-ace5-09c7cce4e223",
                                           "type": "number",
-                                          "value": -200
+                                          "value": -240
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "e0cab2ed-1f5a-4b49-8159-894092babdef",
                                           "type": "number",
-                                          "value": -150
+                                          "value": -180
                                         }
                                       ]
                                     },
@@ -103519,13 +104275,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "2f838c0c-6640-4faf-88be-d16c01de02d9",
                                           "type": "number",
-                                          "value": 200
+                                          "value": 240
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "6d7f39b7-6081-4770-8132-7da52523309b",
                                           "type": "number",
-                                          "value": -150
+                                          "value": -180
                                         }
                                       ]
                                     }
@@ -103608,7 +104364,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "d2e5e862-ff07-4439-a1fd-f383ecaaeb18",
                                           "type": "number",
-                                          "value": -30
+                                          "value": -36
                                         },
                                         {
                                           "name": "OffsetY",
@@ -103639,13 +104395,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "1acc311e-92d7-4ed9-b771-018e9353ec6d",
                                           "type": "number",
-                                          "value": 30
+                                          "value": 36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "2b0a5f7c-8a42-4204-81b5-7c59d23c1389",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         }
                                       ]
                                     },
@@ -103670,13 +104426,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "e33fd93f-cd8e-4e2d-9b68-49262d7683aa",
                                           "type": "number",
-                                          "value": -30
+                                          "value": -36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "a1d7ecb1-e347-42fe-b11f-72b202f7a2a0",
                                           "type": "number",
-                                          "value": -200
+                                          "value": -240
                                         }
                                       ]
                                     },
@@ -103701,13 +104457,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "36c4a70d-cdca-4ae3-94d6-33e225643afb",
                                           "type": "number",
-                                          "value": 30
+                                          "value": 36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "08ed4549-dd7a-4c62-8dea-ab2381022b7a",
                                           "type": "number",
-                                          "value": -300
+                                          "value": -360
                                         }
                                       ]
                                     }
@@ -103790,7 +104546,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "0661e135-ae2d-491b-b7d9-a8e9714dddac",
                                           "type": "number",
-                                          "value": -30
+                                          "value": -36
                                         },
                                         {
                                           "name": "OffsetY",
@@ -103821,13 +104577,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "3b73db86-f073-475d-905e-d613aa61173c",
                                           "type": "number",
-                                          "value": 30
+                                          "value": 36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "a802003c-800b-4ed6-89e6-078810108ba4",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         }
                                       ]
                                     },
@@ -103852,13 +104608,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "cb22a825-4d6a-4fd6-9160-46a8638e8383",
                                           "type": "number",
-                                          "value": -30
+                                          "value": -36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "037ab348-5890-42d5-a5f7-be072177a932",
                                           "type": "number",
-                                          "value": -200
+                                          "value": -240
                                         }
                                       ]
                                     },
@@ -103883,13 +104639,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "e489df71-a56d-4492-a4ac-43992ce7c4b3",
                                           "type": "number",
-                                          "value": 30
+                                          "value": 36
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "79f0b198-c068-46f7-a04e-ae2951810f28",
                                           "type": "number",
-                                          "value": -300
+                                          "value": -360
                                         }
                                       ]
                                     }
@@ -104549,7 +105305,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "f0ee45bd-c20e-4319-a6ca-3235ca5b3fd0",
                                           "type": "number",
-                                          "value": -180
+                                          "value": -216
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104580,7 +105336,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "cd044fcb-24bd-4288-951a-ee47133caad6",
                                           "type": "number",
-                                          "value": -60
+                                          "value": -72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104611,7 +105367,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "6e9c1e79-2a46-4216-bd60-d35b2f4361ec",
                                           "type": "number",
-                                          "value": 60
+                                          "value": 72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104642,7 +105398,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "666d632a-8c72-4e2c-8815-e983226073cb",
                                           "type": "number",
-                                          "value": 180
+                                          "value": 216
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104731,7 +105487,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "352d0302-0b58-4247-9151-623dbd80a30c",
                                           "type": "number",
-                                          "value": -180
+                                          "value": -216
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104762,7 +105518,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "182ec4ea-0fd0-4928-b8ab-3facf63abe78",
                                           "type": "number",
-                                          "value": -60
+                                          "value": -72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104793,7 +105549,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "ea4072a6-9812-49de-8abb-bd6b1d41c6bc",
                                           "type": "number",
-                                          "value": 60
+                                          "value": 72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104824,7 +105580,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "5a2fa4d0-ec3d-446f-abe9-cd47dd75c0e1",
                                           "type": "number",
-                                          "value": 180
+                                          "value": 216
                                         },
                                         {
                                           "name": "OffsetY",
@@ -104852,13 +105608,13 @@
                                   "name": "XMax",
                                   "persistentUuid": "ef494a29-13f9-41ca-979b-e51ae4bfab16",
                                   "type": "number",
-                                  "value": 500
+                                  "value": 464
                                 },
                                 {
                                   "name": "XMin",
                                   "persistentUuid": "b9692155-cd7b-42c8-90af-1997be9c7cbc",
                                   "type": "number",
-                                  "value": 220
+                                  "value": 256
                                 },
                                 {
                                   "name": "YMax",
@@ -105095,7 +105851,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "d54f4c7b-46b6-49aa-96e1-86aaad767aeb",
                                           "type": "number",
-                                          "value": -60
+                                          "value": -72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -105126,7 +105882,7 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "23e4115c-2d0f-4756-9d99-f6e7241ea7bf",
                                           "type": "number",
-                                          "value": 60
+                                          "value": 72
                                         },
                                         {
                                           "name": "OffsetY",
@@ -105246,13 +106002,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "c09f36fd-0d82-4daf-933c-316521fad295",
                                           "type": "number",
-                                          "value": -100
+                                          "value": -120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "f3c29b9f-b879-40c4-85b1-343fd3b41d3a",
                                           "type": "number",
-                                          "value": -80
+                                          "value": -96
                                         }
                                       ]
                                     },
@@ -105277,13 +106033,13 @@
                                           "name": "OffsetX",
                                           "persistentUuid": "3ac5b64c-b1a0-4dad-ae7d-6b9ca70e20df",
                                           "type": "number",
-                                          "value": 100
+                                          "value": 120
                                         },
                                         {
                                           "name": "OffsetY",
                                           "persistentUuid": "66b0a16f-1597-425e-a1ec-6fbfc26177c2",
                                           "type": "number",
-                                          "value": -80
+                                          "value": -96
                                         }
                                       ]
                                     }
@@ -105305,13 +106061,13 @@
                                   "name": "XMax",
                                   "persistentUuid": "1ebf7ee1-3290-400d-8b01-a1f3a150a502",
                                   "type": "number",
-                                  "value": 580
+                                  "value": 560
                                 },
                                 {
                                   "name": "XMin",
                                   "persistentUuid": "1697c162-73a5-47b1-ab54-f97afb15ed8c",
                                   "type": "number",
-                                  "value": 140
+                                  "value": 160
                                 },
                                 {
                                   "name": "YMax",
@@ -119938,6 +120694,12 @@
                               "persistentUuid": "3877506e-216b-4061-9630-175cf33ed86d",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Pista",
+                              "persistentUuid": "393ecc4d-6b9f-4f2a-b0c8-ca215cd72642",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -119956,6 +120718,12 @@
                         {
                           "name": "Nueva",
                           "persistentUuid": "68533a25-9deb-4406-847c-226b84170374",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Oculta",
+                          "persistentUuid": "f8ce2b8e-22ad-4116-a550-280d3fd52c70",
                           "type": "number",
                           "value": 0
                         }
@@ -165427,6 +166195,35 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "Incognita",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Incognita.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -193661,6 +194458,17 @@
                   },
                   "parameters": [
                     "BotonFondo",
+                    "Interaccion.AnchoMin",
+                    "=",
+                    "Datos.UI.Boton.AnchoColumna"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
                     "Interaccion.RespiraActivo",
                     "=",
                     "Datos.UI.FinPresentacion.Boton.Respirar"
@@ -207964,6 +208772,16 @@
                                 "=",
                                 "0"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Oculta",
+                                "=",
+                                "0"
+                              ]
                             }
                           ]
                         },
@@ -209284,6 +210102,330 @@
                                         }
                                       ]
                                     }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "Fusion sin descubrir: la carta solo insinua (sin decir la pareja) en las bases con Fusiones[Id].Pista = 1, o si ya llevas el otro ingrediente.",
+                              "comment2": ""
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Base",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "<",
+                                    "1"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Pista",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Oculta",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Base",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "<",
+                                    "1"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)]",
+                                    ">",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Oculta",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Catalizador",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "<",
+                                    "1"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
+                                    ">",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Oculta",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Oculta",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Sello",
+                                "=",
+                                "\"Fusionable\""
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaEvolucion",
+                                    "Indice",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaEvolucion",
+                                    "Text",
+                                    "+",
+                                    "NewLine() + Textos.Activo.UI_FusionPista"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "CartaFusionIcono",
+                                    "-500",
+                                    "-500",
+                                    "\"UI\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Animation",
+                                    "=",
+                                    "\"Incognita\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetZOrder"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "=",
+                                    "ConfigGame.UI.SubidaNivel.IconoFusion.Z"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Opacity",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Indice",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Pos",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                    "+",
+                                    "1"
                                   ]
                                 }
                               ]
@@ -240501,6 +241643,17 @@
                               },
                               "parameters": [
                                 "BotonFondo",
+                                "Interaccion.AnchoMin",
+                                "=",
+                                "Datos.UI.Boton.AnchoColumna * (1 - MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I].PosManual)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "BotonFondo",
                                 "Interaccion.RespiraActivo",
                                 "=",
                                 "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I].Respirar"
@@ -240550,6 +241703,33 @@
                             }
                           ],
                           "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2"
+                                  },
+                                  "parameters": [
+                                    "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I]",
+                                    "\"AnchoMin\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "BotonFondo",
+                                    "Interaccion.AnchoMin",
+                                    "=",
+                                    "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I].AnchoMin"
+                                  ]
+                                }
+                              ]
+                            },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
@@ -241588,7 +242768,7 @@
                             "BotonFondo",
                             "Resizable",
                             "=",
-                            "(TextoBoton.Width() + Datos.UI.Boton.PadX * BotonFondo.Interaccion.Escala) * (1 + (1 - BotonFondo.Interaccion.Presion) * 0.3) * Datos.UI.Boton.FondoEscala"
+                            "(max(TextoBoton.Width() + Datos.UI.Boton.PadX * BotonFondo.Interaccion.Escala, BotonFondo.Interaccion.AnchoMin * BotonFondo.Interaccion.Escala)) * (1 + (1 - BotonFondo.Interaccion.Presion) * 0.3) * Datos.UI.Boton.FondoEscala"
                           ]
                         },
                         {
@@ -249605,6 +250785,127 @@
                       "events": []
                     },
                     {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.CapaBrillo",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Repeat",
+                      "repeatExpression": "Datos.Paginas.DB[Escenario.Mapa.Pagina].CapasBrillo",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "DecoUniverso",
+                            "0",
+                            "-Escenario.Mapa.Limites.MargenSuperior",
+                            "\"Mapa\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetZOrder"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "=",
+                            "0.5"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Animation",
+                            "=",
+                            "\"Brillo\" + ToString(Temporal.UI.Mapa.CapaBrillo)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Resizable",
+                            "=",
+                            "Escenario.Mapa.Limites.Ancho"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Resizable",
+                            "=",
+                            "Escenario.Mapa.Limites.Alto + Escenario.Mapa.Limites.MargenSuperior + Escenario.Mapa.Limites.MargenInferior"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Deco.Tipo",
+                            "=",
+                            "5"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Deco.Fase",
+                            "=",
+                            "Temporal.UI.Mapa.CapaBrillo * Datos.Paginas.Config.Movimiento.Brillo.Desfase"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "OpacityCapability::OpacityBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "DecoUniverso",
+                            "Opacity",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Mapa.CapaBrillo",
+                            "+",
+                            "1"
+                          ]
+                        }
+                      ]
+                    },
+                    {
                       "type": "BuiltinCommonInstructions::Repeat",
                       "repeatExpression": "min(Datos.Paginas.DB[Escenario.Mapa.Pagina].Visual.Estrellas, Datos.Paginas.Config.MaxEstrellas)",
                       "conditions": [],
@@ -253370,6 +254671,47 @@
                         "Opacity",
                         "=",
                         "Datos.Paginas.Config.Movimiento.Anillo.Opacidad * (0.7 + 0.3 * sin(TimeFromStart() * Datos.Paginas.Config.Movimiento.Nodo.VelApagado + DecoUniverso.Deco.Fase))"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "DecoUniverso",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Mapa.Estado.Construido",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "DecoUniverso",
+                        "Deco.Tipo",
+                        "=",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "DecoUniverso",
+                        "Opacity",
+                        "=",
+                        "255 * pow(0.5 + 0.5 * sin(TimeFromStart() * Datos.Paginas.Config.Movimiento.Brillo.Vel + DecoUniverso.Deco.Fase), 2)"
                       ]
                     }
                   ],

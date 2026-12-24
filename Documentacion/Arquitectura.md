@@ -423,3 +423,9 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - "Descubierta" = `Perfil.Progreso.Bestiario[IdFusion] >= 1` (se suma al elegirla; ya se guardaba). No hay variable nueva de guardado.
 - `Jugador_HabilidadesMejoras` 5.1.2.5: sin descubrir, las cartas de los ingredientes no dicen nada; descubierta (y no obtenida en esta partida), ambas muestran cinta "Fusionable", icono de la pareja (apagado si no la llevas) y "Se fusiona con: X (Nv a/b)". La carta de fusión enseña los dos iconos y, si es la primera vez, la cinta `UI_FusionNueva`.
 - Iconos: objeto `CartaFusionIcono` (animación = `Mejoras.DB[Id].Icono`), colocados por `Interfaz_Ventanas` 3.9 según `ConfigGame.UI.SubidaNivel.IconoFusion` {X, Y, Tam, Sep, Z}. Fusión nueva: no requiere nada más.
+
+## Mapa: estrellas, fusiones insinuadas y ancho de botones (2026-12-24, prueba en juego pendiente)
+- Arte del mapa: `Herramientas/generar_mapa_estrellas.py` (nodos animados `Nivel_Estrella_*`, `Nivel_Bloqueado_*` y capas `Deco_Brillo_0..2`, sacadas de las estrellas pintadas de `FondoPagina/Fondo.png`; volver a ejecutarlo si cambia el fondo).
+- Capas: `Datos.Paginas.DB.<Universo>.CapasBrillo` (0 = ninguna) → `DecoUniverso` Tipo 5; ritmo en `Paginas.Config.Movimiento.Brillo`.
+- Fusión sin descubrir: la carta muestra cinta, icono "?" y `UI_FusionPista` (sin nombrar la pareja) en la base si `Fusiones[Id].Pista` = 1, o si ya llevas el otro ingrediente. Fusión nueva: poner `Pista` 0 o 1.
+- Botones: los apilados (sin `PosManual`) miden al menos `Datos.UI.Boton.AnchoColumna`; `Botones[i].AnchoMin` opcional para los colocados a mano.

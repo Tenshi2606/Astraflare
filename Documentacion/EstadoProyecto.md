@@ -542,3 +542,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Antes las cartas revelaban la receta siempre. Ahora solo cuando ya conseguiste esa fusión alguna vez (vale lo conseguido en partidas guardadas). Detalle en Arquitectura "Pistas de fusión en las cartas".
 - El Códice no cambia: sigue mostrando los ingredientes ya usados de una fusión sin descubrir.
 - Comprobado en el archivo y con una maqueta de las cartas, no en el juego.
+
+### Mapa más vivo, pistas de fusión, hexápteros y botones (2026-12-24) — prueba en GDevelop/Android pendiente
+- Mapa: las estrellas pintadas del fondo titilan en tres ritmos; nodos con arte animado nuevo (los originales siguen en su carpeta). Sin medir en móvil (3 texturas de 720×1500 más).
+- Fusiones: pistas sin revelar la pareja (Hojas de Hades, Explosión Nuclear y Fuego Voraz siempre; el resto si ya llevas el otro ingrediente).
+- Hexápteros: 13 formaciones apretadas separadas un 20 %. Balance sin probar.
+- Botones apilados del mismo ancho; textos de la partida sin corchetes. Textos de Códice, escenarios, diálogos, habilidades y mejoras medidos con la fuente: caben.
