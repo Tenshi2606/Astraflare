@@ -1432,14 +1432,6 @@
         "userAdded": false
       },
       {
-        "file": "assets/sprites/BroteGuardian/663 sin título_20261123203913.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "663 sin título_20261123203913.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/sprites/BroteGuardian/51.png",
         "kind": "image",
         "metadata": "",
@@ -1516,14 +1508,6 @@
         "kind": "image",
         "metadata": "",
         "name": "60.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/BroteGuardian/663 sin título_20261123204035.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "663 sin título_20261123204035.png",
         "smoothed": false,
         "userAdded": false
       },
@@ -3626,14 +3610,6 @@
         "userAdded": false
       },
       {
-        "file": "assets/sprites/CartaMejora/Hoja de  Tártaro .png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Hoja de  Tártaro .png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/sprites/OjoDelBosque/680 sin título2_20261215161726.png",
         "kind": "image",
         "metadata": "",
@@ -4298,14 +4274,6 @@
         "kind": "image",
         "metadata": "",
         "name": "Hada_Regen_3.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/Universos/Fondo_Espacio.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Fondo_Espacio.png",
         "smoothed": true,
         "userAdded": false
       },
@@ -5338,22 +5306,6 @@
         "kind": "image",
         "metadata": "",
         "name": "703 sin título_20261222193134.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/SpriteEscenario/Estrella de nivel.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Estrella de nivel.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/SpriteEscenario/Nivel bloqueado .png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Nivel bloqueado .png",
         "smoothed": false,
         "userAdded": false
       },
@@ -79302,41 +79254,6 @@
           ]
         },
         {
-          "name": "Grp_EnemigosSeparables",
-          "objects": [
-            {
-              "name": "Hexaptero_Esmeralda"
-            },
-            {
-              "name": "Hexaptero_Zafiro"
-            },
-            {
-              "name": "Meteoro"
-            },
-            {
-              "name": "Gravitator"
-            },
-            {
-              "name": "Phantasma"
-            },
-            {
-              "name": "Abrojo_Beta"
-            },
-            {
-              "name": "Abrojo_Alfa"
-            },
-            {
-              "name": "Flor_Explosiva"
-            },
-            {
-              "name": "OjoDelBosque"
-            },
-            {
-              "name": "OjoDelBosqueEspiral"
-            }
-          ]
-        },
-        {
           "name": "Grp_FondoAmbiente",
           "objects": [
             {
@@ -87201,7 +87118,7 @@
                               "name": "Chance",
                               "persistentUuid": "1c4e0aea-13ab-45cb-8884-cea809eb55dd",
                               "type": "number",
-                              "value": 20
+                              "value": 45
                             },
                             {
                               "name": "MaxPorPartida",
@@ -194848,45 +194765,6 @@
                         "Stats.IA.Timer",
                         "+",
                         "1 * Temporal.Combate.Tiempo.Delta"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "disabled": true,
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "PosY"
-                      },
-                      "parameters": [
-                        "Grp_EnemigosSeparables",
-                        "<=",
-                        "400"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_EnemigosSeparables",
-                        "Comportamientos.GeneradoPorPatron",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SeparateFromObjects"
-                      },
-                      "parameters": [
-                        "Grp_EnemigosSeparables",
-                        "Grp_EnemigosSeparables",
-                        ""
                       ]
                     }
                   ]
@@ -314394,6 +314272,9 @@
               },
               {
                 "itemName": "Menu_Bestiario"
+              },
+              {
+                "itemName": "Menu_FondosVivos"
               }
             ]
           },
@@ -314458,9 +314339,6 @@
             "itemName": "Sistema_Anuncios"
           }
         ]
-      },
-      {
-        "itemName": "Menu_FondosVivos"
       }
     ]
   },
@@ -331433,52 +331311,6 @@
     },
     {
       "associatedLayout": "Menu Principal",
-      "name": "Menu/Principal",
-      "instances": [],
-      "editionSettings": {
-        "grid": true,
-        "gridType": "rectangular",
-        "gridWidth": 32,
-        "gridHeight": 32,
-        "gridDepth": 32,
-        "gridOffsetX": 0,
-        "gridOffsetY": 0,
-        "gridOffsetZ": 0,
-        "gridColor": 16312092,
-        "gridAlpha": 1,
-        "snap": true,
-        "zoomFactor": 0.39251611754882265,
-        "windowMask": false,
-        "selectedLayer": "",
-        "gameEditorMode": "instances-editor",
-        "editorMode": "2d-editor"
-      }
-    },
-    {
-      "associatedLayout": "Menu Principal",
-      "name": "Menu/Escenarios",
-      "instances": [],
-      "editionSettings": {
-        "grid": true,
-        "gridType": "rectangular",
-        "gridWidth": 32,
-        "gridHeight": 32,
-        "gridDepth": 32,
-        "gridOffsetX": 0,
-        "gridOffsetY": 0,
-        "gridOffsetZ": 0,
-        "gridColor": 4289797,
-        "gridAlpha": 1,
-        "snap": true,
-        "zoomFactor": 0.5290357402156842,
-        "windowMask": false,
-        "selectedLayer": "",
-        "gameEditorMode": "instances-editor",
-        "editorMode": "2d-editor"
-      }
-    },
-    {
-      "associatedLayout": "Menu Principal",
       "name": "Menu/Habilidades",
       "instances": [
         {
@@ -331567,28 +331399,6 @@
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
         "editorMode": "2d-editor"
-      }
-    },
-    {
-      "associatedLayout": "Menu Principal",
-      "name": "Menu/Opciones",
-      "instances": [],
-      "editionSettings": {
-        "grid": true,
-        "gridType": "rectangular",
-        "gridWidth": 32,
-        "gridHeight": 32,
-        "gridDepth": 32,
-        "gridOffsetX": 0,
-        "gridOffsetY": 0,
-        "gridOffsetZ": 0,
-        "gridColor": 4289797,
-        "gridAlpha": 1,
-        "snap": true,
-        "zoomFactor": 0.41943397827590634,
-        "windowMask": false,
-        "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
       }
     },
     {
@@ -332240,12 +332050,6 @@
             "folderName": "Pantallas",
             "children": [
               {
-                "itemName": "Menu/Principal"
-              },
-              {
-                "itemName": "Menu/Escenarios"
-              },
-              {
                 "itemName": "Menu/Habilidades"
               },
               {
@@ -332256,9 +332060,6 @@
           {
             "folderName": "Opciones",
             "children": [
-              {
-                "itemName": "Menu/Opciones"
-              },
               {
                 "itemName": "Menu/Audio"
               }

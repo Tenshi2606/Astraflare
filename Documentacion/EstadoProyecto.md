@@ -548,3 +548,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Fusiones: pistas sin revelar la pareja (Hojas de Hades, Explosión Nuclear y Fuego Voraz siempre; el resto si ya llevas el otro ingrediente).
 - Hexápteros: 13 formaciones apretadas separadas un 20 %. Balance sin probar.
 - Botones apilados del mismo ancho; textos de la partida sin corchetes. Textos de Códice, escenarios, diálogos, habilidades y mejoras medidos con la fuente: caben.
+
+### Limpieza y tablero de cartas (2026-12-24) — prueba en GDevelop/Android pendiente
+- `Colectables.DB.TableroCartas.Chance` 20 → 45 (por élite, × Suerte; tope `MaxPorPartida` 3 sin cambiar).
+- Borrado: texturas `Estrella de nivel.png`, `Nivel bloqueado .png`, `Fondo_Espacio.png` y el duplicado `Fondo.png` de la raíz; 6 recursos sin uso; layouts externos vacíos `Menu/Principal`, `Menu/Escenarios`, `Menu/Opciones`; el evento deshabilitado de separación de enemigos y su grupo `Grp_EnemigosSeparables`. `Menu_FondosVivos` queda con los demás menús.
+- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
