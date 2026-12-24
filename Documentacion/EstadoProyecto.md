@@ -531,3 +531,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 ### Inmunidad abusable al despausar (2026-12-24) — corregido, prueba en GDevelop/Android pendiente
 - Causa: `Sistema_EstadosGame` daba la gracia de 0,8 s en cualquier regreso a Jugando; pausando en bucle se era inmune. Ahora solo si `MenuAnterior` = "SubidaNivel" (incluye la mesa de cartas).
 - Revisado en el archivo: Pausa, Opciones, Sonidos y General congelan el reloj de partida (`Tiempo.Escalas` = 0); las esperas de habilidades usan ese reloj y no se recargan en pausa. Revivir conserva su inmunidad propia.
+
+### Fondos en movimiento (2026-12-24) — prueba en GDevelop/Android pendiente
+- Opciones: brillo de flores en tres ritmos, motas que suben, reflejo en la ventana y cuatro hojas. Créditos y Universos: estrellas en capas con alguna fugaz.
+- Mapa: estrellas que derivan, planetas y lunas que orbitan, niveles que parpadean; los bloqueados laten más apagados con un anillo punteado que gira.
+- Fondos nuevos de Tenshi para Jugar (`Fondo.png`) y Universos (`Fonfo .png`, en la raíz; no moverlo sin pedirlo) conservados.
+- Comprobado en el archivo, no en el juego. Rendimiento en móvil sin medir (unas 100 estrellas se mueven por fotograma en el mapa).
