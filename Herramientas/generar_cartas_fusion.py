@@ -4,15 +4,15 @@ Fusion nueva: una linea en FUSIONES = (carta base, carta catalizador, icono base
 from PIL import Image, ImageDraw
 C, I = 'assets/sprites/CartaMejora/', 'assets/iconos_mejoras/icono_'
 FUSIONES = {
- 'AgujeroNegro': ('Detonador abismal', 'Atracción gravitatoria ', 'DetonadorAbisal', 'AtraccionGravitatoria', (150, 90, 255)),
- 'AuroraPrismatica': ('Salva prismática', 'Núcleo de resonancia ', 'SalvaPrismatica', 'Resonancia', (90, 230, 220)),
- 'FestinPlaga': ('Quemadura radioactiva  (peste infernal)', 'Instinto de supervivencia ', 'PlagaInfernal', 'InstintoSupervivencia', (255, 80, 130)),
- 'FisionCadena': ('Dispersión nuclear ', 'Reacción en cadena ', 'DispersionNuclear', 'ReaccionCadena', (190, 255, 80)),
- 'InfiernoEterno': ('Fuego voras', 'Vengansa ingnea', 'FuegoVoraz', 'VenganzaIgnea', (255, 90, 40)),
- 'JauriaAstral': ('Cazador adaptativo', 'Instinto letal', 'CazadorAdaptativo', 'NucleoReforzado', (110, 170, 255)),
- 'SolesRadiactivos': ('Esferas igneas', 'Quemadura radioactiva  (peste infernal)', 'EsferasIgneas', 'PlagaInfernal', (140, 255, 90)),
- 'Supernova': ('Exploción nuclear', 'Cosecha de guerra', 'ExplosionNuclear', 'CosechaGuerra', (255, 200, 60)),
- 'HojasTartaro': ('Hoja de  Tártaro ', 'Perforación infernal ', 'HojasHades', 'PerforacionInfernal', (255, 60, 60)),
+ 'AgujeroNegro': ('CartaMejora_DetonadorAbisal_01', 'CartaMejora_AtraccionGravitatoria_01', 'DetonadorAbisal', 'AtraccionGravitatoria', (150, 90, 255)),
+ 'AuroraPrismatica': ('CartaMejora_SalvaPrismatica_01', 'CartaMejora_Resonancia_01', 'SalvaPrismatica', 'Resonancia', (90, 230, 220)),
+ 'FestinPlaga': ('CartaMejora_PlagaInfernal_01', 'CartaMejora_InstintoSupervivencia_01', 'PlagaInfernal', 'InstintoSupervivencia', (255, 80, 130)),
+ 'FisionCadena': ('CartaMejora_DispersionNuclear_01', 'CartaMejora_ReaccionCadena_01', 'DispersionNuclear', 'ReaccionCadena', (190, 255, 80)),
+ 'InfiernoEterno': ('CartaMejora_FuegoVoraz_01', 'CartaMejora_VenganzaIgnea_01', 'FuegoVoraz', 'VenganzaIgnea', (255, 90, 40)),
+ 'JauriaAstral': ('CartaMejora_CazadorAdaptativo_01', 'CartaMejora_NucleoReforzado_01', 'CazadorAdaptativo', 'NucleoReforzado', (110, 170, 255)),
+ 'SolesRadiactivos': ('CartaMejora_EsferasIgneas_01', 'CartaMejora_PlagaInfernal_01', 'EsferasIgneas', 'PlagaInfernal', (140, 255, 90)),
+ 'Supernova': ('CartaMejora_ExplosionNuclear_01', 'CartaMejora_CosechaGuerra_01', 'ExplosionNuclear', 'CosechaGuerra', (255, 200, 60)),
+ 'HojasTartaro': ('HojaHades_Tartaro_original', 'CartaMejora_PerforacionInfernal_01', 'HojasHades', 'PerforacionInfernal', (255, 60, 60)),
 }
 CINTAS = {'Fusion': (226, 40, 78), 'Fusionable': (34, 120, 196)}  # sello de las cartas (objeto CartaSello)
 PANEL = (12, 14, 188, 166)

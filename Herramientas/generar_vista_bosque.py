@@ -5,7 +5,7 @@ from PIL import Image, ImageEnhance
 import os
 R = os.path.join(os.path.dirname(__file__), '..')
 def img(f): return Image.open(os.path.join(R, f)).convert('RGBA')
-CAPAS = ['5.png', 'Fondo muy atrás  [3].png', '2 Fondo lejos.png', '1 Fondo.png']
+CAPAS = ['assets/sprites/Fondos/Bosque_Capa_Cielo.png', 'assets/sprites/Fondos/Bosque_Capa_Nubes.png', 'assets/sprites/Fondos/Bosque_Capa_Arboles.png', 'assets/sprites/Fondos/Bosque_Capa_Laterales.png']
 W, H = 720, 1280
 lienzo = Image.new('RGBA', (W, H), (0, 0, 0, 255))
 for f in CAPAS:
@@ -19,8 +19,8 @@ def pon(f, cx, cy, esc=2.0, rot=0):
     im = img(f); im = im.resize((int(im.width * esc), int(im.height * esc)), Image.NEAREST).rotate(rot, expand=True)
     lienzo.alpha_composite(im, (int(cx - im.width / 2), int(Y0 + cy - im.height / 2)))
 pon('Dash5.png', 250, 80, 1.6); pon('Dash5.png', 470, 60, 1.6); pon('Dash5.png', 360, 125, 1.6)
-pon('680 sin título_20261215160916.png', 600, 120)
-pon('667 sin título2_20261125191736.png', 360, 330, 1.1)
+pon('assets/sprites/Flor_Explosiva/Flor_Explosiva_Idle_01.png', 600, 120)
+pon('assets/sprites/Jugador/Jugador_Idle_01.png', 360, 330, 1.1)
 recorte = lienzo.crop((0, Y0, W, Y0 + ALTO)).resize((480, 270), Image.LANCZOS)
 recorte = ImageEnhance.Color(recorte).enhance(1.15)
 recorte.save(os.path.join(R, 'assets', 'vistas', 'Vista_Bosque.png'))

@@ -5,15 +5,15 @@ import numpy as np
 from PIL import Image
 
 SPR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'sprites')
-P = '595 sin título_20261112'
-PRE = ['185248', '185255', '185302']
-DEAD = ['185319', '185323', '185328', '185335', '185340', '185536', '185547', '185553', '185558', '185603']
-IDLE = ['185215', '185222', '185227']
+P = 'TroncoAeronautico_'
+PRE = [f'PreDead_{i:02d}' for i in range(1, 4)]
+DEAD = [f'Dead_{i:02d}' for i in range(1, 11)]
+IDLE = [f'Idle_{i:02d}' for i in range(1, 4)]
 
 leer = lambda *r: np.array(Image.open(os.path.join(SPR, *r)).convert('RGBA'))
 guardar = lambda a, *r: Image.fromarray(a).save(os.path.join(SPR, *r))
 
-canon, roto = leer('PiezaBoss', P + '185205.png'), leer('VFX', '595 sin título_20261215163809.png')
+canon, roto = leer('PiezaBoss', 'PiezaBoss_CanonTroncoAeronautico_01.png'), leer('VFX', 'VFX_DestruccionCanonGrandeTroncoAeronautico_01.png')
 forma = canon[..., 3] > 0
 assert (forma == (roto[..., 3] > 0)).all(), 'el canon destruido debe tener la misma silueta'
 # Colores propios del canon (no los usa el casco): sirven para reconocer sus trozos en la explosion.

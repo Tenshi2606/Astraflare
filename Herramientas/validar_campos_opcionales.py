@@ -83,8 +83,29 @@ def revisar_enlaces(p):
         mirar(x['events'], x['name'], set())
     return malos
 
+def revisar_objetos_como_variable(p):
+    # "Variable de escena" apuntando a un objeto compila a JS roto y deja la escena entera vacia.
+    objs = set()
+    for x in [p] + p['layouts']:
+        objs |= {o['name'] for o in x.get('objects', []) + x.get('objectsGroups', [])}
+    malos = []
+    def mirar(x, donde):
+        if isinstance(x, dict):
+            t = x.get('type')
+            if isinstance(t, dict) and t.get('value', '').endswith(('NumberVariable', 'StringVariable', 'BooleanVariable')):
+                nombre = x['parameters'][0]
+                if nombre.split('.')[0].split('[')[0] in objs:
+                    malos.append(f'{donde}: {t["value"]} usa el objeto en "{nombre}"')
+            x = list(x.values())
+        if isinstance(x, list):
+            for v in x:
+                mirar(v, donde)
+    for x in p['layouts'] + p['externalEvents']:
+        mirar(x['events'], x['name'])
+    return malos
+
 if __name__ == '__main__':
     proyecto = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
-    malos = revisar(proyecto) + revisar_enlaces(proyecto)
+    malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto)
     print('\n'.join(malos) or 'OK')
     sys.exit(1 if malos else 0)

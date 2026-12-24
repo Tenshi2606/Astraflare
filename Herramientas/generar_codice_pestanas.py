@@ -7,7 +7,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets')
 SAL = os.path.join(RAIZ, 'sprites', 'Bestiario')
 W, H = 104, 52
 ICONOS = {  # sección: (imagen, borde normal, borde elegida)
-    'CodiceCriaturas': ('sprites/Hexaptero_Esmeralda/503 sin título_20261206173116.png', (58, 104, 64), (164, 240, 120)),
+    'CodiceCriaturas': ('sprites/Hexaptero_Esmeralda/Hexaptero_Esmeralda_Idle_01.png', (58, 104, 64), (164, 240, 120)),
     'CodiceMejoras': ('iconos_mejoras/icono_FuegoVoraz.png', (140, 84, 36), (255, 176, 84)),
     'CodiceFusiones': ('iconos_mejoras/icono_InfiernoEterno.png', (112, 66, 140), (226, 150, 255)),
 }

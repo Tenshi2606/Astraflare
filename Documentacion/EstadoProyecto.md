@@ -552,9 +552,26 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 ### Limpieza y tablero de cartas (2026-12-24) — prueba en GDevelop/Android pendiente
 - `Colectables.DB.TableroCartas.Chance` 20 → 45 (por élite, × Suerte; tope `MaxPorPartida` 3 sin cambiar).
 - Borrado: texturas `Estrella de nivel.png`, `Nivel bloqueado .png`, `Fondo_Espacio.png` y el duplicado `Fondo.png` de la raíz; 6 recursos sin uso; layouts externos vacíos `Menu/Principal`, `Menu/Escenarios`, `Menu/Opciones`; el evento deshabilitado de separación de enemigos y su grupo `Grp_EnemigosSeparables`. `Menu_FondosVivos` queda con los demás menús.
-- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
+- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `HojaHades_Tartaro_original.png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
 
 ### Fondo del menú principal animado (2026-12-24) — prueba en GDevelop/Android pendiente
 - `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo en las flores y luciérnagas que cruzan el prado de lado.
 - `MenuData.Principal/Inicio.Luciernagas` = 0 (la capa a pantalla completa ya no se usa en ningún menú; sus eventos siguen en `Menu Principal` 3.5).
 - `Fondo` (animación `Principal`) usa ahora `FondoVivo/Principal_Base.png`; el dibujo original `Fondo/Fondo de menu principal .png` es la fuente de `Herramientas/generar_menu_principal.py` (no borrar).
+
+### Renombrado, orden y objetos flotando (2026-12-24) — prueba en GDevelop/Android pendiente
+- Imágenes con nombres tipo "sin título", números o espacios → `<Objeto>_<Animacion>_<nn>.png`; sueltos de `assets/` y la raíz movidos a subcarpetas. Tabla: `Documentacion/Renombrado_2026-12-24.md`. Los apuntes anteriores citan nombres viejos.
+- `FondosVivos.Estados.Universos`: tres capas `Esquirlas*` (arte `Fondo/Objetos_Flotando.png`, `Herramientas/generar_flotantes.py`).
+- Generadores que ya no corrían antes del renombrado y siguen sin poder ejecutarse: `generar_sprites_ambiente.py` (pide `Dash5/7.png`, no existen), `generar_vista_bosque.py` (usa `Dash5.png`). No afectan al juego.
+
+### Ayuda a la build y ritmo de los jefes (2026-12-24) — balance sin probar en el juego
+- **Fusiones:** los ingredientes de la build pesan más según su nivel y las ofertas seguidas sin salir (`Mejoras.AyudaFusion`). Simulado con los datos reales (siempre se elige el ingrediente si sale): la mediana de subidas hasta fusionar baja entre un 20 % y un 56 % según la fusión (p. ej. Jauría Astral 34 → 17, Hojas del Tártaro 21 → 16). Al fusionar: cura del 30 % de la vida máxima y el efecto de Sobrecarga.
+- **Brote Guardián:** cañón de roca en 3 direcciones fijas; `Roca` se rompe a 0,5 s (antes 0,85) en 5 fragmentos (antes 6); en `BarridoBrazos` el brazo de rocas dispara más lento; oleadas de espinas intercaladas; lluvia de 8 hojas; se recoloca al descansar; se agota 2 s tras 6 ataques en fase 3 (antes nunca).
+- **Tronco Aeronáutico:** `Barrido` avisa 0,6 s y vuelve antes (0,9 s fuera); `Rafagas` avisa y se planta antes de cada ráfaga; `Abanico` con 3 ondas intercaladas; agotamiento desde la fase 2 (3 s).
+
+### Bosque y tutorial no arrancaban (2026-12-24) — corregido, prueba en juego pendiente
+- Causa (error de sintaxis visto en `preview/code1.js`): dos condiciones "variable de escena" en `Combate_Bosses` (cañón de roca, cambio anterior) apuntaban a `Grp_Bosses.…Modo`; el JavaScript de la escena `Game` entera no compilaba.
+- Arreglo: `CompareStrings`. `validar_campos_opcionales.py` detecta ahora este caso.
+
+### Cañón de rocas en movimiento (2026-12-24) — prueba y balance pendientes
+- `BroteGuardian.CanonRoca`: el brazo barre 90° ± 40° (`BarridoBrazo`, `BarridoVel` 2,6; más rápido en fases altas) y dispara por donde apunta; 4 ráfagas cada 0,75 s (antes 3 cada 0,9).

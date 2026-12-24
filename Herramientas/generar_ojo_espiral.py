@@ -4,14 +4,14 @@ import colorsys, os
 from PIL import Image
 GIRO = 150 / 360  # giro de tono
 ORIGEN = {
-    'Idle': ['680 sin título2_20261215161726.png', '680 sin título2_20261215161719.png', '680 sin título2_20261215161712.png', '680 sin título2_20261215161706.png'],
-    'Dead': ['680 sin título2_20261215161804.png', '680 sin título2_20261215161759.png', '680 sin título2_20261215161751.png', '680 sin título2_20261215161747.png', '680 sin título2_20261215161741.png', '680 sin título2_20261215161732.png'],
+    'Idle': ['OjoDelBosque_Idle_01.png', 'OjoDelBosque_Idle_02.png', 'OjoDelBosque_Idle_03.png', 'OjoDelBosque_Idle_04.png'],
+    'Dead': ['OjoDelBosque_Dead_06.png', 'OjoDelBosque_Dead_05.png', 'OjoDelBosque_Dead_04.png', 'OjoDelBosque_Dead_03.png', 'OjoDelBosque_Dead_02.png', 'OjoDelBosque_Dead_01.png'],
 }
 SALIDA = 'assets/sprites/OjoDelBosqueEspiral'
 os.makedirs(SALIDA, exist_ok=True)
 for anim, archivos in ORIGEN.items():
     for i, f in enumerate(archivos):
-        im = Image.open(f).convert('RGBA')
+        im = Image.open('assets/sprites/OjoDelBosque/' + f).convert('RGBA')
         px = im.load()
         for y in range(im.height):
             for x in range(im.width):

@@ -33,6 +33,6 @@ for y in range(N):
 lu.save(OUT_L + "Amb_Luciernaga.png")
 
 # Raiz Dragon: silueta negra a media resolucion (96x311) para cruzar el fondo
-r = Image.open("assets/sprites/RaizDragon/681 sin título_20261215160314.png").convert("RGBA")
+r = Image.open("assets/sprites/RaizDragon/RaizDragon_Idle_01.png").convert("RGBA")
 r = r.resize((r.width // 2, r.height // 2), Image.LANCZOS)
 Image.merge("RGBA", (Image.new("L", r.size, 0),) * 3 + (r.getchannel("A"),)).save(OUT_R + "Amb_Raiz.png")
