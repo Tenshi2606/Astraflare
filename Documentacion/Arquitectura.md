@@ -153,7 +153,7 @@ Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
   - Joystick flotante: `VelocidadMax` 750, `Saturacion` 0.6, `Aceleracion` 24, `Frenado` 30.
 - **Delta del jugador:** `Temporal.Partida.Tiempo.DeltaJugador` = `TimeDelta() × Escala.Estado` (sin hitstop), calculado en `Sistema_EstadosGame` 1.5. Lo usa solo `Jugador_Control` 1 (movimiento y empuje). El resto del gameplay sigue con `Delta`.
 - **Suavizado:** `lerp(v, objetivo, 1 - exp(-k × DeltaJugador))`, igual a cualquier FPS.
-- **Gracia al reanudar:** al volver a Jugando (pausa, mejora, cinemática) `Sistema_EstadosGame` 3 da inmunidad de `ConfigGame.Combate.Jugador.GraciaReanudar` s (Estado 1, con parpadeo), si el jugador estaba en Estado 0.
+- **Gracia al reanudar:** solo al volver de SubidaNivel (mejora de nivel o mesa de cartas; desde 2026-12-24, ni pausa ni cinemática) `Sistema_EstadosGame` 3 da inmunidad de `ConfigGame.Combate.Jugador.GraciaReanudar` s (Estado 1, con parpadeo), si el jugador estaba en Estado 0.
 - **Pausa automática:** listener `visibilitychange` en `Sistema_ReferenciasJs` (`pausaAutoPaso`) → `Temporal.Partida.Flujo.PausaAuto = 1` → entra en la condición Or de la entrada física a Pausa (`Sistema_EstadosGame` 4) y se pone a 0 en el evento siguiente.
 
 ## Patrón para crear un jefe (2026-12-11)
@@ -373,7 +373,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 
 ## Menú de prueba (2026-12-23, TEMPORAL)
-- Se activa y se apaga tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
+- Se activa y se apaga solo con 10 toques en el título del juego (Inicio o Principal; `Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
 - **Quitar:** `Sistema_DebugMenu` y `Sistema_DebugJuego` con sus enlaces, `Escenario.Debug`, los botones con `SiDebug` en `MenuData`, sus textos `Btn_Debug*`, el evento `SiDebug` de `Interfaz_MotorMenus` y el de `Escenario.Debug.Niveles` en `Menu_SelectorMapa`.
 
 ## Racha de experiencia (2026-12-23, prueba en juego pendiente)
@@ -399,3 +399,18 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Cinta:** `Jugador_HabilidadesMejoras` 5.2.4 escribe `Temporal.UI.Tarjetas.Fusion.Sello` ("Fusion", "Fusionable" o vacío) y crea `CartaSello` + `CartaSelloTexto`; `Interfaz_Ventanas` 3.9 los pega al borde de arriba de su carta. Ajustes: `ConfigGame.UI.SubidaNivel.Sello`. Cinta nueva = animación en `CartaSello`, texto `UI_<Id>` y línea en `CINTAS` de `Herramientas/generar_cartas_fusion.py`.
 - **Flechas:** `Menu_SelectorMapa` 1.11.4 crea una `FlechaNivel` (variable `Nodo`) en cada nivel visible y desbloqueado que no tenga ya abierto ninguno de sus `SiguienteDesbloqueo`. No hay que configurar nada al añadir niveles.
 - **Música del Bosque:** `Herramientas/generar_musica_5.py` (sustituye a la v4). Sonidos de esta ronda: `Herramientas/generar_sfx_6.py`.
+
+## Ventana de pausa y resultados (2026-12-23, prueba en juego pendiente)
+- **Pausa:** `Interfaz_Ventanas` 1 ajusta alto y centro de `PausaFondo` a los botones sin `PosManual` del estado (Pausa, Opciones, General, Sonidos o uno nuevo). `ConfigGame.UI.PanelPausa` {Margen, Suavizado}; `MenuData.<Estado>.Layout.PanelArriba` = contenido por encima del primer botón (Sonidos: 458). Límite: no hay desplazamiento; caben unos 8 botones con separación 120.
+- `PausaFondo` usa `Marco_Panel.png` en nueve partes (esquinas fijas).
+- **Resultados:** fondo `Panel_Resultados.png` (720x1280, cajas pintadas, sin texto). Centros de cada texto en `ConfigGame.UI.Resultados`; si se mueve una caja, cambiar también `Herramientas/generar_paneles.py`. El título sale de `Datos.UI.FinPresentacion.Resultados[Tipo]`.
+- **Ventana nueva** (`Temporal.UI.Ventanas.<Id>`): necesita `Preset` = `Datos.UI.Ventanas.Config.<Id>.Preset`. Sin él, GDevelop escribe "Unknown easing identifier: 0".
+
+## Fondos por capas de los menús (2026-12-24, prueba en juego pendiente)
+- `Menu_FondosVivos` + objeto `FondoObjeto` (Menu Principal). Datos: `ConfigGame.UI.FondosVivos.Estados.<MenuEstado>.<Id>`; se crean al entrar en el menú y se borran al salir. Hoy: Habilidades (12) y Mejoras (7).
+- Objeto nuevo = una entrada con todos los campos + animación `<Anim>`; opcionales `<Anim>_Gesto` (al azar cada `EsperaMin`-`EsperaMax` s) y `<Anim>_Toque`. `Bucle` > 0 = capa que se desplaza sin fin (con `Copias` 2). `Sonido`: Objeto, Maquina, Arbol o Gato.
+- Las capas y su posición salen de `Herramientas/generar_fondos_vivos.py`, que lee `Fondo/Tienda.png` y `Fondo/A-Menu de mejoras.png`: ya no se cargan en el juego, pero son el original. No borrarlos.
+
+## Portales de invocación (2026-12-24, prueba en juego pendiente)
+- Primitiva `Invocacion`: S2a elige patrón (sin repetir familia seguida), fija X/lado/altura en `Temporal.Combate.Boss.Invocar` y llama a `Combate_SpawnPatron` con `EsInvocacion` = 2 (solo abre portales); S2b, tras `AvisoPortal` s, lo llama con 1 y la formación sale por esos mismos sitios.
+- `PortalInvocacion`: semilla que sale del jefe, portal en el borde y cierre. Config: `ConfigGame.Combate.Bosses.PortalInvocacion`. Un jefe nuevo con `Invocacion` lo usa sin más; necesita el campo `AvisoPortal`.

@@ -507,3 +507,27 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Variables sin uso borradas:** `Escenario.Mapa.{NodoAncho, UnlockIdx, Panel.ColorFondo}`, `MenuData.Layout`, `Temporal.Generador.Patron.Ocupado`, `Temporal.Combate.Eventos.Recogidas`, `Bosses.Ataques.PiezaDisparo`, `NivelPorMejora.Frenesi`, `Impacto.Presets.Mediano`, proyectil `Seguidora` (y su luz), diálogo `Ejemplo_Menu`, densidades `DensEsporas/DensNiebla/DensPolvo`.
 - **Variables por carpetas:** 241 rutas movidas (lista en Arquitectura, "Variables por carpetas"). Comprobado en el archivo: al deshacer los nombres, los eventos quedan iguales a los de antes salvo los cambios de esta ronda; ninguna ruta sin resolver nueva. El guardado no usa ninguna de ellas.
 - **Eventos sueltos a grupos:** Generador, HUD, DerrotaVictoria, PausaMejoras, Créditos, Tutorial, DebugJuego, Drops, HojasHades.
+
+### Pausa, resultados, consola y comentarios (2026-12-23) — prueba en GDevelop/Android pendiente
+- **"Unknown easing identifier: 0":** causa hallada en el archivo: la ficha del Códice abría su ventana sin preset. Corregido en `Menu_Bestiario`; falta comprobar la consola en el juego.
+- **Resultados:** el texto era negro sobre el panel oscuro y el título decía siempre "Resultados" sin traducir. Ahora texto blanco en cajas y título VICTORIA / GAME OVER.
+- **Pausa:** la ventana se ajusta a sus botones.
+- **Comentarios:** unos 200 que solo repetían el evento, borrados; 17 reescritos (historial, valores de prueba viejos). Los números de evento citados en apuntes anteriores pueden haberse desplazado.
+
+### Resultados centrados, fondos por capas y portales del Brote (2026-12-24) — prueba en GDevelop/Android pendiente
+- **Resultados:** los textos tenían anclaje vertical "center" y los eventos ya restaban media altura: subían media altura de más (comprobado en `getDrawableY` de GDevelop v5.6.250). Los 7 textos usan ahora anclaje superior.
+- **Mejoras:** mismo dibujo separado en estrellas lejanas, cercanas, brillos, constelación con destello y dos estrellas fugaces; neblina tenue añadida en la base.
+- **Habilidades:** parpadean vendedor, planta, gato y caballero; teléfono, tele, armas y figuras reaccionan al toque.
+- **Título:** tiembla al tocarlo (`ConfigGame.UI.Titulo.Temblor`).
+- **Modo de prueba:** un toque en la ventana del fondo de Opciones lo alterna. TEMPORAL, quitar antes de publicar.
+- **Brote Guardián:** Idle con runas en onda y parpadeo, Invocacion con carga de luz, portales que avisan 0,75 s dónde entra cada oleada. Mismos patrones, velocidad y número de oleadas; `MaxVivos` 10 → 12 y `Duracion` 8 → 6 (balance sin probar).
+- Comprobado solo en el archivo: referencias, firmas, textos, recursos, guardado y campos opcionales. En reposo las capas de Habilidades dan la misma imagen que el fondo original.
+
+
+### Modo de prueba solo desde el título (2026-12-24) — prueba en GDevelop/Android pendiente
+- Se alterna con 10 toques en el título. Quitadas la ventana de Opciones y los toques en Créditos. Los botones "XP rápida" y "Ver niveles" y los atajos de teclado no cambian.
+
+
+### Inmunidad abusable al despausar (2026-12-24) — corregido, prueba en GDevelop/Android pendiente
+- Causa: `Sistema_EstadosGame` daba la gracia de 0,8 s en cualquier regreso a Jugando; pausando en bucle se era inmune. Ahora solo si `MenuAnterior` = "SubidaNivel" (incluye la mesa de cartas).
+- Revisado en el archivo: Pausa, Opciones, Sonidos y General congelan el reloj de partida (`Tiempo.Escalas` = 0); las esperas de habilidades usan ese reloj y no se recargan en pausa. Revivir conserva su inmunidad propia.
