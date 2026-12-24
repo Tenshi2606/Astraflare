@@ -531,3 +531,30 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 ### Inmunidad abusable al despausar (2026-12-24) — corregido, prueba en GDevelop/Android pendiente
 - Causa: `Sistema_EstadosGame` daba la gracia de 0,8 s en cualquier regreso a Jugando; pausando en bucle se era inmune. Ahora solo si `MenuAnterior` = "SubidaNivel" (incluye la mesa de cartas).
 - Revisado en el archivo: Pausa, Opciones, Sonidos y General congelan el reloj de partida (`Tiempo.Escalas` = 0); las esperas de habilidades usan ese reloj y no se recargan en pausa. Revivir conserva su inmunidad propia.
+
+### Fondos en movimiento (2026-12-24) — prueba en GDevelop/Android pendiente
+- Opciones: brillo de flores en tres ritmos, motas que suben, reflejo en la ventana y cuatro hojas. Créditos y Universos: estrellas en capas con alguna fugaz.
+- Mapa: estrellas que derivan, planetas y lunas que orbitan, niveles que parpadean; los bloqueados laten más apagados con un anillo punteado que gira.
+- Fondos nuevos de Tenshi para Jugar (`Fondo.png`) y Universos (`Fonfo .png`, en la raíz; no moverlo sin pedirlo) conservados.
+- Comprobado en el archivo, no en el juego. Rendimiento en móvil sin medir (unas 100 estrellas se mueven por fotograma en el mapa).
+
+### Fusiones que se descubren y se recuerdan (2026-12-24) — prueba en GDevelop/Android pendiente
+- Antes las cartas revelaban la receta siempre. Ahora solo cuando ya conseguiste esa fusión alguna vez (vale lo conseguido en partidas guardadas). Detalle en Arquitectura "Pistas de fusión en las cartas".
+- El Códice no cambia: sigue mostrando los ingredientes ya usados de una fusión sin descubrir.
+- Comprobado en el archivo y con una maqueta de las cartas, no en el juego.
+
+### Mapa más vivo, pistas de fusión, hexápteros y botones (2026-12-24) — prueba en GDevelop/Android pendiente
+- Mapa: las estrellas pintadas del fondo titilan en tres ritmos; nodos con arte animado nuevo (los originales siguen en su carpeta). Sin medir en móvil (3 texturas de 720×1500 más).
+- Fusiones: pistas sin revelar la pareja (Hojas de Hades, Explosión Nuclear y Fuego Voraz siempre; el resto si ya llevas el otro ingrediente).
+- Hexápteros: 13 formaciones apretadas separadas un 20 %. Balance sin probar.
+- Botones apilados del mismo ancho; textos de la partida sin corchetes. Textos de Códice, escenarios, diálogos, habilidades y mejoras medidos con la fuente: caben.
+
+### Limpieza y tablero de cartas (2026-12-24) — prueba en GDevelop/Android pendiente
+- `Colectables.DB.TableroCartas.Chance` 20 → 45 (por élite, × Suerte; tope `MaxPorPartida` 3 sin cambiar).
+- Borrado: texturas `Estrella de nivel.png`, `Nivel bloqueado .png`, `Fondo_Espacio.png` y el duplicado `Fondo.png` de la raíz; 6 recursos sin uso; layouts externos vacíos `Menu/Principal`, `Menu/Escenarios`, `Menu/Opciones`; el evento deshabilitado de separación de enemigos y su grupo `Grp_EnemigosSeparables`. `Menu_FondosVivos` queda con los demás menús.
+- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
+
+### Fondo del menú principal animado (2026-12-24) — prueba en GDevelop/Android pendiente
+- `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo en las flores y luciérnagas que cruzan el prado de lado.
+- `MenuData.Principal/Inicio.Luciernagas` = 0 (la capa a pantalla completa ya no se usa en ningún menú; sus eventos siguen en `Menu Principal` 3.5).
+- `Fondo` (animación `Principal`) usa ahora `FondoVivo/Principal_Base.png`; el dibujo original `Fondo/Fondo de menu principal .png` es la fuente de `Herramientas/generar_menu_principal.py` (no borrar).

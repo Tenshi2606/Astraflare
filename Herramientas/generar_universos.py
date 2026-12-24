@@ -23,17 +23,6 @@ def nebulosas(im, colores, n, rmin, rmax):
     capa = capa.filter(ImageFilter.GaussianBlur(rmin * 0.8))
     return Image.alpha_composite(im.convert('RGBA'), capa)
 
-def estrellas(im, n):
-    d = ImageDraw.Draw(im)
-    w, h = im.size
-    for _ in range(n):
-        x, y = random.randint(0, w), random.randint(0, h); a = random.randint(90, 230)
-        d.point((x, y), fill=(255, 250, 235, a))
-    return im
-
-# Fondo de menu (Universos / Jugar) 720x1280
-f = nebulosas(gradiente(720, 1280, (10, 8, 28), (30, 14, 46)), [(120, 60, 200), (40, 90, 200), (220, 90, 140)], 14, 90, 220)
-estrellas(f, 260).save(f'{OUT}/Fondo_Espacio.png')
 # Fondo del mapa del universo 1 (se estira al tamano del mapa: sin estrellas, van como decoracion)
 nebulosas(gradiente(720, 1500, (12, 10, 34), (18, 34, 40)), [(60, 160, 120), (90, 60, 190), (200, 120, 60)], 22, 70, 200).save(f'{OUT}/Fondo_Mundo1.png')
 nebulosas(gradiente(720, 1500, (20, 6, 26), (8, 6, 20)), [(160, 40, 160), (60, 40, 160)], 18, 70, 200).save(f'{OUT}/Fondo_Mundo2.png')

@@ -414,3 +414,19 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Portales de invocación (2026-12-24, prueba en juego pendiente)
 - Primitiva `Invocacion`: S2a elige patrón (sin repetir familia seguida), fija X/lado/altura en `Temporal.Combate.Boss.Invocar` y llama a `Combate_SpawnPatron` con `EsInvocacion` = 2 (solo abre portales); S2b, tras `AvisoPortal` s, lo llama con 1 y la formación sale por esos mismos sitios.
 - `PortalInvocacion`: semilla que sale del jefe, portal en el borde y cierre. Config: `ConfigGame.Combate.Bosses.PortalInvocacion`. Un jefe nuevo con `Invocacion` lo usa sin más; necesita el campo `AvisoPortal`.
+
+## Cielo y fondos en movimiento (2026-12-24, prueba en juego pendiente)
+- `FondosVivos.Estados` se elige ahora por `MenuData.<Estado>.AnimacionFondo` (antes por estado): `Tienda`, `Mejoras`, `Opciones` (vale para Opciones, General y Sonidos), `Universos`, `Creditos`.
+- Mapa: `Datos.Paginas.Config.Movimiento` (deriva de estrellas, órbitas por animación, luna de cada `Planeta`, latido de niveles, anillo de bloqueados). `DecoUniverso.Deco.Tipo`: 1 estrella, 2 órbita, 3 anillo, 4 luna.
+
+## Pistas de fusión en las cartas (2026-12-24, prueba en juego pendiente)
+- "Descubierta" = `Perfil.Progreso.Bestiario[IdFusion] >= 1` (se suma al elegirla; ya se guardaba). No hay variable nueva de guardado.
+- `Jugador_HabilidadesMejoras` 5.1.2.5: sin descubrir, las cartas de los ingredientes no dicen nada; descubierta (y no obtenida en esta partida), ambas muestran cinta "Fusionable", icono de la pareja (apagado si no la llevas) y "Se fusiona con: X (Nv a/b)". La carta de fusión enseña los dos iconos y, si es la primera vez, la cinta `UI_FusionNueva`.
+- Iconos: objeto `CartaFusionIcono` (animación = `Mejoras.DB[Id].Icono`), colocados por `Interfaz_Ventanas` 3.9 según `ConfigGame.UI.SubidaNivel.IconoFusion` {X, Y, Tam, Sep, Z}. Fusión nueva: no requiere nada más.
+
+## Mapa: estrellas, fusiones insinuadas y ancho de botones (2026-12-24, prueba en juego pendiente)
+- Arte del mapa: `Herramientas/generar_mapa_estrellas.py` (nodos animados `Nivel_Estrella_*`, `Nivel_Bloqueado_*` y capas `Deco_Brillo_0..2`, sacadas de las estrellas pintadas de `FondoPagina/Fondo.png`; volver a ejecutarlo si cambia el fondo).
+- Capas: `Datos.Paginas.DB.<Universo>.CapasBrillo` (0 = ninguna) → `DecoUniverso` Tipo 5; ritmo en `Paginas.Config.Movimiento.Brillo`.
+- Fusión sin descubrir: la carta muestra cinta, icono "?" y `UI_FusionPista` (sin nombrar la pareja) en la base si `Fusiones[Id].Pista` = 1, o si ya llevas el otro ingrediente. Fusión nueva: poner `Pista` 0 o 1.
+- Botones: los apilados (sin `PosManual`) miden al menos `Datos.UI.Boton.AnchoColumna`; `Botones[i].AnchoMin` opcional para los colocados a mano.
+- 2026-12-24: estado `Principal` (vale para Principal, Inicio e Intro). Capas generadas por `Herramientas/generar_menu_principal.py`; si cambia el dibujo del menú, volver a ejecutarlo (las cajas de los personajes y el centro de la luna están al principio del script).

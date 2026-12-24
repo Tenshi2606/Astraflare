@@ -8,7 +8,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 
 VIVO = os.path.join(RAIZ, 'FondoVivo')
 BROTE = os.path.join(RAIZ, 'BroteGuardian')
 PORTAL = os.path.join(RAIZ, 'PortalBrote')
-capas = {'Habilidades': {}, 'Mejoras': {}}
+capas = {'Habilidades': {}, 'Mejoras': {}, 'Opciones': {}}
 anims = {}
 
 
@@ -360,6 +360,104 @@ for k in range(9):
     fr.append(im)
 for nombre, caja in {'FugazA': (62, 6, 114, 36), 'FugazB': (30, 150, 82, 180)}.items():
     capa('Mejoras', nombre, caja, {'Fugaz': [vacia], 'Fugaz_Gesto': fr + [vacia]}, ESC_M)
+
+# ---------- Opciones: flores que brillan, motas que suben, reflejo en la ventana y hojas ----------
+ESC_O = (736 / 120, 1312 / 212)
+opc = Image.open(os.path.join(RAIZ, 'Fondo', '480 sin título9_20261215164804.png')).convert('RGB')
+O_ = opc.load()
+OW, OH = opc.size
+flores = []
+libres = {(x, y) for x in range(OW) for y in range(140, OH) if O_[x, y][1] > 185 and O_[x, y][2] > 175 and O_[x, y][0] < 150}
+while libres:
+    pila, g = [min(libres)], []
+    while pila:
+        q = pila.pop()
+        if q in libres:
+            libres.remove(q)
+            g.append(q)
+            pila += [(q[0] + dx, q[1] + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)]
+    flores.append((sum(x for x, _ in g) / len(g), sum(y for _, y in g) / len(g), g))
+flores.sort()
+random.Random(11).shuffle(flores)
+def sumar(p, x, y, color, a):
+    if 0 <= x < OW and 0 <= y < OH and a > p[x, y][3]:
+        p[x, y] = color + (a,)
+for i, nombre in enumerate(('FloresA', 'FloresB', 'FloresC')):
+    im = Image.new('RGBA', (OW, OH))
+    p = im.load()
+    for cx, cy, g in flores[i::3]:
+        for dx in range(-5, 6):
+            for dy in range(-5, 6):
+                d = math.hypot(dx, dy)
+                if d <= 5:
+                    sumar(p, round(cx) + dx, round(cy) + dy, (90, 255, 235), int(95 * (1 - d / 5.5) ** 1.3))
+        for x, y in g:
+            p[x, y] = (205, 255, 248, 210)
+    capa('Opciones', nombre, (0, 0, OW, OH), {nombre: [im]}, ESC_O)
+N = 48
+ALTO = (100, OH)
+def motas(seed):
+    rnd = random.Random(seed)
+    origen = rnd.sample(flores, 11)
+    datos = [(cx, cy, rnd.random(), rnd.uniform(26, 52), rnd.uniform(1.2, 3.2), rnd.random() * 6.28) for cx, cy, _ in origen]
+    fr = []
+    for k in range(N):
+        im = Image.new('RGBA', (OW, ALTO[1] - ALTO[0]))
+        p = im.load()
+        for cx, cy, fase, subida, vaiven, f2 in datos:
+            t = (k / N + fase) % 1
+            x = round(cx + vaiven * math.sin(t * 6.28 + f2))
+            y = round(cy - 2 - t * subida) - ALTO[0]
+            a = int(235 * min(1, t * 5) * (1 - t) ** 0.7)
+            for dx, dy, m in ((0, 0, 1), (1, 0, .3), (-1, 0, .3), (0, 1, .3), (0, -1, .3)):
+                if 0 <= x + dx < im.width and 0 <= y + dy < im.height and a * m > p[x + dx, y + dy][3]:
+                    p[x + dx, y + dy] = (190, 255, 240, int(a * m))
+        fr.append(im)
+    return fr
+for nombre, seed in (('MotasA', 3), ('MotasB', 5)):
+    capa('Opciones', nombre, (0, ALTO[0], OW, ALTO[1]), {nombre: motas(seed)}, ESC_O)
+# Reflejo que cruza los cristales de vez en cuando
+caja = (24, 57, 80, 115)
+crist = [(26, 59, 50, 83), (54, 59, 78, 83), (26, 88, 50, 113), (54, 88, 78, 113)]
+def reflejo(k):
+    im = Image.new('RGBA', (caja[2] - caja[0], caja[3] - caja[1]))
+    for x0, y0, x1, y1 in crist:
+        for x in range(x0, x1):
+            for y in range(y0, y1):
+                d = (x - 24) + (y - 57) * 0.7 - k
+                if 0 <= d < 7 and O_[x, y][2] > O_[x, y][0] + 8:
+                    im.putpixel((x - caja[0], y - caja[1]), (215, 245, 250, 85 if 2 <= d < 5 else 40))
+    return im
+vacio = Image.new('RGBA', (caja[2] - caja[0], caja[3] - caja[1]))
+capa('Opciones', 'Reflejo', caja, {'Reflejo': [vacio], 'Reflejo_Gesto': [reflejo(k) for k in range(0, 100, 7)] + [vacio]}, ESC_O)
+# Unas pocas hojas que caen del arbol
+caja = (30, 30, 120, 170)
+def hojas():
+    rnd = random.Random(9)
+    datos = [(rnd.uniform(62, 105), rnd.uniform(34, 70), i / 4, rnd.uniform(70, 95), rnd.random() * 6.28) for i in range(4)]
+    fr = []
+    for k in range(96):
+        im = Image.new('RGBA', (caja[2] - caja[0], caja[3] - caja[1]))
+        for x0, y0, fase, largo, f2 in datos:
+            t = (k / 96 + fase) % 1
+            x = round(x0 - t * 24 + 5 * math.sin(t * 18.85 + f2)) - caja[0]
+            y = round(y0 + t * largo) - caja[1]
+            a = int(230 * min(1, t * 8) * min(1, (1 - t) * 3))
+            forma = ((0, 0), (1, 0), (1, 1)) if math.sin(t * 37.7 + f2) > 0 else ((0, 1), (1, 1), (1, 0))
+            for i, (dx, dy) in enumerate(forma):
+                if 0 <= x + dx < im.width and 0 <= y + dy < im.height:
+                    im.putpixel((x + dx, y + dy), ((150, 235, 225) if i else (95, 190, 190)) + (a,))
+        fr.append(im)
+    return fr
+capa('Opciones', 'Hojas', caja, {'Hojas': hojas()}, ESC_O)
+
+# ---------- Anillo de los niveles bloqueados ----------
+im = Image.new('RGBA', (48, 48))
+for i in range(12):
+    for j in range(3):
+        a = (i + j * 0.22) / 12 * 6.283
+        im.putpixel((round(23.5 + 21 * math.cos(a)), round(23.5 + 21 * math.sin(a))), (175, 190, 255, 230 - j * 60))
+guardar(os.path.join(RAIZ, 'Universos'), 'Deco_Anillo', im)
 
 # ---------- Brote Guardian ----------
 a = Image.open(os.path.join(BROTE, '663 sin título_20261123203913.png')).convert('RGBA')
