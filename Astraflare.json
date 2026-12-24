@@ -33005,12 +33005,6 @@
               "value": 0
             },
             {
-              "name": "Alternar",
-              "persistentUuid": "a697e441-16b1-4293-bab1-a6e6c971e5e6",
-              "type": "number",
-              "value": 0
-            },
-            {
               "name": "MultXP",
               "persistentUuid": "480871af-3890-44e0-885d-fd9c1b9ca714",
               "type": "number",
@@ -33032,38 +33026,7 @@
               "name": "ToquesMin",
               "persistentUuid": "8cc48f91-50b5-4e82-b023-223fe2ad7e89",
               "type": "number",
-              "value": 7
-            },
-            {
-              "name": "Ventana",
-              "persistentUuid": "635878e3-83b4-4834-b0fb-eaf4d9bbdb8b",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "XMin",
-                  "persistentUuid": "61a823bd-9efa-408b-a2bc-cb4471d226e2",
-                  "type": "number",
-                  "value": 147
-                },
-                {
-                  "name": "XMax",
-                  "persistentUuid": "a7f543fb-778c-41ff-920c-38837df39fa4",
-                  "type": "number",
-                  "value": 491
-                },
-                {
-                  "name": "YMin",
-                  "persistentUuid": "101204c5-16da-40aa-88ab-aeccfb32d82d",
-                  "type": "number",
-                  "value": 353
-                },
-                {
-                  "name": "YMax",
-                  "persistentUuid": "4bfc10e7-9397-42a9-ad76-75dc52655048",
-                  "type": "number",
-                  "value": 712
-                }
-              ]
+              "value": 10
             },
             {
               "name": "XP",
@@ -296892,14 +296855,14 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Menu de prueba. Se activa (y se apaga) tocando la ventana del fondo de Opciones (Debug.Ventana) o ToquesMin veces los textos de Creditos; sus botones salen en Opciones y en la Pausa. TEMPORAL. Quitar: este externo y su enlace, Escenario.Debug, los botones con SiDebug, la rama SiDebug de Interfaz_MotorMenus, la rama Debug de Menu_SelectorMapa y los textos Btn_Debug*. Nada de esto se guarda, salvo los niveles que se desbloquean al activar Ver niveles."
+          "comment": "Menu de prueba. Se activa (y se apaga) tocando ToquesMin veces el titulo del juego (Inicio o Principal); sus botones salen en Opciones y en la Pausa. TEMPORAL. Quitar: este externo y su enlace, Escenario.Debug, los botones con SiDebug, la rama SiDebug de Interfaz_MotorMenus, la rama Debug de Menu_SelectorMapa y los textos Btn_Debug*. Nada de esto se guarda, salvo los niveles que se desbloquean al activar Ver niveles."
         },
         {
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "1) Activar (ventana del fondo de Opciones o Creditos)",
+          "name": "1) Activar (ToquesMin toques en el titulo)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -296908,12 +296871,12 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "StringVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
+                    "Temporal.UI.Titulo.Objetivo",
                     "=",
-                    "\"Creditos\""
+                    "255"
                   ]
                 },
                 {
@@ -296929,7 +296892,7 @@
                     "value": "IsCursorOnObject"
                   },
                   "parameters": [
-                    "TextoCreditos",
+                    "TituloJuego",
                     "",
                     "yes",
                     ""
@@ -296979,9 +296942,41 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Escenario.Debug.Alternar",
+                        "Escenario.Debug.Activo",
                         "=",
-                        "1"
+                        "1 - Escenario.Debug.Activo"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Debug.XP",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Debug.Niveles",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sfx_descubrimiento.wav",
+                        "no",
+                        "Perfil.Audio.SFX",
+                        ""
                       ]
                     }
                   ]
@@ -296993,109 +296988,12 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "StringVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "=",
-                    "\"Opciones\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Transiciones.Estado",
-                    "=",
-                    "\"Reposo\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "HasAnyTouchOrMouseStarted"
-                  },
-                  "parameters": [
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "CursorX(\"\", 0)",
-                    ">=",
-                    "Escenario.Debug.Ventana.XMin"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "CursorX(\"\", 0)",
-                    "<=",
-                    "Escenario.Debug.Ventana.XMax"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "CursorY(\"\", 0)",
-                    ">=",
-                    "Escenario.Debug.Ventana.YMin"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                  },
-                  "parameters": [
-                    "CursorY(\"\", 0)",
-                    "<=",
-                    "Escenario.Debug.Ventana.YMax"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "IsCursorOnObject",
-                    "inverted": true
-                  },
-                  "parameters": [
-                    "BotonFondo",
-                    "",
-                    "",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.Alternar",
-                    "=",
-                    "1"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
+                    "Temporal.UI.Titulo.Objetivo",
                     "!=",
-                    "\"Creditos\""
+                    "255"
                   ]
                 },
                 {
@@ -297118,85 +297016,6 @@
                     "Escenario.Debug.Toques",
                     "=",
                     "0"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.Alternar",
-                    "=",
-                    "1"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.Alternar",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.Activo",
-                    "=",
-                    "1 - Escenario.Debug.Activo"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.XP",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Escenario.Debug.Niveles",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlaySound"
-                  },
-                  "parameters": [
-                    "",
-                    "sfx_descubrimiento.wav",
-                    "no",
-                    "Perfil.Audio.SFX",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetStringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.UI.Menu.EstadoUI",
-                    "=",
-                    "\"\""
                   ]
                 }
               ]

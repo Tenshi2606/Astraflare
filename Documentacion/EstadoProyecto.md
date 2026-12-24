@@ -522,3 +522,7 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Modo de prueba:** un toque en la ventana del fondo de Opciones lo alterna. TEMPORAL, quitar antes de publicar.
 - **Brote Guardián:** Idle con runas en onda y parpadeo, Invocacion con carga de luz, portales que avisan 0,75 s dónde entra cada oleada. Mismos patrones, velocidad y número de oleadas; `MaxVivos` 10 → 12 y `Duracion` 8 → 6 (balance sin probar).
 - Comprobado solo en el archivo: referencias, firmas, textos, recursos, guardado y campos opcionales. En reposo las capas de Habilidades dan la misma imagen que el fondo original.
+
+
+### Modo de prueba solo desde el título (2026-12-24) — prueba en GDevelop/Android pendiente
+- Se alterna con 10 toques en el título. Quitadas la ventana de Opciones y los toques en Créditos. Los botones "XP rápida" y "Ver niveles" y los atajos de teclado no cambian.

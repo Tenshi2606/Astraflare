@@ -373,7 +373,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 
 ## Menú de prueba (2026-12-23, TEMPORAL)
-- Se activa y se apaga con un toque en la ventana dibujada en el fondo de Opciones (`Escenario.Debug.Ventana`, los botones tienen prioridad) o tocando 7 veces los textos de Créditos (`Escenario.Debug.ToquesMin`); ambos ponen `Escenario.Debug.Alternar` = 1. No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
+- Se activa y se apaga solo con 10 toques en el título del juego (Inicio o Principal; `Escenario.Debug.ToquesMin`). No se guarda. Opciones: "XP rápida" (`MultXP`) y "Ver niveles" (enseña y desbloquea solo los niveles con `Prueba` = 1, hoy `Test`; **el desbloqueo sí queda en el guardado**). Pausa: "+1 nivel", "+1 oleada", "Al jefe".
 - **Quitar:** `Sistema_DebugMenu` y `Sistema_DebugJuego` con sus enlaces, `Escenario.Debug`, los botones con `SiDebug` en `MenuData`, sus textos `Btn_Debug*`, el evento `SiDebug` de `Interfaz_MotorMenus` y el de `Escenario.Debug.Niveles` en `Menu_SelectorMapa`.
 
 ## Racha de experiencia (2026-12-23, prueba en juego pendiente)
