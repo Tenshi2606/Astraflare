@@ -563,3 +563,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Imágenes con nombres tipo "sin título", números o espacios → `<Objeto>_<Animacion>_<nn>.png`; sueltos de `assets/` y la raíz movidos a subcarpetas. Tabla: `Documentacion/Renombrado_2026-12-24.md`. Los apuntes anteriores citan nombres viejos.
 - `FondosVivos.Estados.Universos`: tres capas `Esquirlas*` (arte `Fondo/Objetos_Flotando.png`, `Herramientas/generar_flotantes.py`).
 - Generadores que ya no corrían antes del renombrado y siguen sin poder ejecutarse: `generar_sprites_ambiente.py` (pide `Dash5/7.png`, no existen), `generar_vista_bosque.py` (usa `Dash5.png`). No afectan al juego.
+
+### Ayuda a la build y ritmo de los jefes (2026-12-24) — balance sin probar en el juego
+- **Fusiones:** los ingredientes de la build pesan más según su nivel y las ofertas seguidas sin salir (`Mejoras.AyudaFusion`). Simulado con los datos reales (siempre se elige el ingrediente si sale): la mediana de subidas hasta fusionar baja entre un 20 % y un 56 % según la fusión (p. ej. Jauría Astral 34 → 17, Hojas del Tártaro 21 → 16). Al fusionar: cura del 30 % de la vida máxima y el efecto de Sobrecarga.
+- **Brote Guardián:** cañón de roca en 3 direcciones fijas; `Roca` se rompe a 0,5 s (antes 0,85) en 5 fragmentos (antes 6); en `BarridoBrazos` el brazo de rocas dispara más lento; oleadas de espinas intercaladas; lluvia de 8 hojas; se recoloca al descansar; se agota 2 s tras 6 ataques en fase 3 (antes nunca).
+- **Tronco Aeronáutico:** `Barrido` avisa 0,6 s y vuelve antes (0,9 s fuera); `Rafagas` avisa y se planta antes de cada ráfaga; `Abanico` con 3 ondas intercaladas; agotamiento desde la fase 2 (3 s).

@@ -430,3 +430,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Fusión sin descubrir: la carta muestra cinta, icono "?" y `UI_FusionPista` (sin nombrar la pareja) en la base si `Fusiones[Id].Pista` = 1, o si ya llevas el otro ingrediente. Fusión nueva: poner `Pista` 0 o 1.
 - Botones: los apilados (sin `PosManual`) miden al menos `Datos.UI.Boton.AnchoColumna`; `Botones[i].AnchoMin` opcional para los colocados a mano.
 - 2026-12-24: estado `Principal` (vale para Principal, Inicio e Intro). Capas generadas por `Herramientas/generar_menu_principal.py`; si cambia el dibujo del menú, volver a ejecutarlo (las cajas de los personajes y el centro de la luna están al principio del script).
+
+## Peso de fusiones y campos de ataque nuevos (2026-12-24, prueba en juego pendiente)
+- `ConfigGame.Combate.Mejoras.AyudaFusion` {PorNivel, PorEspera, EsperaMax, PremioCura}: `Jugador_HabilidadesMejoras` 4.4.12 suma al peso de Base y Catalizador (niveles de la pareja × PorNivel + `Temporal.Jugador.Mejoras.Espera[Id]` × PorEspera). El catalizador solo recibe ayuda si ya llevas la base sin fusionar. Fusión nueva: nada que añadir.
+- Primitiva `Disparo`: `AnguloBase` obligatorio (0 con Modo "Apuntado"/"Predictivo"; con "Fijo", el ángulo central: 90 = abajo, y el brazo se queda ahí).
+- `Barrido`: `Aviso`, `Retroceso`. `Rafagas`: `AvisoRafaga`, `Fijado` (s que se planta antes de disparar). `Abanico`: `DesvioOnda` (grados entre ondas). `BarridoBrazos`: `RetardoRoca`.
