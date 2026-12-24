@@ -575,3 +575,6 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 
 ### Cañón de rocas en movimiento (2026-12-24) — prueba y balance pendientes
 - `BroteGuardian.CanonRoca`: el brazo barre 90° ± 40° (`BarridoBrazo`, `BarridoVel` 2,6; más rápido en fases altas) y dispara por donde apunta; 4 ráfagas cada 0,75 s (antes 3 cada 0,9).
+
+### Tronco Aeronáutico más dinámico (2026-12-24) — prueba y balance pendientes
+- `Abanico`: 5 ondas en zigzag (cada 0,45 s, cono 80) y el cañón grande gira en cada una. `Circulos`: la segunda vuelta gira al revés. `Embestida`: la segunda caída gira la onda medio hueco. `Rafagas`: 4 descargas. `Barrido` y pausas más cortas, recolocación más rápida. Sin cambios de vida ni daño.

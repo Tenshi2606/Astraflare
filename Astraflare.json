@@ -147933,13 +147933,13 @@
                           "name": "Cono",
                           "persistentUuid": "2ac952be-31e7-48ca-ac90-71d318d7e2f4",
                           "type": "number",
-                          "value": 60
+                          "value": 80
                         },
                         {
                           "name": "DesvioOnda",
                           "persistentUuid": "58c3ad78-f45e-4480-a30b-ce3390eb4e2a",
                           "type": "number",
-                          "value": 7.5
+                          "value": 5
                         },
                         {
                           "name": "EsperaFin",
@@ -147957,13 +147957,13 @@
                           "name": "IntervaloOnda",
                           "persistentUuid": "f566cd02-a185-4c53-8a8a-e1e671e08549",
                           "type": "number",
-                          "value": 0.7
+                          "value": 0.45
                         },
                         {
                           "name": "Ondas",
                           "persistentUuid": "90f4e27a-9a7c-4a2c-a113-7d1b158c5547",
                           "type": "number",
-                          "value": 3
+                          "value": 5
                         },
                         {
                           "name": "PausaPasivo",
@@ -148063,7 +148063,7 @@
                           "name": "Cadencia",
                           "persistentUuid": "fdeb7cf1-82b0-4528-9e9d-dfb3fa0c7993",
                           "type": "number",
-                          "value": 0.8
+                          "value": 0.65
                         },
                         {
                           "name": "Cantidad",
@@ -148641,7 +148641,7 @@
                       "name": "Pausa",
                       "persistentUuid": "2ce002c0-a54c-46c3-bf31-f22f645e58ca",
                       "type": "number",
-                      "value": 1.5
+                      "value": 1.1
                     },
                     {
                       "folded": true,
@@ -148731,7 +148731,7 @@
                           "name": "Pausa",
                           "persistentUuid": "fb592fb9-297b-41d1-8df0-a086f305becb",
                           "type": "number",
-                          "value": 0.5
+                          "value": 0.45
                         },
                         {
                           "name": "PausaPasivo",
@@ -148755,7 +148755,7 @@
                           "name": "Rafagas",
                           "persistentUuid": "96926605-8811-4af2-9841-24202528b1a2",
                           "type": "number",
-                          "value": 3
+                          "value": 4
                         },
                         {
                           "name": "Recuperacion",
@@ -149084,7 +149084,7 @@
                       "name": "LateralVel",
                       "persistentUuid": "f8550964-51b3-4688-8115-e9f0b63276d6",
                       "type": "number",
-                      "value": 260
+                      "value": 330
                     },
                     {
                       "name": "LateralXMin",
@@ -234361,7 +234361,7 @@
                                 "Grp_Bosses",
                                 "Stats.IA.Control.AnguloCirculo",
                                 "+",
-                                "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].VelocidadAngular * Temporal.Combate.Boss.Estado.Escala * Temporal.Combate.Tiempo.Delta"
+                                "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].VelocidadAngular * Temporal.Combate.Boss.Estado.Escala * Temporal.Combate.Tiempo.Delta * (1 - 2 * mod(floor((Grp_Bosses.Stats.IA.Control.Contador + 25) / 360), 2))"
                               ]
                             },
                             {
@@ -235132,7 +235132,17 @@
                               "parameters": [
                                 "Temporal.Combate.Boss.Slots[Temporal.Combate.Boss.Estado.Pieza.Slot].Angulo",
                                 "=",
-                                "Grp_Bosses.Stats.IA.Control.AnguloFijo + (Grp_Bosses.Stats.IA.Control.Contador - (Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].Ondas + 1) / 2) * Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].DesvioOnda"
+                                "Grp_Bosses.Stats.IA.Control.AnguloFijo + (1 - 2 * mod(Grp_Bosses.Stats.IA.Control.Contador, 2)) * Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].DesvioOnda"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Slots[Temporal.Combate.Boss.Estado.Pieza.Slot].PosturaAngulo",
+                                "=",
+                                "Temporal.Combate.Boss.Slots[Temporal.Combate.Boss.Estado.Pieza.Slot].Angulo"
                               ]
                             },
                             {
@@ -235906,7 +235916,7 @@
                                   "parameters": [
                                     "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Angulo",
                                     "=",
-                                    "90"
+                                    "90 + Grp_Bosses.Stats.IA.Control.Contador * 180 / max(1, Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].Cantidad + Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].CantidadPorFase * max(0, Grp_Bosses.Stats.Salud.FaseActual - Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].FaseMin))"
                                   ]
                                 },
                                 {
