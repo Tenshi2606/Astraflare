@@ -283,7 +283,7 @@ guardar(VIVO, 'Tienda_Base', base)
 
 # ---------- Mejoras ----------
 ESC_M = (736 / 120, 1312 / 212)
-mej = Image.open(os.path.join(RAIZ, 'Fondo', 'A-Menu de mejoras.png')).convert('RGB')
+mej = Image.open(os.path.join(RAIZ, 'Fondo', 'Fondo_Mejoras_original.png')).convert('RGB')
 M = mej.load()
 W, H = mej.size
 NOCHE = (4, 11, 32)
@@ -363,7 +363,7 @@ for nombre, caja in {'FugazA': (62, 6, 114, 36), 'FugazB': (30, 150, 82, 180)}.i
 
 # ---------- Opciones: flores que brillan, motas que suben, reflejo en la ventana y hojas ----------
 ESC_O = (736 / 120, 1312 / 212)
-opc = Image.open(os.path.join(RAIZ, 'Fondo', '480 sin título9_20261215164804.png')).convert('RGB')
+opc = Image.open(os.path.join(RAIZ, 'Fondo', 'Fondo_Opciones_01.png')).convert('RGB')
 O_ = opc.load()
 OW, OH = opc.size
 flores = []
@@ -460,8 +460,8 @@ for i in range(12):
 guardar(os.path.join(RAIZ, 'Universos'), 'Deco_Anillo', im)
 
 # ---------- Brote Guardian ----------
-a = Image.open(os.path.join(BROTE, '663 sin título_20261123203913.png')).convert('RGBA')
-b = Image.open(os.path.join(BROTE, '663 sin título_20261123204035.png')).convert('RGBA')
+a = Image.open(os.path.join(BROTE, 'BroteGuardian_Reposo_01.png')).convert('RGBA')
+b = Image.open(os.path.join(BROTE, 'BroteGuardian_Reposo_02.png')).convert('RGBA')
 A = a.load()
 runas = [(x, y) for y in range(80, 185) for x in range(40, 150) if A[x, y][1] > 220 and A[x, y][0] < 190 and A[x, y][2] < 60 and A[x, y][3] > 200]
 ojo = {}

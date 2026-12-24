@@ -1,17 +1,17 @@
 # Hexaptero_Zafiro: recolorea los sprites del Hexaptero_Esmeralda (verdes -> zafiro; fuego y blancos se conservan).
-# Uso: python Herramientas/generar_hexaptero_zafiro.py [carpeta con los PNG originales; por defecto la raiz del proyecto]
+# Uso: python Herramientas/generar_hexaptero_zafiro.py [carpeta con los PNG originales; por defecto Hexaptero_Esmeralda]
 import colorsys, os, sys
 from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-ORIGEN = sys.argv[1] if len(sys.argv) > 1 else RAIZ
+ORIGEN = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, 'assets', 'sprites', 'Hexaptero_Esmeralda')
 OUT = os.path.join(RAIZ, 'assets', 'sprites', 'Hexaptero_Zafiro')
-SPRITES = {'Idle': ['116', '120', '124'], 'Dead': ['130', '137', '145', '150', '156']}
+SPRITES = {'Idle': 3, 'Dead': 5}
 
 os.makedirs(OUT, exist_ok=True)
-for anim, ids in SPRITES.items():
-    for n, i in enumerate(ids):
-        im = Image.open(os.path.join(ORIGEN, f'503 sin título_20261206173{i}.png')).convert('RGBA')
+for anim, total in SPRITES.items():
+    for n in range(total):
+        im = Image.open(os.path.join(ORIGEN, f'Hexaptero_Esmeralda_{anim}_{n + 1:02d}.png')).convert('RGBA')
         px = im.load()
         for y in range(im.height):
             for x in range(im.width):

@@ -552,9 +552,14 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 ### Limpieza y tablero de cartas (2026-12-24) — prueba en GDevelop/Android pendiente
 - `Colectables.DB.TableroCartas.Chance` 20 → 45 (por élite, × Suerte; tope `MaxPorPartida` 3 sin cambiar).
 - Borrado: texturas `Estrella de nivel.png`, `Nivel bloqueado .png`, `Fondo_Espacio.png` y el duplicado `Fondo.png` de la raíz; 6 recursos sin uso; layouts externos vacíos `Menu/Principal`, `Menu/Escenarios`, `Menu/Opciones`; el evento deshabilitado de separación de enemigos y su grupo `Grp_EnemigosSeparables`. `Menu_FondosVivos` queda con los demás menús.
-- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `Hoja de  Tártaro .png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
+- Se conservan a propósito: `voz_*.wav` (el juego arma el nombre por vocal), imágenes que usan los generadores (`Tienda.png`, `A-Menu de mejoras.png`, `663 sin título*`, `HojaHades_Tartaro_original.png`), plantillas (`Boss_Plantilla`, `Enemigo_Plantilla`) y los eventos sin acciones que preceden a un "Si no".
 
 ### Fondo del menú principal animado (2026-12-24) — prueba en GDevelop/Android pendiente
 - `FondosVivos.Estados.Principal`: estrellas en tres ritmos, halo de luna, respiración de los dos personajes (píxeles enteros), brillo en las flores y luciérnagas que cruzan el prado de lado.
 - `MenuData.Principal/Inicio.Luciernagas` = 0 (la capa a pantalla completa ya no se usa en ningún menú; sus eventos siguen en `Menu Principal` 3.5).
 - `Fondo` (animación `Principal`) usa ahora `FondoVivo/Principal_Base.png`; el dibujo original `Fondo/Fondo de menu principal .png` es la fuente de `Herramientas/generar_menu_principal.py` (no borrar).
+
+### Renombrado, orden y objetos flotando (2026-12-24) — prueba en GDevelop/Android pendiente
+- Imágenes con nombres tipo "sin título", números o espacios → `<Objeto>_<Animacion>_<nn>.png`; sueltos de `assets/` y la raíz movidos a subcarpetas. Tabla: `Documentacion/Renombrado_2026-12-24.md`. Los apuntes anteriores citan nombres viejos.
+- `FondosVivos.Estados.Universos`: tres capas `Esquirlas*` (arte `Fondo/Objetos_Flotando.png`, `Herramientas/generar_flotantes.py`).
+- Generadores que ya no corrían antes del renombrado y siguen sin poder ejecutarse: `generar_sprites_ambiente.py` (pide `Dash5/7.png`, no existen), `generar_vista_bosque.py` (usa `Dash5.png`). No afectan al juego.
