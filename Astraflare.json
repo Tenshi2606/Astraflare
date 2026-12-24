@@ -230611,7 +230611,7 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "StringVariable"
+                                    "value": "BuiltinCommonInstructions::CompareStrings"
                                   },
                                   "parameters": [
                                     "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].Modo",
@@ -230973,7 +230973,7 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "StringVariable"
+                                    "value": "BuiltinCommonInstructions::CompareStrings"
                                   },
                                   "parameters": [
                                     "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].Modo",
