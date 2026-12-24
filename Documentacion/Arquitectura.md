@@ -418,3 +418,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Cielo y fondos en movimiento (2026-12-24, prueba en juego pendiente)
 - `FondosVivos.Estados` se elige ahora por `MenuData.<Estado>.AnimacionFondo` (antes por estado): `Tienda`, `Mejoras`, `Opciones` (vale para Opciones, General y Sonidos), `Universos`, `Creditos`.
 - Mapa: `Datos.Paginas.Config.Movimiento` (deriva de estrellas, órbitas por animación, luna de cada `Planeta`, latido de niveles, anillo de bloqueados). `DecoUniverso.Deco.Tipo`: 1 estrella, 2 órbita, 3 anillo, 4 luna.
+
+## Pistas de fusión en las cartas (2026-12-24, prueba en juego pendiente)
+- "Descubierta" = `Perfil.Progreso.Bestiario[IdFusion] >= 1` (se suma al elegirla; ya se guardaba). No hay variable nueva de guardado.
+- `Jugador_HabilidadesMejoras` 5.1.2.5: sin descubrir, las cartas de los ingredientes no dicen nada; descubierta (y no obtenida en esta partida), ambas muestran cinta "Fusionable", icono de la pareja (apagado si no la llevas) y "Se fusiona con: X (Nv a/b)". La carta de fusión enseña los dos iconos y, si es la primera vez, la cinta `UI_FusionNueva`.
+- Iconos: objeto `CartaFusionIcono` (animación = `Mejoras.DB[Id].Icono`), colocados por `Interfaz_Ventanas` 3.9 según `ConfigGame.UI.SubidaNivel.IconoFusion` {X, Y, Tam, Sep, Z}. Fusión nueva: no requiere nada más.

@@ -537,3 +537,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Mapa: estrellas que derivan, planetas y lunas que orbitan, niveles que parpadean; los bloqueados laten más apagados con un anillo punteado que gira.
 - Fondos nuevos de Tenshi para Jugar (`Fondo.png`) y Universos (`Fonfo .png`, en la raíz; no moverlo sin pedirlo) conservados.
 - Comprobado en el archivo, no en el juego. Rendimiento en móvil sin medir (unas 100 estrellas se mueven por fotograma en el mapa).
+
+### Fusiones que se descubren y se recuerdan (2026-12-24) — prueba en GDevelop/Android pendiente
+- Antes las cartas revelaban la receta siempre. Ahora solo cuando ya conseguiste esa fusión alguna vez (vale lo conseguido en partidas guardadas). Detalle en Arquitectura "Pistas de fusión en las cartas".
+- El Códice no cambia: sigue mostrando los ingredientes ya usados de una fusión sin descubrir.
+- Comprobado en el archivo y con una maqueta de las cartas, no en el juego.

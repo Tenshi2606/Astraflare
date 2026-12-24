@@ -37862,6 +37862,12 @@
               "value": "FUSIBLE"
             },
             {
+              "name": "UI_FusionNueva",
+              "persistentUuid": "ce0df957-08db-4b4a-abab-89292cf06a65",
+              "type": "string",
+              "value": "NEW FUSION"
+            },
+            {
               "name": "UI_GameOver",
               "persistentUuid": "57bb5bd3-a082-483f-b3f8-735e3012da13",
               "type": "string",
@@ -40084,6 +40090,12 @@
               "value": "FUSIONABLE"
             },
             {
+              "name": "UI_FusionNueva",
+              "persistentUuid": "b6c518db-1818-465e-9854-8a67c9b746fe",
+              "type": "string",
+              "value": "NUEVA FUSIÓN"
+            },
+            {
               "name": "UI_GameOver",
               "persistentUuid": "8aa67a11-546c-4da7-9d57-a1134e7d84ff",
               "type": "string",
@@ -42304,6 +42316,12 @@
               "persistentUuid": "d761c3da-567f-4048-b617-a9b481009b13",
               "type": "string",
               "value": "FUNDÍVEL"
+            },
+            {
+              "name": "UI_FusionNueva",
+              "persistentUuid": "fa1d368c-ccb7-4858-b967-5f81b69d8c96",
+              "type": "string",
+              "value": "NOVA FUSÃO"
             },
             {
               "name": "UI_GameOver",
@@ -109313,6 +109331,43 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "IconoFusion",
+                      "persistentUuid": "86578659-e603-4249-b81a-3ab061e77112",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "X",
+                          "persistentUuid": "723b13ed-1530-4105-bba7-fed8aef1988d",
+                          "type": "number",
+                          "value": 66
+                        },
+                        {
+                          "name": "Y",
+                          "persistentUuid": "e9e2adeb-789c-444e-a7b7-367268e36b4e",
+                          "type": "number",
+                          "value": 52
+                        },
+                        {
+                          "name": "Tam",
+                          "persistentUuid": "587db73d-2210-4b1f-a189-2b01c325496b",
+                          "type": "number",
+                          "value": 46
+                        },
+                        {
+                          "name": "Sep",
+                          "persistentUuid": "bc4ebb6b-bcbc-4e74-af94-117b3b52eef3",
+                          "type": "number",
+                          "value": 50
+                        },
+                        {
+                          "name": "Z",
+                          "persistentUuid": "32eeb647-3362-4bcc-b444-f4fa61e137da",
+                          "type": "number",
+                          "value": 27
+                        }
+                      ]
                     }
                   ]
                 },
@@ -119871,6 +119926,18 @@
                               "persistentUuid": "3865e6b5-8fac-4f63-b2d1-d606d355a2f4",
                               "type": "string",
                               "value": ""
+                            },
+                            {
+                              "name": "NivelBase",
+                              "persistentUuid": "3a07483f-98ce-495b-81ff-ba9b116703bb",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "NivelCatalizador",
+                              "persistentUuid": "3877506e-216b-4061-9630-175cf33ed86d",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -119879,6 +119946,18 @@
                           "persistentUuid": "8af9f04a-572b-47df-8b1a-a88f55f07d9a",
                           "type": "string",
                           "value": ""
+                        },
+                        {
+                          "name": "Iconos",
+                          "persistentUuid": "3f8aab4e-6e2c-47b7-a0ef-70e5d4c10489",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Nueva",
+                          "persistentUuid": "68533a25-9deb-4406-847c-226b84170374",
+                          "type": "number",
+                          "value": 0
                         }
                       ]
                     },
@@ -164427,6 +164506,931 @@
           ]
         },
         {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "CartaFusionIcono",
+          "persistentUuid": "201cd1a8-8697-477f-a871-e360e0d26a1b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Indice",
+              "persistentUuid": "6359f3cf-624c-4e36-b180-7d983c90c9d1",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Pos",
+              "persistentUuid": "8f38cae8-0b2e-413c-9a96-319b9ec4c26c",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Generico",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Generico.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AdaptacionBiologica",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AdaptacionBiologica.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AtraccionGravitatoria",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AtraccionGravitatoria.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Cadencia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Cadencia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CazadorAdaptativo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CazadorAdaptativo.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CosechaGuerra",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CosechaGuerra.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "DispersionNuclear",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_DispersionNuclear.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "DetonadorAbisal",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_DetonadorAbisal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "EsferasIgneas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_EsferasIgneas.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ExplosionNuclear",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_ExplosionNuclear.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "FuegoVoraz",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_FuegoVoraz.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HojasHades",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_HojasHades.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "InstintoSupervivencia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_InstintoSupervivencia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "NucleoReforzado",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_NucleoReforzado.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "PerforacionInfernal",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_PerforacionInfernal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "PlagaInfernal",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_PlagaInfernal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ReaccionCadena",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_ReaccionCadena.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Resonancia",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Resonancia.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "SalvaPrismatica",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_SalvaPrismatica.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "VenganzaIgnea",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_VenganzaIgnea.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "EsferaFuego",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Explosión .png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lanzallamas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Lansallamas1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AgujeroNegro",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AgujeroNegro.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "AuroraPrismatica",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_AuroraPrismatica.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "FestinPlaga",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_FestinPlaga.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "FisionCadena",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_FisionCadena.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "InfiernoEterno",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_InfiernoEterno.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "JauriaAstral",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_JauriaAstral.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "SolesRadiactivos",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_SolesRadiactivos.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Supernova",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_Supernova.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "HojasTartaro",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_HojasTartaro.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 48,
+                        "y": 48
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "assetStoreId": "",
           "bold": false,
           "italic": false,
@@ -165520,6 +166524,9 @@
                   },
                   {
                     "objectName": "CartaSello"
+                  },
+                  {
+                    "objectName": "CartaFusionIcono"
                   },
                   {
                     "objectName": "CartaSelloTexto"
@@ -206893,6 +207900,15 @@
                             "CartaSelloTexto",
                             ""
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "Delete"
+                          },
+                          "parameters": [
+                            "CartaFusionIcono",
+                            ""
+                          ]
                         }
                       ]
                     },
@@ -206927,6 +207943,26 @@
                                 "Temporal.UI.Tarjetas.Fusion.Sello",
                                 "=",
                                 "\"\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Nueva",
+                                "=",
+                                "0"
                               ]
                             }
                           ]
@@ -207448,7 +208484,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Fusion (receta Base + Catalizador) o base de una fusion que aun falta: Temporal.UI.Tarjetas.Fusion.Sello = \"Fusion\" / \"Fusionable\". Pone la cinta CartaSello (animacion) con el texto Textos.UI_<Sello>."
+                          "comment": "Cinta y pistas de fusion. Carta de fusion: cinta \"Fusion\" (\"Nueva fusion\" si nunca se consiguio) e iconos de sus dos ingredientes. Ingredientes: solo si la fusion ya se consiguio alguna vez (Perfil.Progreso.Bestiario[Id] >= 1) muestran cinta \"Fusionable\", icono de la pareja y su nivel."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -207561,6 +208597,301 @@
                           ]
                         },
                         {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Categoria",
+                                "=",
+                                "\"Fusion\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "VariableChildExists2"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Mejoras.Fusiones",
+                                "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Receta.Base",
+                                "=",
+                                "VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Base)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Receta.Catalizador",
+                                "=",
+                                "VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Catalizador)"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "CartaFusionIcono",
+                                    "-500",
+                                    "-500",
+                                    "\"UI\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Animation",
+                                    "=",
+                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)].Icono)"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetZOrder"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "=",
+                                    "ConfigGame.UI.SubidaNivel.IconoFusion.Z"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Opacity",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Indice",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Pos",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                    "+",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
+                                        "=",
+                                        "0"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "ChangeColor"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "\"105;105;105\""
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "CartaFusionIcono",
+                                    "-500",
+                                    "-500",
+                                    "\"UI\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Animation",
+                                    "=",
+                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)].Icono)"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetZOrder"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "=",
+                                    "ConfigGame.UI.SubidaNivel.IconoFusion.Z"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Opacity",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Indice",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "CartaFusionIcono",
+                                    "Pos",
+                                    "=",
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                    "+",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)]",
+                                        "=",
+                                        "0"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "ChangeColor"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "\"105;105;105\""
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)]",
+                                    "<",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Nueva",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
                           "type": "BuiltinCommonInstructions::ForEachChildVariable",
                           "iterableVariableName": "ConfigGame.Combate.Mejoras.Fusiones",
                           "valueIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Receta",
@@ -207568,6 +208899,19 @@
                           "conditions": [],
                           "actions": [],
                           "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "Pista solo de fusiones ya conseguidas y que aun no tienes en esta partida: cada ingrediente nombra a su pareja, con nivel actual/necesario (icono apagado si no la llevas).",
+                              "comment2": ""
+                            },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
@@ -207579,6 +208923,16 @@
                                     "Temporal.UI.Tarjetas.Fusion.Receta.Base",
                                     "=",
                                     "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    ">=",
+                                    "1"
                                   ]
                                 },
                                 {
@@ -207603,65 +208957,145 @@
                                     "\"Fusionable\""
                                   ]
                                 }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Comment",
-                              "color": {
-                                "b": 109,
-                                "g": 230,
-                                "r": 255,
-                                "textB": 0,
-                                "textG": 0,
-                                "textR": 0
-                              },
-                              "comment": "Receta visible: la base nombra su catalizador; el catalizador nombra la base solo si el jugador ya la tiene."
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "StringVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.UI.Tarjetas.Fusion.Receta.Base",
-                                    "=",
-                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "NumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
-                                    "=",
-                                    "0"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "CartaEvolucion",
-                                    "Indice",
-                                    "=",
-                                    "Temporal.UI.Tarjetas.Slots.Idx"
-                                  ]
-                                }
                               ],
-                              "actions": [
+                              "events": [
                                 {
-                                  "type": {
-                                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                                  },
-                                  "parameters": [
-                                    "CartaEvolucion",
-                                    "Text",
-                                    "+",
-                                    "NewLine() + Textos.Activo.UI_FusionCon + \" \" + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador) + \"_Nombre\"]"
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaEvolucion",
+                                        "Indice",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Slots.Idx"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "CartaEvolucion",
+                                        "Text",
+                                        "+",
+                                        "NewLine() + Textos.Activo.UI_FusionCon + \" \" + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador) + \"_Nombre\"] + \" (\" + Textos.Activo.UI_NivelAbrev + \" \" + ToString(Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)])) + \"/\" + ToString(Variable(Temporal.UI.Tarjetas.Fusion.Receta.NivelCatalizador)) + \")\""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "Create"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "CartaFusionIcono",
+                                        "-500",
+                                        "-500",
+                                        "\"UI\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Animation",
+                                        "=",
+                                        "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)].Icono)"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetZOrder"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "=",
+                                        "ConfigGame.UI.SubidaNivel.IconoFusion.Z"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Opacity",
+                                        "=",
+                                        "0"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Indice",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Slots.Idx"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Pos",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Fusion.Iconos"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                        "+",
+                                        "1"
+                                      ]
+                                    }
+                                  ],
+                                  "events": [
+                                    {
+                                      "type": "BuiltinCommonInstructions::Standard",
+                                      "conditions": [
+                                        {
+                                          "type": {
+                                            "value": "NumberVariable"
+                                          },
+                                          "parameters": [
+                                            "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)]",
+                                            "=",
+                                            "0"
+                                          ]
+                                        }
+                                      ],
+                                      "actions": [
+                                        {
+                                          "type": {
+                                            "value": "ChangeColor"
+                                          },
+                                          "parameters": [
+                                            "CartaFusionIcono",
+                                            "\"105;105;105\""
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 }
                               ]
@@ -207684,9 +209118,9 @@
                                     "value": "NumberVariable"
                                   },
                                   "parameters": [
-                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
-                                    "=",
-                                    "0"
+                                    "Perfil.Progreso.Bestiario[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                                    ">=",
+                                    "1"
                                   ]
                                 },
                                 {
@@ -207694,33 +209128,162 @@
                                     "value": "NumberVariable"
                                   },
                                   "parameters": [
-                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
-                                    ">",
-                                    "0"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "CartaEvolucion",
-                                    "Indice",
+                                    "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
                                     "=",
-                                    "Temporal.UI.Tarjetas.Slots.Idx"
+                                    "0"
                                   ]
                                 }
                               ],
                               "actions": [
                                 {
                                   "type": {
-                                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                    "value": "SetStringVariable"
                                   },
                                   "parameters": [
-                                    "CartaEvolucion",
-                                    "Text",
-                                    "+",
-                                    "NewLine() + Textos.Activo.UI_FusionCon + \" \" + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base) + \"_Nombre\"]"
+                                    "Temporal.UI.Tarjetas.Fusion.Sello",
+                                    "=",
+                                    "\"Fusionable\""
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaEvolucion",
+                                        "Indice",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Slots.Idx"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "CartaEvolucion",
+                                        "Text",
+                                        "+",
+                                        "NewLine() + Textos.Activo.UI_FusionCon + \" \" + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base) + \"_Nombre\"] + \" (\" + Textos.Activo.UI_NivelAbrev + \" \" + ToString(Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)])) + \"/\" + ToString(Variable(Temporal.UI.Tarjetas.Fusion.Receta.NivelBase)) + \")\""
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "Create"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "CartaFusionIcono",
+                                        "-500",
+                                        "-500",
+                                        "\"UI\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Animation",
+                                        "=",
+                                        "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)].Icono)"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetZOrder"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "=",
+                                        "ConfigGame.UI.SubidaNivel.IconoFusion.Z"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Opacity",
+                                        "=",
+                                        "0"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Indice",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Slots.Idx"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "CartaFusionIcono",
+                                        "Pos",
+                                        "=",
+                                        "Temporal.UI.Tarjetas.Fusion.Iconos"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.UI.Tarjetas.Fusion.Iconos",
+                                        "+",
+                                        "1"
+                                      ]
+                                    }
+                                  ],
+                                  "events": [
+                                    {
+                                      "type": "BuiltinCommonInstructions::Standard",
+                                      "conditions": [
+                                        {
+                                          "type": {
+                                            "value": "NumberVariable"
+                                          },
+                                          "parameters": [
+                                            "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
+                                            "=",
+                                            "0"
+                                          ]
+                                        }
+                                      ],
+                                      "actions": [
+                                        {
+                                          "type": {
+                                            "value": "ChangeColor"
+                                          },
+                                          "parameters": [
+                                            "CartaFusionIcono",
+                                            "\"105;105;105\""
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 }
                               ]
@@ -207850,6 +209413,36 @@
                                 "Indice",
                                 "=",
                                 "Temporal.UI.Tarjetas.Slots.Idx"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Nueva",
+                                    "=",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                                  },
+                                  "parameters": [
+                                    "CartaSelloTexto",
+                                    "Text",
+                                    "=",
+                                    "Textos.Activo.UI_FusionNueva"
+                                  ]
+                                }
                               ]
                             }
                           ]
@@ -271454,7 +273047,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Cinta FUSION / FUSIONABLE (CartaSello + CartaSelloTexto): sigue el borde de arriba de su carta, con su misma opacidad y un latido suave (ConfigGame.UI.SubidaNivel.Sello). Va por fotograma: hay 3 como mucho."
+              "comment": "Cinta FUSION / FUSIONABLE (CartaSello + CartaSelloTexto): sigue el borde de arriba de su carta, con su misma opacidad y un latido suave (ConfigGame.UI.SubidaNivel.Sello). Va por fotograma: hay 3 como mucho. Los iconos de fusion (CartaFusionIcono) van arriba a la derecha de su carta (ConfigGame.UI.SubidaNivel.IconoFusion)."
             },
             {
               "type": "BuiltinCommonInstructions::ForEach",
@@ -271567,6 +273160,69 @@
                         "CartaMejora.X()",
                         "=",
                         "CartaMejora.Y() - CartaMejora.Height() / 2 - 4 * CartaMejora.Variable(Esc)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "CartaFusionIcono",
+                        "Indice",
+                        "=",
+                        "CartaMejora.Variable(Indice)"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "CartaFusionIcono",
+                        "Resizable",
+                        "=",
+                        "ConfigGame.UI.SubidaNivel.IconoFusion.Tam * CartaMejora.Variable(Esc)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "CartaFusionIcono",
+                        "Resizable",
+                        "=",
+                        "ConfigGame.UI.SubidaNivel.IconoFusion.Tam * CartaMejora.Variable(Esc)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "CartaFusionIcono",
+                        "Opacity",
+                        "=",
+                        "CartaMejora.Opacity::Value()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "CartaFusionIcono",
+                        "=",
+                        "CartaMejora.X() + ConfigGame.UI.SubidaNivel.IconoFusion.X * CartaMejora.Variable(Esc)",
+                        "=",
+                        "CartaMejora.Y() - CartaMejora.Height() / 2 + (ConfigGame.UI.SubidaNivel.IconoFusion.Y + CartaFusionIcono.Variable(Pos) * ConfigGame.UI.SubidaNivel.IconoFusion.Sep) * CartaMejora.Variable(Esc)"
                       ]
                     }
                   ]
