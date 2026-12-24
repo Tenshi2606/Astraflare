@@ -435,3 +435,4 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - `ConfigGame.Combate.Mejoras.AyudaFusion` {PorNivel, PorEspera, EsperaMax, PremioCura}: `Jugador_HabilidadesMejoras` 4.4.12 suma al peso de Base y Catalizador (niveles de la pareja × PorNivel + `Temporal.Jugador.Mejoras.Espera[Id]` × PorEspera). El catalizador solo recibe ayuda si ya llevas la base sin fusionar. Fusión nueva: nada que añadir.
 - Primitiva `Disparo`: `AnguloBase` obligatorio (0 con Modo "Apuntado"/"Predictivo"; con "Fijo", el ángulo central: 90 = abajo, y el brazo se queda ahí).
 - `Barrido`: `Aviso`, `Retroceso`. `Rafagas`: `AvisoRafaga`, `Fijado` (s que se planta antes de disparar). `Abanico`: `DesvioOnda` (grados entre ondas). `BarridoBrazos`: `RetardoRoca`.
+- `Disparo` con Modo "Fijo": `BarridoBrazo` (grados, 0 = quieto) y `BarridoVel` mueven el brazo; el disparo usa el ángulo real de la pieza.

@@ -151227,10 +151227,22 @@
                           "value": 0.8
                         },
                         {
+                          "name": "BarridoBrazo",
+                          "persistentUuid": "abd1e1e5-67e3-4e42-8c55-b2cf52c0e310",
+                          "type": "number",
+                          "value": 40
+                        },
+                        {
+                          "name": "BarridoVel",
+                          "persistentUuid": "c49397c2-2d09-415a-9535-f9ad2bc21b23",
+                          "type": "number",
+                          "value": 2.6
+                        },
+                        {
                           "name": "Cadencia",
                           "persistentUuid": "9883793c-836d-4818-89f1-daad263b59c6",
                           "type": "number",
-                          "value": 0.9
+                          "value": 0.75
                         },
                         {
                           "name": "Cantidad",
@@ -151242,7 +151254,7 @@
                           "name": "DesvioPorRafaga",
                           "persistentUuid": "b2800eda-11db-4304-926f-6353e99e8080",
                           "type": "number",
-                          "value": 10
+                          "value": 0
                         },
                         {
                           "name": "FaseMin",
@@ -151272,7 +151284,7 @@
                           "name": "Rafagas",
                           "persistentUuid": "313051cb-c0ac-4394-81fc-b6a637f12581",
                           "type": "number",
-                          "value": 3
+                          "value": 4
                         },
                         {
                           "name": "Recuperacion",
@@ -230837,6 +230849,67 @@
                           "comment": "S1: Disparar abanico por ráfagas mediante el slot del ataque (cadencia escalada)"
                         },
                         {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Modo Fijo: el brazo barre AnguloBase +- BarridoBrazo (grados; 0 = quieto) y dispara por donde apunta en ese momento.",
+                          "comment2": ""
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Estado.Ataque.Primitiva",
+                                "=",
+                                "\"Disparo\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Bosses",
+                                "Stats.IA.Control.Subfase",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareStrings"
+                              },
+                              "parameters": [
+                                "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].Modo",
+                                "=",
+                                "\"Fijo\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Boss.Slots[Temporal.Combate.Boss.Estado.Pieza.Slot].PosturaAngulo",
+                                "=",
+                                "Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].AnguloBase + Grp_Bosses.Stats.IA.Movimiento.Direccion * Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].BarridoBrazo * sin(Grp_Bosses.Stats.IA.Timers.Timer * Grp_Bosses.Stats.Ataques[VariableString(Temporal.Combate.Boss.Estado.Ataque.Actual)].BarridoVel * Temporal.Combate.Boss.Estado.Escala)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
                           "aiGeneratedEventId": "01M7CCQV08VP2R1DBSWKTM3X4A",
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
@@ -231014,6 +231087,16 @@
                                     "Pieza.Estado.Actual",
                                     "=",
                                     "\"Disparo\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Boss.Slots[Temporal.Combate.Boss.Estado.Pieza.Slot].Angulo",
+                                    "=",
+                                    "PiezaBoss.Pieza.Apuntado.Angulo"
                                   ]
                                 }
                               ]

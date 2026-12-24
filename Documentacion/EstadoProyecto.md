@@ -572,3 +572,6 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 ### Bosque y tutorial no arrancaban (2026-12-24) — corregido, prueba en juego pendiente
 - Causa (error de sintaxis visto en `preview/code1.js`): dos condiciones "variable de escena" en `Combate_Bosses` (cañón de roca, cambio anterior) apuntaban a `Grp_Bosses.…Modo`; el JavaScript de la escena `Game` entera no compilaba.
 - Arreglo: `CompareStrings`. `validar_campos_opcionales.py` detecta ahora este caso.
+
+### Cañón de rocas en movimiento (2026-12-24) — prueba y balance pendientes
+- `BroteGuardian.CanonRoca`: el brazo barre 90° ± 40° (`BarridoBrazo`, `BarridoVel` 2,6; más rápido en fases altas) y dispara por donde apunta; 4 ráfagas cada 0,75 s (antes 3 cada 0,9).
