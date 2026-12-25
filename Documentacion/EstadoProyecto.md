@@ -578,3 +578,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 
 ### Tronco Aeronáutico más dinámico (2026-12-24) — prueba y balance pendientes
 - `Abanico`: 5 ondas en zigzag (cada 0,45 s, cono 80) y el cañón grande gira en cada una. `Circulos`: la segunda vuelta gira al revés. `Embestida`: la segunda caída gira la onda medio hueco. `Rafagas`: 4 descargas. `Barrido` y pausas más cortas, recolocación más rápida. Sin cambios de vida ni daño.
+
+## 2026-12-25 - Topes, luces y menú de Mejoras (sin probar en juego)
+- Topes activos con `SceneInstancesCount`: balas del jugador 150, enemigas 250, esferas de fuego 24, fogonazos 6.
+- Luces (`ConfigGame.AudioCamara.Luces`) con el color del sprite; moneda con parpadeo suave. Balas enemigas rosa sin cambios salvo EsferaEnergia, Semilla y Hojas.
+- `Menu/Mejoras`: título del detalle 14 px más abajo.
+- Revisados pausa, subida de nivel, diálogos y revivir: sin causa del fallo de disparo (sigue abierto).

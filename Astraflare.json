@@ -90690,13 +90690,13 @@
                               "name": "ColorB",
                               "persistentUuid": "83550189-762a-4761-a454-f886b599b060",
                               "type": "number",
-                              "value": 40
+                              "value": 100
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "c5a6055f-298a-4faf-889e-2197643ad5b9",
                               "type": "number",
-                              "value": 70
+                              "value": 60
                             },
                             {
                               "name": "ColorR",
@@ -90726,13 +90726,13 @@
                               "name": "ParpadeoAmplitud",
                               "persistentUuid": "4b985e01-85ee-45bf-a940-df50b075cabb",
                               "type": "number",
-                              "value": 80
+                              "value": 10
                             },
                             {
                               "name": "ParpadeoVelocidad",
                               "persistentUuid": "4d39977f-3d7b-41e9-9566-6f1756e79532",
                               "type": "number",
-                              "value": 20
+                              "value": 4
                             },
                             {
                               "name": "Radio",
@@ -90758,19 +90758,19 @@
                               "name": "ColorB",
                               "persistentUuid": "9861c719-aace-4f2c-863d-2a3e11c4c23b",
                               "type": "number",
-                              "value": 50
+                              "value": 255
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "58e90e14-8de7-4f97-8c6d-264c38acfb5f",
                               "type": "number",
-                              "value": 157
+                              "value": 230
                             },
                             {
                               "name": "ColorR",
                               "persistentUuid": "3ae5c028-8187-49ee-ade5-b25ffab3ecc7",
                               "type": "number",
-                              "value": 255
+                              "value": 130
                             },
                             {
                               "name": "Intensidad",
@@ -90794,13 +90794,13 @@
                               "name": "ParpadeoAmplitud",
                               "persistentUuid": "c8a99595-cc60-43da-97b4-1189a807b713",
                               "type": "number",
-                              "value": 20
+                              "value": 10
                             },
                             {
                               "name": "ParpadeoVelocidad",
                               "persistentUuid": "0cde62dd-3b94-4581-afef-5847b44f1c72",
                               "type": "number",
-                              "value": 50
+                              "value": 4
                             },
                             {
                               "name": "Radio",
@@ -90962,13 +90962,13 @@
                               "name": "ColorB",
                               "persistentUuid": "34de1550-d7be-469f-9619-574e80cc61c5",
                               "type": "number",
-                              "value": 50
+                              "value": 70
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "0286a73f-241b-48dc-bd30-a2f809faae5b",
                               "type": "number",
-                              "value": 157
+                              "value": 170
                             },
                             {
                               "name": "ColorR",
@@ -90998,19 +90998,19 @@
                               "name": "ParpadeoAmplitud",
                               "persistentUuid": "c449c80f-ff55-4ee0-9ad8-1919ec599068",
                               "type": "number",
-                              "value": 80
+                              "value": 5
                             },
                             {
                               "name": "ParpadeoVelocidad",
                               "persistentUuid": "6bdd8abc-7894-4e2b-86da-8761b3b84fac",
                               "type": "number",
-                              "value": 20
+                              "value": 3
                             },
                             {
                               "name": "Radio",
                               "persistentUuid": "0d9aecee-8a19-40e8-b7fc-7570df7ed923",
                               "type": "number",
-                              "value": 50
+                              "value": 45
                             }
                           ]
                         },
@@ -91030,19 +91030,19 @@
                               "name": "ColorB",
                               "persistentUuid": "0eea7dd7-8406-4b52-9599-38680e615909",
                               "type": "number",
-                              "value": 254
+                              "value": 255
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "b766f16a-024f-406a-8c7b-7872d6fdb31c",
                               "type": "number",
-                              "value": 19
+                              "value": 110
                             },
                             {
                               "name": "ColorR",
                               "persistentUuid": "c623be72-86dc-4449-a3da-de17fda6b495",
                               "type": "number",
-                              "value": 144
+                              "value": 170
                             },
                             {
                               "name": "Intensidad",
@@ -91078,7 +91078,7 @@
                               "name": "Radio",
                               "persistentUuid": "8782ab5e-1afe-428e-a686-6cec13fe262f",
                               "type": "number",
-                              "value": 50
+                              "value": 45
                             }
                           ]
                         },
@@ -91098,19 +91098,19 @@
                               "name": "ColorB",
                               "persistentUuid": "5f0ce866-5645-4732-9643-17c0b4958ccc",
                               "type": "number",
-                              "value": 27
+                              "value": 30
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "7f8faa27-d3d0-4f12-8da0-e6ee97150957",
                               "type": "number",
-                              "value": 2
+                              "value": 130
                             },
                             {
                               "name": "ColorR",
                               "persistentUuid": "e3428003-59ae-47c6-a8f8-a5cd03a645ce",
                               "type": "number",
-                              "value": 208
+                              "value": 255
                             },
                             {
                               "name": "Intensidad",
@@ -91146,7 +91146,7 @@
                               "name": "Radio",
                               "persistentUuid": "1a646f93-02f2-40ab-ab63-5539735ec407",
                               "type": "number",
-                              "value": 50
+                              "value": 45
                             }
                           ]
                         },
@@ -91166,19 +91166,19 @@
                               "name": "ColorB",
                               "persistentUuid": "22fe808c-3a3b-4d89-bfd2-f8864ce6be72",
                               "type": "number",
-                              "value": 33
+                              "value": 70
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "1734106d-f3ad-4f38-b6cf-0961256870b5",
                               "type": "number",
-                              "value": 211
+                              "value": 220
                             },
                             {
                               "name": "ColorR",
                               "persistentUuid": "5fdecbf7-570f-45d9-90b3-9f04a3763272",
                               "type": "number",
-                              "value": 126
+                              "value": 170
                             },
                             {
                               "name": "Intensidad",
@@ -91214,7 +91214,7 @@
                               "name": "Radio",
                               "persistentUuid": "d2c8cd8e-5273-4512-86a0-d5dfd6d0a30c",
                               "type": "number",
-                              "value": 50
+                              "value": 45
                             }
                           ]
                         },
@@ -91276,7 +91276,7 @@
                               "name": "ParpadeoVelocidad",
                               "persistentUuid": "e9e6fdb3-5c43-467f-b57c-35a7e4fc58e8",
                               "type": "number",
-                              "value": 50
+                              "value": 4
                             },
                             {
                               "name": "Radio",
@@ -91448,13 +91448,13 @@
                               "name": "ColorB",
                               "persistentUuid": "db3fd7d1-b477-49a3-be6b-02efc9af10d6",
                               "type": "number",
-                              "value": 40
+                              "value": 30
                             },
                             {
                               "name": "ColorG",
                               "persistentUuid": "121510e5-cc8e-45f0-8b4b-f9aa567ccc27",
                               "type": "number",
-                              "value": 90
+                              "value": 140
                             },
                             {
                               "name": "ColorR",
@@ -91941,13 +91941,13 @@
                                   "name": "ColorG",
                                   "persistentUuid": "1e952eab-dd1f-4f95-913f-925829a473cd",
                                   "type": "number",
-                                  "value": 170
+                                  "value": 180
                                 },
                                 {
                                   "name": "ColorR",
                                   "persistentUuid": "e7d7cbb4-49c1-48f7-9bc5-155d8d54874f",
                                   "type": "number",
-                                  "value": 120
+                                  "value": 40
                                 },
                                 {
                                   "name": "Intensidad",
@@ -92139,19 +92139,19 @@
                                   "name": "ColorB",
                                   "persistentUuid": "79714b85-dd8b-4912-805e-4b8eb9fd735f",
                                   "type": "number",
-                                  "value": 170
+                                  "value": 230
                                 },
                                 {
                                   "name": "ColorG",
                                   "persistentUuid": "1d48f71b-09fc-44a0-bb9f-716c2e8fc15a",
                                   "type": "number",
-                                  "value": 70
+                                  "value": 230
                                 },
                                 {
                                   "name": "ColorR",
                                   "persistentUuid": "f28b532f-78e7-47ad-bf20-21a988f81935",
                                   "type": "number",
-                                  "value": 255
+                                  "value": 60
                                 },
                                 {
                                   "name": "Intensidad",
@@ -92207,19 +92207,19 @@
                                   "name": "ColorB",
                                   "persistentUuid": "83d16250-869f-4bc6-a7b1-e4cff5c4a664",
                                   "type": "number",
-                                  "value": 170
+                                  "value": 230
                                 },
                                 {
                                   "name": "ColorG",
                                   "persistentUuid": "60cec284-1bf1-4be0-9c21-ec96f8851a4f",
                                   "type": "number",
-                                  "value": 70
+                                  "value": 230
                                 },
                                 {
                                   "name": "ColorR",
                                   "persistentUuid": "8868301d-39b0-4643-be73-731b9513dcc8",
                                   "type": "number",
-                                  "value": 255
+                                  "value": 60
                                 },
                                 {
                                   "name": "Intensidad",
@@ -92411,19 +92411,19 @@
                                   "name": "ColorB",
                                   "persistentUuid": "90122feb-0219-4778-9ff4-2c89ab1f4cf2",
                                   "type": "number",
-                                  "value": 120
+                                  "value": 130
                                 },
                                 {
                                   "name": "ColorG",
                                   "persistentUuid": "547d882f-ebee-4941-83b6-120041777a62",
                                   "type": "number",
-                                  "value": 230
+                                  "value": 255
                                 },
                                 {
                                   "name": "ColorR",
                                   "persistentUuid": "4897ef28-5546-4fea-bddf-cad46344df31",
                                   "type": "number",
-                                  "value": 255
+                                  "value": 140
                                 },
                                 {
                                   "name": "Intensidad",
@@ -96225,7 +96225,7 @@
                           "name": "MaxEsferas",
                           "persistentUuid": "735344a4-1825-4cae-bd6d-a37edcf4f061",
                           "type": "number",
-                          "value": 9
+                          "value": 24
                         },
                         {
                           "name": "MaxEsferasCola",
@@ -96279,7 +96279,7 @@
                           "name": "MaxProyectilesJugador",
                           "persistentUuid": "23de4b68-9b98-40db-a071-012d2c281b0b",
                           "type": "number",
-                          "value": 40
+                          "value": 150
                         },
                         {
                           "name": "MaxQuemasFuego",
@@ -110875,7 +110875,7 @@
                       "name": "Max",
                       "persistentUuid": "16a7a568-01a1-4e53-b9ed-734e41b6640c",
                       "type": "number",
-                      "value": 150
+                      "value": 250
                     }
                   ]
                 },
@@ -185808,9 +185808,10 @@
                           "conditions": [
                             {
                               "type": {
-                                "value": "PickedInstancesCount"
+                                "value": "SceneInstancesCount"
                               },
                               "parameters": [
+                                "",
                                 "ProyectilesJugador",
                                 "<",
                                 "ConfigGame.Combate.Disparos.Limites.MaxProyectilesJugador"
@@ -187048,9 +187049,10 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "PickedInstancesCount"
+                                    "value": "SceneInstancesCount"
                                   },
                                   "parameters": [
+                                    "",
                                     "ProyectilesJugador",
                                     "<",
                                     "ConfigGame.Combate.Disparos.Limites.MaxProyectilesJugador"
@@ -187336,9 +187338,10 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "PickedInstancesCount"
+                                    "value": "SceneInstancesCount"
                                   },
                                   "parameters": [
+                                    "",
                                     "ProyectilesJugador",
                                     "<",
                                     "ConfigGame.Combate.Disparos.Limites.MaxProyectilesJugador"
@@ -187627,9 +187630,10 @@
                     },
                     {
                       "type": {
-                        "value": "PickedInstancesCount"
+                        "value": "SceneInstancesCount"
                       },
                       "parameters": [
+                        "",
                         "VFX_Fogonazo",
                         "<",
                         "ConfigGame.Combate.Disparos.Fogonazo.MaxActivos"
@@ -247882,9 +247886,10 @@
                           "conditions": [
                             {
                               "type": {
-                                "value": "PickedInstancesCount"
+                                "value": "SceneInstancesCount"
                               },
                               "parameters": [
+                                "",
                                 "ProyectilesEnemigos",
                                 "<",
                                 "ConfigGame.Combate.Proyectiles.Max"
@@ -307790,9 +307795,10 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "PickedInstancesCount"
+                        "value": "SceneInstancesCount"
                       },
                       "parameters": [
+                        "",
                         "Hab_EsferaFuego",
                         "<",
                         "ConfigGame.Combate.Disparos.Limites.MaxEsferas"
@@ -341086,7 +341092,7 @@
           "persistentUuid": "ca4278eb-7622-4dff-931e-41b280f82f13",
           "width": 288,
           "x": 224,
-          "y": 896,
+          "y": 910,
           "zOrder": 4,
           "numberProperties": [],
           "stringProperties": [],
