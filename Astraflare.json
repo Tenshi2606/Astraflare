@@ -83643,217 +83643,6 @@
               "target": "Sistema_Idioma"
             },
             {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "folded": true,
-              "name": "0) Debugs Temporales",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Perfil.Economia.MonedasTotales",
-                        "+",
-                        "1000"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Guardado.SolicitudGuardado",
-                        "=",
-                        "1"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"y\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Destino",
-                        "=",
-                        "\"Opciones\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Modo",
-                        "=",
-                        "\"Menu\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Efecto",
-                        "=",
-                        "\"Cortina\""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"u\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Destino",
-                        "=",
-                        "\"Jugar\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Modo",
-                        "=",
-                        "\"Menu\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Efecto",
-                        "=",
-                        "\"Fundido\""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"i\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Destino",
-                        "=",
-                        "\"Opciones\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Modo",
-                        "=",
-                        "\"Menu\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringVariable"
-                      },
-                      "parameters": [
-                        "Escenario.Transiciones.Solicitud.Efecto",
-                        "=",
-                        "\"Iris\""
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
-            },
-            {
               "aiGeneratedEventId": "01M7JQXMF8MB424ZKS7TY956F4",
               "colorB": 254,
               "colorG": 19,
@@ -85254,6 +85043,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "3.2) Fondos por capas",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -85750,6 +85540,7 @@
           "colorG": 110,
           "colorR": 110,
           "creationTime": 0,
+          "folded": true,
           "name": "B) MENUS DE PROGRESION",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -87555,6 +87346,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "F) TITULO DEL JUEGO",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -176583,128 +176375,10 @@
           "colorR": 110,
           "creationTime": 0,
           "folded": true,
-          "name": "A) BASE Y DEPURACION",
+          "name": "A) BASE",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
-            {
-              "aiGeneratedEventId": "01M91C7R5C166AW1KVMSN5VDW1",
-              "folded": true,
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "KeyFromTextPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "\"e\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Debug desactivado: truco E (+300 distancia, +10 daño)."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Progreso.Distancia",
-                        "+",
-                        "300"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "ArmaActual.Stats.Dano",
-                        "+",
-                        "50"
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "aiGeneratedEventId": "01M91C7R5C166AW1KVMSN5VDW1",
-              "folded": true,
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "KeyFromTextPressed"
-                  },
-                  "parameters": [
-                    "",
-                    "\"r\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Debug desactivado: truco R (+100 Energia)."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Barra.Energia",
-                        "+",
-                        "100"
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "type": "BuiltinCommonInstructions::Link",
               "include": {
@@ -215604,13 +215278,13 @@
                   ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::Group",
                   "colorB": 228,
                   "colorG": 176,
                   "colorR": 74,
                   "creationTime": 0,
                   "name": "Ayuda de fusion: los ingredientes de la build pesan mas",
                   "source": "",
+                  "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
                       "type": "BuiltinCommonInstructions::Comment",
@@ -215622,8 +215296,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Peso extra = niveles que ya tienes de la pareja x PorNivel + ofertas seguidas sin salir x PorEspera (tope EsperaMax). El catalizador solo recibe ayuda si ya llevas la base. Datos: Mejoras.AyudaFusion.",
-                      "comment2": ""
+                      "comment": "Peso extra = niveles que ya tienes de la pareja x PorNivel + ofertas seguidas sin salir x PorEspera (tope EsperaMax). El catalizador solo recibe ayuda si ya llevas la base. Datos: Mejoras.AyudaFusion."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -230858,8 +230531,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Modo Fijo: el brazo barre AnguloBase +- BarridoBrazo (grados; 0 = quieto) y dispara por donde apunta en ese momento.",
-                          "comment2": ""
+                          "comment": "Modo Fijo: el brazo barre AnguloBase +- BarridoBrazo (grados; 0 = quieto) y dispara por donde apunta en ese momento."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -233025,8 +232697,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Aviso: retrocede un poco hacia el lado contrario (Retroceso) antes de cruzar.",
-                          "comment2": ""
+                          "comment": "Aviso: retrocede un poco hacia el lado contrario (Retroceso) antes de cruzar."
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
