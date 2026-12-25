@@ -190260,7 +190260,7 @@
                               "parameters": [
                                 "Temporal.Combate.Divisiones.Pool[Temporal.Combate.Divisiones.N].MultDano",
                                 "=",
-                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[2].SeekMult"
+                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.EsferaNuclearNivel - 1].SeekMult"
                               ]
                             },
                             {
@@ -190270,7 +190270,7 @@
                               "parameters": [
                                 "Temporal.Combate.Divisiones.Pool[Temporal.Combate.Divisiones.N].VidaUtil",
                                 "=",
-                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[2].SeekVida"
+                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.EsferaNuclearNivel - 1].SeekVida"
                               ]
                             },
                             {
@@ -190280,7 +190280,7 @@
                               "parameters": [
                                 "Temporal.Combate.Divisiones.Pool[Temporal.Combate.Divisiones.N].Velocidad",
                                 "=",
-                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[2].SeekVel"
+                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.EsferaNuclearNivel - 1].SeekVel"
                               ]
                             },
                             {
@@ -190320,7 +190320,7 @@
                               "parameters": [
                                 "Temporal.Combate.Divisiones.Pool[Temporal.Combate.Divisiones.N].Busca",
                                 "=",
-                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[2].SeekGiro"
+                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.EsferaNuclearNivel - 1].SeekGiro"
                               ]
                             },
                             {
@@ -190330,7 +190330,7 @@
                               "parameters": [
                                 "Temporal.Combate.Divisiones.Pool[Temporal.Combate.Divisiones.N].Anim",
                                 "=",
-                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[2].SeekAnim"
+                                "ConfigGame.Combate.Mejoras.DB.ExplosionNuclear.Niveles[Jugador.MejorasRun.Bonos.EsferaNuclearNivel - 1].SeekAnim"
                               ]
                             },
                             {

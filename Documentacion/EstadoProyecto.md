@@ -578,3 +578,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 
 ### Tronco Aeronáutico más dinámico (2026-12-24) — prueba y balance pendientes
 - `Abanico`: 5 ondas en zigzag (cada 0,45 s, cono 80) y el cañón grande gira en cada una. `Circulos`: la segunda vuelta gira al revés. `Embestida`: la segunda caída gira la onda medio hueco. `Rafagas`: 4 descargas. `Barrido` y pausas más cortas, recolocación más rápida. Sin cambios de vida ni daño.
+
+## 2026-12-25 - Supernova
+- Corregido (sin probar en juego): los buscadores de Explosión Nuclear usaban siempre `Niveles[2]`; con Supernova (nivel 4) no aplicaban `SeekMult` 0,7.
+- Bug potencial abierto: el jugador deja de disparar (prismático + Supernova). Revisada la fusión de la esfera: no toca el disparo.
+- Detectado sin tocar: los topes con `PickedInstancesCount` (`MaxProyectilesJugador`, `MaxEsferas`) no limitan.
