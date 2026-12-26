@@ -1480,30 +1480,6 @@
         "userAdded": false
       },
       {
-        "file": "assets/sprites/BroteGuardian/BroteGuardian_ConPiezas_07.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "BroteGuardian_ConPiezas_07.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/BroteGuardian/BroteGuardian_ConPiezas_08.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "BroteGuardian_ConPiezas_08.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/sprites/BroteGuardian/BroteGuardian_ConPiezas_09.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "BroteGuardian_ConPiezas_09.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/sprites/BroteGuardian/BroteGuardian_ConPiezas_10.png",
         "kind": "image",
         "metadata": "",
@@ -14517,6 +14493,25 @@
           "type": "structure",
           "children": [
             {
+              "name": "AlVolver",
+              "persistentUuid": "ff9f4e80-b5d0-405b-8de0-17f14e968fe6",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Habilidades",
+                  "persistentUuid": "3bb0814f-b573-46dc-b6b4-8ecbc1f05ed5",
+                  "type": "string",
+                  "value": "Habilidades_PrimerFragmento"
+                },
+                {
+                  "name": "Mejoras",
+                  "persistentUuid": "4c5fa399-5137-49ef-8f42-04330ab996ab",
+                  "type": "string",
+                  "value": "Mejoras_PrimeraDerrota"
+                }
+              ]
+            },
+            {
               "folded": true,
               "name": "Config",
               "persistentUuid": "546d7277-bf45-452a-8692-8aa2c6accea3",
@@ -15259,6 +15254,102 @@
                   ]
                 },
                 {
+                  "name": "Habilidades_PrimerFragmento",
+                  "persistentUuid": "f6f7baec-c90a-4aeb-be44-6172bacbb99c",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Lineas",
+                      "persistentUuid": "e11138ee-634c-4feb-a895-29b28f5c9b83",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "33a36751-418a-4f40-a918-15b858a8b481",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "989b1e40-e27a-4ea0-aa7d-e5e224b9dace",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "163d33f5-b37b-4027-bb60-d040b9853e37",
+                              "type": "string",
+                              "value": "Dialogo_Habilidades_PrimerFragmento_1"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "5b7a8646-e641-4749-b915-7d971b904e07",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "508a5c06-8165-415e-aebd-b544abf2599f",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "798c64b8-a4b9-4075-b378-bb9b285c1762",
+                              "type": "string",
+                              "value": "Dialogo_Habilidades_PrimerFragmento_2"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "96a53bae-046d-4072-83ab-355b00aee498",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "d27c1bc2-aa2a-4650-9d74-33f4d57b8fa4",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "4fef1eac-8ff3-49a9-8d30-608cda3a11b3",
+                              "type": "string",
+                              "value": "Dialogo_Habilidades_PrimerFragmento_3"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "5abc2d04-91a3-4074-8680-5767b509bff9",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "5e5badae-e361-43ad-80be-915c8eb9b235",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "1d6c44c9-1bc1-4eef-a73f-99057849682a",
+                              "type": "string",
+                              "value": "Dialogo_Habilidades_PrimerFragmento_4"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "UnaVez",
+                      "persistentUuid": "ebcba447-ac6e-40bb-84f4-034fefed6b8d",
+                      "type": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
                   "name": "Mejoras_PrimeraDerrota",
                   "persistentUuid": "a15e83e5-04ee-435a-ad83-f99270ab44c7",
                   "type": "structure",
@@ -15952,12 +16043,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "name": "PrimeraDerrota",
-              "persistentUuid": "c435ff1f-551e-46b1-9f70-2d2030007c24",
-              "type": "string",
-              "value": "Mejoras_PrimeraDerrota"
             },
             {
               "name": "Voces",
@@ -36336,10 +36421,10 @@
                   "value": 0
                 },
                 {
-                  "name": "VolverAMejoras",
-                  "persistentUuid": "44556d20-7744-44c0-b82b-ecb06fcd3fc9",
-                  "type": "number",
-                  "value": 0
+                  "name": "VolverAMenu",
+                  "persistentUuid": "45ecb0bc-c078-41b2-9924-e1c19008daec",
+                  "type": "string",
+                  "value": ""
                 }
               ]
             },
@@ -37642,6 +37727,30 @@
               "persistentUuid": "8a0e4628-f4c2-4c8a-886e-9bddc1e13722",
               "type": "string",
               "value": "You flew really high, buddy. For a log."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_1",
+              "persistentUuid": "24a28310-3e42-4914-9ee9-3d0f6f10d98f",
+              "type": "string",
+              "value": "A shard! Shiny, super rare and not edible. I already tried."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_2",
+              "persistentUuid": "85289b1c-5002-430e-90ad-1fa4ed94701c",
+              "type": "string",
+              "value": "They're for abilities: equip one and, once it charges, tap its button."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_3",
+              "persistentUuid": "080d6284-3a24-48ac-90f5-e39dbf5f5a47",
+              "type": "string",
+              "value": "That's Reaper behind the counter, a great friend. Relax, the scythe is just decor... I think."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_4",
+              "persistentUuid": "da76ad13-2d27-4857-b0c0-22ad6b8f8710",
+              "type": "string",
+              "value": "Give him a few shards and he'll help you with abilities. No credit. Not even for cats."
             },
             {
               "name": "Dialogo_Mejoras_PrimeraDerrota_1",
@@ -39884,6 +39993,30 @@
               "value": "Volaste muy alto, amigo. Para ser un tronco."
             },
             {
+              "name": "Dialogo_Habilidades_PrimerFragmento_1",
+              "persistentUuid": "2d1fe166-b16d-4605-9ca6-a8ee77ba34cc",
+              "type": "string",
+              "value": "¡Un fragmento! Brilla, es rarísimo y no se come. Ya lo intenté."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_2",
+              "persistentUuid": "353371b5-d2e3-458a-99d5-3233e96edaab",
+              "type": "string",
+              "value": "Sirven para las habilidades: equipas una y, cuando cargue, tocas su botón."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_3",
+              "persistentUuid": "78170a42-18d8-4da8-a132-ee4b2d1a7881",
+              "type": "string",
+              "value": "El del mostrador es Reaper, un gran amigo. Tranqui, la guadaña es de adorno... creo."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_4",
+              "persistentUuid": "0c5dd3ae-2d65-4f58-b24d-0a084949a2c4",
+              "type": "string",
+              "value": "Dale unos fragmentos y te ayuda con habilidades. No fía. Ni a los gatos."
+            },
+            {
               "name": "Dialogo_Mejoras_PrimeraDerrota_1",
               "persistentUuid": "803dff80-aa2d-49a8-8359-31e9a22be9b0",
               "type": "string",
@@ -42122,6 +42255,30 @@
               "persistentUuid": "01279506-a6f6-48a6-b145-1980f011179c",
               "type": "string",
               "value": "Você voou bem alto, amigo. Para um tronco."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_1",
+              "persistentUuid": "1e593fbe-656c-4b56-8680-250e9d04549f",
+              "type": "string",
+              "value": "Um fragmento! Brilha, é raríssimo e não se come. Já tentei."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_2",
+              "persistentUuid": "ed5e17f6-6020-411e-9e03-55d610a247c3",
+              "type": "string",
+              "value": "Servem para as habilidades: equipe uma e, quando carregar, toque no botão."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_3",
+              "persistentUuid": "d83316bc-53d6-48a4-9c66-30453674e32e",
+              "type": "string",
+              "value": "O do balcão é o Reaper, um grande amigo. Calma, a foice é só enfeite... acho."
+            },
+            {
+              "name": "Dialogo_Habilidades_PrimerFragmento_4",
+              "persistentUuid": "66e2de4e-ff25-48e8-8187-4fe84b23e0a8",
+              "type": "string",
+              "value": "Dê uns fragmentos e ele te ajuda com habilidades. Não faz fiado. Nem pra gato."
             },
             {
               "name": "Dialogo_Mejoras_PrimeraDerrota_1",
@@ -57768,7 +57925,7 @@
               "name": "AnchoMax",
               "persistentUuid": "fe722cfe-00a4-46df-a85b-40b18f293d9f",
               "type": "number",
-              "value": 192
+              "value": 160
             },
             {
               "name": "Alinea",
@@ -82891,7 +83048,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Primera derrota: en vez del mapa se abre Mejoras y el Avatar explica las mejoras permanentes (Datos.Dialogos.PrimeraDerrota, UnaVez).",
+                  "comment": "Primera derrota / primer fragmento: en vez del mapa se abre Mejoras o Habilidades y el Avatar lo explica (Datos.Dialogos.AlVolver.<Menu>, UnaVez).",
                   "comment2": ""
                 },
                 {
@@ -82907,12 +83064,12 @@
                     },
                     {
                       "type": {
-                        "value": "NumberVariable"
+                        "value": "StringVariable"
                       },
                       "parameters": [
-                        "Escenario.Mapa.Progreso.VolverAMejoras",
-                        "=",
-                        "1"
+                        "Escenario.Mapa.Progreso.VolverAMenu",
+                        "!=",
+                        "\"\""
                       ]
                     }
                   ],
@@ -82924,7 +83081,7 @@
                       "parameters": [
                         "Temporal.Partida.Flujo.MenuEstado",
                         "=",
-                        "\"Mejoras\""
+                        "Escenario.Mapa.Progreso.VolverAMenu"
                       ]
                     },
                     {
@@ -82934,17 +83091,17 @@
                       "parameters": [
                         "Temporal.UI.Dialogo.Solicitud",
                         "=",
-                        "Datos.Dialogos.PrimeraDerrota"
+                        "Datos.Dialogos.AlVolver[Escenario.Mapa.Progreso.VolverAMenu]"
                       ]
                     },
                     {
                       "type": {
-                        "value": "SetNumberVariable"
+                        "value": "SetStringVariable"
                       },
                       "parameters": [
-                        "Escenario.Mapa.Progreso.VolverAMejoras",
+                        "Escenario.Mapa.Progreso.VolverAMenu",
                         "=",
-                        "0"
+                        "\"\""
                       ]
                     }
                   ]
@@ -248563,19 +248720,104 @@
                       },
                       "parameters": [
                         "Perfil.Progreso.Dialogos",
-                        "Datos.Dialogos.PrimeraDerrota"
+                        "Datos.Dialogos.AlVolver.Mejoras"
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "SetNumberVariable"
+                        "value": "SetStringVariable"
                       },
                       "parameters": [
-                        "Escenario.Mapa.Progreso.VolverAMejoras",
+                        "Escenario.Mapa.Progreso.VolverAMenu",
                         "=",
-                        "1"
+                        "\"Mejoras\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.Solicitud",
+                        "=",
+                        "\"Salir\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Or"
+                      },
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Flujo.MenuEstado",
+                            "=",
+                            "\"Derrota\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Flujo.MenuEstado",
+                            "=",
+                            "\"Victoria\""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Economia.FragmentosTotales",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Escenario.Actual",
+                        "!=",
+                        "Datos.Tutorial.Nivel"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2",
+                        "inverted": true
+                      },
+                      "parameters": [
+                        "Perfil.Progreso.Dialogos",
+                        "Datos.Dialogos.AlVolver.Habilidades"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Mapa.Progreso.VolverAMenu",
+                        "=",
+                        "\"Habilidades\""
                       ]
                     }
                   ]
@@ -255202,12 +255444,48 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "StringVariable"
+                        "value": "BuiltinCommonInstructions::Or"
                       },
-                      "parameters": [
-                        "Temporal.Partida.Flujo.MenuEstado",
-                        "=",
-                        "\"Habilidades\""
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Flujo.MenuEstado",
+                            "=",
+                            "\"Habilidades\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::And"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Flujo.MenuEstado",
+                                "=",
+                                "\"Dialogo\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Dialogo.MenuRetorno",
+                                "=",
+                                "\"Habilidades\""
+                              ]
+                            }
+                          ]
+                        }
                       ]
                     }
                   ],
@@ -255224,19 +255502,8 @@
                   ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Flujo.MenuEstado",
-                        "!=",
-                        "\"Habilidades\""
-                      ]
-                    }
-                  ],
+                  "type": "BuiltinCommonInstructions::Else",
+                  "conditions": [],
                   "actions": [
                     {
                       "type": {
@@ -340785,7 +341052,7 @@
           "persistentUuid": "34101771-fea6-48ce-863d-0e36ba970e55",
           "width": 192,
           "x": 488,
-          "y": 880,
+          "y": 914,
           "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],

@@ -607,3 +607,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Proximamente usa la vista previa del bosque (provisional; la imagen del portal queda en recursos).
 - Nivel Test: `MusicaNivelBosqueNoche.ogg` (`Herramientas/generar_musica_bosque_noche.py`), no escuchada por nadie.
 - Revision estatica (archivos, textos, animaciones, sonidos, guardado, validadores): sin fallos. Pendientes sin decidir: salir desde Pausa pierde las monedas de la partida; boton Atras de Android sin programar.
+
+## 2026-12-26 - Limpieza, optimizacion y primer fragmento (sin probar en juego)
+- Borrados (quedan en el historial de git): 3 imagenes sin uso del Brote, generadores que ya no se podian ejecutar o que pisaban arte dibujado, y los documentos MapaDependencias, PlanImplementacion y Renombrado_2026-12-24.
+- Peso: PNG recomprimidos sin perdida y fuente NotoSansJP recortada (assets 23 -> 19 MB).
+- Costo de mejoras con el mismo margen que el de habilidades.
+- Primer fragmento: al salir de la partida abre Habilidades con un dialogo sobre Reaper.
