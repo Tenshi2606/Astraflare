@@ -584,3 +584,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Luces (`ConfigGame.AudioCamara.Luces`) con el color del sprite; moneda con parpadeo suave. Balas enemigas rosa sin cambios salvo EsferaEnergia, Semilla y Hojas.
 - `Menu/Mejoras`: título del detalle 14 px más abajo.
 - Revisados pausa, subida de nivel, diálogos y revivir: sin causa del fallo de disparo (sigue abierto).
+
+## 2026-12-26 - Raiz Dragon y cinematicas (sin probar en juego)
+- RaizDragon oculta en estado Espera (se veia asomada en SpawnY) y visible desde Aviso.
+- Cinematicas: HojaHades, EsferaIgnea, Hab_Lanzallamas y VFX_Fogonazo se desplazan con el jugador (Efectos_Cinematicas, grupo nuevo; Temporal.Jugador.Seguimiento). La salida de Victoria ya no borra las habilidades.
+- Fallo de disparo: ocurrio con debug (Prismatico y luego Supernova); pendiente la salida DIAG de la consola.

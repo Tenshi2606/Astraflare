@@ -127377,6 +127377,25 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "name": "Seguimiento",
+                  "persistentUuid": "99d426e9-9ce0-4747-a018-1e1e9e8c3b80",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "X",
+                      "persistentUuid": "54efb8a1-33f2-4457-b95f-a25a207f6135",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Y",
+                      "persistentUuid": "6c8632c3-9926-4e99-9158-ce9809fbd6a1",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
                 }
               ]
             },
@@ -201318,16 +201337,6 @@
                     "=",
                     "1"
                   ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Combate.LimpiezaHabilidades.Solicitud",
-                    "=",
-                    "1"
-                  ]
                 }
               ]
             },
@@ -208011,6 +208020,32 @@
                                 "=",
                                 "\"Espera\""
                               ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "Hide"
+                              },
+                              "parameters": [
+                                "RaizDragon"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "RaizDragon",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Espera\""
+                              ]
                             },
                             {
                               "type": {
@@ -208163,6 +208198,15 @@
                                 "Comportamientos.MarcaPedir",
                                 "=",
                                 "\"RaizDragon\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "Show"
+                              },
+                              "parameters": [
+                                "RaizDragon",
+                                ""
                               ]
                             }
                           ]
@@ -274139,6 +274183,122 @@
                     "Temporal.UI.Dialogo.Permiso",
                     "=",
                     "1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Lo que lleva el jugador en cinematicas",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Las habilidades solo se colocan en Jugando: en cinematica se desplazan lo mismo que el jugador.",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Cinematica\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "HojaHades",
+                    "+",
+                    "Jugador.X() - Temporal.Jugador.Seguimiento.X",
+                    "+",
+                    "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "EsferaIgnea",
+                    "+",
+                    "Jugador.X() - Temporal.Jugador.Seguimiento.X",
+                    "+",
+                    "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Hab_Lanzallamas",
+                    "+",
+                    "Jugador.X() - Temporal.Jugador.Seguimiento.X",
+                    "+",
+                    "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "VFX_Fogonazo",
+                    "+",
+                    "Jugador.X() - Temporal.Jugador.Seguimiento.X",
+                    "+",
+                    "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Seguimiento.X",
+                    "=",
+                    "Jugador.X()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Seguimiento.Y",
+                    "=",
+                    "Jugador.Y()"
                   ]
                 }
               ]
