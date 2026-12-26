@@ -1,4 +1,4 @@
-"""Separa por capas los fondos de Mejoras y Habilidades y anima al Brote Guardian.
+"""Separa por capas los fondos de Mejoras y Opciones y anima al Brote Guardian.
 Lee el arte original (no lo modifica) y escribe PNG nuevos. Uso: python3 Herramientas/generar_fondos_vivos.py
 Imprime en JSON las capas (centro y tamano en pantalla) para ConfigGame.UI.FondosVivos.Estados."""
 import json, math, os, random
@@ -8,7 +8,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 
 VIVO = os.path.join(RAIZ, 'FondoVivo')
 BROTE = os.path.join(RAIZ, 'BroteGuardian')
 PORTAL = os.path.join(RAIZ, 'PortalBrote')
-capas = {'Habilidades': {}, 'Mejoras': {}, 'Opciones': {}}
+capas = {'Mejoras': {}, 'Opciones': {}}
 anims = {}
 
 
@@ -37,57 +37,10 @@ def mezcla(a, b, t):
     return tuple(round(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
 
-# ---------- Habilidades (Tienda) ----------
-ESC_T = (720 / 200, 1280 / 440)
-tienda = Image.open(os.path.join(RAIZ, 'Fondo', 'Tienda.png')).convert('RGB')
-T = tienda.load()
-base = tienda.copy()
-B = base.load()
-
+# La tienda (Habilidades) se monta con generar_tienda.py
 
 def cerca(c, d, tol):
     return max(abs(c[i] - d[i]) for i in range(3)) <= tol
-
-
-def recortar(caja, es_fondo):
-    """Recorta lo que no es fondo y conectado: devuelve RGBA y la mascara en coordenadas del arte."""
-    x0, y0, x1, y1 = caja
-    im = Image.new('RGBA', (x1 - x0, y1 - y0))
-    mascara = set()
-    for y in range(y0, y1):
-        for x in range(x0, x1):
-            if not es_fondo(x, y, T[x, y]):
-                im.putpixel((x - x0, y - y0), T[x, y] + (255,))
-                mascara.add((x, y))
-    return im, mascara
-
-
-def rellenar(mascara):
-    """Tapa el hueco con el pixel de fondo mas cercano de la misma fila."""
-    for x, y in mascara:
-        for d in range(1, 200):
-            lados = [x + s * d for s in (1, -1) if 0 <= x + s * d < 200 and (x + s * d, y) not in mascara]
-            if lados:
-                B[x, y] = T[lados[0], y]
-                break
-
-
-def fila(xref):
-    return lambda x, y, c: cerca(c, T[xref, y], 6)
-
-
-def exterior(caja, igual):
-    """Fondo = pixeles parecidos al de referencia alcanzables desde el borde (conserva los oscuros de dentro)."""
-    x0, y0, x1, y1 = caja
-    vistos = set()
-    pila = [(x, y) for x in range(x0, x1) for y in range(y0, y1) if x in (x0, x1 - 1) or y in (y0, y1 - 1)]
-    while pila:
-        x, y = pila.pop()
-        if (x, y) in vistos or not (x0 <= x < x1 and y0 <= y < y1) or not igual(x, y, T[x, y]):
-            continue
-        vistos.add((x, y))
-        pila += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
-    return lambda x, y, c: (x, y) in vistos
 
 
 def tinte(im, regla):
@@ -103,183 +56,6 @@ def tinte(im, regla):
                     p[x, y] = tuple(n) + (255,)
     return out
 
-
-# Cuchillo de cocina (el telefono tapa parte de la hoja: se continua)
-caja = (18, 28, 114, 42)
-im = Image.new('RGBA', (caja[2] - caja[0], caja[3] - caja[1]))
-masc = set()
-for y in range(32, 38):
-    for x in range(20, 84):
-        im.putpixel((x - 18, y - 28), (175, 171, 169, 255))
-        masc.add((x, y))
-for y in range(30, 40):
-    for x in range(84, 112):
-        im.putpixel((x - 18, y - 28), T[x, y] + (255,))
-        masc.add((x, y))
-brillos = [tinte(im, lambda x, y, c, k=k: (235, 235, 240) if x < 66 and abs(x - y - k) < 3 else 0) for k in range(-6, 72, 9)]
-capa('Habilidades', 'Cuchillo', caja, {'Cuchillo': [im], 'Cuchillo_Toque': brillos}, ESC_T)
-pared = masc
-
-# Telefono
-caja = (20, 13, 46, 58)
-fondo_tel = lambda x, y, c: cerca(c, T[2, y], 8) or cerca(c, (175, 171, 169), 8) or x < 22 or x > 43 or y > 55 or y < 15
-im, masc = recortar(caja, exterior(caja, fondo_tel))
-VERDE = (95, 220, 55)
-def pantalla(c2):
-    return lambda x, y, c: c2 if c[1] > 180 and c[0] < 140 else 0
-dib = tinte(im, pantalla((190, 255, 150)))
-mensaje = dib.copy()
-for y in range(26, 31):  # sobre de mensaje en la pantalla
-    for x in range(30, 37):
-        if x in (30, 36) or y in (26, 30) or abs(x - 33) == 3 - (y - 26) * 1:
-            mensaje.putpixel((x - 20, y - 13), (30, 70, 40, 255))
-capa('Habilidades', 'Telefono', caja, {'Telefono': [im], 'Telefono_Gesto': [dib, mensaje, dib, mensaje, mensaje, mensaje],
-                                       'Telefono_Toque': [dib, mensaje, dib, mensaje, dib, mensaje, mensaje, mensaje]}, ESC_T)
-rellenar(pared | masc)
-
-# Cuchillo galaxia
-caja = (5, 171, 88, 189)
-GRANATE = T[100 - 2, 180]
-im, masc = recortar(caja, exterior(caja, lambda x, y, c: cerca(c, T[90, y], 8)))
-def galaxia(k):
-    rnd = random.Random(k)
-    return tinte(im, lambda x, y, c: rnd.choice([(255, 255, 255), (120, 220, 255), (255, 150, 240), (60, 50, 110)]) if c == (255, 255, 255) and x < 58 else 0)
-g = [galaxia(k) for k in range(5)]
-capa('Habilidades', 'CuchilloGalaxia', caja, {'CuchilloGalaxia': [im], 'CuchilloGalaxia_Gesto': g, 'CuchilloGalaxia_Toque': g + g[::-1]}, ESC_T)
-rellenar(masc)
-
-# Tele (con antenas) y escopeta detras
-caja_tv = (20, 197, 75, 252)
-def antena(x, y):
-    return 199 <= y < 219 and cerca(T[x, y], (150, 146, 145), 14) and (
-        (31 <= x <= 50 and abs(x - (31 + (y - 199) * 0.93)) < 4.2) or (51 <= x <= 73 and abs(x - (72.5 - (y - 202) * 1.25)) < 4.2 and y >= 202))
-SOMBRERO = (82, 70, 68)
-def es_tv(x, y):
-    if antena(x, y):
-        return True
-    if not (219 <= y < 252 and 21 <= x < 72):
-        return False
-    return T[x, y] != T[4, y] and not (x < 32 and (cerca(T[x, y], T[8, y], 10) or cerca(T[x, y], (119, 94, 122), 10)) )
-im = Image.new('RGBA', (55, 55))
-masc_tv = set()
-for y in range(197, 252):
-    for x in range(20, 75):
-        if es_tv(x, y):
-            c = T[x, y]
-            if 222 <= y < 234 and x >= 57 and cerca(c, SOMBRERO, 14):
-                continue  # el ala del sombrero va por delante
-            im.putpixel((x - 20, y - 197), c + (255,))
-            masc_tv.add((x, y))
-def en_pantalla(x, y):
-    return 38 <= x + 20 <= 66 and 224 <= y + 197 <= 245
-def ruido(k):
-    rnd = random.Random(k)
-    def r(x, y, c):
-        if en_pantalla(x, y):
-            v = rnd.choice([40, 90, 150, 210, 240])
-            return (v, v, min(255, v + 12))
-        return 0
-    return r
-def raya(k):
-    return lambda x, y, c: mezcla(c, (255, 255, 255), 0.45) if en_pantalla(x, y) and (y - k) % 22 < 3 else 0
-def cara(ojos):
-    def r(x, y, c):
-        if not en_pantalla(x, y):
-            return 0
-        px, py = x + 20 - 52, y + 197 - 234
-        if (abs(abs(px) - 5) <= 1 and -5 <= py <= (0 if ojos else -5)) or (py == 4 and abs(px) <= 4) or (py == 3 and abs(px) == 5):
-            return (20, 70, 90)
-        return (67, 230, 230)
-    return r
-rayas = [tinte(im, raya(k)) for k in range(27, 49, 3)]
-nieve = [tinte(im, ruido(k)) for k in range(5)]
-capa('Habilidades', 'Tele', caja_tv, {'Tele': [im], 'Tele_Gesto': rayas + nieve[:2],
-     'Tele_Toque': nieve + [tinte(im, cara(True))] * 7 + [tinte(im, cara(False))] * 2 + [tinte(im, cara(True))] * 5 + nieve[:3]}, ESC_T)
-
-caja = (5, 194, 101, 215)
-im = Image.new('RGBA', (96, 21))
-masc = set()
-fuera = exterior(caja, lambda x, y, c: cerca(c, T[3 + 99, y], 8))
-for y in range(195, 214):
-    fila_ok = [x for x in range(5, 101) if not antena(x, y) and not fuera(x, y, None)]
-    for x in range(5, 101):
-        if x in fila_ok:
-            c = T[x, y]
-        elif antena(x, y) and any(o < x for o in fila_ok) and any(o > x for o in fila_ok) and min(abs(o - x) for o in fila_ok) < 6:
-            c = T[min(fila_ok, key=lambda o: abs(o - x)), y]
-        else:
-            continue
-        im.putpixel((x - 5, y - 194), c + (255,))
-        masc.add((x, y))
-capa('Habilidades', 'Escopeta', caja, {'Escopeta': [im]}, ESC_T)
-# Hueco de tele y escopeta: estante y pared se repiten por filas, pero sin invadir el sombrero
-hueco_tv = {(x, y) for x in range(20, 73) for y in range(219, 252) if not (y >= 222 and x >= 57 and (x + y > 303 or T[x, y][2] < 72 and T[x, y][0] < 90 and not cerca(T[x, y], (71, 80, 80), 9) and not cerca(T[x, y], T[34, 240], 6)))}
-for x, y in masc | masc_tv | hueco_tv:
-    if y >= 222 and x >= 57 and cerca(T[x, y], SOMBRERO, 14):
-        continue
-    B[x, y] = T[100, y] if y < 216 else T[7, y] if y >= 227 else T[14, y]
-for y in range(234, 252):  # canto derecho de la tele
-    for x in range(57, 73):
-        B[x, y] = T[75, y]
-
-# Figuras de la estanteria: cada una tiembla o salta sola
-for nombre, caja in {'Cofre': (132, 241, 148, 257), 'Arbol': (149, 241, 161, 257), 'Gato': (160, 237, 177, 256),
-                     'Bloque': (177, 244, 188, 257), 'Caballero': (187, 242, 199, 257)}.items():
-    im, masc = recortar(caja, exterior(caja, lambda x, y, c: cerca(c, T[130 + 60, y] if y < 236 else T[131, y], 9)))
-    fr = {nombre: [im]}
-    if nombre in ('Gato', 'Caballero'):
-        fy = (244, 248) if nombre == 'Gato' else (250, 254)
-        blanco = T[168, 241] if nombre == 'Gato' else T[192, 249]
-        cerr = tinte(im, lambda x, y, c: ((0, 0, 0) if y + caja[1] == fy[1] - 2 else blanco) if fy[0] <= y + caja[1] < fy[1] and sum(c) < 90 and (nombre == 'Caballero' or not 167 <= x + 160 <= 170) else 0)
-        fr[nombre + '_Gesto'] = [cerr, cerr, im, cerr]
-    capa('Habilidades', nombre, caja, fr, ESC_T)
-    rellenar(masc)
-
-# Ojos del vendedor y de la planta: solo el parche de los ojos
-def parpado(caja, es_ojo, piel, linea):
-    x0, y0, x1, y1 = caja
-    im = tienda.crop(caja).convert('RGBA')
-    filas = [y for y in range(y0, y1) if any(es_ojo(T[x, y]) for x in range(x0, x1))]
-    ini, fin = filas[0], filas[-1]
-    def cerrado(k):
-        corte = ini + (fin - ini + 1) * k
-        return tinte(im, lambda x, y, c: 0 if not es_ojo(c) else piel if y + y0 < corte - 1 else linea if y + y0 < corte else 0)
-    return im, cerrado
-blanco_puro = lambda c: min(c) > 235
-caja = (93, 233, 119, 241)
-im, cerr = parpado(caja, blanco_puro, (32, 32, 33), (90, 90, 95))
-rojos = [tinte(im, lambda x, y, c, k=k: mezcla((255, 255, 255), (255, 40, 25), k) if blanco_puro(c) else 0) for k in (.4, .8, 1)]
-cuerpo = (57, 214, 147, 292)
-def en_cuerpo(ojos):
-    out = Image.new('RGBA', (cuerpo[2] - cuerpo[0], cuerpo[3] - cuerpo[1]))
-    out.paste(ojos, (caja[0] - cuerpo[0], caja[1] - cuerpo[1]))
-    return out
-capa('Habilidades', 'Vendedor', cuerpo, {k: [en_cuerpo(o) for o in v] for k, v in {
-     'Vendedor': [im], 'Vendedor_Gesto': [cerr(.5), cerr(1), cerr(1), cerr(.5)],
-     'Vendedor_Toque': [cerr(.5), cerr(1)] + rojos + [rojos[2]] * 8 + rojos[::-1]}.items()}, ESC_T)
-
-# Planta entera (tiembla al tocarla) con sus ojos
-caja = (0, 247, 60, 300)
-def es_planta(x, y):
-    r, g, b = T[x, y]
-    calido = r > 160 and g < 90 and b < 60
-    verde = g > r + 12 and g > b + 4 and b < 130
-    return calido or verde
-nucleo = {(x, y) for x in range(0, 60) for y in range(247, 300) if es_planta(x, y)}
-ojos = {(x, y) for x in range(11, 38) for y in range(281, 293) if T[x, y][0] > 200 or sum(T[x, y]) < 60}
-oscuro = {(x, y) for x in range(8, 42) for y in range(276, 292) if cerca(T[x, y], (0, 75, 65), 22)}
-masc = nucleo | ojos | oscuro
-im = Image.new('RGBA', (60, 53))
-for x, y in masc:
-    im.putpixel((x, y - 247), T[x, y] + (255,))
-amarillo = lambda c: c[0] > 230 and c[1] > 200
-def cerrar(k):
-    ini, fin = 284, 291
-    return tinte(im, lambda x, y, c: 0 if not amarillo(c) else (117, 164, 96) if y + 247 < ini + (fin - ini) * k - 1 else (20, 60, 40) if y + 247 < ini + (fin - ini) * k else 0)
-capa('Habilidades', 'Planta', caja, {'Planta': [im], 'Planta_Gesto': [cerrar(.5), cerrar(1), cerrar(1), cerrar(.5)],
-     'Planta_Toque': [cerrar(1)] * 3 + [im, cerrar(1), im]}, ESC_T)
-rellenar(masc)
-guardar(VIVO, 'Tienda_Base', base)
 
 # ---------- Mejoras ----------
 ESC_M = (736 / 120, 1312 / 212)

@@ -589,3 +589,10 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - RaizDragon oculta en estado Espera (se veia asomada en SpawnY) y visible desde Aviso.
 - Cinematicas: HojaHades, EsferaIgnea, Hab_Lanzallamas y VFX_Fogonazo se desplazan con el jugador (Efectos_Cinematicas, grupo nuevo; Temporal.Jugador.Seguimiento). La salida de Victoria ya no borra las habilidades.
 - Fallo de disparo: ocurrio con debug (Prismatico y luego Supernova); pendiente la salida DIAG de la consola.
+
+## 2026-12-26 - Arte del "Paquete con cambios" y ritmo de fusiones (sin probar en juego)
+- Tienda: capas de Tenshi en `assets/sprites/FondoVivo/fuente_tienda`, montadas con `Herramientas/generar_tienda.py` (sustituye a Tienda.png y a la seccion Habilidades de generar_fondos_vivos). Sin escopeta (no viene en el arte nuevo). `HabilidadesDB.PosY` 420.
+- Sustituidos: 8 cartas de fusion y la de Instinto Letal, iconos de mejoras (64 px), reverso/mesa/recogible de cartas, caras y panel de dialogo, aviso y fondo del Codice (animacion `Bestiario`), gato de Soles Radiactivos, ataques Raiz y Carril del Brote (Escala 1,6 / 2,8 para conservar el tamano de golpe).
+- Carta de Hojas del Tartaro: compuesta con su simbolo (no venia). Sin icono nuevo: EsferasIgneas, PlagaInfernal, EsferaFuego, Lanzallamas. Sin usar: "Proyectil gato uiao" y "Quemadura radioactiva".
+- No volver a ejecutar sobre arte de Tenshi: generar_cartas_fusion, generar_variantes_fusion, generar_mesa_cartas, generar_ui_dialogo, generar_iconos_mejoras.
+- Balance: XP por nivel 150 + 45n + 9n2 (antes 60n + 14n2); Cadencia y Resonancia 4 -> 3 niveles con el mismo tope; Aurora pide Resonancia 3; TableroCartas 65% y 9 por partida; Bosque con elites desde el tier 2 y garantizados en 5, 6, 8 y 10.
