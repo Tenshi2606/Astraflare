@@ -440,4 +440,4 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Primera derrota y pestañas del Códice (2026-12-26)
 - **Primera derrota:** Game > `Sistema_EstadosGame` (Salir desde Derrota, fuera del tutorial y sin haber visto `Datos.Dialogos.PrimeraDerrota`) pone `Escenario.Mapa.Progreso.VolverAMejoras` = 1. Menu Principal abre Mejoras y pide ese diálogo (`UnaVez`, queda en `Perfil.Progreso.Dialogos`). Los iconos de Mejoras siguen visibles detrás (`Menu_SelectorMejoras` 1.8).
 - **Fusion.Pareja:** la carta de fusión copia la receta aquí. `Fusion.Receta` es el valor de los bucles sobre `Mejoras.Fusiones` y solo se lee.
-- **Pestañas del Códice:** `Herramientas/generar_codice_pestanas.py` usa solo el arte dibujado (64 px, "Sel" sin tocar, normal oscurecida).
+- **Pestañas del Códice:** `Herramientas/generar_codice_pestanas.py` pone el arte dibujado (64 px) sobre un fondo de 76 px como el de las celdas; "Sel" con borde dorado, normal azul y apagada.

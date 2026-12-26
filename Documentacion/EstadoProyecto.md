@@ -601,3 +601,9 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Corregido, fallo de disparo:** al pintar una carta de fusión se escribía en `Temporal.UI.Tarjetas.Fusion.Receta`, que era una referencia a la última entrada de `Mejoras.Fusiones` (Supernova). La receta de Supernova pasaba a ser la de otra fusión (p. ej. SalvaPrismatica + Resonancia): se ofrecía de más, subía SalvaPrismatica a un nivel 5 sin datos (sin balas ni sonido) y Explosión Nuclear seguía disponible. Causa comprobada en el JSON y en el código de la vista previa; falta reproducir en juego que ya no pasa.
 - Iconos de EsferasIgneas y PlagaInfernal; orígenes de `BestiarioPrevia` corregidos a 32 (estaban a 21 desde el arte del Paquete).
 - Pestañas del Códice con arte de Tenshi; primera derrota abre Mejoras con diálogo del Avatar (ver Arquitectura).
+
+## 2026-12-26 - Pulido rapido (sin probar en juego)
+- Fondo en las pestañas del Codice; costo de mejoras permanentes arriba a la derecha de su ventana (se encoge si no cabe).
+- Proximamente usa la vista previa del bosque (provisional; la imagen del portal queda en recursos).
+- Nivel Test: `MusicaNivelBosqueNoche.ogg` (`Herramientas/generar_musica_bosque_noche.py`), no escuchada por nadie.
+- Revision estatica (archivos, textos, animaciones, sonidos, guardado, validadores): sin fallos. Pendientes sin decidir: salir desde Pausa pierde las monedas de la partida; boton Atras de Android sin programar.

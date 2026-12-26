@@ -2572,6 +2572,16 @@
         "userAdded": false
       },
       {
+        "file": "assets/musica/MusicaNivelBosqueNoche.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "MusicaNivelBosqueNoche.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
         "file": "assets/musica/MusicaBossTroncoAeronautico.ogg",
         "kind": "audio",
         "metadata": "",
@@ -14249,13 +14259,13 @@
                   "name": "MarcaX",
                   "persistentUuid": "49611b29-31c5-4bec-922f-751920d53b0f",
                   "type": "number",
-                  "value": 56
+                  "value": 66
                 },
                 {
                   "name": "MarcaY",
                   "persistentUuid": "85bcc9a0-4b0b-4c75-868c-56c993e0d36d",
                   "type": "number",
-                  "value": -56
+                  "value": -66
                 },
                 {
                   "name": "PasoX",
@@ -33891,13 +33901,13 @@
                       "name": "Recurso",
                       "persistentUuid": "63c2e641-821c-4eab-944e-5e6d62c7d8ee",
                       "type": "string",
-                      "value": ""
+                      "value": "MusicaNivelBosqueNoche.ogg"
                     },
                     {
                       "name": "Volumen",
                       "persistentUuid": "3a67c0c7-9015-42bb-8805-0a91294bc10c",
                       "type": "number",
-                      "value": 100
+                      "value": 50
                     }
                   ]
                 }
@@ -57752,7 +57762,7 @@
               "name": "AnclaX",
               "persistentUuid": "62584696-4fdc-44a7-a971-c046c0f5eece",
               "type": "number",
-              "value": 512
+              "value": 488
             },
             {
               "name": "AnchoMax",
@@ -57764,7 +57774,7 @@
               "name": "Alinea",
               "persistentUuid": "d1457b6a-c346-49a6-b8c0-cd707ec0962f",
               "type": "number",
-              "value": 0.5
+              "value": 1
             }
           ],
           "effects": [],
@@ -59546,7 +59556,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "VistaPreviaNivel_Proximamente_01.png",
+                      "image": "VistaPreviaNivel_Bosque_01.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -62876,8 +62886,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62905,8 +62915,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62934,8 +62944,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62963,8 +62973,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62992,8 +63002,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -63021,8 +63031,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32,
-                        "y": 32
+                        "x": 38,
+                        "y": 38
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -340766,7 +340776,7 @@
         },
         {
           "angle": 0,
-          "customSize": true,
+          "customSize": false,
           "depth": 1,
           "height": 32,
           "keepRatio": true,
@@ -340774,8 +340784,8 @@
           "name": "TextoCostoMejora",
           "persistentUuid": "34101771-fea6-48ce-863d-0e36ba970e55",
           "width": 192,
-          "x": 512,
-          "y": 928,
+          "x": 488,
+          "y": 880,
           "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],
