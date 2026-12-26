@@ -3,6 +3,8 @@ En GDevelop un hijo inexistente se lee como "0", no como "": `Campo != ""` sale 
 Protege la condicion con VariableChildExists2 o declara el campo en todas las entradas.
 Tambien busca "Elegir objetos enlazados a X" (accion) sin X elegido antes: si no hay ningun X
 en escena no filtra nada, y un Borrar detras borra TODAS las instancias.
+Tambien busca escrituras en el "valor" de un ForEachChildVariable: si el hijo es una estructura,
+GDevelop la pasa por REFERENCIA y escribir en ella cambia los datos originales.
 Uso (desde la raiz del proyecto): python3 Herramientas/validar_campos_opcionales.py [proyecto.json]
 """
 import json, sys
@@ -104,8 +106,26 @@ def revisar_objetos_como_variable(p):
         mirar(x['events'], x['name'])
     return malos
 
+def revisar_iteradores(p):
+    valores, escrituras = set(), []
+    def mirar(x, donde):
+        if isinstance(x, dict):
+            if x.get('valueIteratorVariableName'):
+                valores.add(x['valueIteratorVariableName'])
+            t = x.get('type')
+            if isinstance(t, dict) and t.get('value', '').startswith(('SetNumberVariable', 'SetStringVariable', 'SetBooleanVariable', 'ClearVariable', 'VariableRemove', 'VariablePush')):
+                escrituras.append((donde, x['parameters'][0]))
+            x = list(x.values())
+        if isinstance(x, list):
+            for v in x:
+                mirar(v, donde)
+    for x in p['layouts'] + p['externalEvents']:
+        mirar(x['events'], x['name'])
+    return [f'{d}: escribe en "{r}", que es el valor de un ForEachChildVariable' for d, r in escrituras
+            if any(r == v or r.startswith((v + '.', v + '[')) for v in valores)]
+
 if __name__ == '__main__':
     proyecto = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
-    malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto)
+    malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto) + revisar_iteradores(proyecto)
     print('\n'.join(malos) or 'OK')
     sys.exit(1 if malos else 0)

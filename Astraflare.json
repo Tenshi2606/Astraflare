@@ -14249,13 +14249,13 @@
                   "name": "MarcaX",
                   "persistentUuid": "49611b29-31c5-4bec-922f-751920d53b0f",
                   "type": "number",
-                  "value": 88
+                  "value": 56
                 },
                 {
                   "name": "MarcaY",
                   "persistentUuid": "85bcc9a0-4b0b-4c75-868c-56c993e0d36d",
                   "type": "number",
-                  "value": -40
+                  "value": -56
                 },
                 {
                   "name": "PasoX",
@@ -15249,6 +15249,83 @@
                   ]
                 },
                 {
+                  "name": "Mejoras_PrimeraDerrota",
+                  "persistentUuid": "a15e83e5-04ee-435a-ad83-f99270ab44c7",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Lineas",
+                      "persistentUuid": "8b0de6a9-7278-4ca9-8825-98172091e368",
+                      "type": "array",
+                      "children": [
+                        {
+                          "name": "",
+                          "persistentUuid": "b54b07e9-5b3e-42c2-81bb-65cc67899b4a",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "e00004a5-b869-46fe-9697-f28eceb3db06",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "d740955b-9edd-409d-9aae-1226c39652b0",
+                              "type": "string",
+                              "value": "Dialogo_Mejoras_PrimeraDerrota_1"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "fcb665d8-d4fe-4367-9592-6f3298e92bd2",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "c33e1c0d-f4d6-45c4-bbf2-63dd04d8c68b",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "ce80c6e2-4a5a-4b1d-b5b1-64622d02b2a3",
+                              "type": "string",
+                              "value": "Dialogo_Mejoras_PrimeraDerrota_2"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "",
+                          "persistentUuid": "46ab91ec-275c-4112-9e66-f10f15d4020e",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Personaje",
+                              "persistentUuid": "23158551-cbd2-438b-aa2a-591c962e40dc",
+                              "type": "string",
+                              "value": "Jugador"
+                            },
+                            {
+                              "name": "Texto",
+                              "persistentUuid": "f7652b7e-b35a-44dd-9a2a-bbc74b3967f2",
+                              "type": "string",
+                              "value": "Dialogo_Mejoras_PrimeraDerrota_3"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "UnaVez",
+                      "persistentUuid": "b58a3cda-84d2-4308-836a-264b9d4019a7",
+                      "type": "number",
+                      "value": 1
+                    }
+                  ]
+                },
+                {
                   "name": "Test_Brote_Antes",
                   "persistentUuid": "339edcec-ad63-43d2-976d-19d158145fe5",
                   "type": "structure",
@@ -15865,6 +15942,12 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "PrimeraDerrota",
+              "persistentUuid": "c435ff1f-551e-46b1-9f70-2d2030007c24",
+              "type": "string",
+              "value": "Mejoras_PrimeraDerrota"
             },
             {
               "name": "Voces",
@@ -36241,6 +36324,12 @@
                   "persistentUuid": "b96f2e3d-c7ff-492d-944a-bca88a95c4fe",
                   "type": "number",
                   "value": 0
+                },
+                {
+                  "name": "VolverAMejoras",
+                  "persistentUuid": "44556d20-7744-44c0-b82b-ecb06fcd3fc9",
+                  "type": "number",
+                  "value": 0
                 }
               ]
             },
@@ -37543,6 +37632,24 @@
               "persistentUuid": "8a0e4628-f4c2-4c8a-886e-9bddc1e13722",
               "type": "string",
               "value": "You flew really high, buddy. For a log."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_1",
+              "persistentUuid": "31939209-9a8f-45c4-b982-2b0061422f55",
+              "type": "string",
+              "value": "Oof, I went down. Relax, I've got eight lives left. And the coins I grabbed stay with me."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_2",
+              "persistentUuid": "168506d3-1bf4-41b5-9fa1-2fd46df7a1fa",
+              "type": "string",
+              "value": "These are permanent upgrades: you buy them with coins and you never lose them."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_3",
+              "persistentUuid": "fb767198-1527-4fe3-851f-ace0d74abeaf",
+              "type": "string",
+              "value": "Tough level? Retry, grab coins and upgrade. Any cat lands on its feet; winning takes a cat with savings."
             },
             {
               "name": "Dialogo_Test_Brote_Antes_1",
@@ -39767,6 +39874,24 @@
               "value": "Volaste muy alto, amigo. Para ser un tronco."
             },
             {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_1",
+              "persistentUuid": "803dff80-aa2d-49a8-8359-31e9a22be9b0",
+              "type": "string",
+              "value": "Uf, caí. Tranqui, me quedan ocho vidas. Y las monedas que junté se quedan conmigo."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_2",
+              "persistentUuid": "0aaff85d-7574-4456-a4f7-b39b4aa3cb28",
+              "type": "string",
+              "value": "Estas son las mejoras permanentes: se compran con monedas y no se pierden al caer."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_3",
+              "persistentUuid": "c1722f35-2a55-435a-b096-0d89618d14b3",
+              "type": "string",
+              "value": "¿Nivel difícil? Reintenta, junta monedas y mejora. Caer de pie es de gatos; ganar, de gatos con ahorros."
+            },
+            {
               "name": "Dialogo_Test_Brote_Antes_1",
               "persistentUuid": "b5a10eb1-e3be-4df0-bf16-a90f4d045122",
               "type": "string",
@@ -41987,6 +42112,24 @@
               "persistentUuid": "01279506-a6f6-48a6-b145-1980f011179c",
               "type": "string",
               "value": "Você voou bem alto, amigo. Para um tronco."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_1",
+              "persistentUuid": "082caf25-f1cc-42a3-84d3-c4fc15624281",
+              "type": "string",
+              "value": "Ufa, caí. Calma, ainda tenho oito vidas. E as moedas que juntei ficam comigo."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_2",
+              "persistentUuid": "e599ffff-33b9-4f3a-a282-c233688ba798",
+              "type": "string",
+              "value": "Estas são as melhorias permanentes: compram-se com moedas e não se perdem."
+            },
+            {
+              "name": "Dialogo_Mejoras_PrimeraDerrota_3",
+              "persistentUuid": "7d94ebf0-f959-47f3-ac6b-559996d107e1",
+              "type": "string",
+              "value": "Fase difícil? Tente de novo, junte moedas e melhore. Cair de pé é de gato; vencer é de gato com economias."
             },
             {
               "name": "Dialogo_Test_Brote_Antes_1",
@@ -61452,8 +61595,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61481,8 +61624,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61510,8 +61653,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61568,8 +61711,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61597,8 +61740,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61626,8 +61769,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61684,8 +61827,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61713,8 +61856,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61742,8 +61885,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61771,8 +61914,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61800,8 +61943,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61858,8 +62001,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61887,8 +62030,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61916,8 +62059,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61945,8 +62088,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -61974,8 +62117,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62003,8 +62146,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62032,8 +62175,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62061,8 +62204,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62090,8 +62233,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62119,8 +62262,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62148,8 +62291,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62177,8 +62320,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62206,8 +62349,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62235,8 +62378,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62264,8 +62407,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62293,8 +62436,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62322,8 +62465,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62351,8 +62494,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62380,8 +62523,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 21.333333333333332,
-                        "y": 21.333333333333332
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62733,8 +62876,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62762,8 +62905,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62791,8 +62934,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62820,8 +62963,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62849,8 +62992,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -62878,8 +63021,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 52,
-                        "y": 26
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -82722,6 +82865,74 @@
                       },
                       "parameters": [
                         "Escenario.Mapa.Progreso.VolverAMapa",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Primera derrota: en vez del mapa se abre Mejoras y el Avatar explica las mejoras permanentes (Datos.Dialogos.PrimeraDerrota, UnaVez).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneJustBegins"
+                      },
+                      "parameters": [
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Mapa.Progreso.VolverAMejoras",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Mejoras\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Dialogo.Solicitud",
+                        "=",
+                        "Datos.Dialogos.PrimeraDerrota"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Mapa.Progreso.VolverAMejoras",
                         "=",
                         "0"
                       ]
@@ -128416,6 +128627,22 @@
                           "persistentUuid": "8af9f04a-572b-47df-8b1a-a88f55f07d9a",
                           "type": "string",
                           "value": ""
+                        },
+                        {
+                          "name": "Pareja",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Catalizador",
+                              "type": "string",
+                              "value": ""
+                            }
+                          ]
                         }
                       ]
                     },
@@ -170728,8 +170955,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 48,
-                        "y": 48
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -170931,8 +171158,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 48,
-                        "y": 48
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173537,8 +173764,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 48,
-                        "y": 48
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173740,8 +173967,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 48,
-                        "y": 48
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -217696,7 +217923,7 @@
                                 "value": "SetStringVariable"
                               },
                               "parameters": [
-                                "Temporal.UI.Tarjetas.Fusion.Receta.Base",
+                                "Temporal.UI.Tarjetas.Fusion.Pareja.Base",
                                 "=",
                                 "VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Base)"
                               ]
@@ -217706,7 +217933,7 @@
                                 "value": "SetStringVariable"
                               },
                               "parameters": [
-                                "Temporal.UI.Tarjetas.Fusion.Receta.Catalizador",
+                                "Temporal.UI.Tarjetas.Fusion.Pareja.Catalizador",
                                 "=",
                                 "VariableString(ConfigGame.Combate.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Catalizador)"
                               ]
@@ -217737,7 +217964,7 @@
                                     "CartaFusionIcono",
                                     "Animation",
                                     "=",
-                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)].Icono)"
+                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Pareja.Base)].Icono)"
                                   ]
                                 },
                                 {
@@ -217803,7 +218030,7 @@
                                         "value": "NumberVariable"
                                       },
                                       "parameters": [
-                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
+                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Pareja.Base)]",
                                         "=",
                                         "0"
                                       ]
@@ -217847,7 +218074,7 @@
                                     "CartaFusionIcono",
                                     "Animation",
                                     "=",
-                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)].Icono)"
+                                    "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Fusion.Pareja.Catalizador)].Icono)"
                                   ]
                                 },
                                 {
@@ -217913,7 +218140,7 @@
                                         "value": "NumberVariable"
                                       },
                                       "parameters": [
-                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)]",
+                                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Pareja.Catalizador)]",
                                         "=",
                                         "0"
                                       ]
@@ -248287,6 +248514,63 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.Solicitud",
+                        "=",
+                        "\"Salir\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Derrota\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Escenario.Actual",
+                        "!=",
+                        "Datos.Tutorial.Nivel"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "VariableChildExists2",
+                        "inverted": true
+                      },
+                      "parameters": [
+                        "Perfil.Progreso.Dialogos",
+                        "Datos.Dialogos.PrimeraDerrota"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Mapa.Progreso.VolverAMejoras",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Comment",
                   "color": {
                     "b": 109,
@@ -265101,37 +265385,48 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "StringVariable"
+                        "value": "BuiltinCommonInstructions::Or"
                       },
-                      "parameters": [
-                        "Temporal.Partida.Flujo.MenuEstado",
-                        "!=",
-                        "\"Mejoras\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Hide"
-                      },
-                      "parameters": [
-                        "UI_Menu_Mejoras"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "StringVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Flujo.MenuEstado",
-                        "=",
-                        "\"Mejoras\""
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Flujo.MenuEstado",
+                            "=",
+                            "\"Mejoras\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::And"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Flujo.MenuEstado",
+                                "=",
+                                "\"Dialogo\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Dialogo.MenuRetorno",
+                                "=",
+                                "\"Mejoras\""
+                              ]
+                            }
+                          ]
+                        }
                       ]
                     }
                   ],
@@ -265143,6 +265438,20 @@
                       "parameters": [
                         "UI_Menu_Mejoras",
                         ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Else",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Hide"
+                      },
+                      "parameters": [
+                        "UI_Menu_Mejoras"
                       ]
                     }
                   ]

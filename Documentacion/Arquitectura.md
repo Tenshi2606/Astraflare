@@ -269,7 +269,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Lógica:** `Sistema_Dialogos` (validar, abrir, mostrar línea, tocar, dibujar/cerrar) es común. Cada escena tiene su puente, que fija `Permiso` y congela el juego:
   - Game: `Efectos_Cinematicas` > Dialogo. Dentro de InicioPartida/BossEntrada se abre encima y para sus relojes; desde Jugando pide la cinemática `Dialogo`. Escala de tiempo 0 en `Sistema_EstadosGame` 1.5.
   - Menu: grupo 10.5. `MenuEstado = "Dialogo"` mientras se lee; el mapa sigue dibujado y vuelve al estado `MenuRetorno`.
-- **Personaje nuevo:** línea en `Herramientas/generar_iconos_dialogo.py` (o un PNG redondo de 192 px), animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
+- **Personaje nuevo:** PNG redondo de 192 px, animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
 - **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
@@ -436,3 +436,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Primitiva `Disparo`: `AnguloBase` obligatorio (0 con Modo "Apuntado"/"Predictivo"; con "Fijo", el ángulo central: 90 = abajo, y el brazo se queda ahí).
 - `Barrido`: `Aviso`, `Retroceso`. `Rafagas`: `AvisoRafaga`, `Fijado` (s que se planta antes de disparar). `Abanico`: `DesvioOnda` (grados entre ondas). `BarridoBrazos`: `RetardoRoca`.
 - `Disparo` con Modo "Fijo": `BarridoBrazo` (grados, 0 = quieto) y `BarridoVel` mueven el brazo; el disparo usa el ángulo real de la pieza.
+
+## Primera derrota y pestañas del Códice (2026-12-26)
+- **Primera derrota:** Game > `Sistema_EstadosGame` (Salir desde Derrota, fuera del tutorial y sin haber visto `Datos.Dialogos.PrimeraDerrota`) pone `Escenario.Mapa.Progreso.VolverAMejoras` = 1. Menu Principal abre Mejoras y pide ese diálogo (`UnaVez`, queda en `Perfil.Progreso.Dialogos`). Los iconos de Mejoras siguen visibles detrás (`Menu_SelectorMejoras` 1.8).
+- **Fusion.Pareja:** la carta de fusión copia la receta aquí. `Fusion.Receta` es el valor de los bucles sobre `Mejoras.Fusiones` y solo se lee.
+- **Pestañas del Códice:** `Herramientas/generar_codice_pestanas.py` usa solo el arte dibujado (64 px, "Sel" sin tocar, normal oscurecida).

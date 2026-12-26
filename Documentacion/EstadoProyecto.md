@@ -596,3 +596,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Carta de Hojas del Tartaro: compuesta con su simbolo (no venia). Sin icono nuevo: EsferasIgneas, PlagaInfernal, EsferaFuego, Lanzallamas. Sin usar: "Proyectil gato uiao" y "Quemadura radioactiva".
 - No volver a ejecutar sobre arte de Tenshi: generar_cartas_fusion, generar_variantes_fusion, generar_mesa_cartas, generar_ui_dialogo, generar_iconos_mejoras.
 - Balance: XP por nivel 150 + 45n + 9n2 (antes 60n + 14n2); Cadencia y Resonancia 4 -> 3 niveles con el mismo tope; Aurora pide Resonancia 3; TableroCartas 65% y 9 por partida; Bosque con elites desde el tier 2 y garantizados en 5, 6, 8 y 10.
+
+## 2026-12-26 - Fallo de disparo (causa hallada), Códice y primera derrota (sin probar en juego)
+- **Corregido, fallo de disparo:** al pintar una carta de fusión se escribía en `Temporal.UI.Tarjetas.Fusion.Receta`, que era una referencia a la última entrada de `Mejoras.Fusiones` (Supernova). La receta de Supernova pasaba a ser la de otra fusión (p. ej. SalvaPrismatica + Resonancia): se ofrecía de más, subía SalvaPrismatica a un nivel 5 sin datos (sin balas ni sonido) y Explosión Nuclear seguía disponible. Causa comprobada en el JSON y en el código de la vista previa; falta reproducir en juego que ya no pasa.
+- Iconos de EsferasIgneas y PlagaInfernal; orígenes de `BestiarioPrevia` corregidos a 32 (estaban a 21 desde el arte del Paquete).
+- Pestañas del Códice con arte de Tenshi; primera derrota abre Mejoras con diálogo del Avatar (ver Arquitectura).
