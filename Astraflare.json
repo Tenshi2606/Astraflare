@@ -15264,7 +15264,6 @@
                       "type": "array",
                       "children": [
                         {
-                          "name": "",
                           "persistentUuid": "33a36751-418a-4f40-a918-15b858a8b481",
                           "type": "structure",
                           "children": [
@@ -15283,7 +15282,6 @@
                           ]
                         },
                         {
-                          "name": "",
                           "persistentUuid": "5b7a8646-e641-4749-b915-7d971b904e07",
                           "type": "structure",
                           "children": [
@@ -15302,7 +15300,6 @@
                           ]
                         },
                         {
-                          "name": "",
                           "persistentUuid": "96a53bae-046d-4072-83ab-355b00aee498",
                           "type": "structure",
                           "children": [
@@ -15321,7 +15318,6 @@
                           ]
                         },
                         {
-                          "name": "",
                           "persistentUuid": "5abc2d04-91a3-4074-8680-5767b509bff9",
                           "type": "structure",
                           "children": [
@@ -15360,7 +15356,6 @@
                       "type": "array",
                       "children": [
                         {
-                          "name": "",
                           "persistentUuid": "b54b07e9-5b3e-42c2-81bb-65cc67899b4a",
                           "type": "structure",
                           "children": [
@@ -15379,7 +15374,6 @@
                           ]
                         },
                         {
-                          "name": "",
                           "persistentUuid": "fcb665d8-d4fe-4367-9592-6f3298e92bd2",
                           "type": "structure",
                           "children": [
@@ -15398,7 +15392,6 @@
                           ]
                         },
                         {
-                          "name": "",
                           "persistentUuid": "46ab91ec-275c-4112-9e66-f10f15d4020e",
                           "type": "structure",
                           "children": [
@@ -48233,7 +48226,7 @@
                                   "name": "X",
                                   "persistentUuid": "0e439881-29e8-4bb6-bec8-c6c795693e3d",
                                   "type": "number",
-                                  "value": 558.0
+                                  "value": 558
                                 },
                                 {
                                   "name": "Y",
@@ -48366,7 +48359,7 @@
                                   "name": "X",
                                   "persistentUuid": "941b93b4-34bc-441a-ac02-f0b0c92a3e2f",
                                   "type": "number",
-                                  "value": 657.0
+                                  "value": 657
                                 },
                                 {
                                   "name": "Y",
@@ -48632,7 +48625,7 @@
                                   "name": "X",
                                   "persistentUuid": "7f7cc352-c769-47b4-a3f5-be5044cc3958",
                                   "type": "number",
-                                  "value": 504.0
+                                  "value": 504
                                 },
                                 {
                                   "name": "Y",
@@ -48771,7 +48764,7 @@
                                   "name": "Y",
                                   "persistentUuid": "35710210-24eb-47eb-8213-8abf6c13de6b",
                                   "type": "number",
-                                  "value": 608.0
+                                  "value": 608
                                 },
                                 {
                                   "name": "Z",
@@ -48904,7 +48897,7 @@
                                   "name": "Y",
                                   "persistentUuid": "3f39ae84-38b6-4e45-a0fe-9188e7893b5a",
                                   "type": "number",
-                                  "value": 528.0
+                                  "value": 528
                                 },
                                 {
                                   "name": "Z",
@@ -49303,7 +49296,7 @@
                                   "name": "Y",
                                   "persistentUuid": "4522c311-0771-4018-bf46-c69de941f8c9",
                                   "type": "number",
-                                  "value": 656.0
+                                  "value": 656
                                 },
                                 {
                                   "name": "Z",
@@ -49436,7 +49429,7 @@
                                   "name": "Y",
                                   "persistentUuid": "2a8ada8f-995b-488d-9a92-1fe450450ebb",
                                   "type": "number",
-                                  "value": 608.0
+                                  "value": 608
                                 },
                                 {
                                   "name": "Z",
@@ -49563,7 +49556,7 @@
                                   "name": "X",
                                   "persistentUuid": "920071cc-cf1a-43df-bd1d-ff785e061a56",
                                   "type": "number",
-                                  "value": 459.0
+                                  "value": 459
                                 },
                                 {
                                   "name": "Y",
@@ -83048,8 +83041,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Primera derrota / primer fragmento: en vez del mapa se abre Mejoras o Habilidades y el Avatar lo explica (Datos.Dialogos.AlVolver.<Menu>, UnaVez).",
-                  "comment2": ""
+                  "comment": "Primera derrota / primer fragmento: en vez del mapa se abre Mejoras o Habilidades y el Avatar lo explica (Datos.Dialogos.AlVolver.<Menu>, UnaVez)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -87525,7 +87517,6 @@
       ],
       "variables": [
         {
-          "folded": true,
           "name": "ConfigGame",
           "persistentUuid": "0a2418f6-b69a-4c6b-bb49-8bdd2e5af0fb",
           "type": "structure",
@@ -92609,7 +92600,6 @@
               ]
             },
             {
-              "folded": true,
               "name": "Combate",
               "persistentUuid": "351c565b-d456-4850-ab47-6376848ce390",
               "type": "structure",
@@ -94807,13 +94797,11 @@
                   ]
                 },
                 {
-                  "folded": true,
                   "name": "Colectables",
                   "persistentUuid": "c3c85e6f-f4e4-40f0-b726-779fbddf6660",
                   "type": "structure",
                   "children": [
                     {
-                      "folded": true,
                       "name": "DB",
                       "persistentUuid": "0a4fb097-7993-4a3b-b085-5490a0a8b24c",
                       "type": "structure",
@@ -95235,7 +95223,6 @@
                           ]
                         },
                         {
-                          "folded": true,
                           "name": "TableroCartas",
                           "persistentUuid": "0e3eda00-ebe2-48d1-b291-d955bf8ddae3",
                           "type": "structure",
@@ -95256,7 +95243,7 @@
                               "name": "MaxPorPartida",
                               "persistentUuid": "1c9f035e-5f44-42e3-b699-f5a803031fd2",
                               "type": "number",
-                              "value": 9
+                              "value": 18
                             },
                             {
                               "name": "NombreObjeto",
@@ -128758,6 +128745,25 @@
                           "value": 0
                         },
                         {
+                          "name": "Pareja",
+                          "persistentUuid": "de37aed4-fead-4ff3-a031-74b9f3528267",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Base",
+                              "persistentUuid": "e0a86f27-36dd-4729-973f-1c76fecf5cff",
+                              "type": "string",
+                              "value": ""
+                            },
+                            {
+                              "name": "Catalizador",
+                              "persistentUuid": "d5923f1d-fde9-47b6-ad83-e79a96ce401d",
+                              "type": "string",
+                              "value": ""
+                            }
+                          ]
+                        },
+                        {
                           "folded": true,
                           "name": "Receta",
                           "persistentUuid": "f54d654c-66a1-471f-a43f-8d92096d813c",
@@ -128794,22 +128800,6 @@
                           "persistentUuid": "8af9f04a-572b-47df-8b1a-a88f55f07d9a",
                           "type": "string",
                           "value": ""
-                        },
-                        {
-                          "name": "Pareja",
-                          "type": "structure",
-                          "children": [
-                            {
-                              "name": "Base",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "Catalizador",
-                              "type": "string",
-                              "value": ""
-                            }
-                          ]
                         }
                       ]
                     },
@@ -170919,8 +170909,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -170948,8 +170938,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -170977,8 +170967,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171006,8 +170996,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171035,8 +171025,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171064,8 +171054,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171093,8 +171083,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171151,8 +171141,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171180,8 +171170,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171209,8 +171199,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171238,8 +171228,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171267,8 +171257,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171296,8 +171286,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171354,8 +171344,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171383,8 +171373,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171412,8 +171402,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171441,8 +171431,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171528,8 +171518,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171557,8 +171547,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171586,8 +171576,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171615,8 +171605,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171644,8 +171634,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171673,8 +171663,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171702,8 +171692,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171731,8 +171721,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171760,8 +171750,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171789,8 +171779,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171818,8 +171808,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171847,8 +171837,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171876,8 +171866,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -171905,8 +171895,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173728,8 +173718,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173757,8 +173747,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173786,8 +173776,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173815,8 +173805,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173844,8 +173834,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173873,8 +173863,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173902,8 +173892,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173960,8 +173950,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -173989,8 +173979,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174018,8 +174008,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174047,8 +174037,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174076,8 +174066,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174105,8 +174095,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174163,8 +174153,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174192,8 +174182,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174221,8 +174211,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174250,8 +174240,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174337,8 +174327,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174366,8 +174356,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174395,8 +174385,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174424,8 +174414,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174453,8 +174443,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174482,8 +174472,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174511,8 +174501,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174540,8 +174530,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174569,8 +174559,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174627,8 +174617,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174656,8 +174646,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174685,8 +174675,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174714,8 +174704,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -174743,8 +174733,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 32.0,
-                        "y": 32.0
+                        "x": 32,
+                        "y": 32
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -248715,8 +248705,8 @@
                     },
                     {
                       "type": {
-                        "value": "VariableChildExists2",
-                        "inverted": true
+                        "inverted": true,
+                        "value": "VariableChildExists2"
                       },
                       "parameters": [
                         "Perfil.Progreso.Dialogos",
@@ -248800,8 +248790,8 @@
                     },
                     {
                       "type": {
-                        "value": "VariableChildExists2",
-                        "inverted": true
+                        "inverted": true,
+                        "value": "VariableChildExists2"
                       },
                       "parameters": [
                         "Perfil.Progreso.Dialogos",
@@ -273940,13 +273930,13 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
           "name": "Lo que lleva el jugador en cinematicas",
           "source": "",
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -273958,8 +273948,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Las habilidades solo se colocan en Jugando: en cinematica se desplazan lo mismo que el jugador.",
-              "comment2": ""
+              "comment": "Las habilidades solo se colocan en Jugando: en cinematica se desplazan lo mismo que el jugador."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
