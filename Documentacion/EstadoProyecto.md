@@ -613,3 +613,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Peso: PNG recomprimidos sin perdida y fuente NotoSansJP recortada (assets 23 -> 19 MB).
 - Costo de mejoras con el mismo margen que el de habilidades.
 - Primer fragmento: al salir de la partida abre Habilidades con un dialogo sobre Reaper.
+
+## 2026-12-27 - Musica, costo de mejoras, boton de habilidad y fusiones (sin probar en juego)
+- Costo de Mejoras arriba tras el primer dialogo: causa hallada (el panel movia el texto antes de capturar su posicion base).
+- Musica en silencio: causa NO reproducida. Corregido el vigilante (solo cubria Creditos y no detectaba una pista detenida) y la musica bajo dialogos.
+- Balance (valores de partida): Fision 2 crias y 25 %; Gatos Radiactivos 160 %, 4 proyectiles al 50 %; Infierno onda cada 0,7 s; Supernova secundarias 60 %; Tartaro 80 %; Jauria 100 %; Festin cura 6.

@@ -38523,7 +38523,7 @@
               "name": "Mejora_FestinPlaga_Nivel1",
               "persistentUuid": "e089ba59-66fd-4159-8133-1c5bac8ecd7e",
               "type": "string",
-              "value": "Toxic clouds are 35% larger, their blast deals double damage and each one heals you 10 HP"
+              "value": "Toxic clouds are 35% larger, their blast deals double damage and each one heals you 6 HP"
             },
             {
               "name": "Mejora_FestinPlaga_Nombre",
@@ -38541,7 +38541,7 @@
               "name": "Mejora_FisionCadena_Nivel1",
               "persistentUuid": "5e780844-78ab-4b58-a982-125c27bf8208",
               "type": "string",
-              "value": "7 projectiles (40% damage) that break into 3 seeking fragments; 35% chance per shot that one explodes (120% damage)"
+              "value": "7 projectiles (40% damage) that break into 2 seeking fragments; 25% chance per shot that one explodes (120% damage)"
             },
             {
               "name": "Mejora_FisionCadena_Nombre",
@@ -38619,7 +38619,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "5c5bfee1-5df3-4271-9ad4-da9ef477222a",
               "type": "string",
-              "value": "4 faster blades (90% damage) that destroy bullets and break off to chase enemies"
+              "value": "4 faster blades (80% damage) that destroy bullets and break off to chase enemies"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -38637,7 +38637,7 @@
               "name": "Mejora_InfiernoEterno_Nivel1",
               "persistentUuid": "a6c0d55b-94d1-4f54-bb4f-74a5ca94d478",
               "type": "string",
-              "value": "The Flamethrower fires twice as many waves (60% of its damage), the cone grows up to +35% and explosions are larger (220 damage); it slows you far less"
+              "value": "The Flamethrower fires more waves (+40%) (60% of its damage), the cone grows up to +35% and explosions are larger (220 damage); it slows you far less"
             },
             {
               "name": "Mejora_InfiernoEterno_Nombre",
@@ -38715,7 +38715,7 @@
               "name": "Mejora_JauriaAstral_Nivel1",
               "persistentUuid": "99598cf4-bfb1-415d-b452-63e711b7e6f8",
               "type": "string",
-              "value": "5 blue hunters (110% damage) that pierce 3 enemies; on a kill they split into 3 pups that also give chase"
+              "value": "5 blue hunters (100% damage) that pierce 3 enemies; on a kill they split into 3 pups that also give chase"
             },
             {
               "name": "Mejora_JauriaAstral_Nombre",
@@ -38901,7 +38901,7 @@
               "name": "Mejora_SolesRadiactivos_Nivel1",
               "persistentUuid": "2fd261cd-df66-4371-9178-a9ef115f22b9",
               "type": "string",
-              "value": "3 green spheres (180% damage) that poison on impact and fire 5 venomous projectiles (60% damage, pierce 3 enemies)"
+              "value": "3 green spheres (150% damage) that poison on impact and fire 4 venomous projectiles (50% damage, pierce 3 enemies)"
             },
             {
               "name": "Mejora_SolesRadiactivos_Nombre",
@@ -38919,7 +38919,7 @@
               "name": "Mejora_Supernova_Nivel1",
               "persistentUuid": "44a9bd70-8c0b-4183-bf8a-bb926317cc84",
               "type": "string",
-              "value": "The sphere splits into 5 (70% damage); its radius grows up to +80% and energy spheres deal 70% damage"
+              "value": "The sphere splits into 5 (60% damage); its radius grows up to +80% and energy spheres deal 70% damage"
             },
             {
               "name": "Mejora_Supernova_Nombre",
@@ -40787,7 +40787,7 @@
               "name": "Mejora_FestinPlaga_Nivel1",
               "persistentUuid": "d425854c-59ab-4f51-901f-2f05442f5efa",
               "type": "string",
-              "value": "Las nubes tóxicas son un 35% más grandes, su explosión hace el doble de daño y cada una te cura 10 PV"
+              "value": "Las nubes tóxicas son un 35% más grandes, su explosión hace el doble de daño y cada una te cura 6 PV"
             },
             {
               "name": "Mejora_FestinPlaga_Nombre",
@@ -40805,7 +40805,7 @@
               "name": "Mejora_FisionCadena_Nivel1",
               "persistentUuid": "b67c34f3-e82a-40b5-acbe-c8a0153404ae",
               "type": "string",
-              "value": "7 proyectiles (40% de daño) que se rompen en 3 fragmentos buscadores; 35% de probabilidad por disparo de que uno explote (120% de daño)"
+              "value": "7 proyectiles (40% de daño) que se rompen en 2 fragmentos buscadores; 25% de probabilidad por disparo de que uno explote (120% de daño)"
             },
             {
               "name": "Mejora_FisionCadena_Nombre",
@@ -40883,7 +40883,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "c912c2f3-16cd-4d82-bb1a-dab00f0498c1",
               "type": "string",
-              "value": "4 hojas más rápidas (90% de daño) que destruyen balas y se desprenden para perseguir enemigos"
+              "value": "4 hojas más rápidas (80% de daño) que destruyen balas y se desprenden para perseguir enemigos"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -40901,7 +40901,7 @@
               "name": "Mejora_InfiernoEterno_Nivel1",
               "persistentUuid": "c6e1ab1c-f65b-4bbe-af28-1b4ec94f13d2",
               "type": "string",
-              "value": "El Lanzallamas lanza el doble de ondas (60% del daño), el cono crece hasta +35% y las explosiones son mayores (220 de daño); te frena mucho menos"
+              "value": "El Lanzallamas lanza más ondas (+40%) (60% del daño), el cono crece hasta +35% y las explosiones son mayores (220 de daño); te frena mucho menos"
             },
             {
               "name": "Mejora_InfiernoEterno_Nombre",
@@ -40979,7 +40979,7 @@
               "name": "Mejora_JauriaAstral_Nivel1",
               "persistentUuid": "b5aed9f2-6bdd-4e3c-bdb7-301e56ad5a86",
               "type": "string",
-              "value": "5 cazadores azules (110% de daño) que atraviesan 3 enemigos; al matar se dividen en 3 crías que también persiguen"
+              "value": "5 cazadores azules (100% de daño) que atraviesan 3 enemigos; al matar se dividen en 3 crías que también persiguen"
             },
             {
               "name": "Mejora_JauriaAstral_Nombre",
@@ -41165,7 +41165,7 @@
               "name": "Mejora_SolesRadiactivos_Nivel1",
               "persistentUuid": "668b385a-f842-4058-811d-9c4f3e2e4d98",
               "type": "string",
-              "value": "3 esferas verdes (180% de daño) que envenenan al embestir y disparan 5 proyectiles venenosos (60% de daño, atraviesan 3 enemigos)"
+              "value": "3 esferas verdes (150% de daño) que envenenan al embestir y disparan 4 proyectiles venenosos (50% de daño, atraviesan 3 enemigos)"
             },
             {
               "name": "Mejora_SolesRadiactivos_Nombre",
@@ -41183,7 +41183,7 @@
               "name": "Mejora_Supernova_Nivel1",
               "persistentUuid": "5c62901d-922b-4443-984f-6dc00f730f6c",
               "type": "string",
-              "value": "La esfera se divide en 5 (70% de daño); el radio crece hasta +80% y las esferas de energía hacen 70% de daño"
+              "value": "La esfera se divide en 5 (60% de daño); el radio crece hasta +80% y las esferas de energía hacen 70% de daño"
             },
             {
               "name": "Mejora_Supernova_Nombre",
@@ -43051,7 +43051,7 @@
               "name": "Mejora_FestinPlaga_Nivel1",
               "persistentUuid": "269f1c6d-554f-43ee-9da5-1349b146b416",
               "type": "string",
-              "value": "As nuvens tóxicas são 35% maiores, sua explosão causa o dobro de dano e cada uma cura 10 PV"
+              "value": "As nuvens tóxicas são 35% maiores, sua explosão causa o dobro de dano e cada uma cura 6 PV"
             },
             {
               "name": "Mejora_FestinPlaga_Nombre",
@@ -43069,7 +43069,7 @@
               "name": "Mejora_FisionCadena_Nivel1",
               "persistentUuid": "58a5efbf-1353-4571-ad9f-6c76fd13ea52",
               "type": "string",
-              "value": "7 projéteis (40% de dano) que se partem em 3 fragmentos teleguiados; 35% de chance por disparo de um explodir (120% de dano)"
+              "value": "7 projéteis (40% de dano) que se partem em 2 fragmentos teleguiados; 25% de chance por disparo de um explodir (120% de dano)"
             },
             {
               "name": "Mejora_FisionCadena_Nombre",
@@ -43147,7 +43147,7 @@
               "name": "Mejora_HojasTartaro_Nivel1",
               "persistentUuid": "7c013548-5efd-4553-bc11-00249536ec29",
               "type": "string",
-              "value": "4 lâminas mais rápidas (90% de dano) que destroem balas e se soltam para perseguir inimigos"
+              "value": "4 lâminas mais rápidas (80% de dano) que destroem balas e se soltam para perseguir inimigos"
             },
             {
               "name": "Mejora_HojasTartaro_Nombre",
@@ -43165,7 +43165,7 @@
               "name": "Mejora_InfiernoEterno_Nivel1",
               "persistentUuid": "3947c7e0-eadd-43b0-9286-b29d7fb376db",
               "type": "string",
-              "value": "O Lança-chamas solta o dobro de ondas (60% do dano), o cone cresce até +35% e as explosões são maiores (220 de dano); reduz muito menos sua velocidade"
+              "value": "O Lança-chamas solta mais ondas (+40%) (60% do dano), o cone cresce até +35% e as explosões são maiores (220 de dano); reduz muito menos sua velocidade"
             },
             {
               "name": "Mejora_InfiernoEterno_Nombre",
@@ -43243,7 +43243,7 @@
               "name": "Mejora_JauriaAstral_Nivel1",
               "persistentUuid": "3342b5f2-bdf4-406a-be3c-8cdba9ca032d",
               "type": "string",
-              "value": "5 caçadores azuis (110% de dano) que atravessam 3 inimigos; ao matar se dividem em 3 filhotes que também perseguem"
+              "value": "5 caçadores azuis (100% de dano) que atravessam 3 inimigos; ao matar se dividem em 3 filhotes que também perseguem"
             },
             {
               "name": "Mejora_JauriaAstral_Nombre",
@@ -43429,7 +43429,7 @@
               "name": "Mejora_SolesRadiactivos_Nivel1",
               "persistentUuid": "5a88e4ca-fa35-4eeb-9112-092a2ad0718f",
               "type": "string",
-              "value": "3 esferas verdes (180% de dano) que envenenam ao investir e disparam 5 projéteis venenosos (60% de dano, atravessam 3 inimigos)"
+              "value": "3 esferas verdes (150% de dano) que envenenam ao investir e disparam 4 projéteis venenosos (50% de dano, atravessam 3 inimigos)"
             },
             {
               "name": "Mejora_SolesRadiactivos_Nombre",
@@ -43447,7 +43447,7 @@
               "name": "Mejora_Supernova_Nivel1",
               "persistentUuid": "faaae2b5-8891-44eb-9ea1-09b180e346fc",
               "type": "string",
-              "value": "A esfera se divide em 5 (70% de dano); o raio cresce até +80% e as esferas de energia causam 70% de dano"
+              "value": "A esfera se divide em 5 (60% de dano); o raio cresce até +80% e as esferas de energia causam 70% de dano"
             },
             {
               "name": "Mejora_Supernova_Nombre",
@@ -51270,6 +51270,12 @@
                   "persistentUuid": "f277d5f2-d5b4-4bd7-b3d8-884439460e73",
                   "type": "number",
                   "value": 0
+                },
+                {
+                  "name": "Menu",
+                  "persistentUuid": "767e53ac-a4b7-4ae5-8a3f-2031afed4975",
+                  "type": "string",
+                  "value": ""
                 },
                 {
                   "name": "Modo",
@@ -96106,7 +96112,7 @@
                                       "name": "DivisionCantidad",
                                       "persistentUuid": "b0fa174f-62f1-4d95-979d-55670bf2a3d5",
                                       "type": "number",
-                                      "value": 3
+                                      "value": 2
                                     },
                                     {
                                       "name": "DivisionEscala",
@@ -96142,7 +96148,7 @@
                                       "name": "ProbExplosion",
                                       "persistentUuid": "681620ab-68b3-41b1-94a8-1b01a3b39d5f",
                                       "type": "number",
-                                      "value": 35
+                                      "value": 25
                                     }
                                   ]
                                 }
@@ -97502,7 +97508,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "de550824-7ca5-4d40-a98d-f3ec91c2509f",
                                       "type": "number",
-                                      "value": 1.1
+                                      "value": 1
                                     },
                                     {
                                       "name": "PerforacionExtra",
@@ -103776,13 +103782,13 @@
                                       "name": "MultDano",
                                       "persistentUuid": "63728e4a-51c9-4b3a-96c9-8ca3ae7923f8",
                                       "type": "number",
-                                      "value": 1.8
+                                      "value": 1.6
                                     },
                                     {
                                       "name": "ProyMultDano",
                                       "persistentUuid": "a0ed2646-5940-4e21-906a-7fac872cb084",
                                       "type": "number",
-                                      "value": 0.6
+                                      "value": 0.5
                                     },
                                     {
                                       "name": "ProyPerforacion",
@@ -103794,7 +103800,7 @@
                                       "name": "Proyectiles",
                                       "persistentUuid": "4b54b011-2456-406f-85f5-aaec7d60d7cd",
                                       "type": "number",
-                                      "value": 5
+                                      "value": 4
                                     },
                                     {
                                       "name": "Valor",
@@ -104222,7 +104228,7 @@
                                       "name": "SecMult",
                                       "persistentUuid": "b3c3ce36-2006-44f8-b66b-da2dcfe14846",
                                       "type": "number",
-                                      "value": 0.7
+                                      "value": 0.6
                                     },
                                     {
                                       "name": "SecRadio",
@@ -105063,7 +105069,7 @@
                                       "name": "OndaIntervalo",
                                       "persistentUuid": "9cbd7389-3c9b-4010-b11c-c03304017f0b",
                                       "type": "number",
-                                      "value": 0.5
+                                      "value": 0.7
                                     },
                                     {
                                       "name": "OndaMult",
@@ -105544,7 +105550,7 @@
                                       "name": "MultDano",
                                       "persistentUuid": "a2a1bfa7-f09d-4d83-b6a1-0bd4931b502d",
                                       "type": "number",
-                                      "value": 0.9
+                                      "value": 0.8
                                     },
                                     {
                                       "name": "Valor",
@@ -106863,7 +106869,7 @@
                                       "name": "NubeCura",
                                       "persistentUuid": "625b45b0-1e00-42f4-956d-a406ed7e31b7",
                                       "type": "number",
-                                      "value": 10
+                                      "value": 6
                                     },
                                     {
                                       "name": "NubeEscala",
@@ -114307,6 +114313,82 @@
                   ]
                 },
                 {
+                  "name": "BotonHabilidad",
+                  "persistentUuid": "9ca03f1f-7e3b-4fab-86d0-c9a464e4c409",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "FuegoEscala",
+                      "persistentUuid": "c4822e34-0902-4da3-aa78-8160adec2edd",
+                      "type": "number",
+                      "value": 0.8
+                    },
+                    {
+                      "name": "Tapado",
+                      "persistentUuid": "3816e44f-3ef7-4c46-b66e-19906539e058",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Opacidad",
+                          "persistentUuid": "5d252b0c-3a74-47fa-bc26-38702f0047f2",
+                          "type": "number",
+                          "value": 0.35
+                        },
+                        {
+                          "name": "Radio",
+                          "persistentUuid": "ffc6b086-9909-49d1-9734-070687e7425f",
+                          "type": "number",
+                          "value": 90
+                        },
+                        {
+                          "name": "Velocidad",
+                          "persistentUuid": "7c16e49e-b7de-4e6c-acc4-7c32dc6129e2",
+                          "type": "number",
+                          "value": 10
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
+                      "name": "Indicador",
+                      "persistentUuid": "2274978b-4c61-48ff-9393-fd43270bc759",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Activo",
+                          "persistentUuid": "897063d7-2f04-4bd8-84a9-f49f648c471e",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Amplitud",
+                          "persistentUuid": "889e4417-4de2-443c-8695-cd58ced1ea98",
+                          "type": "number",
+                          "value": 5
+                        },
+                        {
+                          "name": "Duracion",
+                          "persistentUuid": "0aa1dad8-e843-4cb6-9213-5e973060b715",
+                          "type": "number",
+                          "value": 0.35
+                        },
+                        {
+                          "name": "Frecuencia",
+                          "persistentUuid": "77bded96-a8c1-46f6-b23c-f2f4134adaa9",
+                          "type": "number",
+                          "value": 4
+                        },
+                        {
+                          "name": "Pausa",
+                          "persistentUuid": "54361c7d-c22d-4919-bf91-5d4b261202c9",
+                          "type": "number",
+                          "value": 1.1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
                   "folded": true,
                   "name": "Combo",
                   "persistentUuid": "225440b8-316a-4567-b3d1-0bdff304f75b",
@@ -115084,44 +115166,6 @@
                       "persistentUuid": "8d2d7c69-e7a9-497f-82eb-44161122af39",
                       "type": "number",
                       "value": 25
-                    }
-                  ]
-                },
-                {
-                  "folded": true,
-                  "name": "IndicadorHabilidad",
-                  "persistentUuid": "2274978b-4c61-48ff-9393-fd43270bc759",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Activo",
-                      "persistentUuid": "897063d7-2f04-4bd8-84a9-f49f648c471e",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "Amplitud",
-                      "persistentUuid": "889e4417-4de2-443c-8695-cd58ced1ea98",
-                      "type": "number",
-                      "value": 5
-                    },
-                    {
-                      "name": "Duracion",
-                      "persistentUuid": "0aa1dad8-e843-4cb6-9213-5e973060b715",
-                      "type": "number",
-                      "value": 0.35
-                    },
-                    {
-                      "name": "Frecuencia",
-                      "persistentUuid": "77bded96-a8c1-46f6-b23c-f2f4134adaa9",
-                      "type": "number",
-                      "value": 4
-                    },
-                    {
-                      "name": "Pausa",
-                      "persistentUuid": "54361c7d-c22d-4919-bf91-5d4b261202c9",
-                      "type": "number",
-                      "value": 1.1
                     }
                   ]
                 },
@@ -126581,6 +126625,12 @@
                   "value": 0
                 },
                 {
+                  "name": "Menu",
+                  "persistentUuid": "0813e5df-ffdf-4117-8434-b902f8a4c458",
+                  "type": "string",
+                  "value": ""
+                },
+                {
                   "name": "Modo",
                   "persistentUuid": "715862b0-a69b-4e9d-a512-7498595f1329",
                   "type": "string",
@@ -127926,6 +127976,12 @@
                       "value": -1
                     },
                     {
+                      "name": "MenuRetorno",
+                      "persistentUuid": "ed2143e2-b029-472e-9527-0b9d50b6d699",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
                       "name": "Permiso",
                       "persistentUuid": "cd930754-7d1e-498b-8272-ccaf0288c092",
                       "type": "number",
@@ -128029,6 +128085,31 @@
                           "persistentUuid": "2d296d01-e16d-48b4-b5f1-318498430d9c",
                           "type": "number",
                           "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "BotonHab",
+                      "persistentUuid": "26247290-1d47-44dd-b091-906523e4aa3f",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Alfa",
+                          "persistentUuid": "f45c3599-6858-4c27-bd7c-31177183a68c",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Fuego",
+                          "persistentUuid": "ce038bbd-cbcc-437d-9f5c-8632c5cd7af0",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Objetivo",
+                          "persistentUuid": "cb031a09-10bf-4608-81f1-e1fd7e4fbf8b",
+                          "type": "number",
+                          "value": 1
                         }
                       ]
                     },
@@ -197342,6 +197423,89 @@
               "actions": [],
               "events": [
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Boton tapado por el jugador: icono, carga y fuego se vuelven transparentes (ConfigGame.UI.BotonHabilidad.Tapado).",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.BotonHab.Objetivo",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "sqrt(pow(Jugador.X(\"Center\") - IconoHabilidadBoton.X(\"Center\"), 2) + pow(Jugador.Y(\"Center\") - IconoHabilidadBoton.Y(\"Center\"), 2))",
+                        "<",
+                        "ConfigGame.UI.BotonHabilidad.Tapado.Radio"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.BotonHab.Objetivo",
+                        "=",
+                        "ConfigGame.UI.BotonHabilidad.Tapado.Opacidad"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.BotonHab.Alfa",
+                        "=",
+                        "lerp(Temporal.UI.HUD.BotonHab.Alfa, Temporal.UI.HUD.BotonHab.Objetivo, min(1, TimeDelta() * ConfigGame.UI.BotonHabilidad.Tapado.Velocidad))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "IconoHabilidadBoton",
+                        "Opacity",
+                        "=",
+                        "255 * Temporal.UI.HUD.BotonHab.Alfa"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -197422,7 +197586,7 @@
                       "parameters": [
                         "OverlayCarga",
                         "=",
-                        "190"
+                        "190 * Temporal.UI.HUD.BotonHab.Alfa"
                       ]
                     },
                     {
@@ -197453,7 +197617,7 @@
                         "OverlayCarga",
                         "IconoHabilidadBoton.X(\"Center\")",
                         "IconoHabilidadBoton.Y(\"Center\")",
-                        "64",
+                        "IconoHabilidadBoton.Width() / 2",
                         "-90",
                         "-90+(1-Temporal.UI.HUD.PorcentajeCarga)* 360",
                         "no"
@@ -197494,7 +197658,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Boton listo = misma condicion del gatillo; temblor sin estado acumulado (un reloj, angulo sobreescrito; Else devuelve 0). Config en ConfigGame.UI.IndicadorHabilidad."
+              "comment": "Boton listo = misma condicion del gatillo; temblor sin estado acumulado (un reloj, angulo sobreescrito; Else devuelve 0). Config en ConfigGame.UI.BotonHabilidad.Indicador."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -197525,7 +197689,7 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "ConfigGame.UI.IndicadorHabilidad.Activo",
+                    "ConfigGame.UI.BotonHabilidad.Indicador.Activo",
                     "=",
                     "1"
                   ]
@@ -197617,9 +197781,9 @@
                         "value": "BuiltinCommonInstructions::CompareNumbers"
                       },
                       "parameters": [
-                        "mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.IndicadorHabilidad.Duracion + ConfigGame.UI.IndicadorHabilidad.Pausa))",
+                        "mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.BotonHabilidad.Indicador.Duracion + ConfigGame.UI.BotonHabilidad.Indicador.Pausa))",
                         "<",
-                        "ConfigGame.UI.IndicadorHabilidad.Duracion"
+                        "ConfigGame.UI.BotonHabilidad.Indicador.Duracion"
                       ]
                     }
                   ],
@@ -197631,7 +197795,7 @@
                       "parameters": [
                         "IconoHabilidadBoton",
                         "=",
-                        "ConfigGame.UI.IndicadorHabilidad.Amplitud * sin(mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.IndicadorHabilidad.Duracion + ConfigGame.UI.IndicadorHabilidad.Pausa)) * ConfigGame.UI.IndicadorHabilidad.Frecuencia * 6.28318) * (1 - mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.IndicadorHabilidad.Duracion + ConfigGame.UI.IndicadorHabilidad.Pausa)) / max(ConfigGame.UI.IndicadorHabilidad.Duracion, 0.01))"
+                        "ConfigGame.UI.BotonHabilidad.Indicador.Amplitud * sin(mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.BotonHabilidad.Indicador.Duracion + ConfigGame.UI.BotonHabilidad.Indicador.Pausa)) * ConfigGame.UI.BotonHabilidad.Indicador.Frecuencia * 6.28318) * (1 - mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.BotonHabilidad.Indicador.Duracion + ConfigGame.UI.BotonHabilidad.Indicador.Pausa)) / max(ConfigGame.UI.BotonHabilidad.Indicador.Duracion, 0.01))"
                       ]
                     }
                   ]
@@ -197644,9 +197808,9 @@
                         "value": "BuiltinCommonInstructions::CompareNumbers"
                       },
                       "parameters": [
-                        "mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.IndicadorHabilidad.Duracion + ConfigGame.UI.IndicadorHabilidad.Pausa))",
+                        "mod(Temporal.UI.HUD.Reloj.Temblor, (ConfigGame.UI.BotonHabilidad.Indicador.Duracion + ConfigGame.UI.BotonHabilidad.Indicador.Pausa))",
                         ">=",
-                        "ConfigGame.UI.IndicadorHabilidad.Duracion"
+                        "ConfigGame.UI.BotonHabilidad.Indicador.Duracion"
                       ]
                     }
                   ],
@@ -197836,6 +198000,27 @@
                     "=",
                     "0"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.HUD.BotonHab.Fuego",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ScalableCapability::ScalableBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "FuegoBoton",
+                    "Scale",
+                    "=",
+                    "ConfigGame.UI.BotonHabilidad.FuegoEscala"
+                  ]
                 }
               ]
             },
@@ -197919,13 +198104,23 @@
                 },
                 {
                   "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.HUD.BotonHab.Fuego",
+                    "=",
+                    "min(255, Temporal.UI.HUD.BotonHab.Fuego + 700 * TimeDelta())"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "OpacityCapability::OpacityBehavior::SetValue"
                   },
                   "parameters": [
                     "FuegoBoton",
                     "Opacity",
                     "=",
-                    "min(255, FuegoBoton.Opacity::Value() + 700 * TimeDelta())"
+                    "Temporal.UI.HUD.BotonHab.Fuego * Temporal.UI.HUD.BotonHab.Alfa"
                   ]
                 }
               ]
@@ -197948,13 +198143,23 @@
                 },
                 {
                   "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.HUD.BotonHab.Fuego",
+                    "=",
+                    "max(0, Temporal.UI.HUD.BotonHab.Fuego - 560 * TimeDelta())"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "OpacityCapability::OpacityBehavior::SetValue"
                   },
                   "parameters": [
                     "FuegoBoton",
                     "Opacity",
                     "=",
-                    "max(0, FuegoBoton.Opacity::Value() - 560 * TimeDelta())"
+                    "Temporal.UI.HUD.BotonHab.Fuego * Temporal.UI.HUD.BotonHab.Alfa"
                   ]
                 }
               ]
@@ -197964,10 +198169,10 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "FuegoBoton.Opacity::Value()",
+                    "Temporal.UI.HUD.BotonHab.Fuego",
                     "<=",
                     "0"
                   ]
@@ -264628,6 +264833,104 @@
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Posiciones base de los textos: se capturan antes que nada (si la escena arranca ya en Mejoras, el grupo 4 los movia primero).",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.NombreX",
+                    "=",
+                    "TextoNombreMejora.X()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.NombreY",
+                    "=",
+                    "TextoNombreMejora.Y()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.NivelX",
+                    "=",
+                    "TextoNivelMejora.X()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.NivelY",
+                    "=",
+                    "TextoNivelMejora.Y()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.DescX",
+                    "=",
+                    "TextoDescripcionMejora.X()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.DescY",
+                    "=",
+                    "TextoDescripcionMejora.Y()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Ventanas.Mejoras.CostoY",
+                    "=",
+                    "TextoCostoMejora.Y()"
+                  ]
+                }
+              ]
+            },
+            {
               "colorB": 227,
               "colorG": 194,
               "colorR": 80,
@@ -265760,91 +266063,6 @@
                     "textR": 0
                   },
                   "comment": "Ventana del detalle con Datos.UI.Ventanas.Presets; rect y preset en Config.Mejoras."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "SceneJustBegins"
-                      },
-                      "parameters": [
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.NombreX",
-                        "=",
-                        "TextoNombreMejora.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.NombreY",
-                        "=",
-                        "TextoNombreMejora.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.NivelX",
-                        "=",
-                        "TextoNivelMejora.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.NivelY",
-                        "=",
-                        "TextoNivelMejora.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.DescX",
-                        "=",
-                        "TextoDescripcionMejora.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.DescY",
-                        "=",
-                        "TextoDescripcionMejora.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.UI.Ventanas.Mejoras.CostoY",
-                        "=",
-                        "TextoCostoMejora.Y()"
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -295824,16 +296042,18 @@
                     "  if (reproduciendo(rs)) S.setMusicOnChannelVolume(rs, canal(rs), P.vol);",
                     "  if (k >= 1) { P.rampa = null; setT(rs, R.tRampa, 0); }",
                     "};",
-                    "// Vigilante (Creditos): si la pista objetivo debia sonar y no suena (parada por el motor, fin sin bucle, carga fallida), la reinicia DESDE EL PRINCIPIO.",
-                    "// Se llama cada fotograma desde el evento M6; maximo un reintento por segundo.",
+                    "// Vigilante (todos los menus y niveles): si la pista en bucle deberia sonar y lleva 1 s callada (parada encolada de Howler,",
+                    "// corte del sistema, carga fallida), la reinicia. isMusicOnChannelPaused no sirve aqui: es cierto tambien para una pista detenida.",
                     "M.vigilar = function (rs) {",
                     "  const o = temporal(rs, R.tObjetivo);",
                     "  const id = o ? o.getAsString() : \"\";",
-                    "  if (!id || id !== P.actual || reproduciendo(rs) || volFinal(rs, cfg(rs, id)) <= 0) return;",
+                    "  const c = cfg(rs, id);",
+                    "  const m = rs.getSoundManager().getMusicOnChannel(canal(rs));",
+                    "  if (!id || id !== P.actual || !c.recurso || !c.bucle || volFinal(rs, c) <= 0 || (P.sonando && m && m.playing())) { P.caida = 0; return; }",
                     "  const t = ahora();",
-                    "  if (P.vigT && t - P.vigT < 1000) return;",
-                    "  P.vigT = t;",
-                    "  P.pos[id] = undefined;",
+                    "  if (!P.caida) P.caida = t;",
+                    "  if (t - P.caida < 1000) return;",
+                    "  P.caida = 0;",
                     "  M.iniciar(rs);",
                     "};",
                     "Object.assign(P, M);"
@@ -295923,6 +296143,64 @@
               "comment": "Menu: ambiente por defecto."
             },
             {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Menu que suena: el de fondo si hay un dialogo encima (asi el primer dialogo en Mejoras/Habilidades ya trae su musica).",
+              "comment2": ""
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Menu",
+                    "=",
+                    "Temporal.Partida.Flujo.MenuEstado"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Dialogo\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Musica.Menu",
+                        "=",
+                        "Temporal.UI.Dialogo.MenuRetorno"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "aiGeneratedEventId": "01M97V5Q430MRHDJ1YFV1J4F57",
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
@@ -295941,19 +296219,9 @@
                     "value": "StringVariable"
                   },
                   "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
+                    "Temporal.Musica.Menu",
                     "!=",
                     "\"Intro\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "!=",
-                    "\"Dialogo\""
                   ]
                 }
               ],
@@ -295991,7 +296259,7 @@
                   },
                   "parameters": [
                     "Datos.Musica.Estados",
-                    "Temporal.Partida.Flujo.MenuEstado"
+                    "Temporal.Musica.Menu"
                   ]
                 }
               ],
@@ -296003,7 +296271,7 @@
                   "parameters": [
                     "Temporal.Musica.Objetivo",
                     "=",
-                    "Datos.Musica.Estados[Temporal.Partida.Flujo.MenuEstado]"
+                    "Datos.Musica.Estados[Temporal.Musica.Menu]"
                   ]
                 }
               ]
@@ -296232,7 +296500,7 @@
           "colorR": 40,
           "creationTime": 0,
           "folded": true,
-          "name": "M5) Avance de fundidos y vigilante de creditos",
+          "name": "M5) Avance de fundidos y vigilante",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -296271,21 +296539,11 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "M6) Creditos: mientras se muestran, la pista Creditos debe sonar siempre (bucle, desde el inicio). Si el motor la detiene o termina, vigilar() la reinicia desde 0."
+              "comment": "M6) Vigilante: la pista actual en bucle nunca se queda callada (ver vigilar())."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Partida.Flujo.MenuEstado",
-                    "=",
-                    "\"Creditos\""
-                  ]
-                },
                 {
                   "type": {
                     "value": "NumberVariable"

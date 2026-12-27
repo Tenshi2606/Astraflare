@@ -442,3 +442,18 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Fuente del slider:** `NotoSansJP-Thin.ttf` está recortada a latín y símbolos; para japonés habría que volver a poner la completa.
 - **Fusion.Pareja:** la carta de fusión copia la receta aquí. `Fusion.Receta` es el valor de los bucles sobre `Mejoras.Fusiones` y solo se lee.
 - **Pestañas del Códice:** `Herramientas/generar_codice_pestanas.py` pone el arte dibujado (64 px) sobre un fondo de 76 px como el de las celdas; "Sel" con borde dorado, normal azul y apagada.
+
+## Dónde ajustar (2026-12-27)
+Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de variables.
+| Qué | Variable (escena Game salvo indicación) |
+|---|---|
+| Mejoras y niveles (el 4.º nivel de una base es su fusión) | `ConfigGame.Combate.Mejoras.DB`, recetas en `.Fusiones` |
+| Disparos fusionados o no | `ConfigGame.Combate.Disparos.Patrones.<P>.Niveles` |
+| Habilidades | `ConfigGame.Combate.Habilidades.DB` y global `Datos.HabilidadesDB` |
+| Botón de habilidad | `ConfigGame.UI.BotonHabilidad` (`FuegoEscala`, `Tapado`, `Indicador`); tamaño y sitio en la instancia `IconoHabilidadBoton` (capa UI) |
+| Música | global `Datos.Musica` (`Contextos` = pistas, `Estados` = qué menú usa cuál) |
+| Diálogos | global `Datos.Dialogos` (`DB`, `AlVolver`) y `Textos` |
+| Enemigos, patrones, jefes | `ConfigGame.Combate.Enemigos`, `.Bosses`, `ConfigGame.Generador.Patrones` |
+
+- **Música:** con un diálogo encima manda el menú de fondo (`Temporal.Musica.Menu`). `vigilar()` reinicia cualquier pista en bucle que lleve 1 s callada.
+- **Trampa:** lo que capture posiciones base de textos al empezar la escena va antes que cualquier evento que los mueva.
