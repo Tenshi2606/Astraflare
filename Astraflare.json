@@ -218684,6 +218684,16 @@
                       "conditions": [
                         {
                           "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Boss.BossPendienteTemp",
+                            "=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "NumberVariable"
                           },
                           "parameters": [

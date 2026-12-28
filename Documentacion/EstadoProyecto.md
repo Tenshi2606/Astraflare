@@ -638,3 +638,6 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Causa (demostrada en los eventos y en el codigo de la vista previa):** `Cinematicas.Estado.Marca` y `Camara.Salida` quedaban de la entrada del jefe anterior. La siguiente `BossEntrada` se daba por terminada en su primer fotograma, antes de que el generador creara al jefe, y se volvia a pedir sin fin.
 - **Arreglo:** `Efectos_Cinematicas` 2.3 reinicia `Marca` = -1 y `Salida` = 0 al iniciar cualquier cinematica.
 - Regla: un estado de cinematica que decide su cierre se reinicia al iniciar, no donde lo consume un jefe.
+- **r65:** Tenshi volvio a verlo, pero su vista previa (06:55) seguia sin el arreglo de r64: GDevelop tenia abierto el proyecto anterior. Un modelo del ciclo reproduce lo observado: Tronco > Brote funciona (la entrada del Tronco dura 5 s, la corta `DuracionMax` y `Salida` no llega a 1), Flora > Arbol entra en bucle; con el arreglo aparecen todos.
+- **Umbrales cruzados:** si la distancia ya superaba el umbral de dos jefes salia el ultimo de la lista (el final) y el otro se perdia. Ahora sale el primero.
+- Nuevo `Herramientas/validar_niveles.py`. Resultado: sin errores. Avisos: `Cueva` (oculto) tiene el jefe final en 300, igual que su ultimo tramo, y los tramos 0 y 4 del tutorial no tienen enemigos (guiado).
