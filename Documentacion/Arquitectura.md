@@ -161,14 +161,14 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 1. **Objeto:** duplicar `Boss_Plantilla` (variables completas, incluidos `Stats.Estados` y `Stats.Salud.DanoEstado*`) y añadirlo a `Grp_Bosses`.
 2. **Escenario:** entrada en `Datos.Escenarios.DB[esc].Bosses` (`NombreBoss` = nombre del objeto, Vida, umbrales, fragmentos, música).
 3. **Datos de combate:** `ConfigGame.Combate.Bosses.Bocas[<Nombre>]`, `.Piezas[<Nombre>]` y `.PoolAtaques[<Nombre>]`; VFX opcionales en `.VFX.Disparos[<Nombre>]`.
-4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` | `Orbita` y no necesita eventos.
+4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` | `Orbita` | `Vuelo` | `Guion` y no necesita eventos.
    - `LluviaEnemigos`: crea `Objeto` (de `Grp_Enemigos`) arriba cada `Intervalo`, `Cantidad` veces; `SesgoJugador`/`DispersionJugador`, `SpawnXMin/Max`, `SpawnY`, `VelocidadMin/Max`, tope `MaxActivos` de ese objeto; `TiempoCarga`, `FlashInicio`; dispara `Slot` con `Modo`/`Angulo`/`Tipo`.
    - `Rafagas`: sigue al jugador en X (`VelocidadSeguir`, `AlineacionTolerancia`, `AlineacionTimeout`) y dispara `Rafagas` × `Disparos` cada `Intervalo` (pausa `Pausa`) por cada slot de `SlotsDisparo` (bits 2^slot) con `Modo`/`Angulo`/`Tipo`.
    - `Barrido` (2026-12-22): cruza la pantalla, sale y vuelve al centro (`Velocidad`, `MargenFuera`, `TiempoFuera`); dispara recto por cada bit de `SlotsDisparo` y un abanico predictivo por `Slot`. No se corta si se rompe la pieza de `Slot`.
    - `Circulos`: se acerca a `CentroX` y gira la pieza de `Slot` disparando `Arco` de cada `Periodo` grados, `Vueltas` vueltas.
    - `Abanico`: apunta (`Apuntar`), bloquea el ángulo (`Bloqueo`) y suelta `Ondas` por `Slot`.
    - `Embestida`: marca de carril y aterrizaje, caída hasta `YImpacto`, onda radial y regreso; `Repeticiones` desde `FaseCombo`.
-   - `Orbita` (2026-12-28): `Ondas` de `Cantidad` proyectiles que giran alrededor del jefe con radio `Radio` + `RadioAmplitud` (respira cada `RadioPeriodo` s) y tras `OrbitaDuracion` salen por la tangente. Ejemplo: `Petalos` de `Flora`.
+   - `Orbita` (2026-12-28): `Ondas` de `Cantidad` proyectiles que giran alrededor del jefe con radio `Radio` + `RadioAmplitud` (respira cada `RadioPeriodo` s) y tras `OrbitaDuracion` salen por la tangente. Con `RadioB` y `TipoB`, segunda corona. Ejemplo: `BailePrimavera` de `Flora`.
    - Todas terminan con `FinPrimitiva` y `Recuperacion`; `Circulos` y `Abanico` se cortan si se destruye la pieza de su `Slot`. Ejemplo de datos: `TroncoAeronautico`.
    - Opcionales de cualquier jefe, por datos: disparo pasivo (`Stats.Danos.Disparo.Pasivo` 1 + `Slot`; `PausaPasivo` 1 en el ataque que lo calla), reposición lateral (`Stats.Movimiento.LateralPaso` > 0), agotamiento (`Stats.Ataques.Agotamiento`; `FaseMin` 99 = nunca) y pesos contextuales (`DistanciaCercania`/`BonusCercania`, `FaseCombo`/`PesoFase3`).
 5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Hoy solo queda uno: `BarridoBrazos` del `BroteGuardian`. `TroncoAeronautico` no tiene eventos propios de ataque.
@@ -473,8 +473,8 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - **Anadir un jefe o cambiar un umbral:** ejecutar `python3 Herramientas/validar_niveles.py`. En cada nivel los jefes van en orden de `PuntuacionUmbral` y solo el ultimo lleva `EsFinal` = 1; el umbral del final debe quedar por encima del ultimo `Tiers[].DistanciaUmbral` para que se jueguen todos los tramos. Si se cruzan dos umbrales a la vez sale primero el que va antes en la lista.
 - **Carpetas:** ver "Orden del contenido" (r66).
 - **Luz por objeto:** `AudioCamara.Luces.Enemigos.<Objeto>` + grupo `Grp_PerfilLuzEnemigo` + variable `Luz`.
-- **Cambiar el arte provisional:** sustituir `<Objeto>_<Anim>_<nn>.png` en la carpeta del objeto (ver "Orden del contenido") sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después: pisa las imágenes.
-- **Nivel de prueba:** `TestNoche` (oculto; "Ver niveles" del menú de prueba). Un enemigo por tramo y los tres jefes seguidos (620, 700, 800).
+- **Cambiar el arte provisional:** sustituir `<Objeto>_<Anim>_<nn>.png` en la carpeta del objeto (ver "Orden del contenido") sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después sin nombres de objeto: pisa las imágenes.
+- **Nivel de prueba:** `TestNoche` (oculto; "Ver niveles" del menú de prueba). Un enemigo por tramo y los tres jefes seguidos (620, 700, 800), en el mismo orden que `BosqueNoche`.
 
 ## Orden del contenido (2026-12-28, r66)
 | Qué | Eventos externos | Objetos (`Game`) | Imágenes (`assets/sprites/`) |
@@ -488,7 +488,7 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - **Las DB (`Enemigos.DB`, `Escenarios.DB`, `Mejoras.DB`...) siguen planas:** los eventos las leen por clave (`DB[Nombre]`); meter subcarpetas rompería esas lecturas.
 - **Índice de "Repetir":** declararlo como variable local del propio evento. Sin declarar, la expresión entera vale 0 (así caían las esporas del Hongo en el borde). Lo comprueba `validar_campos_opcionales.py`.
 
-## Hexáptero Vengativo y primitiva Vuelo (2026-12-28, r66, prueba en juego pendiente)
+## Hexáptero Primigenio (`Hexaptero_Vengativo`) y primitiva Vuelo (2026-12-28, r66, prueba en juego pendiente)
 - **`Vuelo`** (`Bosses_Ataques`): el ataque lleva `Rutas` = pool de `ConfigGame.Combate.Bosses.Rutas.Pools.<Pool>.F1..F3`; cada nombre es una lista de pasos en `Rutas.DB`. Paso {Tipo, X, Y, Velocidad, Preparacion, Aviso, Golpe}: `Punto` (X desde el centro, espejo al azar), `Salto` (reaparece fuera), `Jugador` / `Lateral` (embestida: mira durante `Preparacion`, fija la dirección, marca el carril durante `Aviso` y sale). Giro, tolerancia, rampa y estela en `Rutas.Ajustes` y `Rutas.Estela`.
 - **Jefe volador:** `Stats.Movimiento.Vuelo.Activo` = 1 → vaivén entre ataques (AmpX/Y, FrecX/Y), inclinación y `Stats.IA.Flags.SinContacto` = 1 salvo en el golpe (`Jugador_Control` 5.3.1 lo respeta). Si muere fuera de pantalla vuelve dentro.
 - **Campos opcionales nuevos (si faltan, todo sigue igual):** cualquier ataque: `Encadena` {Ataque, FaseMin}. `Disparo`: `ConoAlterno`, `CantidadAlterna` (se suman en las ráfagas pares), `RafagasPorFase`. `Invocacion`: `OleadasPorFase`. `Circulos`: `Aceleracion` (cadencia creciente) y `GiroCuerpo` (animación `Vortice`).
@@ -496,9 +496,25 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - **Animaciones que debe tener el arte definitivo:** `Idle, Vuelo, Aviso, Picado, Ataque, Invocacion, Vortice` + sufijo `''`, `_F2`, `_F3`, y `Dead`. Origen y Centro (165,156), punto `Nucleo` (165,180), 330x276, cabeza hacia abajo. `EstelaJefe`: `<TipoIA><sufijo>`.
 
 ## Bosque Hexa: Eclipse y ambiente nocturno (2026-12-28, r66, prueba en juego pendiente)
-- Nivel `BosqueNoche` (sustituye a `Proximamente` en el mapa; lo abre `Bosque`). 16 tramos con picos en 430, 1000, 1220, 1620 y 1840; jefes Flora 700, Hexáptero Vengativo 1330, Árbol Guardián 2060.
-- Perfiles: Noche, Calma, Esporas, Acecho, Eclipse y uno por jefe. Niebla y Esporas son emisores normales (`DensNiebla`, `DensEsporas`).
+- Nivel `BosqueNoche` (sustituye a `Proximamente` en el mapa; lo abre `Bosque`). 16 tramos con picos en 430, 1000, 1220, 1620 y 1840; jefes (r68): Hexáptero Primigenio 700, Corazón del Bosque 1330, Matriarca de la Naturaleza 2060 (final).
+- Perfiles: Noche, Calma, Esporas, Acecho, Eclipse y uno por jefe (la Matriarca cambia a `JefeFloraEclipse` en su fase 3). Niebla y Esporas son emisores normales (`DensNiebla`, `DensEsporas`).
 - **Esporas de peligro** (`Efectos_Parallax` 5.7): con `DensPeligro` > 0 en el perfil, cada marca de ataque suelta esporas mientras avisa. Config: `AudioCamara.Ambiente.Peligro`. Otro nivel las usa añadiendo `DensPeligro` a sus perfiles.
+
+## Matriarca de la Naturaleza, guiones y derrotas por datos (2026-12-28, r68, prueba en juego pendiente)
+**Nombre visible e identificador** (los identificadores no cambian: los usan guardado, objetos y datos)
+| Visible (es) | Interno |
+|---|---|
+| Hexáptero Primigenio | `Hexaptero_Vengativo` |
+| Corazón del Bosque | `ArbolGuardian` |
+| Matriarca de la Naturaleza | `Flora` |
+
+- **Primitiva `Guion`** (`Bosses_Ataques`): el ataque lleva `Guiones` = pool de `ConfigGame.Combate.Bosses.Guiones.Pools.<Pool>.F1..F3`; cada nombre es una lista de pasos en `Guiones.DB`. Paso {Tipo, Base "Pantalla"/"Jefe", X, Y, Angulo, Apuntar, Cantidad, Cono, Fila, Separacion, Hueco, Espera}. X se mide desde el centro y se refleja al azar; `Fila` > 1 pone una hilera y `Hueco` deja un paso libre. Ataque nuevo = guion nuevo, sin eventos. Comprobar con `Herramientas/probar_guiones.py` (busca un camino seguro) y `validar_niveles.py`.
+- **Aviso de cada ataque:** es el propio proyectil. Un tipo `...Marca`/`...Aviso`/`...Entra` inofensivo se convierte en el peligroso con `Ruptura`.
+- **`Proyectiles.DB.<Tipo>.Emite`** {Cadencia, Tipo}: el proyectil dispara mientras vive (`FocoGirasol`). Cadencia 0 = no.
+- **Opcionales en `Bosses.Fases.<TipoIA>`:** `F2/F3.Transicion` {Ataque, Duracion} (el jefe no recibe daño, se borran sus balas y marcas y los invocados se marchitan), `Final` {Ataque, Duracion, Vida %} (una vez, al bajar de esa vida), `Golpe` {Umbral, Duracion}, `Posturas` {Primitiva: animación}, `Preparar` 1. Si faltan, el jefe funciona como antes.
+- **Animaciones de la Matriarca:** `Idle, Preparar, Ataque, Giro, Invocacion, Golpe, Cambio` + sufijo `''`, `_F2`, `_F3`; `Cerrar` y `Florecer` (derrota) y `Dead`. Fotograma 96x96, Origen, Centro y `Nucleo` en (48,44); tamaño en pantalla con `Visual.Escala`.
+- **Cinemática de derrota por jefe:** `Bosses.Muerte.Jefes.<Jefe>.Pre.Etapas[]` {Y, Duracion, Caida, Anim, Angulo, Escala, Temblor, Estallido, Cantidad}; `Estallido` = un proyectil inofensivo. Jefe nuevo = sus etapas.
+- **Formaciones fantasma:** `Fantasma` {Opacidad, Tinte} en un patrón de `PatronesDB`.
 
 ## Rendimiento y opciones (2026-12-28, r67, prueba en juego y en móvil pendiente)
 **Reglas para que no vuelvan los tirones**
@@ -520,7 +536,7 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 
 **Sonido:** cada `SliderVolumen` y `TextoAudio` lleva `Config.Tipo` (General, Musica, SFX) = campo de `Perfil.Audio`. General manda en el volumen global del motor y se multiplica por los otros dos.
 
-**FPS:** `Sistema_Rendimiento` 2, objeto global `TextoFPS`, posición en `Datos.UI.FPS`. Tiempo real, dos lecturas por segundo.
+**FPS:** `Sistema_Rendimiento` 2, objeto global `TextoFPS`, posición en `Datos.UI.FPS` (X = borde derecho; abajo a la derecha desde r68). Tiempo real, dos lecturas por segundo.
 
 ## Variables movidas a carpetas (2026-12-28)
 Los apuntes anteriores a esta fecha pueden citar la ruta vieja.

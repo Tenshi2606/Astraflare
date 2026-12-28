@@ -125,22 +125,6 @@ def zafiro_luz(k):
     return out
 
 # ---------------------------------------------------------------- jefes (se dibujan a 1/3 y se amplian sin suavizado)
-def flora(fase2=0, ataque=0, t=0, invoca=0):
-    im, d = lienzo(84, 88); cx, cy = 42, 38; r = 1.5 * math.sin(t * math.tau)
-    for i in range(7): liana(d, cx + (i - 3) * 4, cy + 20, 90 - (i - 3) * 9, 24 - abs(i - 3) * 3, t * 6.28 + i, TEAL if i % 2 else NAVY, 2)
-    ab = 4 if fase2 else 0
-    for i in range(10): petalo(d, cx, cy, i * 36 + 18, 34 + ab + r + ataque * 2, 17, MORA, (170, 60, 180, 255))
-    for i in range(10): petalo(d, cx, cy, i * 36, 28 + ab - r + ataque * 2, 15, ROSA, ROSAC)
-    if not fase2:
-        for i in range(6): petalo(d, cx, cy, i * 60 + 30, 17 + ataque * 3, 13, (176, 40, 128, 255), ROSA)
-        elipse(d, cx, cy, 7 + ataque, 7 + ataque, NAVY); elipse(d, cx, cy, 4 + ataque, 5 + ataque, AMBARC if ataque or invoca else AMBAR)
-        d.line((cx - 5, cy, cx + 5, cy), fill=BORDE if not ataque else AMBARC)
-    else:
-        elipse(d, cx, cy, 16, 16, NAVY); elipse(d, cx, cy, 13 + r * .6, 13 + r * .6, TEAL); elipse(d, cx, cy, 10, 10, VERDE); elipse(d, cx, cy, 6 + ataque * 2, 7 + ataque * 2, VERDEC); elipse(d, cx, cy + 1, 2, 5, BORDE)
-        for i in range(8): a = i * .785 + t; d.point((cx + math.cos(a) * 15, cy + math.sin(a) * 15), fill=AMBARC)
-    if invoca:
-        for i in range(6): a = i * 1.047 + t * 3; elipse(d, cx + math.cos(a) * 36, cy + math.sin(a) * 33, 2, 2, VERDEC)
-    return contorno(im)
 def arbol(fase=1, abierto=0, ataque=0, t=0, invoca=0):
     im, d = lienzo(100, 100); s = math.sin(t * math.tau); osc = (18, 14, 32, 255) if fase == 3 else NAVY; med = (46, 26, 70, 255) if fase == 3 else AZUL
     hoja, hojac = {1: (TEAL, CIAN), 2: ((96, 30, 110, 255), (178, 60, 170, 255)), 3: ((40, 18, 60, 255), (110, 40, 150, 255))}[fase]
@@ -254,6 +238,94 @@ def generar_eclipse():
     dia = Image.open(os.path.join(RAIZ, 'assets', 'sprites', 'VistaPreviaNivel', 'VistaPreviaNivel_Bosque_01.png')).convert('RGBA')  # misma vista del bosque con la luz de noche
     r, v, a, op = dia.split(); guardar('VistaPreviaNivel', 'BosqueNoche', [Image.merge('RGBA', (r.point(lambda x: x * .38), v.point(lambda x: x * .48), a.point(lambda x: x * .74), op))])
 
+# ---------------------------------------------------------------- Matriarca de la Naturaleza (objeto Flora): 96x96 sin ampliar, el tamano lo da Visual.Escala
+#             petalo exterior           borde                 petalo medio          borde                 espina                halo del nucleo       nucleo   brillo
+MATRIARCA = {1: (MORA, (178, 62, 186, 255), ROSA, ROSAC, None, NAVY, AMBAR, AMBARC),
+             2: ((150, 26, 96, 255), (255, 96, 150, 255), (244, 84, 120, 255), (255, 200, 180, 255), VERDE, TEAL, VERDE, VERDEC),
+             3: ((34, 18, 58, 255), (196, 92, 255, 255), (84, 28, 116, 255), (255, 206, 96, 255), (255, 206, 96, 255), (255, 206, 96, 255), (16, 10, 26, 255), (255, 244, 196, 255))}
+def matriarca(fase=1, ab=1, giro=0, nuc=0, t=0, motas=0, anillo=0, cae=0):
+    """ab: petalos cerrados (0) .. abiertos (1.3); nuc: brillo del nucleo; cae: la flor se vence hacia un lado."""
+    im, d = lienzo(96, 96); cx, cy = 48 + cae, 44 + abs(cae); r = 1.4 * math.sin(t * math.tau); ex, exc, me, mec, esp, halo, nu, nuc_c = MATRIARCA[fase]
+    for i in range(7): liana(d, 48 + (i - 3) * 4, cy + 16, 90 - (i - 3) * (9 + 3 * fase), 26 - abs(i - 3) * 3, t * 6.28 + i, TEAL if i % 2 else NAVY, 2)
+    if anillo: elipse(d, cx, cy, 46, 44, con_alfa(nuc_c, 90)); elipse(d, cx, cy, 43, 41, (0, 0, 0, 0))
+    if esp:
+        for i in range(10 if fase == 2 else 14):
+            a = math.radians(giro + i * (36 if fase == 2 else 25.7) + 9); l = (20 + 20 * ab) * (1 if fase == 2 else 1.08)
+            d.polygon([(cx + math.cos(a + .11) * 18, cy + math.sin(a + .11) * 18), (cx + math.cos(a) * l, cy + math.sin(a) * l), (cx + math.cos(a - .11) * 18, cy + math.sin(a - .11) * 18)], fill=esp)
+    for i in range(10): petalo(d, cx, cy, giro + i * 36 + 18, 17 + 20 * ab + r, 17 - 3 * (fase == 3), ex, exc)
+    for i in range(10): petalo(d, cx, cy, -giro * .5 + i * 36, 16 + 13 * ab - r, 15 - 3 * (fase == 3), me, mec)
+    n = 6 + 5 * min(1, ab) + (fase - 1)
+    elipse(d, cx, cy, n + 3, n + 3, halo); elipse(d, cx, cy, n, n, nu); elipse(d, cx, cy, n * (.35 + .4 * nuc), n * (.4 + .4 * nuc), nuc_c)
+    if fase == 3 and nuc < .6: elipse(d, cx + 1, cy - 1, n * .62, n * .62, nu)                # el eclipse: disco oscuro con corona
+    if ab < .75:                                                                             # capullo: los petalos interiores tapan el nucleo
+        for i in range(6): petalo(d, cx + math.cos(i * 1.047 + .5) * 17, cy + math.sin(i * 1.047 + .5) * 17, math.degrees(i * 1.047 + .5) + 180, 22 * (1 - ab), 15, me, mec)
+    if motas:
+        for i in range(6): a = i * 1.047 + t * 2.1; elipse(d, cx + math.cos(a) * 41, cy + math.sin(a) * 38, 2, 2, VERDEC if fase < 3 else AMBARC)
+    return contorno(im)
+def franja(w, h, c, cl, k, zig=0):
+    """Aviso de trayectoria: banda translucida con puntas que miran hacia donde ira el golpe (abajo)."""
+    im, d = lienzo(w, h); d.rectangle((2, 0, w - 3, h), fill=con_alfa(c, 70 + 40 * k))
+    for x in (1, w - 2): d.line((x, 0, x, h), fill=con_alfa(cl, 170))
+    for y in range(k * 6, h, 24): x = zig * (1 if (y // 24) % 2 else -1); d.line([(4 + x, y), (w / 2 + x, y + 7), (w - 5 + x, y)], fill=con_alfa(cl, 210), width=2)
+    return im
+def espina_gigante(k):
+    im, d = lienzo(24, 84); d.polygon([(4, 4), (20, 4), (17, 48), (12, 82), (7, 48)], fill=ROSA); d.polygon([(7, 4), (12, 4), (12, 74), (9, 46)], fill=ROSAC); d.polygon([(4, 2), (20, 2), (12, 12)], fill=TEAL)
+    for y in (18, 34): d.polygon([(5, y), (0, y + 9), (7, y + 8)], fill=MORA); d.polygon([(19, y + 6), (23, y + 15), (17, y + 14)], fill=MORA)
+    if k: d.line((12, 40, 12, 78), fill=BLANCO)
+    return contorno(im)
+def zarza(k):
+    im, d = lienzo(24, 100); pts = [(12 + math.sin(y * .12 + k * 1.6) * 4 * (1 - y / 100), y) for y in range(2, 97, 2)]
+    d.line(pts, fill=TEAL, width=8); d.line([(x - 1, y) for x, y in pts], fill=VERDE, width=3)
+    for i, (x, y) in enumerate(pts[3:-6:6]): s = 1 if i % 2 else -1; d.polygon([(x + s * 3, y - 2), (x + s * 11, y + 6), (x + s * 3, y + 5)], fill=AMBAR)
+    d.polygon([(7, 84), (17, 84), (12, 99)], fill=AMBARC); return contorno(im)
+def petalo_caida(k): im, d = lienzo(28, 40); petalo(d, 14, 3 + k, 90, 34, 20, ROSA, ROSAC); petalo(d, 14, 8 + k, 90, 20, 9, ROSAC, BLANCO); return contorno(im)
+def cuchilla(k): im, d = lienzo(20, 40); petalo(d, 10, 2, 90, 36, 13, VIOLETA); petalo(d, 10, 4, 90, 32, 6 + k * 2, VIOLETAC, BLANCO); return contorno(im)
+def espina_menor(k): im, d = lienzo(14, 30); d.polygon([(2, 3), (11, 3), (7, 28)], fill=MARRON); d.polygon([(4, 3), (8, 3), (7, 24)], fill=AMBARC if k else AMBAR); return contorno(im)
+def flor_laser(k, rayo=0, largo=40):
+    """Flor auxiliar (boca hacia abajo). rayo: 0 nada, 1 linea de aviso, 2 laser."""
+    im, d = lienzo(40, largo)
+    if rayo == 1: d.rectangle((17, 24, 22, largo), fill=con_alfa(AMBAR, 70 + 60 * k)); d.line((19, 24, 19, largo), fill=con_alfa(AMBARC, 200))
+    if rayo == 2: d.rectangle((8 - k, 22, 31 + k, largo), fill=con_alfa(ROSA, 200)); d.rectangle((12 - k, 22, 27 + k, largo), fill=AMBAR); d.rectangle((16, 22, 23, largo), fill=BLANCO)
+    fl = Image.new('RGBA', im.size, (0, 0, 0, 0)); q = ImageDraw.Draw(fl)
+    for i in range(8): petalo(q, 20, 18, i * 45 + 22 + k * 6, 17, 11, (96, 30, 110, 255), ROSA)
+    elipse(q, 20, 20, 7, 7, NAVY); elipse(q, 20, 21, 5, 5, AMBAR if rayo < 2 else BLANCO); im.alpha_composite(contorno(fl)); return im
+def petalo_furia(k, linea=0):
+    im, d = lienzo(28, 260 if linea else 36)
+    if linea: d.line((14, 30, 14, 259), fill=con_alfa(FURIA, 110 + 90 * k), width=2)
+    petalo(d, 14, 2, 90, 31, 17, (120, 24, 40, 255) if not linea else FURIA, FURIA if not linea else FURIAC); elipse(d, 14, 14, 3, 3, FURIAC if k or linea else FURIA)
+    return contorno(im) if not linea else im
+def semilla_espinosa(k, aviso=0):
+    im, d = lienzo(56, 56)
+    if aviso: elipse(d, 27.5, 27.5, 26 - k * 4, 26 - k * 4, con_alfa(FURIA, 90)); elipse(d, 27.5, 27.5, 22 - k * 4, 22 - k * 4, con_alfa(FURIA, 40))
+    for i in range(10): a = i * .628 + k * .15; d.polygon([(27.5 + math.cos(a + .25) * 11, 27.5 + math.sin(a + .25) * 11), (27.5 + math.cos(a) * 20, 27.5 + math.sin(a) * 20), (27.5 + math.cos(a - .25) * 11, 27.5 + math.sin(a - .25) * 11)], fill=AMBARC if aviso else AMBAR)
+    bola(d, 27.5, 27.5, 13, 13, MARRON, (150, 84, 50, 255), FURIA if aviso else AMBAR); return contorno(im)
+def girasol(k):
+    im, d = lienzo(44, 44)
+    for i in range(12): petalo(d, 21.5, 21.5, i * 30 + k * 15, 19, 8, AMBAR, AMBARC)
+    elipse(d, 21.5, 21.5, 8, 8, MARRON); elipse(d, 21.5, 21.5, 4 + k, 4 + k, FURIA); return contorno(im)
+def generar_matriarca():
+    F, Q, sen = 'Flora', 'ProyectilesEnemigos', lambda i, n: math.sin(i * math.tau / n)
+    for f, suf in ((1, ''), (2, '_F2'), (3, '_F3')):
+        g, e = lambda n, fr: guardar(F, n + suf, fr), .06 * f
+        g('Idle', [matriarca(f, .9 + e + .08 * sen(i, 4), 0, .1 * f, i / 4) for i in range(4)])
+        g('Preparar', [matriarca(f, a, 0, b, i / 3) for i, (a, b) in enumerate(((.75, .3), (.5, .7), (.42, 1)))])
+        g('Ataque', [matriarca(f, 1.12 + e + .06 * i, 0, 1, i / 3) for i in (0, 1, 2)])
+        g('Giro', [matriarca(f, 1 + e + .1 * (i % 2), i * 9, .8, i / 4) for i in range(4)])
+        g('Invocacion', [matriarca(f, .85 + e, 0, .4 + .3 * i, i / 3, 1) for i in range(3)])
+        g('Golpe', [tinte(matriarca(f, .55, 6, 0, 0, 0, 0, 3), BLANCO, .4), matriarca(f, .62, -4, 0, .5, 0, 0, -2)])
+        g('Cambio', [matriarca(f, a, i * 12, b, i / 4, 0, i % 2) for i, (a, b) in enumerate(((.3, .4), (.2, 1), (.55, 1), (1.25, 1)))])
+    guardar(F, 'Cerrar', [tinte(matriarca(3, a, 0, a, i / 5), BORDE, .1 * i) for i, a in enumerate((.9, .6, .35, .15, .02))])
+    guardar(F, 'Florecer', [tinte(matriarca(1, a, a * 20, 1, i / 6, i > 2, i > 3), AMBARC, .3 - .04 * i) for i, a in enumerate((.05, .3, .7, 1.05, 1.25, 1.3))])
+    guardar(F, 'Dead', muerte(matriarca(1, 1.25, 25, 1), 9, ROSAC))
+    guardar('IconoBossMarcador', F, [matriarca().resize((35, 35), Image.NEAREST)])
+    g = lambda n, fr: guardar(Q, n, [fr(k) for k in range(2)])
+    g('EspinaMarca', lambda k: franja(24, 280, ROSA, ROSAC, k)); g('EspinaGigante', espina_gigante)
+    g('ZarzaMarca', lambda k: franja(16, 540, TEAL, VERDEC, k, 2)); g('ZarzaGigante', zarza)
+    g('PetaloCaida', petalo_caida); g('PetaloCuchilla', cuchilla); g('EspinaMenor', espina_menor)
+    g('FlorLaser', flor_laser); g('FlorLaserCarga', lambda k: flor_laser(k, 1, 480)); g('FlorLaserRayo', lambda k: flor_laser(k, 2, 480))
+    g('PetaloFuria', petalo_furia); g('PetaloFuriaFija', lambda k: petalo_furia(k, 1))
+    g('SemillaEspinosa', semilla_espinosa); g('SemillaEspinosaAviso', lambda k: semilla_espinosa(k, 1)); g('FocoGirasol', girasol)
+
 def generar():
     S = 'Semillero_Blindado'
     guardar(S, 'Idle', [semillero(0, 0, f) for f in (0, 2)]); guardar(S, 'Abriendo', [semillero(a) for a in (0, .3, .65, 1)])
@@ -270,24 +342,20 @@ def generar():
     guardar(P, 'Ataque', [polilla(-22, 1), polilla(-14, 1)]); guardar(P, 'Dead', muerte(polilla(10), 5, VERDEC))
     Z = 'Hexaptero_Zafiro'
     guardar(Z, 'Aviso', zafiro_luz(.55)); guardar(Z, 'Picado', zafiro_luz(1))
-    F = 'Flora'
-    for suf, k in (('', 0), ('_F2', 1)):
-        guardar(F, 'Idle' + suf, [flora(k, 0, i / 4) for i in range(4)], 3); guardar(F, 'Ataque' + suf, [flora(k, 1, 0), flora(k, 2, .25)], 3); guardar(F, 'Invocacion' + suf, [flora(k, 0, i / 3, 1) for i in range(3)], 3)
-    guardar(F, 'Dead', muerte(flora(1, 0, 0), 9, ROSAC), 3)
     A = 'ArbolGuardian'
     for suf, f, ab in (('', 1, 0), ('_F2', 2, 1), ('_F3', 3, 0), ('_F3_Abierto', 3, 1)):
         guardar(A, 'Idle' + suf, [arbol(f, ab, 0, i / 4) for i in range(4)], 3); guardar(A, 'Ataque' + suf, [arbol(f, ab, 1, 0), arbol(f, ab, 2, .25)], 3); guardar(A, 'Invocacion' + suf, [arbol(f, ab, 0, i / 3, 1) for i in range(3)], 3)
     guardar(A, 'Dead', muerte(arbol(3, 1), 10, (240, 200, 255, 255)), 3)
     guardar('PiezaBoss', 'RamaGuardian', [rama()], 3)
-    guardar('IconoBossMarcador', 'Flora', [flora().resize((35, 37), Image.NEAREST).crop((0, 0, 35, 35))]); guardar('IconoBossMarcador', 'ArbolGuardian', [arbol().resize((35, 35), Image.NEAREST)])
+    guardar('IconoBossMarcador', 'ArbolGuardian', [arbol().resize((35, 35), Image.NEAREST)])
     Q = 'ProyectilesEnemigos'
     guardar(Q, 'Espora', [contorno(disco(32, 7 + i, [(1, TEAL), (.75, VERDE), (.4, VERDEC)], 6, i)) for i in range(2)])
     guardar(Q, 'EsporaMortero', [contorno(disco(48, 14 + i, [(1, MORA), (.8, (158, 52, 168, 255)), (.45, VERDEC if i else VERDE)], 8, i * .4)) for i in range(2)])
     guardar(Q, 'EsporaFlotante', [zona(64, 26 + i, TEAL, VERDEC, i * .5, 110) for i in range(3)])
-    guardar(Q, 'SemillaSuspendida', [contorno(disco(32, 9 + i, [(1, MARRON), (.75, AMBAR), (.35 + .2 * i, AMBARC)])) for i in range(2)])
     guardar(Q, 'SemillaLuminosa', [contorno(disco(32, 8, [(1, AMBAR), (.7, AMBARC), (.4 + .15 * i, BLANCO)])) for i in range(2)])
     guardar(Q, 'PetaloGrande', [petalo_grande(t) for t in (0, 2)])
     guardar(Q, 'EnergiaMarca', [zona(64, 28, (150, 60, 240, 255), (240, 200, 255, 255), 0, a) for a in (40, 90)])
     guardar(Q, 'EnergiaZona', [zona(64, 29, (150, 60, 240, 255), (240, 200, 255, 255), i * .4, 170) for i in range(3)])
 generar()
 generar_eclipse()
+generar_matriarca()

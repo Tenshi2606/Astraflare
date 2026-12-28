@@ -659,3 +659,11 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - Nuevo: submenú Gráficos, `Mostrar FPS`, volumen General. Partidas guardadas compatibles: lo que falta toma Calidad Alta y volumen 100.
 - Fugas: ninguna de memoria encontrada en los bloques JS; el bucle de balas podía dejar enlaces de balas ya borradas, ya no.
 - **Pendiente, no tocado:** texturas en memoria, unos 88 MB en Menu y 148 MB en Game (estimado por tamaño de imagen). Si un móvil de 2 GB sigue mal con Calidad Baja, lo siguiente es reducir los fondos grandes.
+
+## 2026-12-28 (r68) - Orden de jefes del bosque nocturno y Matriarca en tres fases (sin probar en juego)
+- **Orden real** (`BosqueNoche` y `TestNoche`): Hexáptero Primigenio 700, Corazón del Bosque 1330, Matriarca de la Naturaleza 2060 con `EsFinal` 1. Nombres visibles nuevos en es/en/pt; identificadores internos iguales, guardados compatibles. Los apuntes anteriores usan los nombres viejos.
+- **Matriarca:** ya existían abanico, invocación, órbita de pétalos y nubes de esporas (convertidos). Espinas de carril, pétalos cuchilla, hexápteros fantasma, ráfaga de pétalos y todo lo de fases 2 y 3 son nuevos. Retirados: esporas flotantes y semillas suspendidas.
+- **Derrotas únicas** por datos para los tres jefes; el Tronco usa los mismos campos.
+- **FPS:** abajo a la derecha, ya no tapa la versión.
+- Validación estática: validadores del repositorio y `probar_guiones.py` (26 guiones con salida, jugador al 56 % de su velocidad máxima; no incluye abanicos, órbitas ni enemigos a la vez).
+- **Pendiente en juego:** vida (9000 / 14000 / 24000), daño, duración del combate, lectura de avisos, transiciones y las tres derrotas. Arte provisional.

@@ -17,6 +17,16 @@ pide = lambda ok, *que: ok or errores.append(' '.join(map(str, que)))
 jefes, muerte, entrada = cfg['Combate']['Bosses'], cfg['Combate']['Bosses']['Muerte'], cfg['AudioCamara']['Cinematicas']['DB']['BossEntrada']
 patrones = {n: d for f in cfg['Generador']['Patrones']['DB'].values() for n, d in f.items()}
 
+proy, guiones = cfg['Combate']['Proyectiles']['DB'], jefes['Guiones']
+for n, d in proy.items():
+    for h in (d['Ruptura']['TipoHijo'] if d['Ruptura']['Edad'] else '', d['Emite']['Tipo']): pide(not h or h in proy, 'proyectil', n, 'suelta uno inexistente:', h)
+    pide(d['Animacion'] in anims['ProyectilesEnemigos'], 'proyectil', n, 'sin animacion', d['Animacion'])
+for n, l in guiones['DB'].items():
+    for s in l: pide(s['Tipo'] in proy, 'guion', n, 'proyectil inexistente', s['Tipo'])
+for q in guiones['Pools'].values():
+    for l in q.values():
+        for n in l: pide(n in guiones['DB'], 'guion inexistente', n)
+
 def jefe(n):
     """Lo que un jefe necesita en cualquier nivel."""
     v = {x['name']: val(x) for x in obj[n]['variables']}
@@ -31,6 +41,17 @@ def jefe(n):
     for a in pool: pide(a in stats['Ataques'], n, 'ataque del pool sin datos:', a)
     clave = stats['General']['Clave']; d = muerte['Jefes'].get(clave, {})
     for a in [d.get('Animacion', muerte['AnimacionDefecto'])] + ([d['PreAnimacion']] if 'PreAnimacion' in d else []): pide(a in anims[n], n, 'sin animacion de muerte', a)
+    for i, x in enumerate(d.get('Pre', {}).get('Etapas', [])): pide(x['Duracion'] > 0 and (not x['Anim'] or x['Anim'] in anims[n]) and (not x['Cantidad'] or proy.get(x['Estallido'], {}).get('Inofensivo')), n, 'etapa de derrota', i, 'mal montada')
+    f = jefes['Fases'].get(tipo, {})
+    for k in ('F1', 'F2', 'F3') if f else ():  # cada estado visual existe en cada fase
+        for a in ['Idle', 'Ataque'] + ['Preparar'] * ('Preparar' in f) + ['Golpe'] * ('Golpe' in f) + ['Cambio'] * ('Transicion' in f[k]) + sorted(set(f.get('Posturas', {}).values())): pide(a + f[k]['Sufijo'] in anims[n], n, 'sin animacion', a + f[k]['Sufijo'])
+        if 'Transicion' in f[k]: pide(f[k]['Transicion']['Ataque'] in stats['Ataques'], n, 'transicion a un ataque inexistente')
+    if 'Final' in f: pide(f['Final']['Ataque'] in stats['Ataques'], n, 'secuencia final inexistente')
+    for a, x in stats['Ataques'].items():
+        if isinstance(x, dict) and x.get('Primitiva') == 'Guion':
+            for k in range(x['FaseMin'], 4): pide(guiones['Pools'].get(x['Guiones'], {}).get(f'F{k}'), n, a, 'sin guiones en la fase', k)
+        for c in ('Tipo', 'TipoB', 'TipoProyectil'):
+            if isinstance(x, dict) and x.get(c): pide(x[c] in proy, n, a, 'proyectil inexistente', x[c])
     pide(n in anims['IconoBossMarcador'], n, 'sin icono en IconoBossMarcador')
 
 for nivel, e in datos['Escenarios']['DB'].items():
