@@ -584,3 +584,37 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Luces (`ConfigGame.AudioCamara.Luces`) con el color del sprite; moneda con parpadeo suave. Balas enemigas rosa sin cambios salvo EsferaEnergia, Semilla y Hojas.
 - `Menu/Mejoras`: título del detalle 14 px más abajo.
 - Revisados pausa, subida de nivel, diálogos y revivir: sin causa del fallo de disparo (sigue abierto).
+
+## 2026-12-26 - Raiz Dragon y cinematicas (sin probar en juego)
+- RaizDragon oculta en estado Espera (se veia asomada en SpawnY) y visible desde Aviso.
+- Cinematicas: HojaHades, EsferaIgnea, Hab_Lanzallamas y VFX_Fogonazo se desplazan con el jugador (Efectos_Cinematicas, grupo nuevo; Temporal.Jugador.Seguimiento). La salida de Victoria ya no borra las habilidades.
+- Fallo de disparo: ocurrio con debug (Prismatico y luego Supernova); pendiente la salida DIAG de la consola.
+
+## 2026-12-26 - Arte del "Paquete con cambios" y ritmo de fusiones (sin probar en juego)
+- Tienda: capas de Tenshi en `assets/sprites/FondoVivo/fuente_tienda`, montadas con `Herramientas/generar_tienda.py` (sustituye a Tienda.png y a la seccion Habilidades de generar_fondos_vivos). Sin escopeta (no viene en el arte nuevo). `HabilidadesDB.PosY` 420.
+- Sustituidos: 8 cartas de fusion y la de Instinto Letal, iconos de mejoras (64 px), reverso/mesa/recogible de cartas, caras y panel de dialogo, aviso y fondo del Codice (animacion `Bestiario`), gato de Soles Radiactivos, ataques Raiz y Carril del Brote (Escala 1,6 / 2,8 para conservar el tamano de golpe).
+- Carta de Hojas del Tartaro: compuesta con su simbolo (no venia). Sin icono nuevo: EsferasIgneas, PlagaInfernal, EsferaFuego, Lanzallamas. Sin usar: "Proyectil gato uiao" y "Quemadura radioactiva".
+- No volver a ejecutar sobre arte de Tenshi: generar_cartas_fusion, generar_variantes_fusion, generar_mesa_cartas, generar_ui_dialogo, generar_iconos_mejoras.
+- Balance: XP por nivel 150 + 45n + 9n2 (antes 60n + 14n2); Cadencia y Resonancia 4 -> 3 niveles con el mismo tope; Aurora pide Resonancia 3; TableroCartas 65% y 9 por partida; Bosque con elites desde el tier 2 y garantizados en 5, 6, 8 y 10.
+
+## 2026-12-26 - Fallo de disparo (causa hallada), Códice y primera derrota (sin probar en juego)
+- **Corregido, fallo de disparo:** al pintar una carta de fusión se escribía en `Temporal.UI.Tarjetas.Fusion.Receta`, que era una referencia a la última entrada de `Mejoras.Fusiones` (Supernova). La receta de Supernova pasaba a ser la de otra fusión (p. ej. SalvaPrismatica + Resonancia): se ofrecía de más, subía SalvaPrismatica a un nivel 5 sin datos (sin balas ni sonido) y Explosión Nuclear seguía disponible. Causa comprobada en el JSON y en el código de la vista previa; falta reproducir en juego que ya no pasa.
+- Iconos de EsferasIgneas y PlagaInfernal; orígenes de `BestiarioPrevia` corregidos a 32 (estaban a 21 desde el arte del Paquete).
+- Pestañas del Códice con arte de Tenshi; primera derrota abre Mejoras con diálogo del Avatar (ver Arquitectura).
+
+## 2026-12-26 - Pulido rapido (sin probar en juego)
+- Fondo en las pestañas del Codice; costo de mejoras permanentes arriba a la derecha de su ventana (se encoge si no cabe).
+- Proximamente usa la vista previa del bosque (provisional; la imagen del portal queda en recursos).
+- Nivel Test: `MusicaNivelBosqueNoche.ogg` (`Herramientas/generar_musica_bosque_noche.py`), no escuchada por nadie.
+- Revision estatica (archivos, textos, animaciones, sonidos, guardado, validadores): sin fallos. Pendientes sin decidir: salir desde Pausa pierde las monedas de la partida; boton Atras de Android sin programar.
+
+## 2026-12-26 - Limpieza, optimizacion y primer fragmento (sin probar en juego)
+- Borrados (quedan en el historial de git): 3 imagenes sin uso del Brote, generadores que ya no se podian ejecutar o que pisaban arte dibujado, y los documentos MapaDependencias, PlanImplementacion y Renombrado_2026-12-24.
+- Peso: PNG recomprimidos sin perdida y fuente NotoSansJP recortada (assets 23 -> 19 MB).
+- Costo de mejoras con el mismo margen que el de habilidades.
+- Primer fragmento: al salir de la partida abre Habilidades con un dialogo sobre Reaper.
+
+## 2026-12-27 - Musica, costo de mejoras, boton de habilidad y fusiones (sin probar en juego)
+- Costo de Mejoras arriba tras el primer dialogo: causa hallada (el panel movia el texto antes de capturar su posicion base).
+- Musica en silencio: causa NO reproducida. Corregido el vigilante (solo cubria Creditos y no detectaba una pista detenida) y la musica bajo dialogos.
+- Balance (valores de partida): Fision 2 crias y 25 %; Gatos Radiactivos 160 %, 4 proyectiles al 50 %; Infierno onda cada 0,7 s; Supernova secundarias 60 %; Tartaro 80 %; Jauria 100 %; Festin cura 6.

@@ -212,7 +212,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Estado: `Temporal.Jugador.Mejoras.Slots.{Lista,Usados}` = mejoras con nivel en orden de obtención (se llena en `Jugador_HabilidadesMejoras` antes de subir nivel; los instantáneos no ocupan; una fusión reemplaza el slot de su base).
 - Límite: `ConfigGame.Combate.Mejoras.Slots.Max` (0 = sin límite). Con límite lleno, el pool solo ofrece mejoras ya obtenidas e instantáneas.
 - Vista: evento externo `Interfaz_PausaMejoras` (enlazado desde `Sistema_EstadosGame`), diseño en `ConfigGame.UI.PausaMejoras`. La habilidad equipada va primero y no ocupa slot.
-- Mejora nueva: añadir en `IconoMejora` una animación con el valor de `DB[Id].Icono` (si falta, se ve `Generico`). Iconos provisionales: `Herramientas/generar_iconos_mejoras.js`.
+- Mejora nueva: añadir en `IconoMejora` una animación con el valor de `DB[Id].Icono` (si falta, se ve `Generico`).
 - Sonidos de aviso: `Herramientas/generar_sfx_avisos.js`.
 
 ## Créditos y ajustes de mejoras (2026-12-12)
@@ -269,12 +269,12 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Lógica:** `Sistema_Dialogos` (validar, abrir, mostrar línea, tocar, dibujar/cerrar) es común. Cada escena tiene su puente, que fija `Permiso` y congela el juego:
   - Game: `Efectos_Cinematicas` > Dialogo. Dentro de InicioPartida/BossEntrada se abre encima y para sus relojes; desde Jugando pide la cinemática `Dialogo`. Escala de tiempo 0 en `Sistema_EstadosGame` 1.5.
   - Menu: grupo 10.5. `MenuEstado = "Dialogo"` mientras se lee; el mapa sigue dibujado y vuelve al estado `MenuRetorno`.
-- **Personaje nuevo:** línea en `Herramientas/generar_iconos_dialogo.py` (o un PNG redondo de 192 px), animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
+- **Personaje nuevo:** PNG redondo de 192 px, animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
 - **Escritura y voz (2026-12-22):** `Config.Escritura` {LetrasPorSegundo, PausaCorta, PausaLarga, SubidaPregunta}; `Voces.<Id>` {Sonido (prefijo), Tono, Variacion, CadaLetras, Volumen, LetrasPorSegundo (0 = el general)}; `Personajes.<Id>.Voz`. Un bloque JS en `Sistema_Dialogos` 4.5 parte la frase en renglones antes de escribirla y suena `<Sonido><vocal>.wav`. Primer toque completa la frase; el segundo avanza. Voz nueva: `Herramientas/generar_voces_dialogo.py` (o 5 WAV propios a/e/i/o/u).
 - **Saltar (2026-12-22):** `Config.Saltar` {Habilitado, Alto, Margen, Separacion}; objetos `DialogoSaltar` y `DialogoSaltarTexto`. Pone `Linea` = total de líneas y usa el cierre normal (también marca `UnaVez`). No sale en la última línea.
-- **Arte:** `Herramientas/generar_ui_dialogo.py` (DialogoPanel, DialogoPlaca en `assets/sprites/DialogoUI`).
+- **Arte:** DialogoPanel y DialogoPlaca en `assets/sprites/DialogoUI`.
 
 ## Bestiario (2026-12-22, prueba en juego pendiente)
 - **Lógica:** `Menu_Bestiario` (enlazado en Menu Principal B > 6.7, antes del motor de menús); estado `Bestiario` en `MenuData`. Crea sus objetos al entrar y los borra al salir; estado en `Temporal.UI.Bestiario`.
@@ -347,7 +347,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Fusiones y luces de habilidades (2026-12-23, prueba en juego pendiente)
 - Nueve fusiones en `Mejoras.Fusiones`, una por habilidad base; `NivelCatalizador` = `MaxNivel` del catalizador. Al elegir una, `Jugador_HabilidadesMejoras` 4.18 suma 1 también a `NivelPorMejora[Base]`: así los disparos (que leen ese nivel) usan `Patrones[P].Niveles[3]` sin eventos propios.
-- **Fusión nueva:** receta en `Fusiones`, entrada en `Mejoras.DB` (mismos `Stat` y `HabilidadReq` que la base), cuarto nivel en los datos de la base, textos es/en/pt, y una línea en `Herramientas/generar_cartas_fusion.py` (carta e icono) y, si cambia de aspecto, en `generar_variantes_fusion.py`. Después `python3 Herramientas/validar_fusiones.py`.
+- **Fusión nueva:** receta en `Fusiones`, entrada en `Mejoras.DB` (mismos `Stat` y `HabilidadReq` que la base), cuarto nivel en los datos de la base, textos es/en/pt, carta e icono dibujados y, si cambia de aspecto, una línea en `Herramientas/generar_variantes_fusion.py`. Después `python3 Herramientas/validar_fusiones.py`.
 - Campos nuevos en `Niveles[]`: disparos `Animaciones` (lista; cada bala del abanico usa la siguiente; vacía = la del patrón); Esferas `Animacion`, `Estado`; Plaga `Animacion`, `NubeEscala`, `NubePotencia`, `NubeCura`; Detonador `Animacion`, `AtraccionRadio`, `Mecha`.
 - **Luz de habilidades** (`Efectos_Luces` 1.4b): la habilidad escribe `Luz.Perfil` desde `Niveles[].LuzPerfil`, clave de `Luces.Habilidades`. Cambiar de perfil rehace la luz. Objeto nuevo: variable `Luz`, grupos `Grp_ConLuz` y `Grp_PerfilLuzHabilidad`. Las balas usan el perfil con el nombre de su animación si existe en `Luces.Proyectiles.Jugador`; si no, el de `Patron.Tipo`.
 
@@ -396,7 +396,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
   - `Temporal.Sonido.Ultimo.<Nombre>`: último instante de cada sonido con intervalo; el mismo `<Nombre>` va en `AudioCamara.Sonido.Intervalos`.
 
 ## Cinta FUSIÓN / FUSIONABLE y flechas del mapa (2026-12-23, prueba en juego pendiente)
-- **Cinta:** `Jugador_HabilidadesMejoras` 5.2.4 escribe `Temporal.UI.Tarjetas.Fusion.Sello` ("Fusion", "Fusionable" o vacío) y crea `CartaSello` + `CartaSelloTexto`; `Interfaz_Ventanas` 3.9 los pega al borde de arriba de su carta. Ajustes: `ConfigGame.UI.SubidaNivel.Sello`. Cinta nueva = animación en `CartaSello`, texto `UI_<Id>` y línea en `CINTAS` de `Herramientas/generar_cartas_fusion.py`.
+- **Cinta:** `Jugador_HabilidadesMejoras` 5.2.4 escribe `Temporal.UI.Tarjetas.Fusion.Sello` ("Fusion", "Fusionable" o vacío) y crea `CartaSello` + `CartaSelloTexto`; `Interfaz_Ventanas` 3.9 los pega al borde de arriba de su carta. Ajustes: `ConfigGame.UI.SubidaNivel.Sello`. Cinta nueva = animación en `CartaSello`, texto `UI_<Id>` y PNG `Sello_<Id>.png` en `assets/sprites/CartaMejora`.
 - **Flechas:** `Menu_SelectorMapa` 1.11.4 crea una `FlechaNivel` (variable `Nodo`) en cada nivel visible y desbloqueado que no tenga ya abierto ninguno de sus `SiguienteDesbloqueo`. No hay que configurar nada al añadir niveles.
 - **Música del Bosque:** `Herramientas/generar_musica_5.py` (sustituye a la v4). Sonidos de esta ronda: `Herramientas/generar_sfx_6.py`.
 
@@ -436,3 +436,24 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Primitiva `Disparo`: `AnguloBase` obligatorio (0 con Modo "Apuntado"/"Predictivo"; con "Fijo", el ángulo central: 90 = abajo, y el brazo se queda ahí).
 - `Barrido`: `Aviso`, `Retroceso`. `Rafagas`: `AvisoRafaga`, `Fijado` (s que se planta antes de disparar). `Abanico`: `DesvioOnda` (grados entre ondas). `BarridoBrazos`: `RetardoRoca`.
 - `Disparo` con Modo "Fijo": `BarridoBrazo` (grados, 0 = quieto) y `BarridoVel` mueven el brazo; el disparo usa el ángulo real de la pieza.
+
+## Menú con diálogo al volver, y pestañas del Códice (2026-12-26)
+- **Volver a un menú con diálogo:** `Sistema_EstadosGame` (al Salir, fuera del tutorial) escribe `Escenario.Mapa.Progreso.VolverAMenu`: "Mejoras" en la primera derrota, "Habilidades" con el primer fragmento (manda este). El Menu Principal abre ese menú y pide `Datos.Dialogos.AlVolver.<Menu>` (`UnaVez`, queda en `Perfil.Progreso.Dialogos`). Sus iconos siguen visibles detrás (selector de Mejoras 1.8 y de Habilidades 1.7). Otro caso = un valor nuevo, su entrada en `AlVolver` y su visibilidad.
+- **Fuente del slider:** `NotoSansJP-Thin.ttf` está recortada a latín y símbolos; para japonés habría que volver a poner la completa.
+- **Fusion.Pareja:** la carta de fusión copia la receta aquí. `Fusion.Receta` es el valor de los bucles sobre `Mejoras.Fusiones` y solo se lee.
+- **Pestañas del Códice:** `Herramientas/generar_codice_pestanas.py` pone el arte dibujado (64 px) sobre un fondo de 76 px como el de las celdas; "Sel" con borde dorado, normal azul y apagada.
+
+## Dónde ajustar (2026-12-27)
+Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de variables.
+| Qué | Variable (escena Game salvo indicación) |
+|---|---|
+| Mejoras y niveles (el 4.º nivel de una base es su fusión) | `ConfigGame.Combate.Mejoras.DB`, recetas en `.Fusiones` |
+| Disparos fusionados o no | `ConfigGame.Combate.Disparos.Patrones.<P>.Niveles` |
+| Habilidades | `ConfigGame.Combate.Habilidades.DB` y global `Datos.HabilidadesDB` |
+| Botón de habilidad | `ConfigGame.UI.BotonHabilidad` (`FuegoEscala`, `Tapado`, `Indicador`); tamaño y sitio en la instancia `IconoHabilidadBoton` (capa UI) |
+| Música | global `Datos.Musica` (`Contextos` = pistas, `Estados` = qué menú usa cuál) |
+| Diálogos | global `Datos.Dialogos` (`DB`, `AlVolver`) y `Textos` |
+| Enemigos, patrones, jefes | `ConfigGame.Combate.Enemigos`, `.Bosses`, `ConfigGame.Generador.Patrones` |
+
+- **Música:** con un diálogo encima manda el menú de fondo (`Temporal.Musica.Menu`). `vigilar()` reinicia cualquier pista en bucle que lleve 1 s callada.
+- **Trampa:** lo que capture posiciones base de textos al empezar la escena va antes que cualquier evento que los mueva.
