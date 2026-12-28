@@ -38,12 +38,12 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 ### Eventos externos que actúan como helpers (solo vía Link, no desde la escena)
 | Helper | Lo llaman | Contrato |
 |---|---|---|
-| `Combate_DanoPeticion` | Jugador_Disparos, Jugador_Control, Combate_Dano, Combate_Bosses, Habilidad_* | Fijar `Temporal.Combate.PeticionDano.*` (Objetivo, Cantidad, Mult, Fuente, Habilidad, Tipo; opcional `Estado` + `EstadoDano` para aplicar un DoT) con los objetivos ya seleccionados. Es el único escritor de `Stats.Salud.DanoPendiente`. |
+| `Combate_DanoEnemigo` / `Combate_DanoJefe` / `Combate_DanoPieza` | Jugador_Disparos, Jugador_Control, Combate_Dano, Combate_Bosses, Habilidad_* | Fijar `Temporal.Combate.PeticionDano.*` (Cantidad, Mult, Fuente, Habilidad, Tipo; opcional `Estado` + `EstadoDano` para aplicar un DoT) con los objetivos ya seleccionados. Se enlaza el del tipo de objetivo (r67: antes era uno solo, `Combate_DanoPeticion`, con `Objetivo`). Comparten `Combate_DanoPreparar` y `Combate_DanoLimpiar`. Son los únicos escritores de `Stats.Salud.DanoPendiente`. |
 | `Combate_Dano` | Jugador_Control | Estados del objetivo (DoT de `ConfigGame.Combate.Estados.DB` por instancia, Debilitamiento), aplicación del daño, números, atribución de muerte. |
 | `Combate_EnemigosInit` | Combate_Generador, Combate_Enemigos, Combate_SpawnPatron | Copia `ConfigGame.Combate.Enemigos.DB[<objeto>]` al enemigo nuevo (`DBAplicada`). |
 | `Combate_SpawnLibre` / `Combate_SpawnPatron` | Combate_Generador, Combate_Bosses | Busca una X libre y crea la formación de un patrón. |
 | `Combate_EncolarExplosion` | Jugador_Disparos, Jugador_Control, Combate_Enemigos, Habilidad_EsferaFuego | Encola una explosión. Se procesa en Jugador_Disparos y respeta `MaxExplosiones`. |
-| `Combate_TiradaCritico` | Jugador_Disparos 2.1 (impactos del disparo a Enemigo y Boss; las piezas no critan) | Llamar justo antes del Link a `Combate_DanoPeticion`. Si `ConfigGame.Combate.Critico.Fuentes[Habilidad] = 1` y `RandomFloatInRange(0,1) < Jugador.StatsFinales.Stats.ProbCritico`: `Cantidad *= Critico.Mult` y `PeticionDano.Critico = 1`. Fuente nueva = una entrada en `Fuentes` + una llamada. (2026-12-12) |
+| `Combate_TiradaCritico` | Jugador_Disparos 2.1 (impactos del disparo a Enemigo y Boss; las piezas no critan) | Llamar justo antes del Link a `Combate_Dano<Enemigo/Jefe/Pieza>`. Si `ConfigGame.Combate.Critico.Fuentes[Habilidad] = 1` y `RandomFloatInRange(0,1) < Jugador.StatsFinales.Stats.ProbCritico`: `Cantidad *= Critico.Mult` y `PeticionDano.Critico = 1`. Fuente nueva = una entrada en `Fuentes` + una llamada. (2026-12-12) |
 | `Combate_MarcasCrear` | Combate_Marcas, Combate_Bosses | Crea una marca de aviso desde `ConfigGame.Combate.Marcas.DB`. |
 | `Recompensas_Drops` | Combate_Enemigos, Combate_Generador | Aplica Suerte, tira el dado y crea el drop. |
 | `Habilidad_Lanzallamas` / `Habilidad_EsferaFuego` / `Habilidad_EsferasIgneas` / `Habilidades_Limpieza` | Jugador_Control | Habilidades activas y su limpieza común (`Grp_HabilidadesEntidades`). |
@@ -92,7 +92,7 @@ Notas:
 - **Stats del jugador:**
   - Las mejoras permanentes se suman a `Jugador.MejorasPermanentes.Bonos[Stat]` como `ValorPorNivel * NivelActual`, al iniciar la escena.
   - "3.1) Stats Finales" combina base + permanentes + run en `Jugador.StatsFinales.Stats.*`.
-- **Daño:** atacante → fija `PeticionDano` → Link `Combate_DanoPeticion` → `DanoPendiente` → `Combate_Dano` (estados, aplicación, muerte) → drops vía `Recompensas_Drops`.
+- **Daño:** atacante → fija `PeticionDano` → Link `Combate_Dano<Enemigo/Jefe/Pieza>` → `DanoPendiente` → `Combate_Dano` (estados, aplicación, muerte) → drops vía `Recompensas_Drops`.
 - **HUD:** "Ley de interfaces". El modo se calcula desde MenuEstado y `ConfigGame.UI.Modos` define la visibilidad de cada grupo. Solo `Interfaz_HUD` hace Show/Hide.
 - **Hitstop:** `Efectos_Feedback` es el único que cambia la escala de tiempo de la escena.
 
@@ -131,13 +131,13 @@ Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
 
 ## Estados DoT (Fase 2, 2026-12-11)
 - **Datos:** `ConfigGame.Combate.Estados.DB.<Tipo>` = `Duracion`, `Intervalo`, `MaxAcum`, `DanoBase`, `DetonaEn` (0 = no detona), `DetonacionMult`. Color en `ConfigGame.UI.NumerosFlotantes.Tipos.<Tipo>`; sufijo en `Textos.es/en.Flotante_<Tipo>_Sufijo`.
-- **Aplicar:** fijar `PeticionDano.Estado = "<Tipo>"` (y opcional `EstadoDano` = daño por tick y acumulación; 0 → `DanoBase * Mult`) en cualquier petición → Link `Combate_DanoPeticion`. Solo Enemigo/Boss (Pieza lo ignora).
+- **Aplicar:** fijar `PeticionDano.Estado = "<Tipo>"` (y opcional `EstadoDano` = daño por tick y acumulación; 0 → `DanoBase * Mult`) en cualquier petición → Link `Combate_Dano<Enemigo/Jefe/Pieza>`. Solo Enemigo/Boss (Pieza lo ignora).
 - **Regla común:** cada aplicación suma 1 acumulación (tope `MaxAcum`), refresca `Duracion` y reemplaza el daño; tick = `Dano × Acum` cada `Intervalo`. Si `Acum >= DetonaEn` → daño extra `Dano × DetonacionMult` y se consumen las acumulaciones.
 - **Estado por objetivo:** `Stats.Estados.DoT.<Tipo>.{T, Tick, Dano, Acum, Habilidad}` (dinámico). Números: `Stats.Salud.DanoEstadoPendiente/DanoEstadoTipo` (cualquier petición con `Tipo` = clave DoT sale con su color, p. ej. la quemadura de Fuego Voraz).
 - **Tipo nuevo:** entrada en la DB + entrada en `Tipos` de flotantes + 2 textos. Sin eventos nuevos.
 
 ## Carga de habilidad (Fase 3, 2026-12-11)
-- **Regla:** la energía (`Jugador.Barra.Energia`) se gana por daño efectivo, no por impactos. Se calcula en `Combate_DanoPeticion`, una vez por petición y objetivo (Para cada objeto).
+- **Regla:** la energía (`Jugador.Barra.Energia`) se gana por daño efectivo, no por impactos. Se calcula en `Combate_Dano<Enemigo/Jefe/Pieza>`, una vez por petición y objetivo (Para cada objeto).
 - **Fórmula:** `min(Total, vida restante del objetivo) × PorHabilidad[Habilidad] × Jugador.Barra.CargaPorDisparo / Jugador.StatsFinales.Stats.Dano`. Un disparo completo = `CargaPorDisparo` (5). El sobrante (overkill), los objetivos muriendo o intangibles y las piezas indestructibles no cargan. Jefes y piezas: `× ConfigGame.Combate.Carga.MultBoss`.
 - **Datos:** `ConfigGame.Combate.Carga.PorHabilidad.<Habilidad>` (clave = `PeticionDano.Habilidad`). Sin entrada = no carga (EsferaFuego y Lanzallamas no se recargan a sí mismas). Los DoT cargan según la habilidad que los aplicó.
 - **Otras fuentes (sin cambios):** Reacción en Cadena nv2 (`Combate_Enemigos` 1) y carta Enfriamiento Ardiente (`Jugador_HabilidadesMejoras` 5.3).
@@ -178,7 +178,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Receta para una habilidad:** entrada `ConfigGame.Combate.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
 - **EsferasIgneas:** cada esfera tiene `Esfera.AnguloOrbita` (sentido alterno por `Indice` par/impar, desfase 360/Cantidad), ForEach en formación y órbita. Antes leía `Esfera.Indice` fuera de ForEach (primera instancia).
 - **HojasHades** (`Habilidad_HojasHades`, Link 7.2.5): 2/3/3 hojas orbitando a `OrbitaRadio` 150; Nv3 desprende hojas que persiguen; golpe compartido con `Golpe.ID` renovado por `Reimpacto/Cadencia` (sinergia con Cadencia). Objeto `HojaHades` (textura: Espina).
-- **PlagaInfernal** (`Habilidad_PlagaInfernal`, Link 7.2.6): Nv1 en `Jugador_Disparos` 2.1 (subevento antes del Link a `Combate_DanoPeticion`, Enemigo y Boss) pone `PeticionDano.Estado="Veneno"`; contagio al morir y por proximidad con sensores `PlagaZona` (Tipo "Contagio", viven un fotograma); Nv3 nube (`Tipo "Nube"`, textura: Circulo de `MarcasEnemigo`) cuando el enemigo llega a `NubeAcum` acumulaciones. Solo contagia a enemigos sin veneno. Tope `Limites.MaxPlagaZonas`.
+- **PlagaInfernal** (`Habilidad_PlagaInfernal`, Link 7.2.6): Nv1 en `Jugador_Disparos` 2.1 (subevento antes del Link a `Combate_Dano<Enemigo/Jefe/Pieza>`, Enemigo y Boss) pone `PeticionDano.Estado="Veneno"`; contagio al morir y por proximidad con sensores `PlagaZona` (Tipo "Contagio", viven un fotograma); Nv3 nube (`Tipo "Nube"`, textura: Circulo de `MarcasEnemigo`) cuando el enemigo llega a `NubeAcum` acumulaciones. Solo contagia a enemigos sin veneno. Tope `Limites.MaxPlagaZonas`.
 
 ## Idiomas y balance (2026-12-11)
 - **Idiomas:** añadir uno = `Textos.<codigo>` (mismas claves que `es`; vacío = usa `es`) + `Datos.Idiomas.DB.<codigo>.Icono` (animación de `LenguajeIcon`) + un bloque de overlay en `Sistema_Idioma` (copia del de `en`). Activos: es, en, pt.
@@ -192,16 +192,16 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Órbitas, opciones y salida al mapa (2026-12-11, prueba pendiente)
 - **Órbitas** (`Habilidad_EsferasIgneas` 2, `Habilidad_HojasHades` 2): cada fotograma un ForEach renumera las instancias vivas con un contador (`Temporal.Combate.<X>.Orden` → `Esfera.Indice`); ya no se depende del índice guardado al crear. Esferas: pares/impares giran en sentidos contrarios y en radios distintos (`Config.OrbitaSepar`). Hojas: reparto uniforme. Nueva variable de objeto `Esfera.Radio`.
-- **Opciones con acción propia:** `Sistema_Opciones` (Link al inicio de `C)` en Menu Principal y en 7.4 de Game, antes del router/EstadosGame). Botón nuevo = entrada en `MenuData.Opciones.Botones` con `Accion` + rama en `Sistema_Opciones` 1. `FiltroCRT` alterna `Perfil.Opciones.FiltroCRT` (se guarda; restaurado en `Sistema_Guardado`) y activa/desactiva el efecto `CRT` en `ConfigGame.UI.Opciones.CRTCapas` de cada escena.
+- **Opciones con acción propia:** `Sistema_Opciones` (Link al inicio de `C)` en Menu Principal y en 7.4 de Game, antes del router/EstadosGame). Desde r67 son datos: ver "Rendimiento y opciones".
 - **Derrota/Victoria → Volver al menú:** `Sistema_EstadosGame` pone `Escenario.Mapa.Progreso.VolverAMapa = 1`; el Menu Principal abre el estado `Jugar` (mapa) en `Escenario.EscenarioSeleccionado`. Pausa sigue yendo al menú principal.
 - **Música** (revisión): `Datos.Musica` (Defecto/Estados/Contextos/Opciones) + JS `gdjs.projectFireMusic` (sin errores a la vista). Solo `MenuAmbiente` tiene `Recurso`; Nivel_*, Boss_*, MenuHabilidades y MenuMejoras están vacíos = silencio (entrar a Habilidades/Mejoras corta la música y al volver reinicia).
 
-- Opciones (2026-12-11): `Perfil.Opciones.{FiltroCRT,Vibracion}` (0/1, guardados; restauración en `Sistema_Guardado`). Opciones tiene Sonido / General / (Créditos) / Volver; el submenú `MenuData.General` (ambas escenas) tiene Filtro CRT, Vibración y Volver (a Opciones). En Menu Principal la navegación es genérica (router); en Game, `Sistema_EstadosGame` tiene Opciones+General → General y General+Volver → Opciones. Toggles y texto en `Sistema_Opciones` (claves `Btn_CRT_`/`Btn_Vib_` + `1|0`, `Btn_General`). La vibración lee `Perfil.Opciones.Vibracion`. Layouts centrados: Menu Principal centro Y 680, Game centro Y 700, separación 130. El modo de control ya no está en Opciones (Jugador.Movimiento.Config.Modo = "Arrastre" por defecto).
+- Opciones: sustituido en r67, ver "Rendimiento y opciones". El modo de control no está en Opciones (`Jugador.Movimiento.Config.Modo` = "Arrastre" por defecto).
 - SFX (2026-12-11): sonidos generados en `assets/sfx/` por script; se reproducen con `PlaySound` × `Perfil.Audio.SFX`. Los que pueden repetirse muchas veces por fotograma (impacto, muerte, XP, explosión) llevan límite de frecuencia con `Temporal.Sonido.Ultimo*` (patrón: `Reloj - Ultimo >= intervalo`).
 - Sonido data-driven (2026-12-11): intervalos mínimos entre repeticiones en `ConfigGame.AudioCamara.Sonido.Intervalos.<Nombre>`; el evento compara `Reloj - Temporal.Sonido.Ultimo<Nombre>`. Sonido nuevo repetible = 1 intervalo + 1 variable `Ultimo*` + un evento. Música por estado: `Datos.Musica.Estados[MenuEstado]` → contexto → `Recurso` (loops en `assets/musica/`). Texto arcoíris: `Tipos[t].Arcoiris` (flotantes) o el bloque del grupo 3 de `Recompensas_Colectables` (fragmento de jefe).
 
 ## Críticos, Detonador Abisal y fusiones (2026-12-12, prueba en juego pendiente)
-- **Críticos:** `ConfigGame.Combate.Critico.{ProbBase 0.02, Mult 2, Fuentes.Disparo 1}`; stat `Jugador.StatsFinales.Stats.ProbCritico = ProbBase + MejorasRun.Bonos.CriticoBonus` (Game 3.1). Tirada por impacto en `Combate_TiradaCritico`. `Combate_DanoPeticion`: con `Critico = 1` suma `Total` también a `Stats.Salud.DanoCriticoPendiente` (declarado en todos los objetos de `Grp_Enemigos` y `Grp_Bosses`); guarda `PeticionDano.UltimoTotal` (no se resetea; el golpe de gracia de 2.2.1.2 lo usa en vez de `Stats.Dano`); resetea `Critico` en 1.12. `Combate_Dano` encola un número `Tipo "Critico"` (estilo en `ConfigGame.UI.NumerosFlotantes.Tipos.Critico`: sin fusión, prioridad 1) y lo resta del número "Dano". Mejora `InstintoLetal` (Pasiva, Stat `CriticoBonus`, +5/10/15%).
+- **Críticos:** `ConfigGame.Combate.Critico.{ProbBase 0.02, Mult 2, Fuentes.Disparo 1}`; stat `Jugador.StatsFinales.Stats.ProbCritico = ProbBase + MejorasRun.Bonos.CriticoBonus` (Game 3.1). Tirada por impacto en `Combate_TiradaCritico`. `Combate_Dano<Enemigo/Jefe/Pieza>`: con `Critico = 1` suma `Total` también a `Stats.Salud.DanoCriticoPendiente` (declarado en todos los objetos de `Grp_Enemigos` y `Grp_Bosses`); guarda `PeticionDano.UltimoTotal` (no se resetea; el golpe de gracia de 2.2.1.2 lo usa en vez de `Stats.Dano`); resetea `Critico` en 1.12. `Combate_Dano` encola un número `Tipo "Critico"` (estilo en `ConfigGame.UI.NumerosFlotantes.Tipos.Critico`: sin fusión, prioridad 1) y lo resta del número "Dano". Mejora `InstintoLetal` (Pasiva, Stat `CriticoBonus`, +5/10/15%).
 - **Detonador Abisal:** `Mejoras.DB.DetonadorAbisal` (Config: Intervalo, DuracionCaida, AlturaCaida, GiroCaida, AdelanteMin/Max, Escala, Z; Niveles: MaxMinas 1/2/3, Radio, MultDano). Objeto `MinaAbisal` (placeholder: imagen `PerseguidorMM`; miembro de `Grp_HabilidadesEntidades`, NO de `ProyectilesJugador`). Módulo `Habilidad_DetonadorAbisal` (Link en `Jugador_Control` 7.2.7): estados Cayendo (solo visual) > Armada > Detonar > Detonada; daño vía `Combate_EncolarExplosion` con `Habilidad = DetonadorAbisal`; tope `Disparos.Limites.MaxMinasAbisales`; con el máximo activo el temporizador se detiene.
 - **Fusiones:** registro `ConfigGame.Combate.Mejoras.Fusiones.<IdResultado> = {Base, NivelBase, Catalizador, NivelCatalizador}`. El resultado es una entrada normal de `Mejoras.DB` con `Categoria "Fusion"`, `Peso 0`, `MaxNivel 1`. `Jugador_HabilidadesMejoras` 4.5 la mete en `Pools.PoolFusion` si se cumple la receta; tras 4.8 sustituye la carta del hueco `ConfigGame.UI.SubidaNivel.FusionSlot`. UI (5.2.4.4): sello `UI_Fusion` en nombre y texto inferior; las bases con receta muestran `UI_Fusionable`. El efecto vive en el consumidor: la fusión suma +1 al Stat de la base y el módulo lee un nivel extra de `Niveles[]` (por eso `MaxNivel` de la base no cambia). Primera receta: `HojasTartaro` = HojasHades Nv3 + PerforacionInfernal Nv1 → `HojasHades.Niveles[3]` (4 hojas, 90%, desprende); `MaxHojasHades` 3 → 4.
 - **Receta para una fusión:** entrada en `Fusiones` + entrada `Mejoras.DB` (Categoria Fusion, Stat de la base, Valor 1) + nivel extra en `Niveles[]` de la base (o rama propia en su módulo si el efecto es nuevo) + textos `Mejora_<Id>_{Nombre,Descripcion,Nivel1}` es/en/pt. Sin eventos. "Evolución" sigue significando "siguiente nivel" en la carta.
@@ -338,7 +338,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Efectos de curación y crítico (2026-12-23, prueba en juego pendiente)
 - **Curación:** `Temporal.Combate.Curacion.VFX = 1` pide el efecto; lo pide `Jugador_HabilidadesMejoras` 5.4 junto al número verde, así que toda fuente que sume a `Curacion.Pendiente` lo tiene. Ajustes en `ConfigGame.AudioCamara.Feedback.Curacion` (`Activo, Duracion, Escala, Fundido, Opacidad, Z`). Una sola instancia.
-- **Crítico:** `Combate_DanoPeticion` publica `PeticionDano.UltimoCritico` (0/1) como `UltimoTotal`; quien crea el impacto lo lee después del Link. Animación en `ConfigGame.Combate.Critico.AnimImpacto`.
+- **Crítico:** `Combate_Dano<Enemigo/Jefe/Pieza>` publica `PeticionDano.UltimoCritico` (0/1) como `UltimoTotal`; quien crea el impacto lo lee después del Link. Animación en `ConfigGame.Combate.Critico.AnimImpacto`.
 - **HojaHades:** animación por nivel en `Mejoras.DB.HojasHades.Niveles[].Animacion`.
 
 ## Líneas de constelación (2026-12-23)
@@ -499,6 +499,28 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - Nivel `BosqueNoche` (sustituye a `Proximamente` en el mapa; lo abre `Bosque`). 16 tramos con picos en 430, 1000, 1220, 1620 y 1840; jefes Flora 700, Hexáptero Vengativo 1330, Árbol Guardián 2060.
 - Perfiles: Noche, Calma, Esporas, Acecho, Eclipse y uno por jefe. Niebla y Esporas son emisores normales (`DensNiebla`, `DensEsporas`).
 - **Esporas de peligro** (`Efectos_Parallax` 5.7): con `DensPeligro` > 0 en el perfil, cada marca de ataque suelta esporas mientras avisa. Config: `AudioCamara.Ambiente.Peligro`. Otro nivel las usa añadiendo `DensPeligro` a sus perfiles.
+
+## Rendimiento y opciones (2026-12-28, r67, prueba en juego y en móvil pendiente)
+**Reglas para que no vuelvan los tirones**
+- **Filtrar antes del "Para cada objeto".** Las condiciones van en un evento padre normal y el bucle solo recorre lo que cumple. Si las acciones solo usan variables del propio objeto, no hace falta bucle: GDevelop ya las aplica a cada instancia con su valor.
+- **Excepción:** `Comparar dos números` y las variables de escena con una expresión `Objeto.X` leen solo la primera instancia. Ahí el bucle es obligatorio.
+- **Enlaces dentro de bucles:** cada Link copia todo el código del externo. Por eso el daño está partido por tipo de objetivo.
+- **Efectos de capa:** cada efecto activo cuesta una pasada de pantalla completa. El CRT vive solo en la capa `Transicion` y `Sistema_Rendimiento` 1 lo aplica una vez a toda la escena (antes 8 capas en Game y 4 en Menu). No ponerlo en más capas.
+- **Contar:** `Count(Objeto)`, no un bucle que suma.
+
+**Luces:** `VFX_LuzUniversal` es un sprite aditivo con un degradado (`Herramientas/generar_luz_radial.py`), en la capa `Luces`. `Efectos_Luces` 1.5 las crea y `lucesSeguir` (`Sistema_ReferenciasJs`) las mueve todas de una vez leyendo `Luz` del dueño. Los perfiles y `Grp_ConLuz` no cambian.
+
+**Opciones por datos** (global `Datos`):
+- `Datos.Opciones.DB.<Accion>` {Grafica, Preset, Texto, Valores}. Opción nueva = una entrada, su valor inicial en `Perfil.Opciones.<Accion>`, textos `<Texto><valor>` en es/en/pt y un botón con esa `Accion`. Cambio, texto, guardado y carga salen solos.
+- `Datos.Graficos.Calidades` = Baja, Media, Alta y Ultra, con el valor de cada opción de `Grafica` 1; `Preset` 1 es la propia Calidad. Tocar una suelta que no coincide con ninguna muestra "Propia".
+- `Datos.Graficos.Particulas.Calidades` {Ambiente, Impacto}: multiplican topes y densidad. No tocan balas ni avisos de ataque.
+- Los topes de balas (150 / 250 / 24) no dependen de la calidad.
+
+**Menús:** Opciones = Gráficos, Sonidos, General (y Tutorial, Créditos en el menú principal), Volver. Gráficos = Calidad, Luces, Partículas, Desenfoque, Filtro CRT, Mostrar FPS. General = Vibración, Sacudida. En Game un submenú nuevo lleva `MenuData.<Estado>.Padre` = "Opciones" y el router hace el resto.
+
+**Sonido:** cada `SliderVolumen` y `TextoAudio` lleva `Config.Tipo` (General, Musica, SFX) = campo de `Perfil.Audio`. General manda en el volumen global del motor y se multiplica por los otros dos.
+
+**FPS:** `Sistema_Rendimiento` 2, objeto global `TextoFPS`, posición en `Datos.UI.FPS`. Tiempo real, dos lecturas por segundo.
 
 ## Variables movidas a carpetas (2026-12-28)
 Los apuntes anteriores a esta fecha pueden citar la ruta vieja.

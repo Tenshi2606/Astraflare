@@ -136,7 +136,7 @@ if __name__ == '__main__':
     assert G['Perfil']['Progreso']['Bestiario']['OjoDelBosque'] == 15
     # todo Perfil sobrevive a guardar y cargar (un campo nuevo sin su carga falla aqui)
     P = G['Perfil']
-    P['Audio'].update(Musica=11, SFX=22, Silencio=1); P['Opciones'] = {k: 0 for k in P['Opciones']}
+    P['Audio'].update(General=33, Musica=11, SFX=22, Silencio=1); P['Opciones'] = {k: 0 for k in P['Opciones']}
     P['Economia'] = {k: 7 for k in P['Economia']}; P['Universos']['EnMapa'] = 1
     P['Progreso']['Bestiario'] = {'TroncoAeronautico': 2}; P['Progreso']['BestiarioVisto'] = {'TroncoAeronautico': 1}
     P['Progreso']['Dialogos'] = {'X': 1}; P['Anuncios'] = {'Revivir': {'Dia': 3, 'Usos': 2, 'Ultimo': 9}}

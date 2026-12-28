@@ -58,7 +58,7 @@ Además debe estar reproducido en el juego. Sin todo eso, se clasifica como **bu
 - Un campo que falta se lee como `0`/`"0"`, no vacío: protégelo con `VariableChildExists2` y ejecuta `Herramientas/validar_campos_opcionales.py` tras editar.
 - El "valor" de un ForEachChildVariable sobre una coleccion de estructuras es una REFERENCIA: no escribas en el (cambia los datos originales); copia a otra variable. Lo comprueba el mismo validador.
 - "Elegir objetos enlazados a X" sin ningún X en escena no filtra: un Borrar detrás borra todas las instancias. Elige X antes (el mismo validador lo comprueba).
-- Respeta los contratos existentes: helpers vía Link (como `Combate_DanoPeticion`), las DB en `ConfigGame`/`Datos` y la "Ley de interfaces" del HUD. Ver `Documentacion/Arquitectura.md`.
+- Respeta los contratos existentes: helpers vía Link (como `Combate_DanoEnemigo`, `Combate_DanoJefe` y `Combate_DanoPieza`), las DB en `ConfigGame`/`Datos` y la "Ley de interfaces" del HUD. Ver `Documentacion/Arquitectura.md`.
 
 ## 6. Diseño y arquitectura
 - Escalabilidad: un enemigo, jefe, habilidad, mejora o nivel nuevo debe ser una entrada de datos (DB) más una lógica reutilizable, sin duplicar bloques.

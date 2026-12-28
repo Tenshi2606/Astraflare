@@ -649,3 +649,13 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Orden: 15 `Enemigo_*`, `Bosses_Ataques`, `Bosses_Piezas`, `Boss_BroteGuardian`, `Combate_Portales`; objetos e imagenes por constelacion y nivel. Comprobado: con los enlaces expandidos, la secuencia de eventos es identica antes y despues.
 - Guardado compatible: `Proximamente` queda en guardados antiguos sin efecto; quien ya abrio la prueba tiene `BosqueNoche` desbloqueado.
 - Provisional: arte del jefe, niebla y esporas; musica de jefe reutilizada (Tronco para el Hexaptero, Brote para Flora y Arbol); sin dialogos en el nivel nuevo.
+
+## 2026-12-28 (r67) - Rendimiento, opciones gráficas y volumen general (sin probar en juego ni en móvil)
+Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas de FPS:** falta probar en un móvil de gama baja.
+- **Filtro CRT repetido por capa:** 8 pasadas de pantalla completa en Game y 4 en Menu; ahora 1. El HUD recibe el mismo filtro y viñeta que el mundo.
+- **Luces:** cada una era un objeto de iluminación con su malla y un bucle por fotograma; ahora sprites movidos en un solo bloque JS.
+- **Balas enemigas y enemigos por lotes**, y 44 bucles más que recorrían todo para descartar casi todo.
+- **`Combate_DanoPeticion`** se copiaba entero en 31 sitios con las tres ramas; partido por objetivo (unos 8 MB menos de código generado, estimado).
+- Nuevo: submenú Gráficos, `Mostrar FPS`, volumen General. Partidas guardadas compatibles: lo que falta toma Calidad Alta y volumen 100.
+- Fugas: ninguna de memoria encontrada en los bloques JS; el bucle de balas podía dejar enlaces de balas ya borradas, ya no.
+- **Pendiente, no tocado:** texturas en memoria, unos 88 MB en Menu y 148 MB en Game (estimado por tamaño de imagen). Si un móvil de 2 GB sigue mal con Calidad Baja, lo siguiente es reducir los fondos grandes.
