@@ -6,8 +6,8 @@ from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'sprites')
 VIVO = os.path.join(RAIZ, 'FondoVivo')
-BROTE = os.path.join(RAIZ, 'BroteGuardian')
-PORTAL = os.path.join(RAIZ, 'PortalBrote')
+BROTE = os.path.join(RAIZ, 'Jefes/Constelacion1/Bosque/BroteGuardian')
+PORTAL = os.path.join(RAIZ, 'Jefes/Comunes/PortalInvocacion')
 capas = {'Mejoras': {}, 'Opciones': {}}
 anims = {}
 

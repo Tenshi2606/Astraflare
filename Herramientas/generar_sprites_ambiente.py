@@ -3,11 +3,11 @@ Uso: python3 Herramientas/generar_sprites_ambiente.py  (desde la raiz del proyec
 import math, os
 from PIL import Image, ImageFilter
 
-SRC = "assets/sprites/Hexaptero_Esmeralda/"
+SRC = "assets/sprites/Enemigos/Constelacion1/Bosque/Hexaptero_Esmeralda/"
 FRAMES = ["Dash5.png", "Dash7.png", "Estático1.png"]
-OUT_H = "assets/sprites/Amb_Hexaptero/"
-OUT_L = "assets/sprites/Amb_Luciernaga/"
-OUT_R = "assets/sprites/Amb_Raiz/"
+OUT_H = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Hexaptero/"
+OUT_L = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Luciernaga/"
+OUT_R = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Raiz/"
 os.makedirs(OUT_H, exist_ok=True); os.makedirs(OUT_L, exist_ok=True); os.makedirs(OUT_R, exist_ok=True)
 
 for i, f in enumerate(FRAMES):
@@ -33,6 +33,6 @@ for y in range(N):
 lu.save(OUT_L + "Amb_Luciernaga.png")
 
 # Raiz Dragon: silueta negra a media resolucion (96x311) para cruzar el fondo
-r = Image.open("assets/sprites/RaizDragon/RaizDragon_Idle_01.png").convert("RGBA")
+r = Image.open("assets/sprites/Enemigos/Constelacion1/Bosque/RaizDragon/RaizDragon_Idle_01.png").convert("RGBA")
 r = r.resize((r.width // 2, r.height // 2), Image.LANCZOS)
 Image.merge("RGBA", (Image.new("L", r.size, 0),) * 3 + (r.getchannel("A"),)).save(OUT_R + "Amb_Raiz.png")

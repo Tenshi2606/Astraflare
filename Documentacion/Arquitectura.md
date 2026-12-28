@@ -414,7 +414,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Portales de invocación (2026-12-24, prueba en juego pendiente)
 - Primitiva `Invocacion`: S2a elige patrón (sin repetir familia seguida), fija X/lado/altura en `Temporal.Combate.Boss.Invocar` y llama a `Combate_SpawnPatron` con `EsInvocacion` = 2 (solo abre portales); S2b, tras `AvisoPortal` s, lo llama con 1 y la formación sale por esos mismos sitios.
-- `PortalInvocacion`: semilla que sale del jefe, portal en el borde y cierre. Config: `ConfigGame.Combate.Bosses.PortalInvocacion`. Un jefe nuevo con `Invocacion` lo usa sin más; necesita el campo `AvisoPortal`.
+- `PortalInvocacion`: semilla que sale del jefe, portal en el borde y cierre. Son de todos los jefes: eventos en `Combate_Portales`, config en `ConfigGame.Combate.Portales` (r66; antes `Bosses.PortalInvocacion`). Un jefe nuevo con `Invocacion` lo usa sin más; necesita el campo `AvisoPortal`.
 
 ## Cielo y fondos en movimiento (2026-12-24, prueba en juego pendiente)
 - `FondosVivos.Estados` se elige ahora por `MenuData.<Estado>.AnimacionFondo` (antes por estado): `Tienda`, `Mejoras`, `Opciones` (vale para Opciones, General y Sonidos), `Universos`, `Creditos`.
@@ -465,16 +465,40 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - **Fases por datos:** `ConfigGame.Combate.Bosses.Fases.<TipoIA>.F1..F3` {Sufijo, NucleoCerrado, Alternar}. Animaciones del jefe: `Idle`, `Ataque`, `Invocacion` + sufijo (`_F2`, `_F3`) y `Dead`. `NucleoCerrado` 1 = solo recibe daño en Descanso y usa `<sufijo>_Abierto`. `Alternar` 1 = no repite la `Clase` ("Area" / "Dirigido") del ataque anterior.
 - **Opcionales de cualquier ataque:** `Eco` {Tipo, Zona "Jugador"/"Jefe", Cadencia, Cantidad, Cono, FaseMin} suma un segundo ataque; `Oscurecer` 1 usa la viñeta `JefeOscuro`. `Disparo`: `ConoPorRafaga`, `CantidadPorRafaga`.
 - **Proyectiles** (`Proyectiles.DB`): `Desvanecer` (s finales sin daño), `Crecimiento` (escala/s) hasta `EscalaMax`.
-- **Enemigos:** `TipoIA` "Zigzag" (Zafiro; `ProbPicado`), "Semillero", "Mortero", "Enredadera", "Enjambre". Datos en `Enemigos.DB.<Objeto>`; lógica en `Combate_Enemigos` 2, un grupo por enemigo.
+- **Enemigos:** `TipoIA` "Zigzag" (Zafiro; `ProbPicado`), "Semillero", "Mortero", "Enredadera", "Enjambre". Datos en `Enemigos.DB.<Objeto>`; lógica en `Enemigo_<Nombre>`, enlazado desde `Combate_Enemigos` 2.
 - **Ajustes de los nocturnos (r62):** Polilla: `RadioOrbital` ± `RadioVar`, nunca menos de `RadioMin` del jugador mientras orbita; se acerca a `VelAcercar`, vuela como mucho a `VelVuelo` y `TiempoOrbita` cuenta al llegar a la órbita. Hongo: `CaidaXMin/XMax/YMin/YMax` limitan dónde caen las esporas. Son campos sueltos porque `Combate_EnemigosInit` solo copia números directos de cada grupo, no subcarpetas.
 - **Sprites largos que giran (Enredadera):** GDevelop gira sobre el punto *Centro*, no sobre el *Origen*. Origen y Centro deben estar los dos en la punta (32,314), también en los fotogramas que la sustituyan; la imagen debe medir más que `Alcance` / 2,5.
 - **Piezas con `EscudoJefe`:** mientras vivan, las balas atraviesan el cuerpo del jefe y llegan a la pieza. Con `NucleoCerrado` el cuerpo sí las para.
 - **Entrada de jefe:** espera la pantalla limpia; a los `Generador.Limites.EsperaJefe` s (6) se retira lo que quede y entra (`Temporal.Generador.Boss.Limpieza`). Vale para todos los jefes.
 - **Anadir un jefe o cambiar un umbral:** ejecutar `python3 Herramientas/validar_niveles.py`. En cada nivel los jefes van en orden de `PuntuacionUmbral` y solo el ultimo lleva `EsFinal` = 1; el umbral del final debe quedar por encima del ultimo `Tiers[].DistanciaUmbral` para que se jueguen todos los tramos. Si se cruzan dos umbrales a la vez sale primero el que va antes en la lista.
-- **Carpetas de objetos (Game):** `03_Enemigos` > Comunes, Bosque, Bosque Nocturno, Nivel de prueba, Plantillas y `Bosses` > Comunes / <nivel>. Parallax por nivel y VFX Bosses por jefe. Un enemigo nuevo va en la carpeta del nivel donde aparece.
+- **Carpetas:** ver "Orden del contenido" (r66).
 - **Luz por objeto:** `AudioCamara.Luces.Enemigos.<Objeto>` + grupo `Grp_PerfilLuzEnemigo` + variable `Luz`.
-- **Cambiar el arte provisional:** sustituir `assets/sprites/<Objeto>/<Objeto>_<Anim>_<nn>.png` sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después: pisa las imágenes.
-- **Nivel de prueba:** `BosqueNoche` (oculto; se ve con "Ver niveles" del menú de prueba). Cada tramo presenta un enemigo; jefes Flora y Árbol Guardián.
+- **Cambiar el arte provisional:** sustituir `<Objeto>_<Anim>_<nn>.png` en la carpeta del objeto (ver "Orden del contenido") sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después: pisa las imágenes.
+- **Nivel de prueba:** `TestNoche` (oculto; "Ver niveles" del menú de prueba). Un enemigo por tramo y los tres jefes seguidos (620, 700, 800).
+
+## Orden del contenido (2026-12-28, r66)
+| Qué | Eventos externos | Objetos (`Game`) | Imágenes (`assets/sprites/`) |
+|---|---|---|---|
+| Enemigo | `Combate/Enemigos/Constelacion1/<nivel>/Enemigo_<Nombre>` | `03_Enemigos/Constelacion1/<nivel>` | `Enemigos/Constelacion1/<nivel>/<Objeto>` |
+| Jefe | `Combate/Bosses`: `Combate_Bosses` (núcleo, decisión, estados), `Bosses_Ataques` (primitivas), `Bosses_Piezas`; `Boss_<Nombre>` solo si tiene un ataque único (hoy, el Brote) | `03_Enemigos/Constelacion1/<nivel>/Bosses` | `Jefes/Constelacion1/<nivel>/<Objeto>`; compartido en `Jefes/Comunes` |
+| Ambiente | `Efectos_Parallax` | `04_.../Parallax/Constelacion1/<nivel>` | `Ambiente/Constelacion1/<nivel>` |
+| Portales y formaciones | `Combate/Spawn` | `05_.../VFX Bosses/Comunes` | `Jefes/Comunes/PortalInvocacion` |
+| Mejora / habilidad | `Jugador/Mejoras`, `Jugador/Habilidades` | `02_Armas_y_Proyectiles` | `<Objeto>` |
+- **Enemigo nuevo:** entrada en `Enemigos.DB`, copia de `Enemigo_Plantilla`, enlace en `Combate_Enemigos` 2 y carpeta del nivel.
+- **Las DB (`Enemigos.DB`, `Escenarios.DB`, `Mejoras.DB`...) siguen planas:** los eventos las leen por clave (`DB[Nombre]`); meter subcarpetas rompería esas lecturas.
+- **Índice de "Repetir":** declararlo como variable local del propio evento. Sin declarar, la expresión entera vale 0 (así caían las esporas del Hongo en el borde). Lo comprueba `validar_campos_opcionales.py`.
+
+## Hexáptero Vengativo y primitiva Vuelo (2026-12-28, r66, prueba en juego pendiente)
+- **`Vuelo`** (`Bosses_Ataques`): el ataque lleva `Rutas` = pool de `ConfigGame.Combate.Bosses.Rutas.Pools.<Pool>.F1..F3`; cada nombre es una lista de pasos en `Rutas.DB`. Paso {Tipo, X, Y, Velocidad, Preparacion, Aviso, Golpe}: `Punto` (X desde el centro, espejo al azar), `Salto` (reaparece fuera), `Jugador` / `Lateral` (embestida: mira durante `Preparacion`, fija la dirección, marca el carril durante `Aviso` y sale). Giro, tolerancia, rampa y estela en `Rutas.Ajustes` y `Rutas.Estela`.
+- **Jefe volador:** `Stats.Movimiento.Vuelo.Activo` = 1 → vaivén entre ataques (AmpX/Y, FrecX/Y), inclinación y `Stats.IA.Flags.SinContacto` = 1 salvo en el golpe (`Jugador_Control` 5.3.1 lo respeta). Si muere fuera de pantalla vuelve dentro.
+- **Campos opcionales nuevos (si faltan, todo sigue igual):** cualquier ataque: `Encadena` {Ataque, FaseMin}. `Disparo`: `ConoAlterno`, `CantidadAlterna` (se suman en las ráfagas pares), `RafagasPorFase`. `Invocacion`: `OleadasPorFase`. `Circulos`: `Aceleracion` (cadencia creciente) y `GiroCuerpo` (animación `Vortice`).
+- **Ataques:** VueloDepredador, PicadoVengativo (F3 = `PicadoDoble`), TormentaAlas, LlamadoColonia (F2+, encadena picado), VorticeHexaptero (F2+, encadena `SalidaVortice`). Fases por `Bosses[].UmbralFase2/3` del nivel (65 / 30).
+- **Animaciones que debe tener el arte definitivo:** `Idle, Vuelo, Aviso, Picado, Ataque, Invocacion, Vortice` + sufijo `''`, `_F2`, `_F3`, y `Dead`. Origen y Centro (165,156), punto `Nucleo` (165,180), 330x276, cabeza hacia abajo. `EstelaJefe`: `<TipoIA><sufijo>`.
+
+## Bosque Hexa: Eclipse y ambiente nocturno (2026-12-28, r66, prueba en juego pendiente)
+- Nivel `BosqueNoche` (sustituye a `Proximamente` en el mapa; lo abre `Bosque`). 16 tramos con picos en 430, 1000, 1220, 1620 y 1840; jefes Flora 700, Hexáptero Vengativo 1330, Árbol Guardián 2060.
+- Perfiles: Noche, Calma, Esporas, Acecho, Eclipse y uno por jefe. Niebla y Esporas son emisores normales (`DensNiebla`, `DensEsporas`).
+- **Esporas de peligro** (`Efectos_Parallax` 5.7): con `DensPeligro` > 0 en el perfil, cada marca de ataque suelta esporas mientras avisa. Config: `AudioCamara.Ambiente.Peligro`. Otro nivel las usa añadiendo `DensPeligro` a sus perfiles.
 
 ## Variables movidas a carpetas (2026-12-28)
 Los apuntes anteriores a esta fecha pueden citar la ruta vieja.

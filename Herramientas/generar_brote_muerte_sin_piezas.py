@@ -4,7 +4,7 @@ import os
 import numpy as np
 from PIL import Image
 
-DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'sprites', 'BroteGuardian')
+DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'sprites', 'Jefes/Constelacion1/Bosque/BroteGuardian')
 IDLE = 'BroteGuardian_Reposo_01.png'
 
 def leer(nombre):

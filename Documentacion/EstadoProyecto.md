@@ -641,3 +641,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **r65:** Tenshi volvio a verlo, pero su vista previa (06:55) seguia sin el arreglo de r64: GDevelop tenia abierto el proyecto anterior. Un modelo del ciclo reproduce lo observado: Tronco > Brote funciona (la entrada del Tronco dura 5 s, la corta `DuracionMax` y `Salida` no llega a 1), Flora > Arbol entra en bucle; con el arreglo aparecen todos.
 - **Umbrales cruzados:** si la distancia ya superaba el umbral de dos jefes salia el ultimo de la lista (el final) y el otro se perdia. Ahora sale el primero.
 - Nuevo `Herramientas/validar_niveles.py`. Resultado: sin errores. Avisos: `Cueva` (oculto) tiene el jefe final en 300, igual que su ultimo tramo, y los tramos 0 y 4 del tutorial no tienen enemigos (guiado).
+
+## 2026-12-28 (r66) - Bosque Hexa: Eclipse, Hexaptero Vengativo y orden (sin probar en juego)
+- **Hongo Mortero disparaba al borde (causa hallada en el archivo y en el codigo de la vista previa):** el indice `k` del bucle no estaba declarado y GDevelop compilaba `TargetX` = 0. Lo mismo en `Orbita` (petalos de Flora saliendo todos del mismo angulo). Declarado en los dos; el validador ya lo detecta.
+- Hongo: esporas repartidas alrededor del jugador. Zafiro: velocidad y zigzag distintos por individuo, picado con aceleracion y frenada, menos picados (35 -> 25 %).
+- Nuevos: jefe Hexaptero Vengativo, nivel `BosqueNoche` (Bosque Hexa: Eclipse), niebla, esporas y esporas de peligro. `TestNoche` = la prueba oculta anterior con los tres jefes. Vidas, danos y tramos sin equilibrar.
+- Orden: 15 `Enemigo_*`, `Bosses_Ataques`, `Bosses_Piezas`, `Boss_BroteGuardian`, `Combate_Portales`; objetos e imagenes por constelacion y nivel. Comprobado: con los enlaces expandidos, la secuencia de eventos es identica antes y despues.
+- Guardado compatible: `Proximamente` queda en guardados antiguos sin efecto; quien ya abrio la prueba tiene `BosqueNoche` desbloqueado.
+- Provisional: arte del jefe, niebla y esporas; musica de jefe reutilizada (Tronco para el Hexaptero, Brote para Flora y Arbol); sin dialogos en el nivel nuevo.
