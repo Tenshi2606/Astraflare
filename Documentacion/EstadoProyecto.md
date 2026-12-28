@@ -618,3 +618,10 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Costo de Mejoras arriba tras el primer dialogo: causa hallada (el panel movia el texto antes de capturar su posicion base).
 - Musica en silencio: causa NO reproducida. Corregido el vigilante (solo cubria Creditos y no detectaba una pista detenida) y la musica bajo dialogos.
 - Balance (valores de partida): Fision 2 crias y 25 %; Gatos Radiactivos 160 %, 4 proyectiles al 50 %; Infierno onda cada 0,7 s; Supernova secundarias 60 %; Tartaro 80 %; Jauria 100 %; Festin cura 6.
+
+## 2026-12-28 - Jefes nuevos, enemigos del bosque nocturno y orden (sin probar en juego)
+- **Ataques congelados al morir un jefe:** causa hallada en el archivo: el estado "Cinematica" paraba todo lo que solo corria en "Jugando". Ahora terminan su recorrido sin dano (ver Arquitectura).
+- Hexaptero Zafiro en zigzag con picado (35 %); nuevos Semillero Blindado, Hongo Mortero, Enredadera Acechante y Polilla de Esporas; jefes Flora (2 fases) y Arbol Guardian (3 fases). Arte provisional generado por script. Balance sin probar.
+- **Corregido, `Invocacion`:** en el borde izquierdo la direccion quedaba fija en -1 y el jefe podia quedarse pegado; ahora rebota en los dos lados.
+- Orden: 171 variables a carpetas y listas largas de eventos en grupos con nombre. Comprobado que la secuencia de eventos es identica antes y despues, salvo las rutas.
+- Guardado: solo campos nuevos; `Perfil` y `Guardado` sin cambios de nombre.

@@ -88,7 +88,7 @@ Notas:
 - **Estados de partida:** `Temporal.Partida.Flujo.MenuEstado`. Casi todos los sistemas filtran por "Jugando" y `Jugador.Movimiento.Estado != 3` (caído). Las transiciones se piden por solicitud a `Sistema_EstadosGame` (SubidaNivel, Cinematica, Reanudar).
 - **Progresión:**
   - `Combate_Generador` recorre `Datos.Escenarios.DB[esc].Tiers`. Un tier avanza por distancia y `KillsRequeridas`.
-  - La subida de nivel por XP sigue `ConfigGame.Combate.Mejoras.XPBase/XPPorNivel/XPCuadratico` y pasa por Espera > Menu > Confirmando > Cierre > Reanudar.
+  - La subida de nivel por XP sigue `ConfigGame.Combate.Mejoras.XP.Base/XPPorNivel/XPCuadratico` y pasa por Espera > Menu > Confirmando > Cierre > Reanudar.
 - **Stats del jugador:**
   - Las mejoras permanentes se suman a `Jugador.MejorasPermanentes.Bonos[Stat]` como `ValorPorNivel * NivelActual`, al iniciar la escena.
   - "3.1) Stats Finales" combina base + permanentes + run en `Jugador.StatsFinales.Stats.*`.
@@ -161,13 +161,14 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 1. **Objeto:** duplicar `Boss_Plantilla` (variables completas, incluidos `Stats.Estados` y `Stats.Salud.DanoEstado*`) y añadirlo a `Grp_Bosses`.
 2. **Escenario:** entrada en `Datos.Escenarios.DB[esc].Bosses` (`NombreBoss` = nombre del objeto, Vida, umbrales, fragmentos, música).
 3. **Datos de combate:** `ConfigGame.Combate.Bosses.Bocas[<Nombre>]`, `.Piezas[<Nombre>]` y `.PoolAtaques[<Nombre>]`; VFX opcionales en `.VFX.Disparos[<Nombre>]`.
-4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` y no necesita eventos.
+4. **Ataques:** `Stats.Ataques[id]` con `Peso`, `FaseMin`, `SlotsReq`. Si el ataque encaja en una primitiva, `Primitiva` = `Marcas` | `Invocacion` | `Disparo` | `Lluvia` | `LluviaEnemigos` | `Rafagas` | `Barrido` | `Circulos` | `Abanico` | `Embestida` | `Orbita` y no necesita eventos.
    - `LluviaEnemigos`: crea `Objeto` (de `Grp_Enemigos`) arriba cada `Intervalo`, `Cantidad` veces; `SesgoJugador`/`DispersionJugador`, `SpawnXMin/Max`, `SpawnY`, `VelocidadMin/Max`, tope `MaxActivos` de ese objeto; `TiempoCarga`, `FlashInicio`; dispara `Slot` con `Modo`/`Angulo`/`Tipo`.
    - `Rafagas`: sigue al jugador en X (`VelocidadSeguir`, `AlineacionTolerancia`, `AlineacionTimeout`) y dispara `Rafagas` × `Disparos` cada `Intervalo` (pausa `Pausa`) por cada slot de `SlotsDisparo` (bits 2^slot) con `Modo`/`Angulo`/`Tipo`.
    - `Barrido` (2026-12-22): cruza la pantalla, sale y vuelve al centro (`Velocidad`, `MargenFuera`, `TiempoFuera`); dispara recto por cada bit de `SlotsDisparo` y un abanico predictivo por `Slot`. No se corta si se rompe la pieza de `Slot`.
    - `Circulos`: se acerca a `CentroX` y gira la pieza de `Slot` disparando `Arco` de cada `Periodo` grados, `Vueltas` vueltas.
    - `Abanico`: apunta (`Apuntar`), bloquea el ángulo (`Bloqueo`) y suelta `Ondas` por `Slot`.
    - `Embestida`: marca de carril y aterrizaje, caída hasta `YImpacto`, onda radial y regreso; `Repeticiones` desde `FaseCombo`.
+   - `Orbita` (2026-12-28): `Ondas` de `Cantidad` proyectiles que giran alrededor del jefe con radio `Radio` + `RadioAmplitud` (respira cada `RadioPeriodo` s) y tras `OrbitaDuracion` salen por la tangente. Ejemplo: `Petalos` de `Flora`.
    - Todas terminan con `FinPrimitiva` y `Recuperacion`; `Circulos` y `Abanico` se cortan si se destruye la pieza de su `Slot`. Ejemplo de datos: `TroncoAeronautico`.
    - Opcionales de cualquier jefe, por datos: disparo pasivo (`Stats.Danos.Disparo.Pasivo` 1 + `Slot`; `PausaPasivo` 1 en el ataque que lo calla), reposición lateral (`Stats.Movimiento.LateralPaso` > 0), agotamiento (`Stats.Ataques.Agotamiento`; `FaseMin` 99 = nunca) y pesos contextuales (`DistanciaCercania`/`BonusCercania`, `FaseCombo`/`PesoFase3`).
 5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Hoy solo queda uno: `BarridoBrazos` del `BroteGuardian`. `TroncoAeronautico` no tiene eventos propios de ataque.
@@ -245,7 +246,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - VFX de piezas de jefe: presets con `Restos` (1 = queda colgado del punto `Punto` del jefe, `Duracion -1`, se borra sin jefe) y `Acompanante` (preset extra encolado a la vez en la muerte de la pieza). Tronco Aeronáutico: `MuerteCanonGrandeTroncoAeronautico` → `VFX_DestruccionCanonGrandeTroncoAeronautico` + `MuertePieza`.
 - Cartas: `Interfaz_Ventanas` 1.8.3 captura `OffX/OffY` de los textos desde el layout `Ability/Skill` la primera vez (Y del texto = centro, porque su alineación vertical es "center").
 - Música: `gdjs.projectFireMusic` guarda la pista propia (`P.ref`) y para la huérfana tras `clearAll`; no reproduce a volumen 0 y arranca al subirlo (`volumen`).
-- Ronda 3 (2026-12-16): patrones con `Lateral` = 1 (`VelocidadX`, `YMin`/`YMax`): `Combate_SpawnPatron` calcula `Temporal.Generador.Patron.BaseX/BaseY/SignoX/Lado`; `OffsetX` lateral = distancia hacia atrás, reflejada en el lado derecho; los miembros reciben `Stats.Movimiento.VelocidadX` (stat común de todos los `Grp_Enemigos`). Marcas: `AltoMult` × ancho del emisor. Muerte: animación `"Dead" + Comportamientos.Animaciones.SufijoMuerte` (Flor: "SinPetalos" tras atacar).
+- Ronda 3 (2026-12-16): patrones con `Lateral` = 1 (`VelocidadX`, `YMin`/`YMax`): `Combate_SpawnPatron` calcula `Temporal.Generador.Patron.Base.X/BaseY/SignoX/Lado`; `OffsetX` lateral = distancia hacia atrás, reflejada en el lado derecho; los miembros reciben `Stats.Movimiento.VelocidadX` (stat común de todos los `Grp_Enemigos`). Marcas: `AltoMult` × ancho del emisor. Muerte: animación `"Dead" + Comportamientos.Animaciones.SufijoMuerte` (Flor: "SinPetalos" tras atacar).
 - Ronda 4 (2026-12-16): `Lateral` es por miembro del patrón (0/1/−1) y `Combate_SpawnPatron` lo resuelve con `MiembroLado = Lado × Lateral`; patrones mixtos arriba+laterales. HojasHades: `Niveles[].Bloquea` decide si destruye balas. Orbes de habilidad: Glow `EstadoBrillo` + `Estados.EscalaEstado`. `Polilla_Espiral` → `OjoDelBosque` (proyectil `Semilla`).
 - Ronda 5 (2026-12-16): IA del Ojo sobre `Grp_OjoDelBosque` (OjoDelBosque + OjoDelBosqueEspiral; variante = entrada DB con `Disparo.Espiral*` > 0). Raíz por patrón: `VelocidadX` ±1 al nacer = lado fijo (patrón `RaizEnX`). Calidad de luces: `Datos.Graficos.Luces.Calidades[Perfil.Opciones.Luces].MaxLuces` sustituye a `Luces.Limites.MaxLucesActivas`. Fondo de fin: `OverlayFin` + `Datos.UI.FinPresentacion.Fondo`. Parallax: `Temporal.Ambiente.VelFondo` suavizada. Recursos ordenados en `assets/` (la raíz solo tiene el proyecto, docs y herramientas).
 - Ronda 6 (2026-12-17): luces con tope real (`Limitable` 0/1/2, `MaxLuces` 0 = sin luces, purga al cambiar la opción, `CosmeticoFraccion`) y perfil `Luces.Habilidades.<Id>`; hadas por `Colectables.DB.Hada.Variantes` (efecto en `Temporal.Jugador.Efectos[Efecto]`); `Stats.Regen` = permanente + run + `Efectos.RegenHada`; patrón `TrioLateral`; `DistanciaSpawn` en la DB de RaizDragon.
@@ -369,7 +370,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Nada antes de tiempo:** el objetivo (`Meta`) se carga cuando ya ha salido el diálogo del paso. Hasta el paso Mejora la XP se queda a `Datos.Tutorial.XPReserva` de subir de nivel (`Temporal.Jugador.Mejoras.XPTope`, 0 = sin tope, se aplica en `Recompensas_Colectables` al sumar XP); hasta el paso Habilidad la energía se queda en 0. Al cumplir un objetivo dejan de salir enemigos hasta el paso siguiente. En niveles guiados no salen hadas ni el enemigo dorado.
 - **Objetivo en pantalla:** `TextoObjetivo` con `Textos.Tutorial_Meta_<Tipo>` y el progreso. Posición en `ConfigGame.UI.Objetivo`.
 - **`Tiers[i].Dialogo`** es un campo opcional para cualquier nivel (`Combate_Generador` 3.2.6). El Bosque lo usa en los tiers 2, 3 y 6.
-- **Primero el enemigo, luego el diálogo:** si `Datos.Dialogos.DB.<Id>` tiene `Enemigo` (nombre del objeto), el diálogo del tier espera en `Temporal.Generador.Dialogo` a que ese enemigo sume `Datos.Dialogos.Config.EnemigoVisible` (1,5 s) dentro de la pantalla, a más de `EnemigoMargen` px del borde (`Combate_Generador` 3.2.8). Sin `Enemigo` sale al momento.
+- **Primero el enemigo, luego el diálogo:** si `Datos.Dialogos.DB.<Id>` tiene `Enemigo` (nombre del objeto), el diálogo del tier espera en `Temporal.Generador.Dialogo` a que ese enemigo sume `Datos.Dialogos.Config.Enemigo.Visible` (1,5 s) dentro de la pantalla, a más de `EnemigoMargen` px del borde (`Combate_Generador` 3.2.8). Sin `Enemigo` sale al momento.
 - Un nivel sin jefes acaba su barra de progreso en el último tier (`Interfaz_HUD` 8.2.2).
 
 ## Menú de prueba (2026-12-23, TEMPORAL)
@@ -453,7 +454,51 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 | Botón de habilidad | `ConfigGame.UI.BotonHabilidad` (`FuegoEscala`, `Tapado`, `Indicador`); tamaño y sitio en la instancia `IconoHabilidadBoton` (capa UI) |
 | Música | global `Datos.Musica` (`Contextos` = pistas, `Estados` = qué menú usa cuál) |
 | Diálogos | global `Datos.Dialogos` (`DB`, `AlVolver`) y `Textos` |
+| Fases, núcleo y ataques alternos de un jefe | `ConfigGame.Combate.Bosses.Fases.<Jefe>.F1..F3` |
 | Enemigos, patrones, jefes | `ConfigGame.Combate.Enemigos`, `.Bosses`, `ConfigGame.Generador.Patrones` |
 
 - **Música:** con un diálogo encima manda el menú de fondo (`Temporal.Musica.Menu`). `vigilar()` reinicia cualquier pista en bucle que lleve 1 s callada.
 - **Trampa:** lo que capture posiciones base de textos al empezar la escena va antes que cualquier evento que los mueva.
+
+## Jefes por fases, enemigos del bosque nocturno y final de ataques (2026-12-28, prueba en juego pendiente)
+- **Ataques al morir el jefe:** `Temporal.Combate.Tiempo.Resto` = 1 durante la cinemática de muerte. Proyectiles, marcas, portales y objetos que caen siguen su curso sin hacer daño; lo que no caduca solo recibe `Bosses.Muerte.RestoAtaque` s y se desvanece en `Desvanecer` s. Los enemigos invocados se marchitan.
+- **Fases por datos:** `ConfigGame.Combate.Bosses.Fases.<TipoIA>.F1..F3` {Sufijo, NucleoCerrado, Alternar}. Animaciones del jefe: `Idle`, `Ataque`, `Invocacion` + sufijo (`_F2`, `_F3`) y `Dead`. `NucleoCerrado` 1 = solo recibe daño en Descanso y usa `<sufijo>_Abierto`. `Alternar` 1 = no repite la `Clase` ("Area" / "Dirigido") del ataque anterior.
+- **Opcionales de cualquier ataque:** `Eco` {Tipo, Zona "Jugador"/"Jefe", Cadencia, Cantidad, Cono, FaseMin} suma un segundo ataque; `Oscurecer` 1 usa la viñeta `JefeOscuro`. `Disparo`: `ConoPorRafaga`, `CantidadPorRafaga`.
+- **Proyectiles** (`Proyectiles.DB`): `Desvanecer` (s finales sin daño), `Crecimiento` (escala/s) hasta `EscalaMax`.
+- **Enemigos:** `TipoIA` "Zigzag" (Zafiro; `ProbPicado`), "Semillero", "Mortero", "Enredadera", "Enjambre". Datos en `Enemigos.DB.<Objeto>`; lógica en `Combate_Enemigos` 2, un grupo por enemigo.
+- **Luz por objeto:** `AudioCamara.Luces.Enemigos.<Objeto>` + grupo `Grp_PerfilLuzEnemigo` + variable `Luz`.
+- **Cambiar el arte provisional:** sustituir `assets/sprites/<Objeto>/<Objeto>_<Anim>_<nn>.png` sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después: pisa las imágenes.
+- **Nivel de prueba:** `BosqueNoche` (oculto; se ve con "Ver niveles" del menú de prueba). Cada tramo presenta un enemigo; jefes Flora y Árbol Guardián.
+
+## Variables movidas a carpetas (2026-12-28)
+Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
+- `Datos.UI.FinPresentacion.Titulo`: AlturaIni → Caida.Altura, Caida → Caida.Duracion, Rebote1Alt → Rebotes.Alto1, Rebote1Dur → Rebotes.Dur1, Rebote2Alt → Rebotes.Alto2, Rebote2Dur → Rebotes.Dur2, Salida → Salida.Duracion, SalidaEscala → Salida.Escala, Squash → Squash.Fuerza, SquashDur → Squash.Duracion, BaseY → Posicion.BaseY, CentroX → Posicion.CentroX, ZOrder → Posicion.Z.
+- `Datos.Paginas.Config`: FlechaAmplitud → Flecha.Amplitud, FlechaOffset → Flecha.Offset, TarjetaY → Tarjeta.Y, TextoY → Tarjeta.TextoY, Separacion → Tarjeta.Separacion, EscalaLateral → Tarjeta.EscalaLateral, OpacidadLateral → Tarjeta.OpacidadLateral, ColorBloqueado → Tarjeta.ColorBloqueado, SesgoSwipe → Gesto.Sesgo, Suavizado → Gesto.Suavizado.
+- `Datos.Paginas.Config.Movimiento`: CaidaMax → Caida.Max, CaidaMin → Caida.Min.
+- `Datos.Dialogos.Config`: EnemigoMargen → Enemigo.Margen, EnemigoVisible → Enemigo.Visible.
+- `Escenario.Mapa.Panel`: VistaAlto → Vista.Alto, VistaAncho → Vista.Ancho, VistaY → Vista.Y, DescripcionY → Texto.DescripcionY, MargenTexto → Texto.Margen, TituloY → Texto.TituloY.
+- `Escenario.Mapa.Ruta`: ColorActiva → Color.Activa, ColorBloqueada → Color.Bloqueada, GrosorActiva → Grosor.Activa, GrosorBloqueada → Grosor.Bloqueada, GrosorHalo → Grosor.Halo, OpacidadActiva → Opacidad.Activa, OpacidadBloqueada → Opacidad.Bloqueada, OpacidadHalo → Opacidad.Halo.
+- `Temporal.UI.Mapa.Desbloqueo`: DesdeX → Trazo.DesdeX, HastaX → Trazo.HastaX, X1 → Trazo.X1, X2 → Trazo.X2, Y1 → Trazo.Y1, Y2 → Trazo.Y2.
+- `Temporal.UI.Menu`: FondoActual → Fondo.Actual, FondoAlto → Fondo.Alto, FondoAncho → Fondo.Ancho, BotonPulsado → Boton.Pulsado, EscalaBase → Boton.EscalaBase, PosX → Boton.PosX, PosY → Boton.PosY, PulsoKey → Boton.PulsoKey.
+- `Temporal.UI.Universos`: Arrastrando → Arrastre.Activo, InicioX → Arrastre.InicioX, PresionX → Arrastre.PresionX, Presionado → Arrastre.Presionado, Tocado → Arrastre.Tocado.
+- `MenuData.Creditos.Crawl`: EscalaMax → Escala.Max, EscalaMin → Escala.Min, Focal → Perspectiva.Focal, HorizonteY → Perspectiva.HorizonteY, CentroX → Perspectiva.CentroX, BaseY → Perspectiva.BaseY, Velocidad → Ritmo.Velocidad, Acelerar → Ritmo.Acelerar, Entrada → Ritmo.Entrada, Fade → Ritmo.Fade.
+- `ConfigGame.AudioCamara.Ambiente.Carga`: PesoEnemigos → Peso.Enemigos, PesoProyectiles → Peso.Proyectiles, EnemigosRef → Referencia.Enemigos, ProyectilesRef → Referencia.Proyectiles.
+- `ConfigGame.AudioCamara.Feedback.RastroFuego`: FlujoMax → Flujo.Max, FlujoMin → Flujo.Min, PesoAceleracion → Peso.Aceleracion, PesoVelocidad → Peso.Velocidad, AceleracionRef → Referencia.Aceleracion, VelocidadRef → Referencia.Velocidad, SuavizadoBajada → Suavizado.Bajada, SuavizadoSubida → Suavizado.Subida.
+- `ConfigGame.Combate.Bosses`: PiezasColaMax → Limites.ColaPiezas, SlotsMax → Limites.Slots.
+- `ConfigGame.Combate.Proyectiles`: ColaMax → Limites.Cola, Max → Limites.Activos.
+- `ConfigGame.Combate.Mejoras`: XPBase → XP.Base, XPCuadratico → XP.Cuadratico, XPPorNivel → XP.PorNivel.
+- `ConfigGame.Combate.Zona`: FranjaSuperiorY → Superior.FranjaY, SpawnY → Superior.SpawnY.
+- `ConfigGame.Combate.Disparos.Limites`: MargenAbajo → Margen.Abajo, MargenArriba → Margen.Arriba, MargenLateral → Margen.Lateral.
+- `ConfigGame.UI.MesaCartas`: Cambios → Mezcla.Cambios, DuracionCambio → Mezcla.Duracion, Arco → Mezcla.Arco, Reparto → Reparto.Duracion, RetardoReparto → Reparto.Retardo, YInicio → Reparto.YInicio, ZMesa → Z.Mesa, ZReverso → Z.Reverso.
+- `ConfigGame.UI.PausaMejoras`: Celda → Rejilla.Celda, Columnas → Rejilla.Columnas, CentroX → Rejilla.CentroX, Tamano → Rejilla.Tamano, FinYBase → Fin.YBase, FinYMax → Fin.YMax, YBase → Pausa.YBase, YMax → Pausa.YMax.
+- `ConfigGame.UI.SubidaNivel`: ColorBase → Seleccion.ColorBase, ColorSel → Seleccion.ColorSel, EscalaSeleccion → Seleccion.Escala, EscalaVecina → Vecinas.Escala, OpacidadVecina → Vecinas.Opacidad, Empuje → Vecinas.Empuje, EasingEmpuje → Vecinas.Easing, FlashDuracion → Flash.Duracion, FlashEfecto → Flash.Efecto.
+- `Temporal.Combate.Boss`: DanoPiezaTemp → Piezas.DanoTemp, EscudoVivo → Piezas.EscudoVivo, PiezasDestruidas → Piezas.Destruidas, ColaPiezasN → Piezas.ColaN, ColaPiezas → Piezas.Cola.
+- `Temporal.Combate.Boss.Invocar`: DestX → Destino.X, DestY → Destino.Y, OrigenX → Origen.X, OrigenY → Origen.Y.
+- `Temporal.Combate.Boss.Muerte.Pre`: JugadorY0 → Jugador.Y0, JugadorY1 → Jugador.Y1, ProgJ → Jugador.Prog.
+- `Temporal.Combate.Feedback.Hitstop`: MejorNombre → Mejor.Nombre, MejorPrioridad → Mejor.Prioridad, NombreIter → Iter.Nombre, ValorIter → Iter.Valor, EscalaObjetivo → Escalas.Objetivo, EscalaVigente → Escalas.Vigente.
+- `Temporal.Combate.Feedback.Vignette`: Mejor → Mejor.Intensidad, MejorPreset → Mejor.Preset, NombreIter → Iter.Nombre, ValorIter → Iter.Valor.
+- `Temporal.Combate.Recompensas.Iman`: SpawnX → Spawn.X, SpawnY → Spawn.Y.
+- `Temporal.Generador.Patron`: IterFamilia → Iter.Familia, IterFamiliaV → Iter.FamiliaValor, IterNombre → Iter.Nombre, IterValor → Iter.Valor, BaseX → Base.X, BaseY → Base.Y.
+- `Temporal.Jugador.Disparos.Salva`: CentralMultDano → Central.MultDano, CentralVidaUtil → Central.VidaUtil, Centrales → Central.Cantidad, DivAlcance → Hijos.Alcance, DivAngulo → Hijos.Angulo, DivBusca → Hijos.Busca, DivCant → Hijos.Cantidad, DivEscala → Hijos.Escala, DivGen → Hijos.Gen, DivMult → Hijos.Mult.
+- `Temporal.UI.Ventanas.Mejoras`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NivelX → Texto.NivelX, NivelY → Texto.NivelY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
+- `Temporal.UI.Ventanas.Habilidades`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
