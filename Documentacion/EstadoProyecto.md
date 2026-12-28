@@ -634,7 +634,7 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Polillas: orbita con distancia minima y velocidad limitada; solo se lanzan tras el aviso. Hongo: esporas entre X 170-550 e Y 450-950.
 - Objetos de Game en carpetas por nivel. Guardado sin cambios.
 
-## 2026-12-28 (r63) - Arbol Guardian: congelacion al entrar (BUG ABIERTO)
-- Sintoma (Tenshi, con r62): al llegar al Arbol la pantalla tiembla sin parar, el jugador no se mueve y el jefe no aparece. El tope de 6 s de r62 no era la causa.
-- Indicio (archivo del motor en la vista previa): `startGameLoop` pide el fotograma siguiente antes de ejecutar los eventos, asi que un error de ejecucion repetiria cada fotograma la primera parte y saltaria el resto. Encaja con el sintoma, SIN demostrar: falta el mensaje de error.
-- Diagnostico temporal: grupo `Depuracion: error en pantalla` (escena Game, primer grupo; solo vista previa). Quitarlo al cerrar el bug.
+## 2026-12-28 (r64) - Segundo jefe: parpadeo y no aparece (corregido, sin probar en juego)
+- **Causa (demostrada en los eventos y en el codigo de la vista previa):** `Cinematicas.Estado.Marca` y `Camara.Salida` quedaban de la entrada del jefe anterior. La siguiente `BossEntrada` se daba por terminada en su primer fotograma, antes de que el generador creara al jefe, y se volvia a pedir sin fin.
+- **Arreglo:** `Efectos_Cinematicas` 2.3 reinicia `Marca` = -1 y `Salida` = 0 al iniciar cualquier cinematica.
+- Regla: un estado de cinematica que decide su cierre se reinicia al iniciar, no donde lo consume un jefe.

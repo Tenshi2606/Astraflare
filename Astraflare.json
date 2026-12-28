@@ -201851,37 +201851,6 @@
       },
       "events": [
         {
-          "type": "BuiltinCommonInstructions::Group",
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "name": "Depuracion: error en pantalla (solo vista previa)",
-          "source": "",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::JsCode",
-              "inlineCode": [
-                "// DEPURACION (solo vista previa): escribe en pantalla el primer error del juego, para una captura.",
-                "if (!runtimeScene.getGame().isPreview() || window.astraError) return;",
-                "window.astraError = function (e) {",
-                "  if (document.getElementById(\"astra-error\")) return;",
-                "  const d = document.createElement(\"pre\");",
-                "  d.id = \"astra-error\";",
-                "  d.style.cssText = \"position:fixed;left:0;top:0;right:0;z-index:99999;margin:0;padding:8px;background:#900;color:#fff;font:12px monospace;white-space:pre-wrap\";",
-                "  d.textContent = \"ERROR (manda captura)\\n\" + e.message + \"\\n\" + ((e.error && e.error.stack) || e.filename + \":\" + e.lineno).split(\"\\n\").slice(0, 8).join(\"\\n\");",
-                "  document.body.appendChild(d);",
-                "};",
-                "window.addEventListener(\"error\", window.astraError);"
-              ],
-              "parameterObjects": "",
-              "useStrict": true,
-              "eventsSheetExpanded": false
-            }
-          ],
-          "parameters": []
-        },
-        {
           "colorB": 110,
           "colorG": 110,
           "colorR": 110,
@@ -305675,6 +305644,26 @@
                     "Temporal.Partida.Flujo.Solicitud",
                     "=",
                     "\"Cinematica\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Cinematicas.Estado.Marca",
+                    "=",
+                    "-1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Camara.Salida",
+                    "=",
+                    "0"
                   ]
                 }
               ]
