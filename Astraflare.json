@@ -99917,7 +99917,7 @@
                                       "name": "Escala",
                                       "persistentUuid": "0b3f4cee-c88e-4183-8550-c80e38f1f5f5",
                                       "type": "number",
-                                      "value": 0.62
+                                      "value": 0.9
                                     },
                                     {
                                       "name": "EscudoJefe",
@@ -100026,7 +100026,7 @@
                                       "name": "Escala",
                                       "persistentUuid": "fabd56d2-2d60-470f-8336-1e12824a1910",
                                       "type": "number",
-                                      "value": 0.62
+                                      "value": 0.9
                                     },
                                     {
                                       "name": "EscudoJefe",
@@ -106144,6 +106144,30 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "CaidaXMax",
+                                      "persistentUuid": "f1f1433f-f2c2-40e4-8396-d3ab917fdf7e",
+                                      "type": "number",
+                                      "value": 550
+                                    },
+                                    {
+                                      "name": "CaidaXMin",
+                                      "persistentUuid": "b6e54c66-6a6b-4c46-b024-a59cea0c54fd",
+                                      "type": "number",
+                                      "value": 170
+                                    },
+                                    {
+                                      "name": "CaidaYMax",
+                                      "persistentUuid": "71d47f6e-365c-44be-86a7-56d158875c20",
+                                      "type": "number",
+                                      "value": 950
+                                    },
+                                    {
+                                      "name": "CaidaYMin",
+                                      "persistentUuid": "24651f98-31eb-4c18-9d31-f1b7a44c0d03",
+                                      "type": "number",
+                                      "value": 450
+                                    },
+                                    {
                                       "name": "Ciclos",
                                       "persistentUuid": "1adc551a-39b2-4c3d-b33b-64e2d3f2affe",
                                       "type": "number",
@@ -107003,28 +107027,28 @@
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "RadioMin",
+                                      "persistentUuid": "7b33cbfd-fcca-4b61-aa6b-863582d7d6d3",
+                                      "type": "number",
+                                      "value": 170
+                                    },
+                                    {
                                       "name": "RadioOrbital",
                                       "persistentUuid": "fb935928-6bad-442e-977a-083d17e0abed",
                                       "type": "number",
-                                      "value": 200
+                                      "value": 250
                                     },
                                     {
                                       "name": "RadioVar",
                                       "persistentUuid": "4f5b228f-99eb-4569-bb65-a8201a771edb",
                                       "type": "number",
-                                      "value": 70
-                                    },
-                                    {
-                                      "name": "Suavidad",
-                                      "persistentUuid": "d15f60cc-3da0-4fd4-b0dc-5439cb1d56c3",
-                                      "type": "number",
-                                      "value": 2.6
+                                      "value": 40
                                     },
                                     {
                                       "name": "TiempoMarca",
                                       "persistentUuid": "5b500c27-2862-411a-92c8-a3e919b71754",
                                       "type": "number",
-                                      "value": 0.5
+                                      "value": 0.6
                                     },
                                     {
                                       "name": "TiempoOrbita",
@@ -107033,16 +107057,28 @@
                                       "value": 3
                                     },
                                     {
+                                      "name": "VelAcercar",
+                                      "persistentUuid": "2e0fc2a3-b7c5-4e79-a69e-54cae29b9885",
+                                      "type": "number",
+                                      "value": 170
+                                    },
+                                    {
                                       "name": "VelAngular",
                                       "persistentUuid": "eaaa1ab3-d0b5-4a6b-9f8d-2e378d9bf8bf",
                                       "type": "number",
-                                      "value": 120
+                                      "value": 60
                                     },
                                     {
                                       "name": "VelAtaque",
                                       "persistentUuid": "f659d52d-106a-4a6b-9bfa-603d1e9e2285",
                                       "type": "number",
-                                      "value": 560
+                                      "value": 500
+                                    },
+                                    {
+                                      "name": "VelVuelo",
+                                      "persistentUuid": "8bb41f75-6a39-4f5d-8462-167754b43408",
+                                      "type": "number",
+                                      "value": 320
                                     }
                                   ]
                                 },
@@ -120801,6 +120837,12 @@
                   "persistentUuid": "31623be5-8acb-44ba-b4a6-38b367c5016d",
                   "type": "structure",
                   "children": [
+                    {
+                      "name": "EsperaJefe",
+                      "persistentUuid": "c4eff569-70c4-4a84-9f3c-39d0bba97abd",
+                      "type": "number",
+                      "value": 6
+                    },
                     {
                       "name": "IntentosTipo",
                       "persistentUuid": "498d8833-5ef7-493c-a320-0ae826716ab3",
@@ -136622,6 +136664,12 @@
                     {
                       "name": "IndiceBossTemp",
                       "persistentUuid": "57df45b9-5bd7-4ede-b5fb-f462e4d7c010",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Limpieza",
+                      "persistentUuid": "3d25706c-8f1a-4ec7-9ab2-40bde1667ae8",
                       "type": "number",
                       "value": 0
                     },
@@ -190400,52 +190448,46 @@
                   "type": "structure",
                   "children": [
                     {
+                      "name": "CaidaXMax",
+                      "persistentUuid": "cdc51818-8880-4328-808c-2b457ca51afb",
+                      "type": "number",
+                      "value": 550
+                    },
+                    {
+                      "name": "CaidaXMin",
+                      "persistentUuid": "f13dc52c-1235-4420-9b95-f0853981b45a",
+                      "type": "number",
+                      "value": 170
+                    },
+                    {
+                      "name": "CaidaYMax",
+                      "persistentUuid": "b3aaa5a9-b817-4bd2-b8a4-4cef78e88d73",
+                      "type": "number",
+                      "value": 950
+                    },
+                    {
+                      "name": "CaidaYMin",
+                      "persistentUuid": "6420a474-5c96-46c4-a0ad-179fda6fe3d3",
+                      "type": "number",
+                      "value": 450
+                    },
+                    {
                       "name": "Ciclos",
                       "persistentUuid": "2c0c92ad-9d6b-4403-9966-4823fe8de754",
                       "type": "number",
-                      "value": 0
+                      "value": 4
                     },
                     {
                       "name": "DispersionX",
                       "persistentUuid": "ec91bb19-32d5-400b-be07-386ce0d6eea5",
                       "type": "number",
-                      "value": 0
+                      "value": 170
                     },
                     {
                       "name": "DispersionY",
                       "persistentUuid": "0bb18bec-052d-4a6d-ac12-e320e0ee9e48",
                       "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoCaida",
-                      "persistentUuid": "a6f7842a-08b2-4250-94f7-604ce9d393bd",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoEspera",
-                      "persistentUuid": "4f13ef0c-7a1e-45e4-8bd6-f43381ae37e1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoMarca",
-                      "persistentUuid": "be211dd8-b5be-4bb7-8f3a-57cfb21ada11",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "YMax",
-                      "persistentUuid": "51bf29bf-4aa0-4386-bd20-9f1cd4a1756f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "YMin",
-                      "persistentUuid": "9fe49711-7756-417f-8da3-90452fdfe3e6",
-                      "type": "number",
-                      "value": 0
+                      "value": 110
                     },
                     {
                       "name": "RadioContraido",
@@ -190472,10 +190514,28 @@
                       "value": 0
                     },
                     {
+                      "name": "TiempoCaida",
+                      "persistentUuid": "a6f7842a-08b2-4250-94f7-604ce9d393bd",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
                       "name": "TiempoContraccion",
                       "persistentUuid": "f56906aa-3db7-481a-8a05-0c3a121bb16e",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "TiempoEspera",
+                      "persistentUuid": "4f13ef0c-7a1e-45e4-8bd6-f43381ae37e1",
+                      "type": "number",
+                      "value": 1.6
+                    },
+                    {
+                      "name": "TiempoMarca",
+                      "persistentUuid": "be211dd8-b5be-4bb7-8f3a-57cfb21ada11",
+                      "type": "number",
+                      "value": 0.6
                     },
                     {
                       "name": "TiempoOculto",
@@ -190488,6 +190548,18 @@
                       "persistentUuid": "2e9225f6-312b-407a-8ae9-7633d3e1aac8",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "YMax",
+                      "persistentUuid": "51bf29bf-4aa0-4386-bd20-9f1cd4a1756f",
+                      "type": "number",
+                      "value": 470
+                    },
+                    {
+                      "name": "YMin",
+                      "persistentUuid": "9fe49711-7756-417f-8da3-90452fdfe3e6",
+                      "type": "number",
+                      "value": 250
                     }
                   ]
                 },
@@ -192271,10 +192343,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192307,10 +192379,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192343,10 +192415,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192379,10 +192451,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192427,10 +192499,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192463,10 +192535,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192511,10 +192583,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192547,10 +192619,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192583,10 +192655,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192619,10 +192691,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192667,10 +192739,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192703,10 +192775,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192739,10 +192811,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192775,10 +192847,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192811,10 +192883,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192847,10 +192919,10 @@
                         "y": 314
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 32,
+                        "y": 314
                       },
                       "customCollisionMask": [
                         [
@@ -192914,48 +192986,6 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "0324e348-6a0a-43ab-97bb-e8506dd285c6",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "RadioVar",
-                      "persistentUuid": "44b6deca-3b4c-4055-84dc-5432d47134b4",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Suavidad",
-                      "persistentUuid": "39919e4f-c471-4eaa-bb9c-930e80bdda73",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoMarca",
-                      "persistentUuid": "a992ce0d-a245-4931-bc42-dbe955c65c43",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "f61c0e1d-a539-4518-b927-d12951dddc30",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "VelAngular",
-                      "persistentUuid": "654d03ef-ee54-402e-ae22-1c8d35e61548",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "VelAtaque",
-                      "persistentUuid": "5652415a-771b-473b-b684-2d310cdb6195",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioContraido",
                       "persistentUuid": "ce27c68c-4050-46e5-a34a-ffbef408bfc9",
                       "type": "number",
@@ -192966,6 +192996,24 @@
                       "persistentUuid": "dd61cb59-2459-445a-b4a5-5f5e877740f4",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "RadioMin",
+                      "persistentUuid": "1ef430b5-3c36-4e79-8db5-bf47b8f8c271",
+                      "type": "number",
+                      "value": 170
+                    },
+                    {
+                      "name": "RadioOrbital",
+                      "persistentUuid": "0324e348-6a0a-43ab-97bb-e8506dd285c6",
+                      "type": "number",
+                      "value": 250
+                    },
+                    {
+                      "name": "RadioVar",
+                      "persistentUuid": "44b6deca-3b4c-4055-84dc-5432d47134b4",
+                      "type": "number",
+                      "value": 40
                     },
                     {
                       "name": "TiempoApagado",
@@ -192980,10 +193028,46 @@
                       "value": 0
                     },
                     {
+                      "name": "TiempoMarca",
+                      "persistentUuid": "a992ce0d-a245-4931-bc42-dbe955c65c43",
+                      "type": "number",
+                      "value": 0.6
+                    },
+                    {
                       "name": "TiempoOculto",
                       "persistentUuid": "563f5340-163d-48ac-8b4e-321726aa5db8",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "TiempoOrbita",
+                      "persistentUuid": "f61c0e1d-a539-4518-b927-d12951dddc30",
+                      "type": "number",
+                      "value": 3
+                    },
+                    {
+                      "name": "VelAcercar",
+                      "persistentUuid": "b4f75a90-5267-4c11-8bc0-cb9d0af3cc5c",
+                      "type": "number",
+                      "value": 170
+                    },
+                    {
+                      "name": "VelAngular",
+                      "persistentUuid": "654d03ef-ee54-402e-ae22-1c8d35e61548",
+                      "type": "number",
+                      "value": 60
+                    },
+                    {
+                      "name": "VelAtaque",
+                      "persistentUuid": "5652415a-771b-473b-b684-2d310cdb6195",
+                      "type": "number",
+                      "value": 500
+                    },
+                    {
+                      "name": "VelVuelo",
+                      "persistentUuid": "0bf1d21c-d9dd-45ed-bd77-6af6f6740f02",
+                      "type": "number",
+                      "value": 320
                     }
                   ]
                 },
@@ -193104,6 +193188,12 @@
                       "value": 0
                     },
                     {
+                      "name": "Factor",
+                      "persistentUuid": "28f132fd-3205-4c0d-a999-f4c60f3ba58a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
                       "name": "Fase",
                       "persistentUuid": "24fbd6bc-9f75-487d-b208-9a159c188585",
                       "type": "number",
@@ -193116,8 +193206,8 @@
                       "value": 0
                     },
                     {
-                      "name": "Factor",
-                      "persistentUuid": "28f132fd-3205-4c0d-a999-f4c60f3ba58a",
+                      "name": "Largo",
+                      "persistentUuid": "45e5b063-ae08-4106-9e97-5e04e6f26158",
                       "type": "number",
                       "value": 0
                     },
@@ -193128,8 +193218,8 @@
                       "value": 0
                     },
                     {
-                      "name": "Timer",
-                      "persistentUuid": "350ea902-00db-46b5-9705-9bf3a66d94a8",
+                      "name": "Paso",
+                      "persistentUuid": "b94a122c-c402-4457-900e-23ea0c83badb",
                       "type": "number",
                       "value": 0
                     },
@@ -193142,6 +193232,12 @@
                     {
                       "name": "TargetY",
                       "persistentUuid": "e407b7de-cb23-47b9-a7ff-68d81e8c2226",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Timer",
+                      "persistentUuid": "350ea902-00db-46b5-9705-9bf3a66d94a8",
                       "type": "number",
                       "value": 0
                     }
@@ -198716,13 +198812,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -198768,13 +198864,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -198820,13 +198916,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -198872,13 +198968,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -198936,13 +199032,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -198988,13 +199084,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199052,13 +199148,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199104,13 +199200,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199156,13 +199252,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199220,13 +199316,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199272,13 +199368,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199324,13 +199420,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199376,13 +199472,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199440,13 +199536,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199492,13 +199588,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199556,13 +199652,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199608,13 +199704,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199660,13 +199756,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199724,13 +199820,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199776,13 +199872,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199828,13 +199924,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199880,13 +199976,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199944,13 +200040,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -199996,13 +200092,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200060,13 +200156,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200112,13 +200208,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200164,13 +200260,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200228,13 +200324,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200280,13 +200376,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200332,13 +200428,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200384,13 +200480,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200448,13 +200544,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200500,13 +200596,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200564,13 +200660,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200616,13 +200712,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200668,13 +200764,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200732,13 +200828,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200784,13 +200880,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200836,13 +200932,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200888,13 +200984,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200940,13 +201036,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -200992,13 +201088,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -201044,13 +201140,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -201096,13 +201192,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -201148,13 +201244,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -201200,13 +201296,13 @@
                         },
                         {
                           "name": "Rama1",
-                          "x": 118,
-                          "y": 186
+                          "x": 108,
+                          "y": 206
                         },
                         {
                           "name": "Rama2",
-                          "x": 182,
-                          "y": 186
+                          "x": 192,
+                          "y": 206
                         }
                       ],
                       "originPoint": {
@@ -201330,16 +201426,24 @@
             "folderName": "03_Enemigos",
             "children": [
               {
-                "folderName": "Normales",
+                "folderName": "Comunes",
+                "children": [
+                  {
+                    "objectName": "EnemigoDorado"
+                  }
+                ]
+              },
+              {
+                "folderName": "Bosque",
                 "children": [
                   {
                     "objectName": "Hexaptero_Esmeralda"
                   },
                   {
-                    "objectName": "Hexaptero_Zafiro"
+                    "objectName": "Abrojo_Alfa"
                   },
                   {
-                    "objectName": "EnemigoDorado"
+                    "objectName": "Abrojo_Beta"
                   },
                   {
                     "objectName": "Flor_Explosiva"
@@ -201351,16 +201455,15 @@
                     "objectName": "OjoDelBosqueEspiral"
                   },
                   {
-                    "objectName": "Gravitator"
-                  },
+                    "objectName": "RaizDragon"
+                  }
+                ]
+              },
+              {
+                "folderName": "Bosque Nocturno",
+                "children": [
                   {
-                    "objectName": "Phantasma"
-                  },
-                  {
-                    "objectName": "Abrojo_Alfa"
-                  },
-                  {
-                    "objectName": "Abrojo_Beta"
+                    "objectName": "Hexaptero_Zafiro"
                   },
                   {
                     "objectName": "Semillero_Blindado"
@@ -201377,33 +201480,16 @@
                 ]
               },
               {
-                "folderName": "Obstaculos",
+                "folderName": "Nivel de prueba",
                 "children": [
+                  {
+                    "objectName": "Gravitator"
+                  },
+                  {
+                    "objectName": "Phantasma"
+                  },
                   {
                     "objectName": "Meteoro"
-                  },
-                  {
-                    "objectName": "RaizDragon"
-                  }
-                ]
-              },
-              {
-                "folderName": "Bosses",
-                "children": [
-                  {
-                    "objectName": "TroncoAeronautico"
-                  },
-                  {
-                    "objectName": "BroteGuardian"
-                  },
-                  {
-                    "objectName": "PiezaBoss"
-                  },
-                  {
-                    "objectName": "Flora"
-                  },
-                  {
-                    "objectName": "ArbolGuardian"
                   }
                 ]
               },
@@ -201417,6 +201503,41 @@
                     "objectName": "Boss_Plantilla"
                   }
                 ]
+              },
+              {
+                "folderName": "Bosses",
+                "children": [
+                  {
+                    "folderName": "Comunes",
+                    "children": [
+                      {
+                        "objectName": "PiezaBoss"
+                      }
+                    ]
+                  },
+                  {
+                    "folderName": "Bosque",
+                    "children": [
+                      {
+                        "objectName": "TroncoAeronautico"
+                      },
+                      {
+                        "objectName": "BroteGuardian"
+                      }
+                    ]
+                  },
+                  {
+                    "folderName": "Bosque Nocturno",
+                    "children": [
+                      {
+                        "objectName": "Flora"
+                      },
+                      {
+                        "objectName": "ArbolGuardian"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -201427,37 +201548,47 @@
                 "folderName": "Parallax",
                 "children": [
                   {
-                    "objectName": "BG_Bosque_Cielo"
+                    "folderName": "Bosque",
+                    "children": [
+                      {
+                        "objectName": "BG_Bosque_Cielo"
+                      },
+                      {
+                        "objectName": "BG_Bosque_Arbol"
+                      },
+                      {
+                        "objectName": "BG_Bosque_Nubes"
+                      },
+                      {
+                        "objectName": "BG_Bosque_Laterales"
+                      },
+                      {
+                        "objectName": "Amb_Hexaptero"
+                      },
+                      {
+                        "objectName": "Amb_Luciernaga"
+                      },
+                      {
+                        "objectName": "Amb_Raiz"
+                      }
+                    ]
                   },
                   {
-                    "objectName": "BG_Bosque_Arbol"
-                  },
-                  {
-                    "objectName": "BG_Bosque_Nubes"
-                  },
-                  {
-                    "objectName": "BG_Bosque_Laterales"
-                  },
-                  {
-                    "objectName": "BG_Cueva_Atras1"
-                  },
-                  {
-                    "objectName": "BG_Cueva_Atras3"
-                  },
-                  {
-                    "objectName": "BG_Cueva_Atras2"
-                  },
-                  {
-                    "objectName": "BG_Cueva_Adelante2"
-                  },
-                  {
-                    "objectName": "Amb_Hexaptero"
-                  },
-                  {
-                    "objectName": "Amb_Luciernaga"
-                  },
-                  {
-                    "objectName": "Amb_Raiz"
+                    "folderName": "Cueva",
+                    "children": [
+                      {
+                        "objectName": "BG_Cueva_Atras1"
+                      },
+                      {
+                        "objectName": "BG_Cueva_Atras3"
+                      },
+                      {
+                        "objectName": "BG_Cueva_Atras2"
+                      },
+                      {
+                        "objectName": "BG_Cueva_Adelante2"
+                      }
+                    ]
                   }
                 ]
               },
@@ -201543,25 +201674,35 @@
                 "folderName": "VFX Bosses",
                 "children": [
                   {
-                    "objectName": "VFX_DestruccionCanonGrandeTroncoAeronautico"
+                    "folderName": "Tronco Aeronautico",
+                    "children": [
+                      {
+                        "objectName": "VFX_DestruccionCanonGrandeTroncoAeronautico"
+                      },
+                      {
+                        "objectName": "VFX_TroncoAeronauticoDisparoCanonEstaticos"
+                      },
+                      {
+                        "objectName": "VFX_TroncoAeronauticoDisparoCanonGrande"
+                      }
+                    ]
                   },
                   {
-                    "objectName": "VFX_TroncoAeronauticoDisparoCanonEstaticos"
-                  },
-                  {
-                    "objectName": "VFX_TroncoAeronauticoDisparoCanonGrande"
-                  },
-                  {
-                    "objectName": "VFX_BroteGuardianDisparoCanonRoca"
-                  },
-                  {
-                    "objectName": "VFX_DestruccionCanonRoca"
-                  },
-                  {
-                    "objectName": "VFX_DestruccionCanonEspinas"
-                  },
-                  {
-                    "objectName": "PortalInvocacion"
+                    "folderName": "Brote Guardian",
+                    "children": [
+                      {
+                        "objectName": "VFX_BroteGuardianDisparoCanonRoca"
+                      },
+                      {
+                        "objectName": "VFX_DestruccionCanonRoca"
+                      },
+                      {
+                        "objectName": "VFX_DestruccionCanonEspinas"
+                      },
+                      {
+                        "objectName": "PortalInvocacion"
+                      }
+                    ]
                   }
                 ]
               },
@@ -210107,6 +210248,16 @@
                             "Stats.Salud.UltimoImpactoB",
                             "!=",
                             "ProyectilesJugador.Combate.ID"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Grp_Bosses.Stats.Salud.IntangiblePorEscudo * (1 - Grp_Bosses.Stats.IA.Flags.NucleoCerrado)",
+                            "=",
+                            "0"
                           ]
                         }
                       ],
@@ -218700,6 +218851,287 @@
                   "comment": "Fase 2: espera limpieza y solicita la cinematica BossEntrada (o entrada directa)."
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Red de seguridad: si la pantalla no queda limpia en Limites.EsperaJefe segundos, se retira lo que quede (enemigos y balas se desvanecen, colectables van al jugador) y entra el jefe.",
+                  "comment2": ""
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Jugando\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Jugador",
+                        "Movimiento.Estado",
+                        "!=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Estado.EstadoFase",
+                        "=",
+                        "2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.MejoraPendiente",
+                        "!=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.Solicitud",
+                        "=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Cinematicas.Estado.Actual",
+                        "=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Cinematicas.Estado.Solicitud",
+                        "=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Boss.Limpieza",
+                        "+",
+                        "Temporal.Combate.Tiempo.Delta"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Boss.Limpieza",
+                            ">=",
+                            "ConfigGame.Generador.Limites.EsperaJefe"
+                          ]
+                        }
+                      ],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::ForEach",
+                          "object": "Grp_Enemigos",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Comportamientos.Invocado",
+                                "!=",
+                                "2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Stats.IA.Muriendo",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Comportamientos.Invocado",
+                                "=",
+                                "2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Enemigos",
+                                "Stats.Salud.Intangible",
+                                "=",
+                                "2"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::ForEach",
+                          "object": "ProyectilesEnemigos",
+                          "conditions": [],
+                          "actions": [],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::Or"
+                                  },
+                                  "parameters": [],
+                                  "subInstructions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "ProyectilesEnemigos",
+                                        "Extra.CicloVida.VidaUtil",
+                                        "=",
+                                        "0"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "ProyectilesEnemigos",
+                                        "Extra.CicloVida.VidaUtil",
+                                        ">",
+                                        "ProyectilesEnemigos.Extra.CicloVida.Edad + ConfigGame.Combate.Bosses.Muerte.Desvanecer"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "ProyectilesEnemigos",
+                                    "Extra.CicloVida.VidaUtil",
+                                    "=",
+                                    "ProyectilesEnemigos.Extra.CicloVida.Edad + ConfigGame.Combate.Bosses.Muerte.Desvanecer"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "ProyectilesEnemigos",
+                                    "Extra.CicloVida.Desvanecer",
+                                    "=",
+                                    "ConfigGame.Combate.Bosses.Muerte.Desvanecer"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::ForEach",
+                          "object": "Grp_Colectables",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BooleanObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Colectables",
+                                "Iman.Activo",
+                                "False",
+                                ""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetBooleanObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_Colectables",
+                                "Iman.Activo",
+                                "True",
+                                ""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "ResetObjectTimer"
+                              },
+                              "parameters": [
+                                "Grp_Colectables",
+                                "\"ImanActivo\""
+                              ]
+                            }
+                          ],
+                          "events": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
                   "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
@@ -219452,6 +219884,16 @@
                       },
                       "parameters": [
                         "Temporal.Generador.Boss.Alerta.Fase",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Boss.Limpieza",
                         "=",
                         "0"
                       ]
@@ -239254,7 +239696,7 @@
                                     "Hongo_Mortero",
                                     "Stats.IA.TargetX",
                                     "=",
-                                    "clamp(Jugador_Hitbox.PointX(\"Center\") + (k - (Hongo_Mortero.Stats.Disparo.ProyectilesPorRafaga - 1) / 2) * Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX + RandomInRange(-Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX, Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX) / 2, 70, ConfigGame.AudioCamara.Camara.Encuadre.Ancho - 70)"
+                                    "clamp(clamp(Jugador_Hitbox.PointX(\"Center\"), Hongo_Mortero.Stats.ComportamientoEspecial.CaidaXMin + Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX / 2, Hongo_Mortero.Stats.ComportamientoEspecial.CaidaXMax - Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX / 2) + (k - (Hongo_Mortero.Stats.Disparo.ProyectilesPorRafaga - 1) / 2) * Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX + RandomInRange(-Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX, Hongo_Mortero.Stats.ComportamientoEspecial.DispersionX) / 2, Hongo_Mortero.Stats.ComportamientoEspecial.CaidaXMin, Hongo_Mortero.Stats.ComportamientoEspecial.CaidaXMax)"
                                   ]
                                 },
                                 {
@@ -239265,7 +239707,7 @@
                                     "Hongo_Mortero",
                                     "Stats.IA.TargetY",
                                     "=",
-                                    "clamp(Jugador_Hitbox.PointY(\"Center\") + RandomInRange(-Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY, Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY), 420, 1120)"
+                                    "clamp(clamp(Jugador_Hitbox.PointY(\"Center\"), Hongo_Mortero.Stats.ComportamientoEspecial.CaidaYMin + Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY / 2, Hongo_Mortero.Stats.ComportamientoEspecial.CaidaYMax - Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY / 2) + RandomInRange(-Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY, Hongo_Mortero.Stats.ComportamientoEspecial.DispersionY), Hongo_Mortero.Stats.ComportamientoEspecial.CaidaYMin, Hongo_Mortero.Stats.ComportamientoEspecial.CaidaYMax)"
                                   ]
                                 },
                                 {
@@ -240599,7 +241041,7 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Orbitando (cada una con su fase, sentido y radio que respira: orbita irregular) > Aviso (se separa y fija el angulo) > Atacando en linea recta y sale de pantalla.",
+                          "comment": "Orbitando (se acerca despacio, gira a RadioOrbital y nunca baja de RadioMin; el reloj del ataque empieza al llegar) > Aviso (se separa y fija el angulo) > Atacando en linea recta y sale de pantalla.",
                           "comment2": ""
                         },
                         {
@@ -240637,7 +241079,7 @@
                                 "Polilla_Espora",
                                 "Stats.IA.Fase",
                                 "=",
-                                "RandomInRange(0, 359)"
+                                "AngleBetweenPositions(Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"), Polilla_Espora.X(), Polilla_Espora.Y())"
                               ]
                             },
                             {
@@ -240672,6 +241114,17 @@
                                 "=",
                                 "\"Idle\""
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.Largo",
+                                "=",
+                                "DistanceBetweenPositions(Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"), Polilla_Espora.X(), Polilla_Espora.Y())"
+                              ]
                             }
                           ]
                         },
@@ -240704,18 +241157,141 @@
                             },
                             {
                               "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.Largo",
+                                "+",
+                                "clamp(Polilla_Espora.Stats.ComportamientoEspecial.RadioOrbital + Polilla_Espora.Stats.ComportamientoEspecial.RadioVar * sin(Polilla_Espora.Stats.IA.Timer * 2.3 + Polilla_Espora.Stats.IA.Factor) - Polilla_Espora.Stats.IA.Largo, -Polilla_Espora.Stats.ComportamientoEspecial.VelAcercar * Temporal.Combate.Tiempo.Delta, Polilla_Espora.Stats.ComportamientoEspecial.VelAcercar * Temporal.Combate.Tiempo.Delta)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.TargetX",
+                                "=",
+                                "Jugador_Hitbox.PointX(\"Center\") + cos(ToRad(Polilla_Espora.Stats.IA.Fase)) * Polilla_Espora.Stats.IA.Largo"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.TargetY",
+                                "=",
+                                "Jugador_Hitbox.PointY(\"Center\") + sin(ToRad(Polilla_Espora.Stats.IA.Fase)) * Polilla_Espora.Stats.IA.Largo"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.AnguloBase",
+                                "=",
+                                "AngleBetweenPositions(Polilla_Espora.X(), Polilla_Espora.Y(), Polilla_Espora.Stats.IA.TargetX, Polilla_Espora.Stats.IA.TargetY)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Polilla_Espora",
+                                "Stats.IA.Paso",
+                                "=",
+                                "min(DistanceBetweenPositions(Polilla_Espora.X(), Polilla_Espora.Y(), Polilla_Espora.Stats.IA.TargetX, Polilla_Espora.Stats.IA.TargetY), Polilla_Espora.Stats.ComportamientoEspecial.VelVuelo * Temporal.Combate.Tiempo.Delta)"
+                              ]
+                            },
+                            {
+                              "type": {
                                 "value": "SetXY"
                               },
                               "parameters": [
                                 "Polilla_Espora",
-                                "=",
-                                "lerp(Polilla_Espora.X(), Jugador_Hitbox.PointX(\"Center\") + cos(ToRad(Polilla_Espora.Stats.IA.Fase)) * (Polilla_Espora.Stats.ComportamientoEspecial.RadioOrbital + Polilla_Espora.Stats.ComportamientoEspecial.RadioVar * sin(Polilla_Espora.Stats.IA.Timer * 2.3 + Polilla_Espora.Stats.IA.Factor)), min(1, Polilla_Espora.Stats.ComportamientoEspecial.Suavidad * Temporal.Combate.Tiempo.Delta))",
-                                "=",
-                                "lerp(Polilla_Espora.Y(), Jugador_Hitbox.PointY(\"Center\") + sin(ToRad(Polilla_Espora.Stats.IA.Fase)) * (Polilla_Espora.Stats.ComportamientoEspecial.RadioOrbital + Polilla_Espora.Stats.ComportamientoEspecial.RadioVar * sin(Polilla_Espora.Stats.IA.Timer * 2.3 + Polilla_Espora.Stats.IA.Factor)), min(1, Polilla_Espora.Stats.ComportamientoEspecial.Suavidad * Temporal.Combate.Tiempo.Delta))"
+                                "+",
+                                "cos(ToRad(Polilla_Espora.Stats.IA.AnguloBase)) * Polilla_Espora.Stats.IA.Paso",
+                                "+",
+                                "sin(ToRad(Polilla_Espora.Stats.IA.AnguloBase)) * Polilla_Espora.Stats.IA.Paso"
                               ]
                             }
                           ],
                           "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "DistanceBetweenPositions(Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"), Polilla_Espora.X(), Polilla_Espora.Y())",
+                                    "<",
+                                    "Polilla_Espora.Stats.ComportamientoEspecial.RadioMin"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Polilla_Espora",
+                                    "Stats.IA.AnguloBase",
+                                    "=",
+                                    "AngleBetweenPositions(Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"), Polilla_Espora.X(), Polilla_Espora.Y())"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetXY"
+                                  },
+                                  "parameters": [
+                                    "Polilla_Espora",
+                                    "=",
+                                    "Jugador_Hitbox.PointX(\"Center\") + cos(ToRad(Polilla_Espora.Stats.IA.AnguloBase)) * Polilla_Espora.Stats.ComportamientoEspecial.RadioMin",
+                                    "=",
+                                    "Jugador_Hitbox.PointY(\"Center\") + sin(ToRad(Polilla_Espora.Stats.IA.AnguloBase)) * Polilla_Espora.Stats.ComportamientoEspecial.RadioMin"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Polilla_Espora.Stats.IA.Largo",
+                                    ">",
+                                    "Polilla_Espora.Stats.ComportamientoEspecial.RadioOrbital + Polilla_Espora.Stats.ComportamientoEspecial.RadioVar + 20"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Polilla_Espora",
+                                    "Stats.IA.Timer",
+                                    "-",
+                                    "Temporal.Combate.Tiempo.Delta"
+                                  ]
+                                }
+                              ]
+                            },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
                               "conditions": [
@@ -338965,6 +339541,17 @@
                       "parameters": [
                         "Grp_Bosses",
                         "Stats.Salud.Invulnerable",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Salud.Intangible",
                         "=",
                         "0"
                       ]

@@ -625,3 +625,11 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Corregido, `Invocacion`:** en el borde izquierdo la direccion quedaba fija en -1 y el jefe podia quedarse pegado; ahora rebota en los dos lados.
 - Orden: 171 variables a carpetas y listas largas de eventos en grupos con nombre. Comprobado que la secuencia de eventos es identica antes y despues, salvo las rutas.
 - Guardado: solo campos nuevos; `Perfil` y `Guardado` sin cambios de nombre.
+
+## 2026-12-28 (r62) - Arreglos del bosque nocturno (sin probar en juego)
+- **Enredadera flotando (causa hallada en el archivo):** el punto Centro era automatico (mitad del sprite) y el giro desplazaba toda la planta 770 px. Centro = Origen (la punta): la cola queda siempre fuera del borde.
+- **Ramas del Arbol sin dano sin perforacion (causa hallada en el archivo):** estaban dentro de la mascara del tronco y `Jugador_Disparos` destruia la bala contra el jefe intangible. Las balas lo atraviesan mientras haya ramas; ramas de 0,62 a 0,9 y mas abajo y separadas.
+- **Esfera de Fuego contra jefe intangible:** su choque directo le hacia dano y explotaba en el. Faltaba comprobar `Intangible` = 0; anadido.
+- **Bug potencial, el Arbol no entra tras Flora:** causa SIN demostrar. Hipotesis: la entrada espera a que no haya enemigos, balas ni colectables, y Semillero, Hongo y Enredadera tardan mucho en irse o no se les puede danar. Se anade un tope de espera de 6 s. Para confirmarlo: jugar `BosqueNoche` hasta 800 m; si vuelve a fallar, anotar que queda en pantalla.
+- Polillas: orbita con distancia minima y velocidad limitada; solo se lanzan tras el aviso. Hongo: esporas entre X 170-550 e Y 450-950.
+- Objetos de Game en carpetas por nivel. Guardado sin cambios.
