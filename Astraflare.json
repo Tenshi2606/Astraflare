@@ -231830,648 +231830,6 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 228,
-                  "colorG": 176,
-                  "colorR": 74,
-                  "creationTime": 0,
-                  "name": "Hexaptero_Zafiro IA Completa",
-                  "source": "",
-                  "type": "BuiltinCommonInstructions::Group",
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::ForEach",
-                      "object": "Hexaptero_Zafiro",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "StringObjectVariable"
-                          },
-                          "parameters": [
-                            "Hexaptero_Zafiro",
-                            "Comportamientos.TipoIA",
-                            "=",
-                            "\"Zigzag\""
-                          ]
-                        }
-                      ],
-                      "actions": [],
-                      "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::Comment",
-                          "color": {
-                            "b": 109,
-                            "g": 230,
-                            "r": 255,
-                            "textB": 0,
-                            "textG": 0,
-                            "textR": 0
-                          },
-                          "comment": "Zafiro: Bajando (zigzag; los de cada lado arrancan hacia el centro y se cruzan) > con ProbPicado, Pausa (aviso) > Picado con angulo bloqueado."
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "NumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.ObjetivoY",
-                                "=",
-                                "0"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.ObjetivoY",
-                                "=",
-                                "RandomInRange(Hexaptero_Zafiro.Stats.ComportamientoEspecial.PicadoYMin, Hexaptero_Zafiro.Stats.ComportamientoEspecial.PicadoYMax)"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Stats.IA.Lado",
-                                "=",
-                                "2 * RandomInRange(0, 1) - 1"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetStringObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.Animaciones.Anim",
-                                "=",
-                                "\"Idle\""
-                              ]
-                            }
-                          ],
-                          "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "abs(Hexaptero_Zafiro.X() - ConfigGame.AudioCamara.Camara.Encuadre.CentroX)",
-                                    ">",
-                                    "20"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.Movimiento.VelocidadX",
-                                    "=",
-                                    "0"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Lado",
-                                    "=",
-                                    "sign(ConfigGame.AudioCamara.Camara.Encuadre.CentroX - Hexaptero_Zafiro.X())"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "RandomInRange(1, 100)",
-                                    "<=",
-                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ProbPicado"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Pica",
-                                    "=",
-                                    "1"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.Movimiento.VelocidadBase",
-                                    "=",
-                                    "0"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.Movimiento.VelocidadBase",
-                                    "=",
-                                    "RandomFloatInRange(Hexaptero_Zafiro.Stats.Movimiento.VelocidadMin, Hexaptero_Zafiro.Stats.Movimiento.VelocidadMax)"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Bajando\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Stats.IA.Factor",
-                                "=",
-                                "Hexaptero_Zafiro.Stats.IA.Lado * Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigVel * 1.57 * sin(3.1416 * Hexaptero_Zafiro.Stats.IA.Timer / Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo)"
-                              ]
-                            }
-                          ],
-                          "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.Movimiento.VelocidadX",
-                                    "=",
-                                    "0"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetXY"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "+",
-                                    "Hexaptero_Zafiro.Stats.IA.Factor * Temporal.Combate.Tiempo.Delta",
-                                    "+",
-                                    "Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetAngle"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "=",
-                                    "ToDeg(atan2(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase, Hexaptero_Zafiro.Stats.IA.Factor)) - 90"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Else",
-                              "conditions": [],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetXY"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "+",
-                                    "Hexaptero_Zafiro.Stats.Movimiento.VelocidadX * Temporal.Combate.Tiempo.Delta",
-                                    "+",
-                                    "(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase + Hexaptero_Zafiro.Stats.IA.Factor) * Temporal.Combate.Tiempo.Delta"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetAngle"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "=",
-                                    "ToDeg(atan2(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase + Hexaptero_Zafiro.Stats.IA.Factor, Hexaptero_Zafiro.Stats.Movimiento.VelocidadX)) - 90"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro.Stats.IA.Timer",
-                                    ">=",
-                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Timer",
-                                    "-",
-                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Lado",
-                                    "*",
-                                    "-1"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "NumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Pica",
-                                    "=",
-                                    "1"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosY"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    ">=",
-                                    "Hexaptero_Zafiro.Comportamientos.ObjetivoY"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "Jugador_Hitbox.PointY(\"Center\") - Hexaptero_Zafiro.Y()",
-                                    ">",
-                                    "180"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    ">",
-                                    "40"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "<",
-                                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - 40"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Estado",
-                                    "=",
-                                    "\"Pausa\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Timer",
-                                    "=",
-                                    "0"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Animaciones.Anim",
-                                    "=",
-                                    "\"Aviso\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Animaciones.AnimSiguiente",
-                                    "=",
-                                    "\"\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Pica",
-                                    "=",
-                                    "0"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "Flash::FlashEffect::Flash"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "FlashEffect",
-                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.TiempoPausa",
-                                    "\"DañoFeel\"",
-                                    ""
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Pausa\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetAngle"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "=",
-                                "lerpAngle(Hexaptero_Zafiro.Angle(), AngleBetweenPositions(Hexaptero_Zafiro.X(), Hexaptero_Zafiro.Y(), Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\")) - 90, min(1, 10 * Temporal.Combate.Tiempo.Delta))"
-                              ]
-                            }
-                          ],
-                          "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro.Stats.IA.Timer",
-                                    ">=",
-                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.TiempoPausa"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.AnguloBase",
-                                    "=",
-                                    "AngleBetweenPositions(Hexaptero_Zafiro.X(), Hexaptero_Zafiro.Y(), Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"))"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetAngle"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "=",
-                                    "Hexaptero_Zafiro.Stats.IA.AnguloBase - 90"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Estado",
-                                    "=",
-                                    "\"Picado\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Stats.IA.Timer",
-                                    "=",
-                                    "0"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Animaciones.Anim",
-                                    "=",
-                                    "\"Picado\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "Comportamientos.Animaciones.AnimSiguiente",
-                                    "=",
-                                    "\"\""
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Picado\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetXY"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                "+",
-                                "cos(ToRad(Hexaptero_Zafiro.Stats.IA.AnguloBase)) * Hexaptero_Zafiro.Stats.ComportamientoEspecial.VelPicado * Temporal.Combate.Tiempo.Delta",
-                                "+",
-                                "sin(ToRad(Hexaptero_Zafiro.Stats.IA.AnguloBase)) * Hexaptero_Zafiro.Stats.ComportamientoEspecial.VelPicado * Temporal.Combate.Tiempo.Delta"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::Or"
-                              },
-                              "parameters": [],
-                              "subInstructions": [
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    "<",
-                                    "-200"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "Hexaptero_Zafiro",
-                                    ">",
-                                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 200"
-                                  ]
-                                }
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "Delete"
-                              },
-                              "parameters": [
-                                "Hexaptero_Zafiro",
-                                ""
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ],
-                  "parameters": []
-                },
-                {
                   "colorB": 50,
                   "colorG": 33,
                   "colorR": 177,
@@ -237717,229 +237075,34 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 24,
-                  "colorG": 197,
-                  "colorR": 211,
+                  "colorB": 226,
+                  "colorG": 144,
+                  "colorR": 74,
                   "creationTime": 0,
                   "folded": true,
-                  "name": "Enemigo dorado",
+                  "name": "Hexaptero_Zafiro IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
-                      "type": "BuiltinCommonInstructions::Comment",
-                      "color": {
-                        "b": 109,
-                        "g": 230,
-                        "r": 255,
-                        "textB": 0,
-                        "textG": 0,
-                        "textR": 0
-                      },
-                      "comment": "Enemigo dorado (objeto EnemigoDorado, TipoIA \"Dorado\", datos en Enemigos.DB.EnemigoDorado y su subestructura Dorado). Raro, cualquier tier, nunca con jefe, 1 vivo y MaxPorPartida. No pierde vida (Combate_Dano cuenta los golpes en ContadorAccion); cada golpe (como mucho uno cada IntervaloGolpe) suelta MonedasMin-MonedasMax monedas en explosion hasta MaxMonedas. Tras Duracion, sin monedas o con jefe, huye hacia arriba y se borra fuera de pantalla."
-                    },
-                    {
                       "folded": true,
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [],
+                      "type": "BuiltinCommonInstructions::ForEach",
+                      "object": "Hexaptero_Zafiro",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Hexaptero_Zafiro",
+                            "Comportamientos.TipoIA",
+                            "=",
+                            "\"Zigzag\""
+                          ]
+                        }
+                      ],
                       "actions": [],
                       "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "NumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Combate.Dorado.Proximo",
-                                "=",
-                                "0"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Combate.Dorado.Proximo",
-                                "=",
-                                "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMax)"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "folded": true,
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "NumberVariable"
-                              },
-                              "parameters": [
-                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Habilitado",
-                                "=",
-                                "1"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Temporal.Partida.Tiempo.Reloj",
-                                ">=",
-                                "Temporal.Combate.Dorado.Proximo"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "NumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Generador.Estado.EstadoFase",
-                                "=",
-                                "0"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "inverted": true,
-                                "value": "VariableChildExists2"
-                              },
-                              "parameters": [
-                                "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual]",
-                                "\"Guiado\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Combate.Dorado.Proximo",
-                                "=",
-                                "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMax)"
-                              ]
-                            }
-                          ],
-                          "events": [
-                            {
-                              "folded": true,
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "RandomFloatInRange(0, 1)",
-                                    "<=",
-                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Probabilidad"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Combate.Dorado.Generados",
-                                    "<",
-                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxPorPartida"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "Count(EnemigoDorado)",
-                                    "=",
-                                    "0"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "Create"
-                                  },
-                                  "parameters": [
-                                    "",
-                                    "EnemigoDorado",
-                                    "RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.XMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.XMax)",
-                                    "ConfigGame.Combate.Zona.Superior.SpawnY",
-                                    ""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Combate.Dorado.Generados",
-                                    "+",
-                                    "1"
-                                  ]
-                                }
-                              ],
-                              "events": [
-                                {
-                                  "type": "BuiltinCommonInstructions::Link",
-                                  "include": {
-                                    "includeConfig": 0
-                                  },
-                                  "target": "Combate_EnemigosInit"
-                                },
-                                {
-                                  "type": "BuiltinCommonInstructions::Standard",
-                                  "conditions": [],
-                                  "actions": [
-                                    {
-                                      "type": {
-                                        "value": "SetNumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.BaseX",
-                                        "=",
-                                        "EnemigoDorado.X()"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "SetNumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.DestinoY",
-                                        "=",
-                                        "RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.DestinoYMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.DestinoYMax)"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "PlaySound"
-                                      },
-                                      "parameters": [
-                                        "",
-                                        "sfx_elite.wav",
-                                        "no",
-                                        "Perfil.Audio.SFX * 0.7",
-                                        "1.25"
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
                         {
                           "type": "BuiltinCommonInstructions::Comment",
                           "color": {
@@ -237950,81 +237113,19 @@
                             "textG": 0,
                             "textR": 0
                           },
-                          "comment": "Brillos: suenan en su canal (Dorado.CanalBrillo) solo mientras uno esta en estado Dorado; al huir se corta el canal (5.2.5.5)."
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "EnemigoDorado",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Dorado\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Count(EnemigoDorado)",
-                                ">",
-                                "0"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Temporal.Partida.Tiempo.Reloj - Temporal.Combate.Dorado.UltimoBrillo",
-                                ">=",
-                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloBrillo"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Combate.Dorado.UltimoBrillo",
-                                "=",
-                                "Temporal.Partida.Tiempo.Reloj"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PlaySoundCanal"
-                              },
-                              "parameters": [
-                                "",
-                                "sfx_dorado_brillo.wav",
-                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo",
-                                "no",
-                                "Perfil.Audio.SFX * ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.VolumenBrillo",
-                                "RandomFloatInRange(0.95, 1.05)"
-                              ]
-                            }
-                          ]
+                          "comment": "Zafiro: Bajando (zigzag; los de cada lado arrancan hacia el centro y se cruzan) > con ProbPicado, Pausa (aviso) > Picado con angulo bloqueado."
                         },
                         {
                           "folded": true,
-                          "type": "BuiltinCommonInstructions::ForEach",
-                          "object": "EnemigoDorado",
+                          "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
                             {
                               "type": {
                                 "value": "NumberObjectVariable"
                               },
                               "parameters": [
-                                "EnemigoDorado",
-                                "Stats.IA.Muriendo",
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.ObjetivoY",
                                 "=",
                                 "0"
                               ]
@@ -238036,10 +237137,32 @@
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
-                                "EnemigoDorado",
-                                "Dorado.T",
-                                "+",
-                                "Temporal.Combate.Tiempo.Delta"
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.ObjetivoY",
+                                "=",
+                                "RandomInRange(Hexaptero_Zafiro.Stats.ComportamientoEspecial.PicadoYMin, Hexaptero_Zafiro.Stats.ComportamientoEspecial.PicadoYMax)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Stats.IA.Lado",
+                                "=",
+                                "2 * RandomInRange(0, 1) - 1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.Animaciones.Anim",
+                                "=",
+                                "\"Idle\""
                               ]
                             }
                           ],
@@ -238049,90 +237172,22 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "StringObjectVariable"
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
                                   },
                                   "parameters": [
-                                    "EnemigoDorado",
-                                    "Comportamientos.Estado",
-                                    "=",
-                                    "\"Dorado\""
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetX"
-                                  },
-                                  "parameters": [
-                                    "EnemigoDorado",
-                                    "=",
-                                    "EnemigoDorado.Dorado.BaseX + ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.AmplitudX * sin(EnemigoDorado.Dorado.T * 1.3)"
+                                    "abs(Hexaptero_Zafiro.X() - ConfigGame.AudioCamara.Camara.Encuadre.CentroX)",
+                                    ">",
+                                    "20"
                                   ]
                                 },
-                                {
-                                  "type": {
-                                    "value": "SetY"
-                                  },
-                                  "parameters": [
-                                    "EnemigoDorado",
-                                    "+",
-                                    "(EnemigoDorado.Dorado.DestinoY - EnemigoDorado.Y()) * min(1, 2 * Temporal.Combate.Tiempo.Delta)"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
-                                {
-                                  "type": {
-                                    "value": "StringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "EnemigoDorado",
-                                    "Comportamientos.Estado",
-                                    "=",
-                                    "\"Huyendo\""
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetY"
-                                  },
-                                  "parameters": [
-                                    "EnemigoDorado",
-                                    "-",
-                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.VelocidadHuida * Temporal.Combate.Tiempo.Delta"
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Comment",
-                              "color": {
-                                "b": 109,
-                                "g": 230,
-                                "r": 255,
-                                "textB": 0,
-                                "textG": 0,
-                                "textR": 0
-                              },
-                              "comment": "Golpe: explosion de monedas (limitada por IntervaloGolpe y MaxMonedas)."
-                            },
-                            {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
                                 {
                                   "type": {
                                     "value": "NumberObjectVariable"
                                   },
                                   "parameters": [
-                                    "EnemigoDorado",
-                                    "Comportamientos.ContadorAccion",
-                                    ">",
+                                    "Hexaptero_Zafiro",
+                                    "Stats.Movimiento.VelocidadX",
+                                    "=",
                                     "0"
                                   ]
                                 }
@@ -238143,142 +237198,10 @@
                                     "value": "SetNumberObjectVariable"
                                   },
                                   "parameters": [
-                                    "EnemigoDorado",
-                                    "Comportamientos.ContadorAccion",
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Lado",
                                     "=",
-                                    "0"
-                                  ]
-                                }
-                              ],
-                              "events": [
-                                {
-                                  "type": "BuiltinCommonInstructions::Standard",
-                                  "conditions": [
-                                    {
-                                      "type": {
-                                        "value": "StringObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Comportamientos.Estado",
-                                        "=",
-                                        "\"Dorado\""
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "NumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.Monedas",
-                                        "<",
-                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxMonedas"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "BuiltinCommonInstructions::CompareNumbers"
-                                      },
-                                      "parameters": [
-                                        "Temporal.Partida.Tiempo.Reloj - EnemigoDorado.Dorado.UltimoGolpe",
-                                        ">=",
-                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloGolpe"
-                                      ]
-                                    }
-                                  ],
-                                  "actions": [
-                                    {
-                                      "type": {
-                                        "value": "SetNumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.UltimoGolpe",
-                                        "=",
-                                        "Temporal.Partida.Tiempo.Reloj"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "PlaySound"
-                                      },
-                                      "parameters": [
-                                        "",
-                                        "Coins_8.aac",
-                                        "no",
-                                        "Perfil.Audio.SFX * 0.55",
-                                        "RandomFloatInRange(0.95, 1.1)"
-                                      ]
-                                    }
-                                  ],
-                                  "events": [
-                                    {
-                                      "type": "BuiltinCommonInstructions::Repeat",
-                                      "repeatExpression": "RandomInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MonedasMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MonedasMax)",
-                                      "conditions": [],
-                                      "actions": [
-                                        {
-                                          "type": {
-                                            "value": "Create"
-                                          },
-                                          "parameters": [
-                                            "",
-                                            "Moneda",
-                                            "EnemigoDorado.CenterX()",
-                                            "EnemigoDorado.CenterY()",
-                                            ""
-                                          ]
-                                        },
-                                        {
-                                          "type": {
-                                            "value": "SetZOrder"
-                                          },
-                                          "parameters": [
-                                            "Moneda",
-                                            "=",
-                                            "ConfigGame.Combate.Capas.Colectables"
-                                          ]
-                                        },
-                                        {
-                                          "type": {
-                                            "value": "SetStringObjectVariable"
-                                          },
-                                          "parameters": [
-                                            "Moneda",
-                                            "Colectable.Tipo",
-                                            "=",
-                                            "\"Moneda\""
-                                          ]
-                                        },
-                                        {
-                                          "type": {
-                                            "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                                          },
-                                          "parameters": [
-                                            "Moneda",
-                                            "Tween",
-                                            "\"Explosion\"",
-                                            "EnemigoDorado.CenterX() + RandomFloatInRange(-ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion)",
-                                            "EnemigoDorado.CenterY() + RandomFloatInRange(-ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion)",
-                                            "\"easeOutCubic\"",
-                                            "0.4",
-                                            ""
-                                          ]
-                                        },
-                                        {
-                                          "type": {
-                                            "value": "SetNumberObjectVariable"
-                                          },
-                                          "parameters": [
-                                            "EnemigoDorado",
-                                            "Dorado.Monedas",
-                                            "+",
-                                            "1"
-                                          ]
-                                        }
-                                      ]
-                                    }
+                                    "sign(ConfigGame.AudioCamara.Camara.Encuadre.CentroX - Hexaptero_Zafiro.X())"
                                   ]
                                 }
                               ]
@@ -238288,52 +237211,249 @@
                               "conditions": [
                                 {
                                   "type": {
-                                    "value": "StringObjectVariable"
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
                                   },
                                   "parameters": [
-                                    "EnemigoDorado",
-                                    "Comportamientos.Estado",
+                                    "RandomInRange(1, 100)",
+                                    "<=",
+                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ProbPicado"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Pica",
                                     "=",
-                                    "\"Dorado\""
+                                    "1"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.Movimiento.VelocidadBase",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.Movimiento.VelocidadBase",
+                                    "=",
+                                    "RandomFloatInRange(Hexaptero_Zafiro.Stats.Movimiento.VelocidadMin, Hexaptero_Zafiro.Stats.Movimiento.VelocidadMax)"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Bajando\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Stats.IA.Factor",
+                                "=",
+                                "Hexaptero_Zafiro.Stats.IA.Lado * Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigVel * 1.57 * sin(3.1416 * Hexaptero_Zafiro.Stats.IA.Timer / Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo)"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.Movimiento.VelocidadX",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetXY"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "+",
+                                    "Hexaptero_Zafiro.Stats.IA.Factor * Temporal.Combate.Tiempo.Delta",
+                                    "+",
+                                    "Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
                                   ]
                                 },
                                 {
                                   "type": {
-                                    "value": "BuiltinCommonInstructions::Or"
+                                    "value": "SetAngle"
                                   },
-                                  "parameters": [],
-                                  "subInstructions": [
-                                    {
-                                      "type": {
-                                        "value": "NumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.Monedas",
-                                        ">=",
-                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxMonedas"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "BuiltinCommonInstructions::CompareNumbers"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado.Dorado.T",
-                                        ">=",
-                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Duracion"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "NumberVariable"
-                                      },
-                                      "parameters": [
-                                        "Temporal.Generador.Estado.EstadoFase",
-                                        "!=",
-                                        "0"
-                                      ]
-                                    }
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "=",
+                                    "ToDeg(atan2(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase, Hexaptero_Zafiro.Stats.IA.Factor)) - 90"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Else",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetXY"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "+",
+                                    "Hexaptero_Zafiro.Stats.Movimiento.VelocidadX * Temporal.Combate.Tiempo.Delta",
+                                    "+",
+                                    "(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase + Hexaptero_Zafiro.Stats.IA.Factor) * Temporal.Combate.Tiempo.Delta"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetAngle"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "=",
+                                    "ToDeg(atan2(Hexaptero_Zafiro.Stats.Movimiento.VelocidadBase + Hexaptero_Zafiro.Stats.IA.Factor, Hexaptero_Zafiro.Stats.Movimiento.VelocidadX)) - 90"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.Stats.IA.Timer",
+                                    ">=",
+                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Timer",
+                                    "-",
+                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.ZigTiempo"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Lado",
+                                    "*",
+                                    "-1"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Pica",
+                                    "=",
+                                    "1"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PosY"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    ">=",
+                                    "Hexaptero_Zafiro.Comportamientos.ObjetivoY"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Jugador_Hitbox.PointY(\"Center\") - Hexaptero_Zafiro.Y()",
+                                    ">",
+                                    "180"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PosX"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    ">",
+                                    "40"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PosX"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "<",
+                                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho - 40"
                                   ]
                                 }
                               ],
@@ -238343,76 +237463,257 @@
                                     "value": "SetStringObjectVariable"
                                   },
                                   "parameters": [
-                                    "EnemigoDorado",
+                                    "Hexaptero_Zafiro",
                                     "Comportamientos.Estado",
                                     "=",
-                                    "\"Huyendo\""
+                                    "\"Pausa\""
                                   ]
                                 },
                                 {
                                   "type": {
-                                    "value": "StopSoundCanal"
+                                    "value": "SetNumberObjectVariable"
                                   },
                                   "parameters": [
-                                    "",
-                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo"
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Timer",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Comportamientos.Animaciones.Anim",
+                                    "=",
+                                    "\"Aviso\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Comportamientos.Animaciones.AnimSiguiente",
+                                    "=",
+                                    "\"\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Pica",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "Flash::FlashEffect::Flash"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "FlashEffect",
+                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.TiempoPausa",
+                                    "\"DañoFeel\"",
+                                    ""
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Pausa\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetAngle"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "=",
+                                "lerpAngle(Hexaptero_Zafiro.Angle(), AngleBetweenPositions(Hexaptero_Zafiro.X(), Hexaptero_Zafiro.Y(), Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\")) - 90, min(1, 10 * Temporal.Combate.Tiempo.Delta))"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro.Stats.IA.Timer",
+                                    ">=",
+                                    "Hexaptero_Zafiro.Stats.ComportamientoEspecial.TiempoPausa"
                                   ]
                                 }
                               ],
-                              "events": [
+                              "actions": [
                                 {
-                                  "type": "BuiltinCommonInstructions::Comment",
-                                  "color": {
-                                    "b": 109,
-                                    "g": 230,
-                                    "r": 255,
-                                    "textB": 0,
-                                    "textG": 0,
-                                    "textR": 0
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
                                   },
-                                  "comment": "Bestiario: el dorado no muere; cuenta cuando huye despues de haber recibido golpes."
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.AnguloBase",
+                                    "=",
+                                    "AngleBetweenPositions(Hexaptero_Zafiro.X(), Hexaptero_Zafiro.Y(), Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\"))"
+                                  ]
                                 },
                                 {
-                                  "type": "BuiltinCommonInstructions::Standard",
-                                  "conditions": [
-                                    {
-                                      "type": {
-                                        "value": "NumberObjectVariable"
-                                      },
-                                      "parameters": [
-                                        "EnemigoDorado",
-                                        "Dorado.Monedas",
-                                        ">",
-                                        "0"
-                                      ]
-                                    }
-                                  ],
-                                  "actions": [
-                                    {
-                                      "type": {
-                                        "value": "SetNumberVariable"
-                                      },
-                                      "parameters": [
-                                        "Perfil.Progreso.Bestiario.EnemigoDorado",
-                                        "+",
-                                        "1"
-                                      ]
-                                    },
-                                    {
-                                      "type": {
-                                        "value": "SetNumberVariable"
-                                      },
-                                      "parameters": [
-                                        "Guardado.Pendiente",
-                                        "=",
-                                        "1"
-                                      ]
-                                    }
+                                  "type": {
+                                    "value": "SetAngle"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "=",
+                                    "Hexaptero_Zafiro.Stats.IA.AnguloBase - 90"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Comportamientos.Estado",
+                                    "=",
+                                    "\"Picado\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Stats.IA.Timer",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Comportamientos.Animaciones.Anim",
+                                    "=",
+                                    "\"Picado\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "Comportamientos.Animaciones.AnimSiguiente",
+                                    "=",
+                                    "\"\""
                                   ]
                                 }
                               ]
                             }
                           ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Picado\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetXY"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                "+",
+                                "cos(ToRad(Hexaptero_Zafiro.Stats.IA.AnguloBase)) * Hexaptero_Zafiro.Stats.ComportamientoEspecial.VelPicado * Temporal.Combate.Tiempo.Delta",
+                                "+",
+                                "sin(ToRad(Hexaptero_Zafiro.Stats.IA.AnguloBase)) * Hexaptero_Zafiro.Stats.ComportamientoEspecial.VelPicado * Temporal.Combate.Tiempo.Delta"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::Or"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "PosX"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    "<",
+                                    "-200"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "PosX"
+                                  },
+                                  "parameters": [
+                                    "Hexaptero_Zafiro",
+                                    ">",
+                                    "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 200"
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "Delete"
+                              },
+                              "parameters": [
+                                "Hexaptero_Zafiro",
+                                ""
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -238420,169 +237721,17 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 110,
-                  "colorG": 190,
-                  "colorR": 120,
+                  "colorB": 42,
+                  "colorG": 87,
+                  "colorR": 139,
                   "creationTime": 0,
-                  "disabled": true,
                   "folded": true,
-                  "name": "Enemigo_Plantilla IA (plantilla, deshabilitado)",
-                  "source": "",
-                  "type": "BuiltinCommonInstructions::Group",
-                  "events": [
-                    {
-                      "folded": true,
-                      "type": "BuiltinCommonInstructions::ForEach",
-                      "object": "Enemigo_Plantilla",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "StringObjectVariable"
-                          },
-                          "parameters": [
-                            "Enemigo_Plantilla",
-                            "Comportamientos.TipoIA",
-                            "=",
-                            "\"Plantilla\""
-                          ]
-                        }
-                      ],
-                      "actions": [],
-                      "events": [
-                        {
-                          "aiGeneratedEventId": "01M9C2W9ZGJM1YAAY486954SY8",
-                          "type": "BuiltinCommonInstructions::Comment",
-                          "color": {
-                            "b": 109,
-                            "g": 230,
-                            "r": 255,
-                            "textB": 0,
-                            "textG": 0,
-                            "textR": 0
-                          },
-                          "comment": "Plantilla: Entrando > Activo; los sistemas comunes corren sobre Grp_Enemigos al convertirlo en enemigo real."
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Entrando\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetY"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "+",
-                                "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Entrando\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::CompareNumbers"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla.Y()",
-                                ">=",
-                                "Enemigo_Plantilla.Comportamientos.ObjetivoY"
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetStringObjectVariable"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Activo\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "Stats.IA.Timer",
-                                "=",
-                                "0"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "StringObjectVariable"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "Comportamientos.Estado",
-                                "=",
-                                "\"Activo\""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetY"
-                              },
-                              "parameters": [
-                                "Enemigo_Plantilla",
-                                "+",
-                                "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ],
-                  "parameters": []
-                },
-                {
-                  "colorB": 228,
-                  "colorG": 176,
-                  "colorR": 74,
-                  "creationTime": 0,
                   "name": "Semillero_Blindado IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
                   "events": [
                     {
+                      "folded": true,
                       "type": "BuiltinCommonInstructions::ForEach",
                       "object": "Semillero_Blindado",
                       "conditions": [
@@ -239237,10 +238386,11 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 228,
-                  "colorG": 176,
-                  "colorR": 74,
+                  "colorB": 254,
+                  "colorG": 19,
+                  "colorR": 144,
                   "creationTime": 0,
+                  "folded": true,
                   "name": "Hongo_Mortero IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
@@ -239917,10 +239067,11 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 228,
-                  "colorG": 176,
-                  "colorR": 74,
+                  "colorB": 254,
+                  "colorG": 19,
+                  "colorR": 144,
                   "creationTime": 0,
+                  "folded": true,
                   "name": "Enredadera_Acechante IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
@@ -240954,10 +240105,11 @@
                   "parameters": []
                 },
                 {
-                  "colorB": 228,
-                  "colorG": 176,
-                  "colorR": 74,
+                  "colorB": 224,
+                  "colorG": 16,
+                  "colorR": 189,
                   "creationTime": 0,
+                  "folded": true,
                   "name": "Polilla_Espora IA Completa",
                   "source": "",
                   "type": "BuiltinCommonInstructions::Group",
@@ -241633,6 +240785,863 @@
                     }
                   ],
                   "parameters": []
+                },
+                {
+                  "colorB": 24,
+                  "colorG": 197,
+                  "colorR": 211,
+                  "creationTime": 0,
+                  "folded": true,
+                  "name": "Enemigo dorado",
+                  "source": "",
+                  "type": "BuiltinCommonInstructions::Group",
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Enemigo dorado (objeto EnemigoDorado, TipoIA \"Dorado\", datos en Enemigos.DB.EnemigoDorado y su subestructura Dorado). Raro, cualquier tier, nunca con jefe, 1 vivo y MaxPorPartida. No pierde vida (Combate_Dano cuenta los golpes en ContadorAccion); cada golpe (como mucho uno cada IntervaloGolpe) suelta MonedasMin-MonedasMax monedas en explosion hasta MaxMonedas. Tras Duracion, sin monedas o con jefe, huye hacia arriba y se borra fuera de pantalla."
+                    },
+                    {
+                      "folded": true,
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Dorado.Proximo",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Dorado.Proximo",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMax)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Habilitado",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj",
+                                ">=",
+                                "Temporal.Combate.Dorado.Proximo"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Estado.EstadoFase",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "inverted": true,
+                                "value": "VariableChildExists2"
+                              },
+                              "parameters": [
+                                "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual]",
+                                "\"Guiado\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Dorado.Proximo",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj + RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloMax)"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "folded": true,
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "RandomFloatInRange(0, 1)",
+                                    "<=",
+                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Probabilidad"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Dorado.Generados",
+                                    "<",
+                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxPorPartida"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Count(EnemigoDorado)",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Create"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "EnemigoDorado",
+                                    "RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.XMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.XMax)",
+                                    "ConfigGame.Combate.Zona.Superior.SpawnY",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Dorado.Generados",
+                                    "+",
+                                    "1"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Link",
+                                  "include": {
+                                    "includeConfig": 0
+                                  },
+                                  "target": "Combate_EnemigosInit"
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.BaseX",
+                                        "=",
+                                        "EnemigoDorado.X()"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.DestinoY",
+                                        "=",
+                                        "RandomFloatInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.DestinoYMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.DestinoYMax)"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PlaySound"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "sfx_elite.wav",
+                                        "no",
+                                        "Perfil.Audio.SFX * 0.7",
+                                        "1.25"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Brillos: suenan en su canal (Dorado.CanalBrillo) solo mientras uno esta en estado Dorado; al huir se corta el canal (5.2.5.5)."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "EnemigoDorado",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Dorado\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Count(EnemigoDorado)",
+                                ">",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Temporal.Combate.Dorado.UltimoBrillo",
+                                ">=",
+                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloBrillo"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Dorado.UltimoBrillo",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "PlaySoundCanal"
+                              },
+                              "parameters": [
+                                "",
+                                "sfx_dorado_brillo.wav",
+                                "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo",
+                                "no",
+                                "Perfil.Audio.SFX * ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.VolumenBrillo",
+                                "RandomFloatInRange(0.95, 1.05)"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "type": "BuiltinCommonInstructions::ForEach",
+                          "object": "EnemigoDorado",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "EnemigoDorado",
+                                "Stats.IA.Muriendo",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "EnemigoDorado",
+                                "Dorado.T",
+                                "+",
+                                "Temporal.Combate.Tiempo.Delta"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.Estado",
+                                    "=",
+                                    "\"Dorado\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetX"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "=",
+                                    "EnemigoDorado.Dorado.BaseX + ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.AmplitudX * sin(EnemigoDorado.Dorado.T * 1.3)"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetY"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "+",
+                                    "(EnemigoDorado.Dorado.DestinoY - EnemigoDorado.Y()) * min(1, 2 * Temporal.Combate.Tiempo.Delta)"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.Estado",
+                                    "=",
+                                    "\"Huyendo\""
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetY"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "-",
+                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.VelocidadHuida * Temporal.Combate.Tiempo.Delta"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "Golpe: explosion de monedas (limitada por IntervaloGolpe y MaxMonedas)."
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "NumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.ContadorAccion",
+                                    ">",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetNumberObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.ContadorAccion",
+                                    "=",
+                                    "0"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Comportamientos.Estado",
+                                        "=",
+                                        "\"Dorado\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.Monedas",
+                                        "<",
+                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxMonedas"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Partida.Tiempo.Reloj - EnemigoDorado.Dorado.UltimoGolpe",
+                                        ">=",
+                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.IntervaloGolpe"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.UltimoGolpe",
+                                        "=",
+                                        "Temporal.Partida.Tiempo.Reloj"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "PlaySound"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "Coins_8.aac",
+                                        "no",
+                                        "Perfil.Audio.SFX * 0.55",
+                                        "RandomFloatInRange(0.95, 1.1)"
+                                      ]
+                                    }
+                                  ],
+                                  "events": [
+                                    {
+                                      "type": "BuiltinCommonInstructions::Repeat",
+                                      "repeatExpression": "RandomInRange(ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MonedasMin, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MonedasMax)",
+                                      "conditions": [],
+                                      "actions": [
+                                        {
+                                          "type": {
+                                            "value": "Create"
+                                          },
+                                          "parameters": [
+                                            "",
+                                            "Moneda",
+                                            "EnemigoDorado.CenterX()",
+                                            "EnemigoDorado.CenterY()",
+                                            ""
+                                          ]
+                                        },
+                                        {
+                                          "type": {
+                                            "value": "SetZOrder"
+                                          },
+                                          "parameters": [
+                                            "Moneda",
+                                            "=",
+                                            "ConfigGame.Combate.Capas.Colectables"
+                                          ]
+                                        },
+                                        {
+                                          "type": {
+                                            "value": "SetStringObjectVariable"
+                                          },
+                                          "parameters": [
+                                            "Moneda",
+                                            "Colectable.Tipo",
+                                            "=",
+                                            "\"Moneda\""
+                                          ]
+                                        },
+                                        {
+                                          "type": {
+                                            "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                                          },
+                                          "parameters": [
+                                            "Moneda",
+                                            "Tween",
+                                            "\"Explosion\"",
+                                            "EnemigoDorado.CenterX() + RandomFloatInRange(-ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion)",
+                                            "EnemigoDorado.CenterY() + RandomFloatInRange(-ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion, ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Dispersion)",
+                                            "\"easeOutCubic\"",
+                                            "0.4",
+                                            ""
+                                          ]
+                                        },
+                                        {
+                                          "type": {
+                                            "value": "SetNumberObjectVariable"
+                                          },
+                                          "parameters": [
+                                            "EnemigoDorado",
+                                            "Dorado.Monedas",
+                                            "+",
+                                            "1"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "StringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.Estado",
+                                    "=",
+                                    "\"Dorado\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::Or"
+                                  },
+                                  "parameters": [],
+                                  "subInstructions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.Monedas",
+                                        ">=",
+                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.MaxMonedas"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado.Dorado.T",
+                                        ">=",
+                                        "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.Duracion"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "NumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Generador.Estado.EstadoFase",
+                                        "!=",
+                                        "0"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetStringObjectVariable"
+                                  },
+                                  "parameters": [
+                                    "EnemigoDorado",
+                                    "Comportamientos.Estado",
+                                    "=",
+                                    "\"Huyendo\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "StopSoundCanal"
+                                  },
+                                  "parameters": [
+                                    "",
+                                    "ConfigGame.Combate.Enemigos.DB.EnemigoDorado.Dorado.CanalBrillo"
+                                  ]
+                                }
+                              ],
+                              "events": [
+                                {
+                                  "type": "BuiltinCommonInstructions::Comment",
+                                  "color": {
+                                    "b": 109,
+                                    "g": 230,
+                                    "r": 255,
+                                    "textB": 0,
+                                    "textG": 0,
+                                    "textR": 0
+                                  },
+                                  "comment": "Bestiario: el dorado no muere; cuenta cuando huye despues de haber recibido golpes."
+                                },
+                                {
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "NumberObjectVariable"
+                                      },
+                                      "parameters": [
+                                        "EnemigoDorado",
+                                        "Dorado.Monedas",
+                                        ">",
+                                        "0"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Perfil.Progreso.Bestiario.EnemigoDorado",
+                                        "+",
+                                        "1"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Guardado.Pendiente",
+                                        "=",
+                                        "1"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "parameters": []
+                },
+                {
+                  "colorB": 110,
+                  "colorG": 190,
+                  "colorR": 120,
+                  "creationTime": 0,
+                  "disabled": true,
+                  "folded": true,
+                  "name": "Enemigo_Plantilla IA (plantilla, deshabilitado)",
+                  "source": "",
+                  "type": "BuiltinCommonInstructions::Group",
+                  "events": [
+                    {
+                      "folded": true,
+                      "type": "BuiltinCommonInstructions::ForEach",
+                      "object": "Enemigo_Plantilla",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringObjectVariable"
+                          },
+                          "parameters": [
+                            "Enemigo_Plantilla",
+                            "Comportamientos.TipoIA",
+                            "=",
+                            "\"Plantilla\""
+                          ]
+                        }
+                      ],
+                      "actions": [],
+                      "events": [
+                        {
+                          "aiGeneratedEventId": "01M9C2W9ZGJM1YAAY486954SY8",
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Plantilla: Entrando > Activo; los sistemas comunes corren sobre Grp_Enemigos al convertirlo en enemigo real."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Entrando\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetY"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "+",
+                                "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Entrando\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla.Y()",
+                                ">=",
+                                "Enemigo_Plantilla.Comportamientos.ObjetivoY"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Activo\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "Stats.IA.Timer",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringObjectVariable"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "Comportamientos.Estado",
+                                "=",
+                                "\"Activo\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetY"
+                              },
+                              "parameters": [
+                                "Enemigo_Plantilla",
+                                "+",
+                                "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "parameters": []
                 }
               ]
             }
@@ -241778,6 +241787,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "4) Fin del ataque al morir el jefe",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -241843,6 +241853,7 @@
               ]
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "Grp_Enemigos",
               "conditions": [
@@ -254384,6 +254395,7 @@
                       "colorG": 176,
                       "colorR": 74,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "Fases por datos (Bosses.Fases[TipoIA].F1..F3)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -254401,6 +254413,7 @@
                           "comment": "Jefe con entrada en Bosses.Fases: sufijo de animacion por fase, nucleo cerrado (solo recibe dano en Descanso; anade _Abierto) y ataques alternos por Clase. Anim: Idle / Ataque / Invocacion + sufijo."
                         },
                         {
+                          "folded": true,
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
                             {
@@ -265553,6 +265566,7 @@
                       "colorG": 74,
                       "colorR": 74,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "Orbita (proyectiles que giran alrededor del jefe y salen volando)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -266007,6 +266021,7 @@
                       "colorG": 74,
                       "colorR": 74,
                       "creationTime": 0,
+                      "folded": true,
                       "name": "Eco (segundo ataque a la vez, Stats.Ataques[id].Eco)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
@@ -272809,6 +272824,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "7) Oscurecer escenario (Stats.Ataques[id].Oscurecer = 1)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -272888,6 +272904,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "8) Portales de invocacion",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -272905,6 +272922,7 @@
               "comment": "Semilla sale del jefe, abre portal en el borde por donde entrara la formacion y se cierra solo. Config: ConfigGame.Combate.Bosses.PortalInvocacion."
             },
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
               "object": "PortalInvocacion",
               "conditions": [
@@ -272952,6 +272970,7 @@
               ],
               "events": [
                 {
+                  "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
@@ -355249,6 +355268,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Fondos vivos",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -355270,6 +355290,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "1) Crear y borrar capas al cambiar de menu",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -355483,6 +355504,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "2) Toque: tiembla, suena y hace su gesto",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -355746,6 +355768,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "3) Movimiento, brillo y gestos",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
