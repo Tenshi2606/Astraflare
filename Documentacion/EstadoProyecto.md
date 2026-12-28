@@ -633,3 +633,8 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - **Bug potencial, el Arbol no entra tras Flora:** causa SIN demostrar. Hipotesis: la entrada espera a que no haya enemigos, balas ni colectables, y Semillero, Hongo y Enredadera tardan mucho en irse o no se les puede danar. Se anade un tope de espera de 6 s. Para confirmarlo: jugar `BosqueNoche` hasta 800 m; si vuelve a fallar, anotar que queda en pantalla.
 - Polillas: orbita con distancia minima y velocidad limitada; solo se lanzan tras el aviso. Hongo: esporas entre X 170-550 e Y 450-950.
 - Objetos de Game en carpetas por nivel. Guardado sin cambios.
+
+## 2026-12-28 (r63) - Arbol Guardian: congelacion al entrar (BUG ABIERTO)
+- Sintoma (Tenshi, con r62): al llegar al Arbol la pantalla tiembla sin parar, el jugador no se mueve y el jefe no aparece. El tope de 6 s de r62 no era la causa.
+- Indicio (archivo del motor en la vista previa): `startGameLoop` pide el fotograma siguiente antes de ejecutar los eventos, asi que un error de ejecucion repetiria cada fotograma la primera parte y saltaria el resto. Encaja con el sintoma, SIN demostrar: falta el mensaje de error.
+- Diagnostico temporal: grupo `Depuracion: error en pantalla` (escena Game, primer grupo; solo vista previa). Quitarlo al cerrar el bug.
