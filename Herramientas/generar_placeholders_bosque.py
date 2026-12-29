@@ -215,7 +215,7 @@ def espora(t, c, cl):
     im, d = lienzo(16, 16); r = 2.4 + .6 * math.sin(t * 1.57)
     elipse(d, 7.5, 7.5, r + 3, r + 3, con_alfa(c, 60)); elipse(d, 7.5, 7.5, r + 1, r + 1, con_alfa(c, 150)); elipse(d, 7.5, 7.5, r - .6, r - .6, cl); return im
 def generar_eclipse():
-    V = 'Hexaptero_Vengativo'; seno = lambda i, n, a: a * math.sin(i * 6.2832 / n)
+    V = 'Hexaptero_Primigenio'; seno = lambda i, n, a: a * math.sin(i * 6.2832 / n)
     for f, suf in ((1, ''), (2, '_F2'), (3, '_F3')):
         b = .25 + .15 * f
         g = lambda n, fr: guardar(V, n + suf, fr, 3)
@@ -238,7 +238,7 @@ def generar_eclipse():
     dia = Image.open(os.path.join(RAIZ, 'assets', 'sprites', 'VistaPreviaNivel', 'VistaPreviaNivel_Bosque_01.png')).convert('RGBA')  # misma vista del bosque con la luz de noche
     r, v, a, op = dia.split(); guardar('VistaPreviaNivel', 'BosqueNoche', [Image.merge('RGBA', (r.point(lambda x: x * .38), v.point(lambda x: x * .48), a.point(lambda x: x * .74), op))])
 
-# ---------------------------------------------------------------- Matriarca de la Naturaleza (objeto Flora): 96x96 sin ampliar, el tamano lo da Visual.Escala
+# ---------------------------------------------------------------- Matriarca de la Naturaleza (objeto Matriarca_Naturaleza): 96x96 sin ampliar, el tamano lo da Visual.Escala
 #             petalo exterior           borde                 petalo medio          borde                 espina                halo del nucleo       nucleo   brillo
 MATRIARCA = {1: (MORA, (178, 62, 186, 255), ROSA, ROSAC, None, NAVY, AMBAR, AMBARC),
              2: ((150, 26, 96, 255), (255, 96, 150, 255), (244, 84, 120, 255), (255, 200, 180, 255), VERDE, TEAL, VERDE, VERDEC),
@@ -304,7 +304,7 @@ def girasol(k):
     for i in range(12): petalo(d, 21.5, 21.5, i * 30 + k * 15, 19, 8, AMBAR, AMBARC)
     elipse(d, 21.5, 21.5, 8, 8, MARRON); elipse(d, 21.5, 21.5, 4 + k, 4 + k, FURIA); return contorno(im)
 def generar_matriarca():
-    F, Q, sen = 'Flora', 'ProyectilesEnemigos', lambda i, n: math.sin(i * math.tau / n)
+    F, Q, sen = 'Matriarca_Naturaleza', 'ProyectilesEnemigos', lambda i, n: math.sin(i * math.tau / n)
     for f, suf in ((1, ''), (2, '_F2'), (3, '_F3')):
         g, e = lambda n, fr: guardar(F, n + suf, fr), .06 * f
         g('Idle', [matriarca(f, .9 + e + .08 * sen(i, 4), 0, .1 * f, i / 4) for i in range(4)])
@@ -342,12 +342,12 @@ def generar():
     guardar(P, 'Ataque', [polilla(-22, 1), polilla(-14, 1)]); guardar(P, 'Dead', muerte(polilla(10), 5, VERDEC))
     Z = 'Hexaptero_Zafiro'
     guardar(Z, 'Aviso', zafiro_luz(.55)); guardar(Z, 'Picado', zafiro_luz(1))
-    A = 'ArbolGuardian'
+    A = 'Corazon_Bosque'
     for suf, f, ab in (('', 1, 0), ('_F2', 2, 1), ('_F3', 3, 0), ('_F3_Abierto', 3, 1)):
         guardar(A, 'Idle' + suf, [arbol(f, ab, 0, i / 4) for i in range(4)], 3); guardar(A, 'Ataque' + suf, [arbol(f, ab, 1, 0), arbol(f, ab, 2, .25)], 3); guardar(A, 'Invocacion' + suf, [arbol(f, ab, 0, i / 3, 1) for i in range(3)], 3)
     guardar(A, 'Dead', muerte(arbol(3, 1), 10, (240, 200, 255, 255)), 3)
     guardar('PiezaBoss', 'RamaGuardian', [rama()], 3)
-    guardar('IconoBossMarcador', 'ArbolGuardian', [arbol().resize((35, 35), Image.NEAREST)])
+    guardar('IconoBossMarcador', 'Corazon_Bosque', [arbol().resize((35, 35), Image.NEAREST)])
     Q = 'ProyectilesEnemigos'
     guardar(Q, 'Espora', [contorno(disco(32, 7 + i, [(1, TEAL), (.75, VERDE), (.4, VERDEC)], 6, i)) for i in range(2)])
     guardar(Q, 'EsporaMortero', [contorno(disco(48, 14 + i, [(1, MORA), (.8, (158, 52, 168, 255)), (.45, VERDEC if i else VERDE)], 8, i * .4)) for i in range(2)])

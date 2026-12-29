@@ -52,7 +52,7 @@ def simular(pasos, escala, jug, jefe=(360, 290), espejo=1):
         t += DT
     return None, libre
 errores = []
-ef = val(next(v for v in O['Flora']['variables'] if v['name'] == 'Stats'))['Ataques']['EscalaFase']
+ef = val(next(v for v in O['Matriarca_Naturaleza']['variables'] if v['name'] == 'Stats'))['Ataques']['EscalaFase']
 for pool, fases in GU['Pools'].items():
     for i, f in enumerate(('F1', 'F2', 'F3')):
         for g in fases.get(f, []):

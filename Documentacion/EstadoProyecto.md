@@ -667,3 +667,14 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **FPS:** abajo a la derecha, ya no tapa la versión.
 - Validación estática: validadores del repositorio y `probar_guiones.py` (26 guiones con salida, jugador al 56 % de su velocidad máxima; no incluye abanicos, órbitas ni enemigos a la vez).
 - **Pendiente en juego:** vida (9000 / 14000 / 24000), daño, duración del combate, lectura de avisos, transiciones y las tres derrotas. Arte provisional.
+
+## 2026-12-29 (r69) - Ajustes de combate, HUD y Códice (sin probar en juego)
+- **Espina al revés:** `ProyectilesEnemigos_Espina_01.png` apuntaba arriba y el código gira los proyectiles suponiendo que apuntan abajo. Imagen volteada y origen movido a la punta; afecta también a las espinas del Brote.
+- **Nombre del jefe sobre la barra:** a 60 px "Matriarca de la Naturaleza" medía 667 px en una caja de 560, pasaba a dos líneas y la primera tapaba la barra. Ahora 40 px, debajo de la barra.
+- **Enemigos antes del jefe:** ya no se borran los que están en pantalla. El jefe espera a que caigan.
+- **Salva Prismática y Dispersión Nuclear:** proyectiles intercambiados, también en sus fusiones (Aurora Prismática, Fisión en Cadena). El de Dispersión se desvanece durante todo el vuelo.
+- **Identificadores:** `Flora` -> `Matriarca_Naturaleza`, `ArbolGuardian` -> `Corazon_Bosque`, `Hexaptero_Vengativo` -> `Hexaptero_Primigenio` (objetos, datos, textos, imágenes). Las partidas viejas pierden el registro de esos tres jefes (decisión de Tenshi).
+- **Matriarca más agresiva:** pausa 1,2 -> 0,65 s, escala por fase 0,18 -> 0,28, disparo entre ataques, descansos más cortos y espaciados, ataques encadenados y proyectiles más rápidos.
+- **Códice:** visibles los 5 enemigos y 3 jefes del bosque nocturno. `Gravitator` y `Phantasma` siguen ocultos: solo salen en el nivel de prueba.
+- Sangrado no lo aplica ninguna mejora todavía; sus partículas están listas.
+- Adornos de Habilidades apoyados en la repisa.
