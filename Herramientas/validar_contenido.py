@@ -1,6 +1,6 @@
 """Un solo aviso de todo lo que se suele olvidar al anadir contenido. Uso (desde la raiz): python3 Herramientas/validar_contenido.py [proyecto.json]
 Ejecuta los demas validadores y revisa ademas: enlaces a eventos externos, archivos de recursos, animaciones y textos citados,
-operadores no validos, Variable() sobre variables globales, variables sin declarar y condiciones "O" que dejan una accion sin objeto.
+dialogos (tambien los de cooperativo), operadores no validos, Variable() sobre variables globales, variables sin declarar y condiciones "O" que dejan una accion sin objeto.
 Lo de datos (mejoras, enemigos, jefes, niveles) tambien sale en pantalla en la vista previa: evento externo Sistema_Contenido."""
 import json, os, re, subprocess, sys
 from contenido import cargar
@@ -72,6 +72,14 @@ idiomas = {l: t for l, t in textos.items() if l != 'Activo'}
 for k in sorted(set().union(*idiomas.values()) | set(citados)):
     faltan = [l for l, t in idiomas.items() if not t.get(k)]
     pide(not faltan or not (k in citados or len(faltan) < len(idiomas)), 'Texto', k, 'sin traducir en', faltan, 'usado en ' + citados[k] if k in citados else '')
+dia, animaciones = datos['Dialogos'], {a['name'] for a in objetos['DialogoIcono']['animations']}
+usados = {x for e in datos['Escenarios']['DB'].values() for x in [e.get('DialogoInicio')] + [b.get(k) for b in e.get('Bosses', []) for k in ('DialogoAntes', 'DialogoDespues')]} | {x.get('Coop') for x in dia['DB'].values()}
+for x in usados - {None, ''}: pide(x in dia['DB'], 'Dialogo que no existe en Datos.Dialogos.DB:', x)
+for x, e in dia['DB'].items():
+    for l in e['Lineas']:
+        pide(l['Personaje'] in dia['Personajes'], 'Dialogo', x, 'personaje que no existe:', l['Personaje'])
+        for i, t in idiomas.items(): pide(t.get(l['Texto']), 'Dialogo', x, 'texto', l['Texto'], 'sin traducir en', i)
+for x, e in dia['Personajes'].items(): pide(e['Anim'] in animaciones and e['Voz'] in dia['Voces'], 'Personaje de dialogo', x, 'con animacion o voz que no existe:', e['Anim'], e['Voz'])
 raiz = os.path.dirname(os.path.abspath(ruta)); recursos = {r['name'] for r in p['resources']['resources']}
 for r in p['resources']['resources']: pide(os.path.exists(os.path.join(raiz, r['file'])), 'Recurso', r['name'], 'sin archivo:', r['file'])
 for o in objetos.values():

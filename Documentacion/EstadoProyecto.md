@@ -789,3 +789,25 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 ### Visto y no tocado
 - En individual, `Efectos_Cinematicas` 1.6.7 coloca la nave de golpe en vez de deslizarla.
 - Sigue el aviso «textura sin nombre»: viene de objetos vacíos de extensiones y no afecta al juego.
+
+## 2026-12-29 (r78) — cooperativo más claro y memoria de imágenes (prueba en dos teléfonos pendiente)
+### Cooperativo (`Protocolo` 8: los dos teléfonos necesitan esta versión)
+- **Diálogos para los dos,** con 15 s por frase y espera hasta que ambos lean. Cuenta atrás común con las cartas: `Sistema_Limite`.
+- **El invitado sabe qué pasa:** ve entrada, muerte de jefe y fragmento con el mismo encuadre y HUD, y un aviso según la situación.
+- **Entrada:** llega un avatar, se divide en dos y hablan (`Bosque_Inicio_Coop`).
+- **Caído:** mejoras pequeñas y transparentes, sin efecto de curación, sin recoger ni atacar. Antes, esferas y hojas se volvían a crear y seguían atacando.
+- **Recolocación:** solo la nave que está donde va el jefe. En la victoria salen desde donde están. También en individual, donde antes la nave se movía de golpe.
+### Otras mejoras
+- **Corte breve al caer:** si el anfitrión caía mientras el compañero reconectaba, la partida acababa en derrota (reproducido con dos juegos conectados). Ahora queda caído y lo pueden rescatar.
+- **Nave invisible en cinemáticas:** un golpe justo antes dejaba la nave parpadeando toda la escena, y al compañero podía llegarle oculta (reproducido).
+- **Memoria de imágenes** en partida: 227 → 106 MB.
+- `validar_contenido.py` revisa los diálogos; `probar_red.js` prueba el diálogo común.
+### Comprobado
+- Exportado con GDevelop 5.7.290. Dos juegos conectados en navegador (red simulada): entrada, diálogo, límite de tiempo, dos jefes, caída y rescate de cada uno, fragmento con el anfitrión caído, corte y victoria.
+- Individual, Bosque con azar fijo y sin jefe: mismos resultados que r77. 254 medidas y 6 fotos de los objetos reducidos, y el Códice: idénticos.
+- **Falta:** dos teléfonos reales y medir la memoria en uno.
+### Mejoras propuestas (sin aplicar)
+1. Cargar jefes y fondos solo del nivel elegido: siguiente recorte grande de memoria.
+2. Icono propio para `JugadorDoble`.
+3. Diálogos cooperativos antes y después de cada jefe (solo datos: campo `Coop`).
+4. Quitar el menú de prueba de 10 toques antes de publicar.

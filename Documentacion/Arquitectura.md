@@ -273,6 +273,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Lógica:** `Sistema_Dialogos` (validar, abrir, mostrar línea, tocar, dibujar/cerrar) es común. Cada escena tiene su puente, que fija `Permiso` y congela el juego:
   - Game: `Efectos_Cinematicas` > Dialogo. Dentro de InicioPartida/BossEntrada se abre encima y para sus relojes; desde Jugando pide la cinemática `Dialogo`. Escala de tiempo 0 en `Sistema_EstadosGame` 1.5.
   - Menu: grupo 10.5. `MenuEstado = "Dialogo"` mientras se lee; el mapa sigue dibujado y vuelve al estado `MenuRetorno`.
+- **Diálogo solo para cooperativo (r78):** `DB.<Id>.Coop = "<OtroId>"`. En individual sale `<Id>`; jugando dos, `<OtroId>`. Sirve para cualquier gancho. La otra versión del avatar es el personaje `JugadorDoble` (animación propia en `DialogoIcono`, hoy con la misma imagen: basta cambiarla ahí). Primer caso: `Bosque_Inicio_Coop`. `validar_contenido.py` avisa si falta el diálogo, el personaje, la voz o un texto.
 - **Personaje nuevo:** PNG redondo de 192 px, animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
@@ -571,7 +572,7 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 - `ConfigGame.UI.SubidaNivel`: ColorBase → Seleccion.ColorBase, ColorSel → Seleccion.ColorSel, EscalaSeleccion → Seleccion.Escala, EscalaVecina → Vecinas.Escala, OpacidadVecina → Vecinas.Opacidad, Empuje → Vecinas.Empuje, EasingEmpuje → Vecinas.Easing, FlashDuracion → Flash.Duracion, FlashEfecto → Flash.Efecto.
 - `Temporal.Combate.Boss`: DanoPiezaTemp → Piezas.DanoTemp, EscudoVivo → Piezas.EscudoVivo, PiezasDestruidas → Piezas.Destruidas, ColaPiezasN → Piezas.ColaN, ColaPiezas → Piezas.Cola.
 - `Temporal.Combate.Boss.Invocar`: DestX → Destino.X, DestY → Destino.Y, OrigenX → Origen.X, OrigenY → Origen.Y.
-- `Temporal.Combate.Boss.Muerte.Pre`: JugadorY0 → Jugador.Y0, JugadorY1 → Jugador.Y1, ProgJ → Jugador.Prog.
+- `Temporal.Combate.Boss.Muerte.Pre`: JugadorY0, JugadorY1 y ProgJ ya no existen (r78, sustituidos por `Cinematicas.Zona`).
 - `Temporal.Combate.Feedback.Hitstop`: MejorNombre → Mejor.Nombre, MejorPrioridad → Mejor.Prioridad, NombreIter → Iter.Nombre, ValorIter → Iter.Valor, EscalaObjetivo → Escalas.Objetivo, EscalaVigente → Escalas.Vigente.
 - `Temporal.Combate.Feedback.Vignette`: Mejor → Mejor.Intensidad, MejorPreset → Mejor.Preset, NombreIter → Iter.Nombre, ValorIter → Iter.Valor.
 - `Temporal.Combate.Recompensas.Iman`: SpawnX → Spawn.X, SpawnY → Spawn.Y.
@@ -612,7 +613,7 @@ Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia 
 - **Lo que guarda el invitado (r74):** monedas y bajas del Códice (`Guardado.Conserva`: `Tipos` Enemigo y Jefe). Si se pierde el anfitrión, nada.
 - **Sala estable (r75):** que entre o salga alguien ya no cambia de página: solo cambian textos y el botón «Elegir constelación» (`SiRed` = "Lista"). Los textos se calculan en `Temporal.Red.Texto` y se escriben una vez; no volver a vaciar y rellenar un `TextoRed` en el mismo fotograma.
 - **Pausa (r75):** con `EsperaRed` la escala de tiempo es 0, salvo si se sigue la cinemática del otro (`Red.Camara` = 1). Los dibujos del compañero solo avanzan en los estados de `SE_MUEVE` del módulo y con la escala de la partida.
-- **Límite para elegir carta (r75):** `Jugador_HabilidadesMejoras` 4.1, datos en `ConfigGame.UI.SubidaNivel.Limite`. Cada teléfono cuenta lo suyo; no viaja nada. En solitario no hay límite.
+- **Límite para elegir carta (r75; común desde r78):** `Sistema_Limite`, ver "Límite de tiempo común". Cada teléfono cuenta lo suyo; no viaja nada. En solitario no hay límite.
 - **Entrada (r75):** `DB.InicioPartida.Entrada.Separacion` (105 px a cada lado; anfitrión a la izquierda).
 - **LAN (r75):** en la misma Wi-Fi los datos ya van directos entre teléfonos. Internet solo hace falta para emparejar (servidor de señalización de PeerJS): si cae después, la partida sigue, pero no se puede volver a entrar. Emparejar sin Internet exige que un teléfono haga de servidor de señalización con un plugin nativo; una página web no puede escuchar conexiones, y la app corre en `https://localhost`, desde donde el navegador bloquea `ws://` a otra IP. Ver `EstadoProyecto.md` r75.
 - **Desconexiones:** a los `Tiempos.Inestable` s sin noticias, el otro está ausente y tiene `Tiempos.Caida` s (40) para volver. Invitado ausente: el anfitrión sigue con daño normal, su nave queda quieta y apagada, sin apuntarle ni esperarlo. Anfitrión ausente: el invitado espera con cuenta atrás y, si no vuelve, regresa a la sala con el aviso. Si sale el invitado, la sala sigue abierta; si sale el anfitrión, se cierra.
@@ -642,7 +643,7 @@ Sirve para comprobar un cambio en el juego real antes de probarlo a mano.
 - No sustituye la prueba en un teléfono: no mide FPS reales ni juzga cómo se ve.
 
 ## Coste de añadir contenido (medido el 2026-12-29, r76)
-- **Memoria de texturas:** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
+- **Memoria de texturas (cifras de r76; actuales en "Memoria de imágenes"):** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
 - **Regla para un jefe nuevo:** dibujarlo pequeño y ampliarlo en el juego, como la Matriarca (96×96).
 - **Enlaces:** cada Link copia sus eventos en el código. Lo que se enlaza en muchos sitios va como función en `Sistema_ReferenciasJs` y el evento externo queda en una línea (r77: daño e inicio de enemigos; el código de `Game` bajó de 18,4 a 11,6 MB).
 
@@ -662,4 +663,22 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 
 ## Tiempo y posición compartidos en cooperativo (r77)
 - **Tiempo:** `Temporal.Combate.Tiempo.Lentitud` = el menor entre el efecto propio y el del compañero (`Temporal.Red.Companero.Lentitud`, mensaje `m.le`). Se calcula en `Game` 5.1.1. Todo lo que deba frenarse lee ese valor, no el efecto del jugador.
-- **Cinemáticas que recolocan:** el anfitrión publica la altura en `Temporal.Red.Fila`; `Red_Juego` 2.2 pone al anfitrión a la izquierda y al invitado a la derecha. Una cinemática nueva solo escribe `Fila`.
+- **Cinemáticas que recolocan (r78):** la cinemática escribe cada fotograma `Temporal.Partida.Cinematicas.Zona` {Y, X, Ancho}. `Efectos_Cinematicas` 3 baja solo la nave que esté dentro (por encima de `Y` y a menos de `Ancho` de `X`), en individual y en cada teléfono. La red lleva la zona al invitado. En la victoria cada nave sale desde donde está.
+
+## Límite de tiempo común (r78)
+`Sistema_Limite` (enlazado en `Game` tras `Sistema_Dialogos`) lleva la única cuenta atrás en pantalla.
+- **Quien lo necesita** escribe cada fotograma `Temporal.UI.Limite.Pide = "<Tipo>"` y `Clave` (si la clave cambia, el tiempo empieza de nuevo), y reacciona a `Agotado = 1`.
+- **Datos:** `Datos.UI.Limite` {Colores, Mostrar, Temblor, `Tipos.<Tipo>` {Segundos, Aviso, Urgente, X, Y, Z, Escala}}. Hoy: `Carta` (30 s) y `Dialogo` (15 s por frase, solo en cooperativo).
+
+## Cooperativo: diálogos, avisos, entrada y caídos (r78)
+- **Diálogo para los dos:** el anfitrión numera cada diálogo que abre y lo anuncia (`dg`); el invitado abre el mismo (`Dialogo.Forzar`, sin mirar si ya lo vio). Cada uno lee a su ritmo. Quien termina queda en `Dialogo.Abierto = 3` mientras `Dialogo.Espera = 1`. `UnaVez` se decide con el perfil del anfitrión.
+- **Qué hace el otro:** el mensaje lleva un código (`situacion` en el módulo) y `Datos.Red.Situaciones` {código: clave de texto} da el aviso. Una situación nueva: un código y un texto en cada idioma.
+- **Cinemáticas del anfitrión en el invitado:** `Temporal.Red.Cinematica` = su nombre. HUD y viñeta usan los datos de esa cinemática; el aviso baja a `Datos.Red.Aviso.YCinematica`.
+- **Entrada:** `Efectos_Cinematicas` 1.1 (a3), datos en `Cinematicas.DB.InicioPartida.Entrada.Division`. Cada teléfono anima su mitad; la otra es un doble en espejo (`entradaJuntos`) hasta que el compañero llega a su sitio. La cuenta atrás espera a los dos (`Red.EsperaInicio`). Quien vuelve a una partida empezada entra directo (`Red.Juntos = 0`).
+- **Caído:** `Temporal.Jugador.Presencia` {Escala, Radio, Opacidad} va de 1 a `Datos.Red.Caido` y vuelve. Una mejora que orbite al jugador debe multiplicarse por esos valores. Caído no ataca, no se cura, no recoge y no abre la mesa de cartas; el fragmento del jefe vuela hacia el compañero.
+- **Corte breve:** `Temporal.Red.Reconecta = 1` mientras se intenta recuperar al compañero; caer entonces ya no es derrota inmediata.
+
+## Memoria de imágenes (r78)
+- **Medido en navegador con el juego exportado, durante la partida:** 227 → 106 MB. En el menú, tras jugar: 227 → 187 MB.
+- `Menu Principal` suelta sus imágenes al salir (propiedad de la escena `resourcesUnloading`). `Game` no: se queda cargada para que reintentar sea inmediato.
+- `Hexaptero_Primigenio`, `Corazon_Bosque`, `EstelaJefe` y `Amb_Niebla` estaban ampliados 3 veces dentro del PNG. Ahora el PNG tiene su tamaño real y el objeto lleva "Preescala" (x3; `EstelaJefe` 1,2). **Al cambiar su arte, dibujar a 1/3 del tamaño anterior.** `generar_placeholders_bosque.py` aún los crea al tamaño antiguo.

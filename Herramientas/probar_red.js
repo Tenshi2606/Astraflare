@@ -118,6 +118,14 @@ async function guion(A, B, avanzar, cortar) {
   ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game" && B.s("Escenario.EscenarioSeleccionado") === "Bosque", "el invitado sigue al mismo nivel");
   B.abrir("Game"); await avanzar(1.5);
   ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "partida en marcha, dano a la mitad");
+  // Dialogo comun: el anfitrion lo abre, el invitado recibe el mismo y nadie sigue hasta que lo leen los dos
+  const D = "Temporal.UI.Dialogo.", dialogo = (X, a) => X.v(D + "Abierto").setNumber(a);
+  A.v(D + "Actual").setString("Bosque_Inicio_Coop"); dialogo(A, 1); await avanzar(0.5);
+  ok(B.s(D + "Solicitud") === "Bosque_Inicio_Coop" && B.n(D + "Forzar") === 1 && A.n(D + "Espera") === 1, "el dialogo del anfitrion llega al invitado");
+  B.v(D + "Actual").setString("Bosque_Inicio_Coop"); B.v(D + "Solicitud").setString(""); dialogo(B, 1); await avanzar(0.3);
+  dialogo(A, 3); await avanzar(1); ok(A.n(D + "Espera") === 1 && A.s("Temporal.Red.Aviso") === "Red_Espera_Dialogo", "quien termina antes espera y sabe por que");
+  dialogo(B, 3); await avanzar(0.5); ok(A.n(D + "Espera") === 0 && B.n(D + "Espera") === 0, "con los dos leidos, siguen"); dialogo(A, 0); dialogo(B, 0);
+  await avanzar(0.5); ok(B.s(D + "Solicitud") === "", "y no se repite");
   // Enemigo, dano y muerte
   const e = A.sc.createObject("Hexaptero_Esmeralda"); e.setPosition(300, 200); A.v("Comportamientos.DBAplicada", e).setNumber(1); A.v("Stats.Salud.VidaBase", e).setNumber(100); A.v("Stats.Salud.VidaMax", e).setNumber(100);
   await avanzar(1);
