@@ -410522,7 +410522,7 @@
                 "      pub(scene, \"Juntos\", S.juntos ? 1 : 0);",
                 "      dialogoComun(scene, enRed && !S.fin && !S.ausente);",
                 "      pub(scene, \"EsperaInicio\", enRed && S.juntos && !S.fin && !S.ausente && num(esc(scene), DIVISION + \"Activa\") === 0 && !(c && c.partida === S.partida && c.listo) ? 1 : 0);",
-                "      if (activo) { const yo = S.rol, el = yo === \"Anfitrion\" ? \"Invitado\" : \"Anfitrion\"; pub(scene, \"Color\", cfg.Jugadores[yo].Color); pub(scene, \"Companero.Color\", cfg.Jugadores[el].Color); pub(scene, \"Companero.X\", c.x); pub(scene, \"Companero.Y\", c.y); pub(scene, \"Companero.Vida\", c.vida); pub(scene, \"Companero.VidaMax\", c.vidaMax); }",
+                "      if (activo) { const yo = S.rol, el = yo === \"Anfitrion\" ? \"Invitado\" : \"Anfitrion\"; pub(scene, \"Color\", cfg.Jugadores[yo].Color); pub(scene, \"Companero.Color\", cfg.Jugadores[el].Color); const d = S.juntos && S.doble && !S.doble.fuera ? S.doble.obj : null; pub(scene, \"Companero.X\", d ? d.getCenterXInScene() : c.x); pub(scene, \"Companero.Y\", d ? d.getCenterYInScene() : c.y); pub(scene, \"Companero.Vida\", c.vida); pub(scene, \"Companero.VidaMax\", c.vidaMax); }",
                 "      pub(scene, \"Camara\", S.camara ? 1 : 0); // esperando con la cinematica del otro delante: las animaciones siguen",
                 "      if (enRed) aviso = S.caida ? (S.ausente ? \"Red_SocioAusente\" : \"Red_Inestable\") : falta ? (c && cfg.Situaciones[c.situacion]) || \"Red_Esperando\" : S.rol === \"Anfitrion\" ? S.mensaje : \"\";",
                 "      else if (S.mensaje && !S.cerrada) { S.tAviso = S.tAviso || ahora(); if (ahora() - S.tAviso > 4) { S.mensaje = \"\"; S.tAviso = 0; } }",
