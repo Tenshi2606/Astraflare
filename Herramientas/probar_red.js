@@ -25,10 +25,14 @@ function Banco(gdjs, proyecto) {
   class Vars {
     constructor(l) { this.m = new Map(l.map((d) => [d.name, new Var(d)])); }
     get(k) { if (!this.m.has(k)) this.m.set(k, new Var()); return this.m.get(k); }
+    has(k) { return this.m.has(k); }
   }
   let ids = 1;
   class Obj {
-    constructor(d, sc) { this.d = d; this.sc = sc; this.id = ids++; this.vars = new Vars(d.variables || []); Object.assign(this, { x: 0, y: 0, a: 0, sx: 1, sy: 1, o: 255, z: 0, c: "255;255;255", an: "Idle" }); this.cb = []; }
+    constructor(d, sc) { this.d = d; this.sc = sc; this.id = ids++; this.vars = new Vars(d.variables || []); Object.assign(this, { x: 0, y: 0, a: 0, sx: 1, sy: 1, o: 255, z: 0, c: "255;255;255", an: "Idle", capa: "", oculto: false }); this.cb = [];
+      // Un emisor de particulas no tiene escala, opacidad, color ni animacion
+      if (d.type === "ParticleSystem::ParticleEmitter") { for (const k of ["getScaleX", "getScaleY", "setScaleX", "setScaleY", "getOpacity", "setOpacity", "getColor", "setColor", "getAnimationName", "setAnimationName"]) this[k] = undefined; this.flujo = 45; this.getFlow = () => this.flujo; this.setFlow = (v) => { this.flujo = v; }; } }
+    getLayer() { return this.capa; } setLayer(c) { this.capa = c; } isHidden() { return this.oculto; }
     getName() { return this.d.name; } getVariables() { return this.vars; }
     getX() { return this.x; } getY() { return this.y; } setX(v) { this.x = v; } setY(v) { this.y = v; } setPosition(x, y) { this.x = x; this.y = y; }
     getCenterXInScene() { return this.x; } getCenterYInScene() { return this.y; } getWidth() { return 80; } getHeight() { return 80; } getAABBBottom() { return this.y + 40; }
@@ -38,32 +42,50 @@ function Banco(gdjs, proyecto) {
     getString() { return this.texto || ""; }
     deleteFromScene() { this.sc.objs = this.sc.objs.filter((o) => o !== this); this.cb.forEach((f) => f()); }
   }
-  const game = { vars: new Vars(proyecto.variables), getVariables() { return this.vars; }, getGameData: () => ({ properties: proyecto.properties }) };
+  const game = { vars: new Vars(proyecto.variables), getVariables() { return this.vars; }, getGameData: () => proyecto };
   function Escena(nombre) {
     const L = proyecto.layouts.find((l) => l.name === nombre), defs = new Map([...proyecto.objects, ...L.objects].map((o) => [o.name, o]));
     const sc = {
       objs: [], vars: new Vars(L.variables), primero: true, getName: () => nombre, getGame: () => game, getVariables: () => sc.vars,
       getObjects: (n) => sc.objs.filter((o) => o.d.name === n), createObject: (n) => { if (!defs.has(n)) return null; const o = new Obj(defs.get(n), sc); sc.objs.push(o); return o; },
+      isObjectRegistered: (n) => defs.has(n), registerObject: (d) => defs.set(d.name, d), hasLayer: (n) => L.layers.some((l) => l.name === n),
       getElapsedTime: () => 50, getTimeManager: () => ({ isFirstFrame: () => sc.primero })
     };
     return sc;
   }
   gdjs.LinksManager = { getManager: () => ({ linkObjects: (a, b) => { (a.lk = a.lk || []).push(b); } }) };
+  gdjs.evtTools.sound = { playSound: (sc, archivo) => b.sonidos.push(archivo) };
   gdjs.evtTools.camera = { setCameraZoom() {}, setCameraX() {}, setCameraY() {} };
   const codigo = (function busca(es) { for (const e of es) { if (e.type.endsWith("JsCode")) return e.inlineCode; const r = busca(e.events || []); if (r) return r; } })(proyecto.externalEvents.find((e) => e.name === "Red_Conexion").events);
   const paso = new Function("gdjs", "runtimeScene", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
-  const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", ["ProyectilesEnemigos"]], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]];
+  const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", ["ProyectilesEnemigos"]], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
   const b = {
-    sc: null,
+    sc: null, sonidos: [], desfase: 0,
     v(r, dentro) { const p = r.split("."); let x = (dentro ? dentro.vars : p[0] === "Temporal" || p[0] === "ConfigGame" ? b.sc.vars : game.vars).get(p[0]); for (const k of p.slice(1)) x = x.getChild(k); return x; },
     n: (r, d) => b.v(r, d).getAsNumber(), s: (r, d) => b.v(r, d).getAsString(),
     abrir(nombre) { b.sc = Escena(nombre); if (nombre === "Game") { const j = b.sc.createObject("Jugador"); j.setPosition(360, 1000); b.sc.createObject("Jugador_Hitbox"); b.v("Salud.Salud", j).setNumber(1000); b.v("StatsFinales.Stats.VidaMax", j).setNumber(1000); b.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando"); b.v("Temporal.Jugador.Mejoras.NivelActual").setNumber(1); b.v("Temporal.Partida.Escenario.Actual").setString(b.s("Escenario.EscenarioSeleccionado")); } },
-    fotograma(logica) {
+    // Lo minimo de los eventos del juego que la red necesita: Combate_Dano y Recompensas_Colectables.
+    juego() {
+      if (b.s("Temporal.Partida.Flujo.MenuEstado") !== "Jugando") return;
+      for (const o of b.sc.objs.filter((o) => CLASES[0][1].includes(o.d.name) || CLASES[1][1].includes(o.d.name))) {
+        const p = b.v("Stats.Salud.DanoPendiente", o);
+        if (p.getAsNumber() > 0) { b.v("Stats.Salud.VidaBase", o).sub(p.getAsNumber()); b.v("Temporal.Partida.Resultados.Combate.DanoCausado").add(p.getAsNumber()); p.setNumber(0); }
+      }
+      for (const o of b.sc.getObjects("Hada")) if (b.n("Hada.Estado", o) === 0 && (b.n("Hada.Red", o) === 1 || o.tocada)) { b.v("Hada.Estado", o).setNumber(1); b.hadas = (b.hadas || 0) + 1; }
+      for (const o of b.sc.objs.filter((o) => CLASES[4][1].includes(o.d.name))) {
+        const ya = b.v("Colectable.YaRecogida", o);
+        if (o.fin) { if (--o.fin === 0) o.deleteFromScene(); } else if (b.n("Colectable.Red", o) === 1 && !ya.getAsBoolean()) { ya.setBoolean(true); o.fin = 8; b.botin = (b.botin || 0) + 1; }
+      }
+    },
+    fotograma(logica) { const real = Date.now; Date.now = () => real() + b.desfase; try { b.correr(logica); } finally { Date.now = real; } },
+    correr(logica) {
       paso(gdjs, b.sc);
       if (b.n("Temporal.Red.PedirServidor") === 1) gdjs.evtTools.p2p.useDefaultBrokerServer();
       if (logica) logica(b);
-      if (b.sc.getName() === "Game") { gdjs.astraRed.emisiones(b.sc); b.v("Temporal.Combate.Proyectiles.ColaN").setNumber(0); for (const [c, l] of CLASES) gdjs.astraRed.capturar(b.sc, c, b.sc.objs.filter((o) => l.includes(o.d.name))); }
+      if (b.sc.getName() === "Game") { b.juego(); gdjs.astraRed.emisiones(b.sc); b.v("Temporal.Combate.Proyectiles.ColaN").setNumber(0); for (const [c, l] of CLASES) gdjs.astraRed.capturar(b.sc, c, b.sc.objs.filter((o) => l.includes(o.d.name)));
+        const hada = (e) => b.sc.getObjects("Hada").filter((o) => b.n("Hada.Estado", o) === e);
+        gdjs.astraRed.capturar(b.sc, "Hada", hada(0)); gdjs.astraRed.ecos(b.sc, b.sc.objs.filter((o) => ECOS.includes(o.d.name))); gdjs.astraRed.ecos(b.sc, hada(1)); }
       gdjs.astraRed.envio(b.sc); b.sc.primero = false;
     }
   };
@@ -74,6 +96,7 @@ function Banco(gdjs, proyecto) {
 async function guion(A, B, avanzar, cortar) {
   const ok = (c, t) => { if (!c) throw new Error("FALLO: " + t); console.log("ok  " + t); };
   const golpe = (f) => { B.logica = () => { B.logica = null; f(); }; }; // como en el juego: el dano ocurre a mitad del fotograma
+  B.desfase = 5e6; // los relojes de dos telefonos nunca coinciden
   A.abrir("Menu Principal"); B.abrir("Menu Principal");
   A.v("Temporal.Red.Pedido").setString("Crear"); await avanzar(4);
   const cod = A.s("Temporal.Red.Codigo");
@@ -96,7 +119,39 @@ async function guion(A, B, avanzar, cortar) {
   ok(B.n("Stats.Salud.VidaBase", c) === 100, "con la vida del anfitrion");
   golpe(() => B.v("Stats.Salud.VidaBase", c).sub(30)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", e) === 70 && B.n("Stats.Salud.VidaBase", c) === 70, "el golpe del invitado baja la vida una sola vez");
-  A.v("Stats.Salud.Intangible", e).setNumber(2); golpe(() => B.v("Stats.Salud.VidaBase", c).sub(30)); await avanzar(1);
+  B.v("Temporal.Partida.Resultados.Combate.DanoCausado").setNumber(0); A.logica = () => { A.logica = null; A.v("Stats.Salud.DanoPendiente", e).add(10); }; golpe(() => B.v("Stats.Salud.DanoPendiente", c).add(5)); await avanzar(1);
+  ok(A.n("Stats.Salud.VidaBase", e) === 55 && B.n("Stats.Salud.VidaBase", c) === 55, "golpes de los dos a la vez: se ven en ambos y cuentan una vez");
+  ok(B.n("Temporal.Partida.Resultados.Combate.DanoCausado") === 5, "cada uno suma solo su dano");
+  A.v("Stats.Salud.VidaBase", e).setNumber(70); B.v("Stats.Salud.VidaBase", c); await avanzar(1);
+  // Lo que se ve del companero: nave con luz, rastro, habilidades y disparos
+  const J = (X) => X.sc.getObjects("Jugador")[0], eco = (X, n) => X.sc.getObjects("Red_" + n);
+  A.v("Luz.Radio", J(A)).setNumber(170); A.v("Luz.Color", J(A)).setString("255;157;50"); A.sc.createObject("VFX_RastroFuego"); await avanzar(1);
+  const nave = eco(B, "Jugador")[0]; ok(eco(B, "Jugador").length === 1 && eco(A, "Jugador").length === 1 && nave.lk && nave.lk.length === 1 && nave.lk[0].capa === "Luces" && B.n("Luz.Radio", nave) === 170, "la nave del companero tiene su luz");
+  ok(eco(B, "VFX_RastroFuego").length === 1, "y su rastro de fuego");
+  nave.lk[0].deleteFromScene(); await avanzar(0.3); ok(nave.lk.length === 2, "la luz se repone al cambiar la opcion de graficos");
+  let peor = 0, antes = nave.x, atras = 0; A.logica = () => { J(A).x += 8; }; B.logica = () => { const d = nave.x - antes; antes = nave.x; peor = Math.max(peor, d); if (d < -0.01) atras++; };
+  await avanzar(1); peor = 0; atras = 0; J(A).x = 360; await avanzar(1); peor = 0; atras = 0; await avanzar(1.5); A.logica = B.logica = null;
+  ok(atras === 0 && peor < 40, "movimiento sin tirones ni retrocesos (mayor salto " + Math.round(peor) + " px)"); J(A).x = 360;
+  const fuego = A.sc.createObject("Hab_Lanzallamas"); fuego.oculto = true; await avanzar(0.6); ok(eco(B, "Hab_Lanzallamas").length === 0, "una habilidad que aun no se ve no se envia");
+  fuego.oculto = false; fuego.setAnimationName("Prueba"); fuego.setPosition(200, 700); await avanzar(0.6); const fb = eco(B, "Hab_Lanzallamas")[0];
+  ok(fb && fb.an === "Prueba" && Math.abs(fb.x - 200) < 2 && fb.o < 255 && B.sonidos.includes("sfx_habilidad.ogg"), "la habilidad del companero se ve y se oye");
+  fuego.deleteFromScene(); await avanzar(0.6); ok(eco(B, "Hab_Lanzallamas").length === 0, "y desaparece con la suya");
+  const tiro = (X) => { const t = X.sc.createObject("ProyectilesJugador"); t.setPosition(300, 600); X.v("Combate.Listo", t).setNumber(1); X.v("Combate.VidaUtil", t).setNumber(3); X.v("Extra.Angulo", t).setNumber(270); X.v("Extra.Velocidad", t).setNumber(600); X.v("Luz.Radio", t).setNumber(60); return t; };
+  let balas = 0, chispas = 0; const mira = (X) => () => { balas = Math.max(balas, eco(X, "ProyectilesJugador").length); chispas = Math.max(chispas, X.n("Temporal.Combate.Feedback.Impacto.ColaN")); };
+  for (const [X, Y, n] of [[A, B, "anfitrion"], [B, A, "invitado"]]) { balas = chispas = 0; Y.v("Temporal.Combate.Feedback.Impacto.ColaN").setNumber(0); Y.logica = mira(Y); const t = tiro(X); await avanzar(2); t.deleteFromScene(); Y.logica = null; ok(balas === 1 && chispas === 1 && eco(Y, "ProyectilesJugador").length === 0, "disparo del " + n + ": se ve una vez, vuela y choca con el enemigo"); }
+  // Hadas: la misma en los dos y vale la recoja quien la recoja
+  for (const [X, Y, n] of [[A, B, "anfitrion"], [B, A, "invitado"]]) {
+    A.hadas = B.hadas = 0; const h = A.sc.createObject("Hada"); h.setPosition(360, 950); A.v("Hada.Variante", h).setString("Regen"); await avanzar(1);
+    const hb = B.sc.getObjects("Hada"); ok(hb.length === 1 && B.s("Hada.Variante", hb[0]) === "Regen", "la misma hada en los dos");
+    X.sc.getObjects("Hada")[0].tocada = true; await avanzar(1.5);
+    ok(A.hadas === 1 && B.hadas === 1 && A.sc.getObjects("Hada").length === 1 && B.sc.getObjects("Hada").length === 1 && eco(A, "Hada").length === 1 && eco(B, "Hada").length === 1, "la toca el " + n + ": efecto para los dos y gira con ambos");
+    for (const Z of [A, B]) Z.sc.getObjects("Hada").forEach((o) => o.deleteFromScene()); await avanzar(1); ok(eco(A, "Hada").length === 0 && B.sc.getObjects("Hada").length === 0, "se va en los dos");
+  }
+  // Botin: el iman del invitado lo atrae y se recoge una vez
+  J(B).setPosition(360, 1000); B.v("StatsFinales.Stats.RadioIman", J(B)).setNumber(200); J(A).setPosition(100, 200); await avanzar(0.5); B.sonidos.length = 0;
+  const orbe = A.sc.createObject("OrbeXP"); A.v("Colectable.Tipo", orbe).setString("OrbeXPVerde"); orbe.setPosition(360, 850); await avanzar(2.5);
+  ok(A.botin === 1 && !A.sc.getObjects("OrbeXP").length && !B.sc.getObjects("OrbeXP").length && B.sonidos.filter((x) => x === "sfx_xp.ogg").length === 1, "el invitado atrae y recoge un orbe, una sola vez y con sonido"); J(A).setPosition(360, 1000);
+  A.v("Stats.Salud.Intangible", e).setNumber(2); await avanzar(0.3); golpe(() => B.v("Stats.Salud.VidaBase", c).sub(30)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", e) === 70, "no se dana a un enemigo intangible");
   A.v("Stats.Salud.Intangible", e).setNumber(0); e.deleteFromScene(); await avanzar(1);
   ok(B.sc.getObjects("Hexaptero_Esmeralda").length === 0, "desaparece en los dos");

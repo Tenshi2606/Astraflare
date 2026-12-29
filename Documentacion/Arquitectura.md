@@ -577,12 +577,20 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 - `Temporal.UI.Ventanas.Mejoras`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NivelX → Texto.NivelX, NivelY → Texto.NivelY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
 - `Temporal.UI.Ventanas.Habilidades`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
 
-## Cooperativo P2P (2026-12-29, r70, prototipo, prueba en juego pendiente)
+## Cooperativo P2P (2026-12-29, r71, prueba en juego pendiente)
 Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia nave (movimiento, disparos, mejoras, golpes que recibe); el **anfitrión** manda en enemigos, vida, jefes, oleadas, botín, XP, rescates y final. Las cartas las sortea y elige cada uno en su teléfono.
 - **Externos:** `Red_Conexion` (primero en las dos escenas; contiene el módulo `gdjs.astraRed` y la acción real de P2P), `Red_Juego` (antes de `Interfaz_DerrotaVictoria`), `Menu_Cooperativo` (junto a `Sistema_DebugMenu`).
 - **Estado para los eventos:** `Temporal.Red` (`Rol` Solo/Anfitrion/Invitado, `Esperar`, `Caido`, `Orden`, `MultDano`, `Objetivo`, `Companero`). Con `Rol` = Solo todas las guardas dejan pasar y `MultDano` vale 1.
 - **Ajustes:** `Datos.Red` (daño `MultDano` 0.5, `Hz`, `Tiempos`, `Limites.DanoPorSegundo`, `Revivir`, aspecto del compañero). Si cambia el formato de los mensajes, subir `Protocolo`.
-- **Añadir contenido:** un enemigo o jefe viaja solo con estar en `Grp_Enemigos` / `Grp_Bosses`. Una variable de objeto que el invitado necesite: añadir su ruta a `Datos.Red.Clases.<Clase>.Vars`. Una de escena (número o texto): a `Datos.Red.Espejo`. Un objeto decorativo de ataque: al grupo `Grp_RedDecorado`.
+- **Añadir contenido:** un enemigo o jefe viaja solo con estar en `Grp_Enemigos` / `Grp_Bosses`. Una variable de objeto que el invitado necesite: añadir su ruta a `Datos.Red.Clases.<Clase>.Vars`. Una de escena (número o texto): a `Datos.Red.Espejo`. Un objeto decorativo de ataque: al grupo `Grp_RedDecorado`. Una habilidad: solo a `Grp_HabilidadesEntidades`. Otro efecto pegado a la nave: a `Grp_RedEco`. Su sonido en el otro teléfono (opcional): `Datos.Red.Eco.Sonidos.<Objeto>`.
+- **Réplica y eco:** la réplica (enemigos, jefes, botín, hadas) es el objeto normal con sus eventos. El eco (nave, rastro, fogonazo, habilidades del otro) es un objeto `Red_<nombre>` que el módulo crea en marcha a partir del original: solo dibujo y luz, sin eventos que lo toquen; no aparece en el editor. Solo sirve para sprites y emisores de partículas.
+- **Luz del compañero:** cada eco con `Luz.Radio` > 0 recibe su `VFX_LuzUniversal`, dentro del tope `MaxLuces` de la opción Luces.
+- **Disparos del compañero:** viaja el nacimiento (posición, dirección, velocidad, giro, impactos, luz) y cada teléfono calcula el recorrido. No hacen daño: es dibujo. Tope `Datos.Red.Disparos.Max`.
+- **Golpes del compañero:** entran por `Stats.Salud.DanoPendiente` (`Clases.<Clase>.DanoRecibe`), así `Combate_Dano` da destello y números. `DanoCausado` solo suma lo propio.
+- **Fluidez:** cada mensaje lleva la hora de salida y se aplica en orden, `Datos.Red.Colchon` (0,05 s) después del que llegó más rápido. Subirlo suaviza redes malas a cambio de retraso.
+- **Hadas:** las crea solo el anfitrión (`Clases.Hada`, `Libre` = se mueve con sus eventos en cada teléfono). La recoja quien la recoja, el efecto es de los dos (`Hada.Red`).
+- **Botín:** el toque marca `Colectable.Red` = 1 y la recogida mira esa marca. El imán del compañero también atrae.
+- **Colores:** `Datos.Red.Jugadores.<Rol>.Color` tiñe la flecha (`FlechaRed`) y la vida del compañero.
 - **Proyectiles enemigos:** viajan las emisiones de `Proyectiles.Cola`, no las balas. Las que orbitan se copian (estado `Red`). Un ataque que cree balas sin pasar por la cola ni orbitar no se verá en el invitado.
 - **Daño al jugador:** todo debe pasar por colisión local o por `Danio.Pendiente`. Un ataque por distancia, como Phantasma, necesita su variante con `Temporal.Red.GolpeCompanero`.
 - **Daño del invitado:** llega acumulado por enemigo; el anfitrión ignora muertos e intangibles y limita el total por segundo. Es un tope, no una comprobación de cada golpe.

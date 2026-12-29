@@ -684,3 +684,14 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - Validación: validadores del repositorio, `probar_red.js` (29 comprobaciones, con mensajes desordenados) y el mismo guion, salvo el corte de conexión, con la extensión P2P real entre dos páginas de Chromium y un servidor local. **No** se ha abierto el juego ni probado en teléfonos.
 - **Límites conocidos:** hace falta Internet para emparejar; sin servidor TURN, algunas redes móviles no conectarán; más de 30 s sin conexión termina la partida del invitado; el invitado no recibe fragmentos de jefe; las habilidades del compañero no se dibujan (sí sus disparos); la atracción de Gravitator solo afecta al anfitrión; el nivel Tutorial no está adaptado.
 - **Pendiente en juego:** consumo de datos y FPS en móvil, vida de enemigos y jefes con dos jugadores, lectura de la pantalla con dos naves, que el individual siga igual.
+
+## 2026-12-29 (r71) - Cooperativo: se ve y se siente lo del compañero (sin probar en juego)
+- Tenshi probó r70: jugable, pero faltaba ver bien al compañero. Ahora se ven su nave con luz, animaciones y rastro, sus habilidades (con sonido bajo), sus disparos con luz e impacto, y el destello y los números de sus golpes.
+- Flecha de color sobre cada nave (dorado = anfitrión, celeste = invitado). Imagen provisional: `Herramientas/generar_flecha_red.py`.
+- Hadas y botín compartidos: misma hada en los dos, efecto para ambos; el imán del invitado atrae.
+- Mensajes con reloj y colchón de 0,05 s para quitar tirones. `Protocolo` 2: los dos teléfonos necesitan esta versión.
+- El invitado ve los fogonazos y la destrucción de los cañones de jefe y la estela de los jefes que vuelan.
+- Objetos `Companero` y `DisparoCompanero` eliminados: los sustituyen los ecos.
+- **Corrige r70:** las habilidades del compañero ya se dibujan. **Límites que siguen:** el invitado no recibe fragmentos de jefe; sin TURN; las partículas de quemadura y veneno que aplica el otro no se ven; Tutorial sin adaptar.
+- Validación: validadores del repositorio, `probar_red.js` (46 comprobaciones, 40 repeticiones, relojes distintos y mensajes desordenados) y el mismo guion con la extensión P2P real en Chromium (salvo el corte). **No** se ha abierto el juego.
+- **Pendiente en juego:** FPS y datos con los dos disparando mucho, lectura de la pantalla, tamaño y altura de la flecha, volumen de lo del compañero, individual sin cambios.
