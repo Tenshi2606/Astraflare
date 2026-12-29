@@ -724,3 +724,16 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Menús:** Opciones: Sonido, General, Gráficos, Tutorial, Créditos, Volver. Cooperativo pasa debajo de Comenzar.
 - **`Protocolo` 5:** los dos teléfonos necesitan esta versión.
 - **Verificado sin el juego:** `probar_red.js`, `probar_guiones.py`, validadores, textos en es/en/pt y franjas de pantalla en un navegador. **Falta en el juego:** tacto del ratón, ritmo de los fuegos, balance de jefes y dos teléfonos.
+
+## 2026-12-29 (r75) — pulido del cooperativo y estudio de LAN (prueba en juego pendiente)
+- **Sala:** al entrar o salir alguien se cambiaba entre dos páginas (`RedSala`/`RedLista`) con su transición, y los textos se vaciaban y reescribían en cada fotograma. Ahora es una página y una sola escritura.
+- **Disparo en pausa:** el módulo seguía moviendo los disparos del compañero con la partida parada, mientras las luces ya no se actualizaban.
+- **XP:** cada orbe va a la nave más cercana. **Balas:** el golpe a uno gasta la misma bala en el otro; el disparo del otro nace ya adelantado lo que tardó el mensaje.
+- **Cartas:** 30 s en cooperativo. No hay votación: cada uno elige la suya (decisión r70). Si se acaba, vale la carta enfocada o una al azar.
+- **Hadas:** dos por aparición, una por nave, efecto propio. **Caída y resurrección:** animación `Revivir`, inmune y quieto hasta acabar, sin doble rescate; igual con la mejora Revivir (dura unos 3,4 s, antes 1,2 s).
+- **Botón de habilidad:** corona de llamas nueva (`generar_fuego_boton.py`), fuegos más altos y separados, toque circular de 84 px (`BotonHabilidad.Toque`), carga en un 20 % menos de tiempo (también en individual).
+- **Partículas (análisis estático, sin medir en un móvil):** veneno, quemadura y sangrado son sprites `VFX_Estado`, 60 como mucho (24 y 42 en los niveles bajo y medio de la opción Partículas), 0,8 s de vida, creación cada 0,16 s y un solo evento de movimiento para todos. Coste acotado y ya controlado por esa opción: no se añadió otra.
+- **Menús:** Créditos con cielo completo; fragmentos arriba a la izquierda en Habilidades.
+- **`Protocolo` 6:** los dos teléfonos necesitan esta versión.
+- **LAN con Internet:** funciona con lo que hay; los datos van directos. Con WebRTC real en un navegador y el servidor de señalización cortado a mitad de partida, el juego siguió unos 40 s hasta el fin de la prueba. **LAN sin Internet:** no se puede emparejar, y no se ha implementado. Haría falta: 1) un plugin Cordova que abra un servidor en el teléfono del anfitrión (el conocido, `cordova-plugin-websocket-server`, es de 2020); 2) permitir tráfico local sin cifrar en la app; 3) introducir la IP del anfitrión o descubrirla con otro plugin. Hay que probarlo en un APK con dos teléfonos antes de tocar el juego.
+- **Verificado sin el juego:** `probar_red.js` ampliado (hadas, balas, pausa, orbes, rescate), el guion con WebRTC real, `probar_guiones.py`, `probar_textos.js` y validadores. **Falta en el juego:** todo lo visual y dos teléfonos.
