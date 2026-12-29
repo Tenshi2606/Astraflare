@@ -737,3 +737,32 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **`Protocolo` 6:** los dos teléfonos necesitan esta versión.
 - **LAN con Internet:** funciona con lo que hay; los datos van directos. Con WebRTC real en un navegador y el servidor de señalización cortado a mitad de partida, el juego siguió unos 40 s hasta el fin de la prueba. **LAN sin Internet:** no se puede emparejar, y no se ha implementado. Haría falta: 1) un plugin Cordova que abra un servidor en el teléfono del anfitrión (el conocido, `cordova-plugin-websocket-server`, es de 2020); 2) permitir tráfico local sin cifrar en la app; 3) introducir la IP del anfitrión o descubrirla con otro plugin. Hay que probarlo en un APK con dos teléfonos antes de tocar el juego.
 - **Verificado sin el juego:** `probar_red.js` ampliado (hadas, balas, pausa, orbes, rescate), el guion con WebRTC real, `probar_guiones.py`, `probar_textos.js` y validadores. **Falta en el juego:** todo lo visual y dos teléfonos.
+
+## 2026-12-29 (r76) — auditoría de escalabilidad y limpieza (prueba en el teléfono pendiente)
+### Borrado (286 elementos, comprobados uno a uno; estado anterior en git, r75)
+- **203 variables de objeto y escena** que nadie leía: `Comportamientos.Peligro.Id`, `Stats.Salud.GolpeHabilidad` (enemigos y jefes; `Pieza.Combate.GolpeHabilidad` sigue), `Stats.Salud.GolpeFuente` (jefes), `ObjetivoY`, restos de `Picada` y de ráfagas en los dos Ojos, `VFX_Curacion.VFX.*` salvo `Tiempo`, `Temporal.Combate.Peligros.SiguienteId`, `Resultados.Progresion.MejorasElegidas` y otras del mismo tipo.
+- **48 datos sin efecto:** `Capas.*.VelX` (siempre 0), `Mejoras.DB.*.Umbral` (siempre 0, salvo `InstintoSupervivencia`), `Perseguidor.GiroMax`, disparo de los Ojos.
+- **28 acciones que solo escribían en esas variables y 2 eventos** sin función.
+- **27 comportamientos sin uso:** Tween en 24 objetos; Flash, FlashEffect y Tween en `ProyectilesEnemigos`. **3 efectos apagados** y la extensión `FlashLayer`.
+- **Archivos:** `VistaPreviaNivel_Proximamente_01.png` y `Astraflare.json.autosave` (este, solo de git; `.gitignore` nuevo). `Reacción en cadena .png` pasa a `assets/sprites/CartaMejora/CartaMejora_ReaccionCadena_01.png`.
+- **Se queda a propósito:** voces `voz_*` (se cargan por nombre), 19 PNG que usan los scripts de `Herramientas/`, las dos plantillas, los campos `Descarga*` a 0 y los niveles ocultos.
+### Bugs potenciales nuevos (sin corregir)
+Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
+- **P-r76-1. El tope de invocaciones del jefe no limita.** `Bosses_Ataques` 1.7.12.2 usa la condición de variable con una suma (`Boss.Invocar.Vivos + ...Tamano`) y GDevelop la lee como 0. Impacto: puede haber más enemigos que `MaxVivos`. Arreglo: «Comparar dos números».
+- **P-r76-2. La capa de efectos no sigue la cámara lenta.** `Sistema_EstadosGame` 2.11 usa `Efectos_VFX` sin comillas y GDevelop recibe un nombre vacío. Arreglo: `"Efectos_VFX"`.
+- **P-r76-3. Avisos al jugar:** falta la fuente `8BitOperatorPlus8Regular.fnt` en dos variantes de `PanelSpriteContinuousBar`, un Tween recibe la curva `0`, y se pide una textura sin nombre. Origen de los dos últimos sin localizar.
+- **Nota:** los atajos D1–D6 de la sección 3 ya no describen el juego. Hoy el menú de prueba se abre con 10 toques (`Escenario.Debug.ToquesMin`) y saldría en la versión publicada.
+### Mejoras técnicas recomendadas (sin aplicar, por prioridad)
+1. **Memoria:** reducir `Hexaptero_Primigenio`, `Corazon_Bosque` y `CartaMejora`; a la larga, una escena por constelación. Cifras en Arquitectura «Coste de añadir contenido».
+2. **Un validador de contenido:** un enemigo, jefe o mejora toca objeto, DB, enlace, grupos, tres idiomas y Códice, y nada avisa si falta algo.
+3. **Mejoras y fusiones en un solo sitio:** hoy están en `Mejoras.DB`/`Fusiones` (Game) y en `Datos.Bestiario.Lista` (global).
+4. **Ataques de jefe en la DB:** hoy viven en variables del objeto (`Stats.Ataques`); los de enemigos, en la DB.
+5. **Niveles que heredan:** Bosque/Tutorial/Abismo y BosqueNoche/TestNoche repiten unos 17 KB de datos.
+6. **Helpers de daño como funciones** en lugar de Link, para no copiar eventos.
+7. **Partir al tocarlos:** `Bosses_Ataques` (255 eventos), `Jugador_HabilidadesMejoras` (238), `Combate_Generador` (199).
+8. **Archivar** las rondas antiguas de estos documentos (133 KB y 103 KB).
+### Comprobado
+- Los 7 validadores y pruebas de `Herramientas/`: OK. Referencias rotas nuevas: 0. Recursos que faltan: 0.
+- Exportado con GDevelop 5.7.290 (r75 y r76, mismos avisos) y jugado de forma automática, con vida del jugador forzada y jefes debilitados: todas las páginas del menú, Bosque y Bosque Hexa hasta la victoria, los dos niveles de prueba, Lanzallamas y Esfera de Fuego. 0 excepciones.
+- El coste por fotograma en ese entorno no cambió: la limpieza ordena, no acelera de forma medible.
+- **Falta:** teléfono real, aspecto visual y dos teléfonos en cooperativo.

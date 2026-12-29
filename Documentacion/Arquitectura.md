@@ -7,7 +7,7 @@ Comprueba el archivo antes de confiar en esta página: si no coinciden, manda el
 ## Proyecto
 - `Astraflare.json` (~8 MB), versión 0.0.1, paquete `com.prototipe.AstraFlare`, orientación vertical. Resolución de referencia 720x1280 [NV: deducida de `Escenario.Mapa.Vista.Ancho/Alto`].
 - Hay un repositorio git local en la carpeta del proyecto (un solo commit, "Initial commit").
-- Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake, Flash y FlashLayer. Comportamiento Tween en la mayoría de los objetos de interfaz.
+- Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake y Flash (`FlashLayer` se quitó el 2026-12-29, sin uso). Comportamiento Tween solo en los objetos que lo usan.
 
 ## Escenas
 | Escena | Capas | Rol |
@@ -633,3 +633,15 @@ Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia 
 
 ## Textos dentro de su caja (2026-12-29, r72)
 `Datos.UI.AjusteTexto.<Objeto> = {Ancho, Alto, Min}` (px sin escala, 0 = sin límite). `Interfaz_MotorMenus` 5 baja la letra de ese texto hasta que cabe, solo cuando cambia. `Ancho` es para textos sin ajuste de línea. Un texto nuevo de una ventana = una entrada. Sustituye a `ConfigGame.UI.SubidaNivel.AjusteTexto`. No incluye `DialogoTexto` (su panel ya crece). Prueba: `node Herramientas/probar_textos.js`.
+
+## Exportar y jugar sin abrir GDevelop (2026-12-29, r76)
+Sirve para comprobar un cambio en el juego real antes de probarlo a mano.
+- **Exportar:** GDevelop 5.7.290 portátil para Linux y `xvfb-run -a ./gdevelop --no-sandbox --disable-gpu --disable-update-check --run-command EXPORT_HTML5_EXTERNAL <copia>/Astraflare.json`. Tarda unos segundos y deja el juego en `<copia>/build`. Usar una copia del proyecto.
+- **Comprobar siempre** que no haya archivos vacíos: `find build -size 0`. Una exportación terminó «con éxito» con dos archivos del slider a 0 bytes y el menú Sonidos fallaba; al repetirla salió bien.
+- **Jugar:** Chromium con Playwright, avanzando fotogramas con `scene.renderAndStep(33)`.
+- No sustituye la prueba en un teléfono: no mide FPS reales ni juzga cómo se ve.
+
+## Coste de añadir contenido (medido el 2026-12-29, r76)
+- **Memoria de texturas:** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
+- **Regla para un jefe nuevo:** dibujarlo pequeño y ampliarlo en el juego, como la Matriarca (96×96).
+- **Enlaces:** cada Link copia sus eventos. `Combate_DanoPreparar` se copia 31 veces, `Combate_DanoEnemigo` 13, `Combate_DanoJefe` 10. `Game` genera 17,5 MB de código.

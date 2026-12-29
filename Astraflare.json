@@ -2127,14 +2127,6 @@
         "userAdded": false
       },
       {
-        "file": "assets/sprites/SpriteEscenario/VistaPreviaNivel_Proximamente_01.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "VistaPreviaNivel_Proximamente_01.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/sprites/_UI_Otros/IconoEconomia_Moneda_01.png",
         "kind": "image",
         "metadata": "",
@@ -12315,14 +12307,6 @@
         "userAdded": true
       },
       {
-        "file": "Reacción en cadena .png",
-        "kind": "image",
-        "metadata": "",
-        "name": "Reacción en cadena .png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/sprites/ProyectilesJugador/ProyectilesJugador_Nuclear_04.png",
         "kind": "image",
         "metadata": "",
@@ -19840,12 +19824,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "1a13d63b-fac4-4d83-884a-ab24395ee506",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "fd81d267-01eb-410e-90af-663e7202cf8e",
                                           "type": "number",
@@ -19882,12 +19860,6 @@
                                           "persistentUuid": "289fed6a-3e3d-44ff-8d2a-33d5ce0d9661",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "5864f416-7893-4b56-a2cf-ed7f5ba73317",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -19928,12 +19900,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "29e0a6b4-3ed4-4ccd-92c5-c7e75f65263b",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "7e86cf66-8885-4953-a2a3-e4edc0645a62",
                                           "type": "number",
@@ -19970,12 +19936,6 @@
                                           "persistentUuid": "18bd7b4f-acb2-4a15-9bdd-cd650952a1b6",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "50d65f3c-fc4e-4878-96d2-1527e3f99845",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -24427,12 +24387,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "e9c0c2c6-5dfb-4fdf-99a7-868d736bdb35",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "6d43c1ff-d10e-4717-b73f-52bd2755778e",
                                           "type": "number",
@@ -24469,12 +24423,6 @@
                                           "persistentUuid": "c8739b30-1d6d-4979-8e04-9dbb7a0b465f",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "ff0416ef-c61b-449e-b016-97212a9dd2bc",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -24515,12 +24463,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "68e69f0e-6022-464a-975f-cc3f00b5a169",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "4ff8bba4-1ede-4af8-93e3-cc02edfecafb",
                                           "type": "number",
@@ -24557,12 +24499,6 @@
                                           "persistentUuid": "1d4c5443-799a-41c7-9417-4244ad2eee8e",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "fbe3b5a1-f030-45fa-b6d4-3bdf338ff38c",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -29909,12 +29845,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "6b5f15ac-c523-42f0-b38c-53993f4b057a",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "e414c8fa-946b-4ed9-8ca1-4aa728d7fbb5",
                                           "type": "number",
@@ -29951,12 +29881,6 @@
                                           "persistentUuid": "efbfebd0-8ddc-4f61-a010-b4d9f7afcbdf",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "62b4bbb2-ac7c-4e66-abe6-8513c25de4cf",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -29997,12 +29921,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "86d1d722-80e1-40ac-8934-1323616e840b",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "02ad8c20-080e-44e8-8fa5-15ff7e5d148d",
                                           "type": "number",
@@ -30039,12 +29957,6 @@
                                           "persistentUuid": "3e51466f-89b5-4d4a-a1e7-b3ded4fac5ef",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "247a01ae-28bd-45da-bad1-344312968e51",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -38730,12 +38642,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "48dc2267-64af-4d83-acde-cb4d588474b2",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "366098c6-19f6-4597-b635-7a21c08d6aec",
                                           "type": "number",
@@ -38772,12 +38678,6 @@
                                           "persistentUuid": "0a24eaed-71aa-497c-9e4a-d9f792284007",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "4845569a-a332-495f-a341-0658f22534b9",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -38818,12 +38718,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "3dc4e965-203f-489c-bfad-4192526432d0",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "38472409-e300-4366-bc87-1ac8956bfcc0",
                                           "type": "number",
@@ -38860,12 +38754,6 @@
                                           "persistentUuid": "a33558fe-8f92-43c3-bbec-29ccd75dba59",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "c678d21f-ba40-4b7e-afad-dc50628f12b1",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -40217,12 +40105,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "d0bb8480-c6fe-4b2c-87cf-f652b5e4dae7",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "3f4ebe0a-4a2a-43bf-9fa9-b4dbb9e1000a",
                                           "type": "number",
@@ -40259,12 +40141,6 @@
                                           "persistentUuid": "97231804-c516-4bc4-b8a9-1d0ac40ce155",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "c89a9c9f-41ef-4e4f-aec8-f1866fb86cba",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -40305,12 +40181,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "b91db906-249a-446e-a8f1-7e890649da86",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "715ebd8b-6b6a-42c1-8fe6-6e2fb8fa6608",
                                           "type": "number",
@@ -40347,12 +40217,6 @@
                                           "persistentUuid": "671c1b61-2e60-4d89-b380-331c77fadcc2",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "0b056342-c3b3-43c2-98e6-66225d36ff30",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -40409,12 +40273,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "3709b253-04d0-40ad-8d13-509ecbebb520",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "78a16e55-a2aa-4f50-9887-6032aff0dbc9",
                                           "type": "number",
@@ -40451,12 +40309,6 @@
                                           "persistentUuid": "96ca45b4-c46b-4c19-ac74-b712c964b97f",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "443d761d-5566-4690-8ba6-6e2b0ffbde29",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -40497,12 +40349,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "a2ef9bc7-4983-415c-b6c7-78c7a69b2046",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "f1f28e9c-b636-460d-8882-a1306a016143",
                                           "type": "number",
@@ -40539,12 +40385,6 @@
                                           "persistentUuid": "822a13e3-e83f-4f8e-b4fa-6985556ef14b",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "ae94f4b8-9ad5-49e1-8237-deff9c3babbe",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -42301,12 +42141,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "f73f160b-1d1a-443c-81ce-c9ce87328adf",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "b2a98411-9b73-41c9-a476-47d9ff284dd9",
                                           "type": "number",
@@ -42342,12 +42176,6 @@
                                           "persistentUuid": "730ba1f6-ce9d-464e-a1c6-aa8160a8714a",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "b98a5f60-5a67-4769-99ab-b6d46464e7e1",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -42387,12 +42215,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "30228b36-8890-4a69-81a4-f092c2b90bb6",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "6bbb9470-13bd-4ca3-bbb8-20ebe6054939",
                                           "type": "number",
@@ -42428,12 +42250,6 @@
                                           "persistentUuid": "7896dee4-301e-4f96-a0e0-47360f9c3ff7",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "319f00f6-7306-4d17-8fe6-5a7a0a5e89b4",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -46494,12 +46310,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "aab72bd6-5938-40a9-a955-b2e81f999181",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "e743b35d-3981-46d6-b3d7-08712b6ee1a3",
                                           "type": "number",
@@ -46536,12 +46346,6 @@
                                           "persistentUuid": "6b7b426a-bc83-427c-ae28-7b39e5eb02dd",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "b1d35ac2-9147-4953-a458-82ccca16a3c7",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -46582,12 +46386,6 @@
                                           "value": 255
                                         },
                                         {
-                                          "name": "VelX",
-                                          "persistentUuid": "15724eec-73a2-4931-a440-a0404a25a08f",
-                                          "type": "number",
-                                          "value": 0
-                                        },
-                                        {
                                           "name": "Z",
                                           "persistentUuid": "86ddd904-060c-4e20-8bda-5db106653c40",
                                           "type": "number",
@@ -46624,12 +46422,6 @@
                                           "persistentUuid": "e123f7eb-637f-44e7-bf96-2aab72333f62",
                                           "type": "number",
                                           "value": 255
-                                        },
-                                        {
-                                          "name": "VelX",
-                                          "persistentUuid": "9fe3e92a-48b8-4336-b237-b5ca8addf0dd",
-                                          "type": "number",
-                                          "value": 0
                                         },
                                         {
                                           "name": "Z",
@@ -78073,12 +77865,7 @@
           "type": "BitmapText::BitmapTextObject",
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "content": {
             "text": "",
             "opacity": 255,
@@ -78645,12 +78432,7 @@
               "booleanParameters": {}
             }
           ],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "Lanzallamas",
@@ -79412,21 +79194,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "83f4ff89-0c46-4189-b61f-f6bd9a9c32f5",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreEscenario",
-                  "persistentUuid": "ded366bf-a7e2-457c-9409-42a6ac7c975e",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [],
           "string": "",
@@ -79470,21 +79238,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "4f0602da-36a2-4992-80f4-8bc469cfcb74",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreEscenario",
-                  "persistentUuid": "2212f46b-e2dc-44b1-befc-c7fa602d597d",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [],
           "string": "Prompt",
@@ -79899,21 +79653,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "3d87b6a5-1dc7-4c9d-b350-9356f496ec6c",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreMejora",
-                  "persistentUuid": "4e8bc316-4e7c-4412-a85b-a989dee9db05",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [],
           "string": "Text",
@@ -79957,21 +79697,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "4e8b88d5-0ab3-4cf7-ace3-e1c3cd4f4f72",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreMejora",
-                  "persistentUuid": "4c66110a-fc87-47ad-9830-9389a225990f",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [],
           "string": "Text",
@@ -80015,21 +79741,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "4d0a41a9-543b-40c7-8c7d-708eed659765",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreMejora",
-                  "persistentUuid": "cba787ea-923c-4f3f-90f0-d8e4a887a917",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [],
           "string": "Text",
@@ -80074,19 +79786,6 @@
           "type": "TextObject::Text",
           "underlined": false,
           "variables": [
-            {
-              "name": "Estados",
-              "persistentUuid": "1cf207f0-eea0-43f6-9bd2-58b6d32d774b",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "NombreMejora",
-                  "persistentUuid": "a3bb79ec-3a23-4380-a183-c203cce51246",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            },
             {
               "name": "AnclaX",
               "persistentUuid": "62584696-4fdc-44a7-a971-c046c0f5eece",
@@ -80147,12 +79846,7 @@
           "type": "BitmapText::BitmapTextObject",
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "content": {
             "text": "",
             "opacity": 255,
@@ -80174,12 +79868,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "",
@@ -82648,12 +82337,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Id",
-                  "persistentUuid": "721d08f1-dd04-4908-b276-728358537575",
-                  "type": "string",
-                  "value": ""
-                },
-                {
                   "name": "Indice",
                   "persistentUuid": "baf36420-693d-4f92-8b18-5261f75bd910",
                   "type": "number",
@@ -82711,12 +82394,6 @@
               "persistentUuid": "2588f1c7-9b1b-4f5c-bc47-7e74023bb685",
               "type": "structure",
               "children": [
-                {
-                  "name": "Id",
-                  "persistentUuid": "9cf5e12b-befc-4881-9ad6-e0c04cb6a7d1",
-                  "type": "string",
-                  "value": ""
-                },
                 {
                   "name": "Indice",
                   "persistentUuid": "a75258ba-bfa6-4871-a433-edac64ef7828",
@@ -86229,12 +85906,7 @@
           "width": 63,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ]
+          "behaviors": []
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -105984,12 +105656,7 @@
           "width": 63,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ]
+          "behaviors": []
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -139055,12 +138722,6 @@
                               ]
                             },
                             {
-                              "name": "GiroMax",
-                              "persistentUuid": "db0b2a54-7cfb-4713-a67f-5467500b28ad",
-                              "type": "number",
-                              "value": 260
-                            },
-                            {
                               "name": "Intervalo",
                               "persistentUuid": "af6d31d0-52bb-4711-831d-d3e26fcbe35c",
                               "type": "number",
@@ -141385,28 +141046,10 @@
                                       "value": 0
                                     },
                                     {
-                                      "name": "GiroRafaga",
-                                      "persistentUuid": "e8dcf02b-3a89-498e-bb78-69d8f13dcea1",
-                                      "type": "number",
-                                      "value": 45
-                                    },
-                                    {
-                                      "name": "Petalos",
-                                      "persistentUuid": "b655fe92-e0a1-4387-8b3e-0f4cc1d1bcab",
-                                      "type": "number",
-                                      "value": 4
-                                    },
-                                    {
                                       "name": "ProyectilesPorRafaga",
                                       "persistentUuid": "c663f6b8-5fb0-470d-974f-51be5ac6522e",
                                       "type": "number",
                                       "value": 5
-                                    },
-                                    {
-                                      "name": "Rafagas",
-                                      "persistentUuid": "678bb411-b425-41ef-a24f-d50a297d66a0",
-                                      "type": "number",
-                                      "value": 2
                                     }
                                   ]
                                 },
@@ -141639,28 +141282,10 @@
                                       "value": 0.09
                                     },
                                     {
-                                      "name": "GiroRafaga",
-                                      "persistentUuid": "b0015e6e-290f-4a1f-9da0-b243a84ecd57",
-                                      "type": "number",
-                                      "value": 45
-                                    },
-                                    {
-                                      "name": "Petalos",
-                                      "persistentUuid": "87e0f9a2-6672-494b-806a-8bba918c1929",
-                                      "type": "number",
-                                      "value": 4
-                                    },
-                                    {
                                       "name": "ProyectilesPorRafaga",
                                       "persistentUuid": "a885e967-599b-41b2-98c6-f4c941185956",
                                       "type": "number",
                                       "value": 5
-                                    },
-                                    {
-                                      "name": "Rafagas",
-                                      "persistentUuid": "2c526af3-4ae9-40b3-afa5-fe33b22eeeed",
-                                      "type": "number",
-                                      "value": 2
                                     }
                                   ]
                                 },
@@ -144472,12 +144097,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "4ed28f5d-e3b4-4711-861c-1ec2ea7cc1cb",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "5efae285-f49a-4b67-abc5-8a271c49c322",
                               "type": "number",
@@ -144589,12 +144208,6 @@
                               "persistentUuid": "c89c95f9-67d2-447c-b1e3-3c23eb52e5b1",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "ee2c7dab-dedc-4426-9c0c-087b240eb898",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -144798,12 +144411,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "3b542f28-d639-4f83-bc3d-2bdb8a191720",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "174e48e6-fafd-4eed-9666-1d287a38bc23",
                               "type": "number",
@@ -144915,12 +144522,6 @@
                               "persistentUuid": "071906b6-4767-41e0-b627-49b84b830f90",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "a7f95be5-fe95-4cef-8762-4353b2de04ce",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -145074,12 +144675,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "8d2db82e-a540-4777-90df-0c2d2bcfcb03",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "04923a2d-c0a5-4efb-9c75-69ebc3253c10",
                               "type": "number",
@@ -145196,12 +144791,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "dd518ef1-c662-4827-ac6b-3d9b3e1cb86f",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "3e7d33ba-e9f4-4a10-be6c-6fd9b8e1fd1b",
                               "type": "number",
@@ -145310,12 +144899,6 @@
                               "persistentUuid": "6e14460d-6bd9-4de4-92a0-4ea0c30453f3",
                               "type": "string",
                               "value": "Temporal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "f097e2b2-d475-4161-8246-fd191ae6cbe1",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -145555,12 +145138,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "781bb077-9b1b-4124-b1a0-c99efb18a1ed",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "a034135e-f529-431e-a7ba-106dc6ccdb4b",
                               "type": "number",
@@ -145670,12 +145247,6 @@
                               "persistentUuid": "769ee087-9f4a-4718-ba76-dfee0a7b7f19",
                               "type": "string",
                               "value": "Canal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "03f3420c-9abf-4107-9f3d-ba0bf2762739",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -146076,12 +145647,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "4485ee26-b8f8-4d7f-ae5b-046e267f748b",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "c4a1d215-0569-4094-9f43-e0de69772539",
                               "type": "number",
@@ -146200,12 +145765,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "24c9191b-e4f3-4f54-bb3f-53779e0f3816",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "6536a937-ea68-43d5-801e-e07ce41b0923",
                               "type": "number",
@@ -146314,12 +145873,6 @@
                               "persistentUuid": "46eb8058-bdea-4ad5-ad87-10fe3619b0bf",
                               "type": "string",
                               "value": "Canal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "58246fbd-b5c8-46c5-aedc-5cf3d06ad201",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -146806,12 +146359,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "eea10ebb-8a8b-49d4-8bbd-cfbd7694f175",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "dfdb74c3-a1d4-4d46-96df-983ad27132cb",
                               "type": "number",
@@ -147271,12 +146818,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "3e631689-607b-48eb-843a-eee87093b9b9",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "87e3f1b0-aa05-4879-bc37-3708507c78b5",
                               "type": "number",
@@ -147390,12 +146931,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "da60dbea-7af3-4537-a520-cc949996a8aa",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "dd5b3ec8-cb5c-4d00-bfc5-7ad2487abcbb",
                               "type": "number",
@@ -147507,12 +147042,6 @@
                               "persistentUuid": "264f21c2-4340-4b32-a901-0176e1f80136",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "262d305f-7235-4cdd-9673-73f0fe911597",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -148142,12 +147671,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "14f07fc1-af0e-4769-8afa-b179837f5447",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "10345ea0-cb51-4f92-bb13-ac2f5913b3cd",
                               "type": "number",
@@ -148567,12 +148090,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "2ef51515-723e-44fd-b6bf-f8be7e0ef685",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "04f9fc6d-8c34-4fe8-916a-2d058ee9255d",
                               "type": "number",
@@ -148686,12 +148203,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "0e770d8d-d871-4ec4-8d3a-518c8228caac",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "a1aa4d18-99dc-4299-a04e-841b220883de",
                               "type": "number",
@@ -148803,12 +148314,6 @@
                               "persistentUuid": "404b4105-1e08-4775-827c-e19ee30b124d",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "a4123e7a-d73c-495e-ad02-f1b569f21e19",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -148959,12 +148464,6 @@
                               "persistentUuid": "f54d0517-519d-4a5e-97eb-feb3791a8e81",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "225cf16d-c1b3-4bb2-9551-faa9202dd6bb",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -149280,12 +148779,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "597af2db-fd38-4c91-a536-84ef303b07c9",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "de1137b3-4f76-4005-82f1-673648800420",
                               "type": "number",
@@ -149478,12 +148971,6 @@
                               "persistentUuid": "5ad290ee-b226-4a68-9681-559d09a1fcf3",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "69767d50-28db-4902-a28f-e00ac3d06fa1",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -149887,12 +149374,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "fae51c0d-594a-4510-9f99-d4e8a6069bf0",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "92e6dbb1-f8e5-43bb-8333-087f0014f661",
                               "type": "number",
@@ -150037,12 +149518,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "de0159cb-6f7b-4c93-8089-e8d89f29ac60",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "870cde77-5cb6-4c22-86a5-5b8a3f317ca5",
                               "type": "number",
@@ -150151,12 +149626,6 @@
                               "persistentUuid": "bf3e7a98-fbd5-4f60-8b19-fe6ed5e43a06",
                               "type": "string",
                               "value": "Canal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "c449439f-f294-4372-ac2b-f908d03b2755",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -150361,12 +149830,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "6a20f803-8c41-47d8-8795-7afe21fe4a03",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "861690f8-d9fe-45dd-a217-34a7dc2ec314",
                               "type": "number",
@@ -150474,12 +149937,6 @@
                               "persistentUuid": "9e0d502a-9d76-4e51-93a6-0d3eab133389",
                               "type": "string",
                               "value": "Canal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "07e84e00-022b-4819-a78e-2f76bdc47ef0",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -150600,12 +150057,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "996955d6-cb73-4551-9d9f-b145ae7ca3b2",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "4dca901c-3c62-42de-a6bf-08d88abf616e",
                               "type": "number",
@@ -150720,12 +150171,6 @@
                               "persistentUuid": "94793f11-9836-4cd9-922a-9228e9f28c98",
                               "type": "string",
                               "value": "Temporal"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "0756b693-91bc-47cf-aa16-bee7ead84e48",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -150847,12 +150292,6 @@
                               "value": "Suma"
                             },
                             {
-                              "name": "Umbral",
-                              "persistentUuid": "bc2f0383-1998-492e-b553-3bba0fab09d4",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "Valor",
                               "persistentUuid": "955141e7-bbe9-4170-81db-e085f2ed7827",
                               "type": "number",
@@ -150964,12 +150403,6 @@
                               "persistentUuid": "a6e1a355-2494-47cf-b898-ae2291a4c8ca",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "bb175045-266b-4999-9b02-64f52b8f0fc3",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -151133,12 +150566,6 @@
                               "persistentUuid": "e627341c-3745-4917-a73d-70d5796961ba",
                               "type": "string",
                               "value": "Suma"
-                            },
-                            {
-                              "name": "Umbral",
-                              "persistentUuid": "246f9efd-645d-4595-a751-ea25e9213314",
-                              "type": "number",
-                              "value": 0
                             },
                             {
                               "name": "Valor",
@@ -174216,12 +173643,6 @@
                       "persistentUuid": "573bc5f9-ec14-49e4-ab84-694e19d3cfbd",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "SiguienteId",
-                      "persistentUuid": "f8f14566-d70b-4e10-b0bf-f40722e893dc",
-                      "type": "number",
-                      "value": 1
                     }
                   ]
                 },
@@ -178473,12 +177894,6 @@
                           "persistentUuid": "5376264b-088f-41f9-91a0-6c0f2a092f5d",
                           "type": "number",
                           "value": 0
-                        },
-                        {
-                          "name": "MejorasElegidas",
-                          "persistentUuid": "79de2610-fabf-406b-ab25-a3c60f31284a",
-                          "type": "structure",
-                          "children": []
                         },
                         {
                           "name": "TiempoRun",
@@ -183313,26 +182728,6 @@
               "children": [
                 {
                   "folded": true,
-                  "name": "EsferaFuego",
-                  "persistentUuid": "afe75bdb-5cf6-4b5b-9cd1-7bd531bf3591",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Desbloqueada",
-                      "persistentUuid": "b35b0c26-3593-4a39-a6dd-f03e8d539b1d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Nivel",
-                      "persistentUuid": "c073772b-7439-434f-bec7-15c10c343ca9",
-                      "type": "number",
-                      "value": 1
-                    }
-                  ]
-                },
-                {
-                  "folded": true,
                   "name": "Extra",
                   "persistentUuid": "f51f1bb9-2247-423a-b7b2-0b48699ded43",
                   "type": "structure",
@@ -183350,26 +182745,6 @@
                   "persistentUuid": "99fb4bc1-b19e-4608-bcfc-06a62718a224",
                   "type": "string",
                   "value": ""
-                },
-                {
-                  "folded": true,
-                  "name": "Lanzallamas",
-                  "persistentUuid": "45a42e25-9f2e-4896-9446-1f73a5d117a5",
-                  "type": "structure",
-                  "children": [
-                    {
-                      "name": "Desbloqueada",
-                      "persistentUuid": "63a33b97-c050-473b-a156-cbc605c1559b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Nivel",
-                      "persistentUuid": "d2da17a5-d782-401b-b13e-09b522ec5385",
-                      "type": "number",
-                      "value": 1
-                    }
-                  ]
                 },
                 {
                   "folded": true,
@@ -185927,12 +185302,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "",
@@ -186256,18 +185626,6 @@
                 {
                   "name": "ObjY",
                   "persistentUuid": "a42d3cbd-4fce-40fa-ac37-14c888c68da3",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "OrigenX",
-                  "persistentUuid": "7a685db8-7732-4fc2-a4f7-d8a8d8831561",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "OrigenY",
-                  "persistentUuid": "3186a3b3-8cc2-4187-a435-ef1063b3cb62",
                   "type": "number",
                   "value": 0
                 },
@@ -187879,12 +187237,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Tier",
-                  "persistentUuid": "d3427a50-bd40-461e-846b-091a02bd2f05",
-                  "type": "string",
-                  "value": ""
-                },
-                {
                   "name": "XP",
                   "persistentUuid": "d4a919e7-c434-43c9-8000-875f501dd734",
                   "type": "number",
@@ -188256,12 +187608,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "EsferaFuego",
@@ -188368,12 +187715,7 @@
           "type": "PrimitiveDrawing::Drawer",
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "fillOpacity": 255,
           "outlineSize": 1,
           "outlineOpacity": 255,
@@ -188399,12 +187741,7 @@
           "variant": "Rounded Square Grey Bar2",
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "content": {
             "InitialValue": 100,
             "MaxValue": 100,
@@ -188487,12 +187824,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "Vacia",
@@ -188602,12 +187934,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "Llena",
@@ -188668,12 +187995,7 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "",
@@ -188748,12 +188070,7 @@
             }
           ],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "TroncoAeronautico",
@@ -189007,12 +188324,7 @@
           "underlined": false,
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "string": "NombreBoss",
           "font": "KiwiSoda.ttf",
           "textAlignment": "center",
@@ -189068,12 +188380,7 @@
             }
           ],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "content": {
             "InitialValue": 8,
             "MaxValue": 16,
@@ -189440,45 +188747,8 @@
               ]
             }
           ],
-          "effects": [
-            {
-              "disabled": true,
-              "effectType": "HslAdjustment",
-              "name": "DañoFeel",
-              "doubleParameters": {
-                "alpha": 1,
-                "hue": 0,
-                "lightness": 1,
-                "saturation": 0
-              },
-              "stringParameters": {},
-              "booleanParameters": {
-                "colorize": false
-              }
-            }
-          ],
-          "behaviors": [
-            {
-              "name": "Flash",
-              "type": "Flash::Flash",
-              "HalfPeriodTime": 0.1,
-              "IsFlashing": false,
-              "FlashDuration": 0
-            },
-            {
-              "name": "FlashEffect",
-              "type": "Flash::FlashEffect",
-              "Effect": "Effect",
-              "HalfPeriodTime": 0.1,
-              "IsFlashing": false,
-              "FlashDuration": 0,
-              "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "effects": [],
+          "behaviors": [],
           "animations": [
             {
               "name": "Espina",
@@ -193509,22 +192779,7 @@
           "smoothed": true,
           "type": "TextObject::Text",
           "underlined": false,
-          "variables": [
-            {
-              "folded": true,
-              "name": "Estado",
-              "persistentUuid": "050a5f98-4cd9-4a6f-a5e3-d96991450f59",
-              "type": "structure",
-              "children": [
-                {
-                  "name": "Actual",
-                  "persistentUuid": "5747773e-183e-4a4d-85bc-c343a702ec7b",
-                  "type": "string",
-                  "value": ""
-                }
-              ]
-            }
-          ],
+          "variables": [],
           "effects": [],
           "behaviors": [
             {
@@ -194093,12 +193348,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "8a5ae8e7-a461-4ad1-b228-415222e1765e",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "51b9664a-6a3a-43af-8c71-3253adbd6749",
                   "type": "structure",
@@ -194106,12 +193355,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "6bde804a-d5a6-444e-b43a-aa3e42a3178b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "f260df7e-1cd4-4793-b6d3-896370147e54",
                       "type": "number",
                       "value": 0
                     }
@@ -194180,50 +193423,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "caaa083b-e335-4ade-8486-ef110d4000d8",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "a9920dae-beb2-4818-9bbe-c00cb4619eaf",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "d8620524-29c5-4696-a633-acf38ab9a700",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "c1f97c2e-8e05-4295-8991-340cff3b3e7d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "045ad28b-1fa3-45d5-82b3-fd262b5876f1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "b0ec71ba-0fbf-4c97-b203-5bbf0ebaf330",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "69e01c0b-4f8a-4155-99bc-42edbb7a5254",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "56cea6f5-764c-4745-a553-2fd3820d9067",
                       "type": "number",
                       "value": 0
                     }
@@ -194450,12 +193657,6 @@
                     {
                       "name": "GolpeFuente",
                       "persistentUuid": "a536820e-bdcc-4b4d-95bf-1561d3519d6c",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "4e0210d0-2499-4a3a-8901-d93a4d6f0615",
                       "type": "string",
                       "value": ""
                     },
@@ -195033,12 +194234,6 @@
                       "persistentUuid": "d82fae1e-ec93-4d63-ab42-0d8671d892b1",
                       "type": "number",
                       "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "8bd33185-42d4-442f-a8df-26a8abad2914",
-                      "type": "number",
-                      "value": 0
                     }
                   ]
                 },
@@ -195105,50 +194300,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "b604a524-71fe-4c95-8fbb-35e233d0c979",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "9a5ea828-c53b-43ca-9599-cee2a8247240",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "ca3507dd-4ff7-445f-8a2f-24ec93585164",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "bad7d712-7506-494d-b446-92938501a48a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "d07fcfa5-05ab-4f33-ae97-9340baf50cd8",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "c3a83dbb-b0b7-4a9a-91bd-f47b5b0242be",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "ab6a82e5-3904-405c-a773-68cfc71c90fc",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "8ca34e12-67b1-48d7-9529-33412ddad615",
                       "type": "number",
                       "value": 0
                     }
@@ -195411,12 +194570,6 @@
                     {
                       "name": "GolpeFuente",
                       "persistentUuid": "87ddda55-c560-49d3-83d8-022b5c95c991",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "fdab3a52-7afb-4682-ac82-f5e2542aef06",
                       "type": "string",
                       "value": ""
                     },
@@ -196208,12 +195361,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "40c6fbec-d84f-4889-a91b-6211ec535c3c",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "28d47256-45d9-469b-929e-5dcb759a2aa5",
                   "type": "structure",
@@ -196221,12 +195368,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "d62b6034-864b-490c-938b-0aa6791b5ee5",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "4e96ae6b-0b8b-4c54-93ef-1c81b4555abf",
                       "type": "number",
                       "value": 0
                     }
@@ -196332,50 +195473,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "54e99b8f-a94d-447b-8cfa-a9349552ec10",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "0e15407d-72a2-4a56-aa64-972d9fba2709",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "036a9648-4493-4156-8a01-233189d96d90",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "c38050f7-9c25-4b63-8e9e-9e723d162bf3",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "2b639831-7509-462a-85c1-bc3b003d33f3",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "2020afa5-b8f1-4d35-8947-36390663423f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "cd94fd15-2a39-40dd-9b63-d1bfd924b29b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "c08c5753-266c-4d13-9f28-94161936083e",
                       "type": "number",
                       "value": 0
                     }
@@ -196602,12 +195707,6 @@
                     {
                       "name": "GolpeFuente",
                       "persistentUuid": "9075b24a-6ae0-4956-90d3-83e01f7cd925",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "f9c811e2-06b0-4a0e-9369-baf7db250893",
                       "type": "string",
                       "value": ""
                     },
@@ -196972,50 +196071,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "d256f3a3-0ffd-4465-afe3-99605811cdc6",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "0bf94671-4c30-4652-a38d-59bc6f009f33",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "a2900780-174b-4d40-9543-d3727a5c0fb2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "c047d7bc-21e7-4128-bfb0-61c62b3d4901",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "2f42b900-7d52-4620-98d8-47f0d87d8365",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "aede53a1-0b81-473c-af40-b487010ae34e",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "0f828a8c-584d-4bb9-85f0-e47b92e7a38f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "87578b85-67e2-4835-800a-847689c7825d",
                       "type": "number",
                       "value": 0
                     }
@@ -197240,12 +196303,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "b987e42f-e029-460e-b2ff-e3afae1d6b89",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "6c4042fd-7102-4ac0-87bf-cd2c4ccb4e95",
                       "type": "number",
@@ -197378,12 +196435,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "49304f22-dc25-46c4-a3e9-a4664b325510",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "42cc617e-4c59-491e-9b5c-5edc5793435d",
                   "type": "structure",
@@ -197391,12 +196442,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "01774f35-b659-4c67-be03-882d5ff68fa2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "c8dcd927-72fd-4a70-a866-4c0db3462052",
                       "type": "number",
                       "value": 0
                     }
@@ -198277,12 +197322,6 @@
                       "value": 0
                     },
                     {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "ae9d44c9-ae3e-414c-b5ed-66f42498da6a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoContraccion",
                       "persistentUuid": "fa291695-8b25-4c75-adfe-b182dbd8faf5",
                       "type": "number",
@@ -198291,12 +197330,6 @@
                     {
                       "name": "TiempoMarca",
                       "persistentUuid": "6a5b99dd-5c39-47c1-96e1-a9f03539dadd",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "0f7d222c-5f0b-4e2c-af21-7a5e92fd93ac",
                       "type": "number",
                       "value": 0
                     },
@@ -198520,12 +197553,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "b48eb20b-32c4-4883-a334-b13ea64b02f5",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "4433ea86-fd2d-4c46-b98b-87ad25a108cf",
                       "type": "number",
@@ -198671,12 +197698,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "47f4b0ba-8d91-476e-b7a0-9e721e8898d3",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "e5117a03-94a9-4a42-8ba8-a1a83de9c95e",
                       "type": "number",
                       "value": 0
                     }
@@ -199242,32 +198263,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "68510197-dcbc-4012-a425-2718a8aa30e4",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "b3d21fc3-fc44-473c-bcbb-394ea78d47ee",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "8df9a43b-72c4-4de4-becd-e75151106d43",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoApagado",
                       "persistentUuid": "d010d825-254e-4c4a-aad9-5b68002ff89a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "b3a20a73-dce0-4ace-a3cc-8bc4c3eb99b0",
                       "type": "number",
                       "value": 0
                     },
@@ -199280,12 +198283,6 @@
                     {
                       "name": "TiempoOculto",
                       "persistentUuid": "70f915f9-ae54-4544-9b1b-cf5a41ccc73a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "9c89192d-a463-4e20-a082-ff66db70bff2",
                       "type": "number",
                       "value": 0
                     }
@@ -199503,12 +198500,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "a2a9eaa3-7dd2-46f9-8b03-658a74478226",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "cfe0a1ad-a638-4b32-b7ba-3cdede705f65",
                       "type": "number",
@@ -199641,12 +198632,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "16831346-deb2-463d-aa1d-1139f0d013a1",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "d38e5bf4-43f1-4097-a616-7e11f8787705",
                   "type": "structure",
@@ -199654,12 +198639,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "6df4154e-e505-40f8-a5c2-ad24c41b7d3f",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "1438e934-b736-4e71-81db-56c9745c48ec",
                       "type": "number",
                       "value": 0
                     }
@@ -200367,12 +199346,7 @@
             }
           ],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "animations": [
             {
               "name": "Circulo",
@@ -201292,12 +200266,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ID",
-                  "persistentUuid": "826f12b1-9baf-41d6-b956-81100ab8503a",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Nuclear",
                   "persistentUuid": "8ca975ff-3782-49c6-8db8-779f2ea3c3e4",
                   "type": "number",
@@ -201677,38 +200645,7 @@
               "value": ""
             }
           ],
-          "effects": [
-            {
-              "disabled": true,
-              "effectType": "HslAdjustment",
-              "name": "TonoVictoria",
-              "doubleParameters": {
-                "alpha": 0.45,
-                "hue": 45,
-                "lightness": 0,
-                "saturation": 0.6
-              },
-              "stringParameters": {},
-              "booleanParameters": {
-                "colorize": true
-              }
-            },
-            {
-              "disabled": true,
-              "effectType": "HslAdjustment",
-              "name": "TonoDerrota",
-              "doubleParameters": {
-                "alpha": 0.45,
-                "hue": 0,
-                "lightness": 0,
-                "saturation": 0.6
-              },
-              "stringParameters": {},
-              "booleanParameters": {
-                "colorize": true
-              }
-            }
-          ],
+          "effects": [],
           "behaviors": [
             {
               "name": "Tween",
@@ -203026,18 +201963,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "764790cb-7271-4539-8a36-b86fff42e481",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "f79cdf50-1f8b-4642-9678-06e508d4132d",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "76623f31-fa45-4ea5-973d-1b246e78f978",
                       "type": "number",
@@ -203245,10 +202170,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -205959,18 +204880,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "8289d1e5-5be8-42cf-a7ff-fcbc3d667eb8",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "9ffaeff2-3f60-43f0-8ffa-4688c2fd358d",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "313e3cc6-297c-4b0c-9629-8c83ff323abe",
                       "type": "number",
@@ -206177,10 +205086,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -209467,12 +208372,6 @@
                       "value": ""
                     },
                     {
-                      "name": "Modo",
-                      "persistentUuid": "d76a6d28-2e86-46a6-a474-a5315be253a1",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "Preparacion",
                       "persistentUuid": "d909b010-cc36-4f03-aa2a-fd0dff3e38bf",
                       "type": "number",
@@ -210503,18 +209402,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "b59a0827-bc74-4f0e-b14d-b861b331568b",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "b7fefa85-88e6-4fa3-b7d8-46566b262f98",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "d16ef0d0-b528-4c3f-841a-7a89647094f4",
                       "type": "number",
@@ -210716,10 +209603,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -211462,50 +210345,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "e56caf9c-6912-4a54-90d2-3929b42a9d98",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "79443053-59e0-4fda-810e-fcdaa014f85c",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "7b2bb6ae-5587-4e57-bdc9-f1c7ca14377b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "20d5d028-614d-4a84-aa04-abfc7db34454",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "76bf7c3a-cd2a-459b-9852-91c681bd8bf8",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "5e0aa0c9-2d81-4e98-ac17-d248602831f0",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "4d1177a7-c989-4c2c-8702-2ee5f92ca4fc",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "8cef5ebe-3b1d-4178-9790-cc8c423963d8",
                       "type": "number",
                       "value": 0
                     }
@@ -211766,12 +210613,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "2dbbafb0-d159-470a-bb8b-2cdaafc69ae2",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "34edb5d3-ec55-423c-9e94-552c5b21ac3e",
                       "type": "number",
@@ -211917,12 +210758,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "05b7ced2-b982-4840-bce8-496177540715",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "ce414494-61e0-480e-ad0a-d4969f19b340",
                       "type": "number",
                       "value": 0
                     }
@@ -212561,50 +211396,14 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "e508b51a-0fe5-4f18-8d52-93bb983cc2f5",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "73eef77f-48ac-46b0-b6ce-eec1557ecc3c",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "2d208380-1530-4be0-8ded-67b0d063dcfe",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "ebaecb0b-228d-4d2b-af11-6e3d84241a80",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "6ffa4a9c-a20c-471d-aeb3-890db9d9dbd8",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "7ce479b1-d593-4b0d-9a8f-3aa990afc15a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "aa3faef3-bbb9-470b-a51e-02f40a3e34df",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "78e72319-1dc0-43ef-b2ae-afd31d31a925",
                       "type": "number",
                       "value": 0
                     }
@@ -212865,12 +211664,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "c10f5df3-c379-4ef4-838c-8d27af61d524",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "7cb19867-949a-49b2-bcc0-3595256a3102",
                       "type": "number",
@@ -213016,12 +211809,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "56bc6442-8501-4989-b7e0-a25be1fa3fe7",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "a5f0e8f9-9711-4378-a156-4c42f4e55df0",
                       "type": "number",
                       "value": 0
                     }
@@ -214207,12 +212994,7 @@
           "type": "PrimitiveDrawing::Drawer",
           "variables": [],
           "effects": [],
-          "behaviors": [
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
-            }
-          ],
+          "behaviors": [],
           "fillOpacity": 255,
           "outlineSize": 0,
           "outlineOpacity": 255,
@@ -214272,32 +213054,8 @@
                       "value": 0
                     },
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "fcdf8b97-bd49-4cda-82fc-ab21fbd69df1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "ae92ef52-9d5e-41b1-8c4a-a84ef3fbc3f4",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "727c692a-fc97-43ca-ba80-e2d82e779ac8",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "80793836-5e4c-46c2-9109-7adbf265ad53",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "a3a400fe-9eb4-4ea6-bebd-01293e7a09e3",
                       "type": "number",
                       "value": 0
                     },
@@ -214316,18 +213074,6 @@
                     {
                       "name": "TiempoMarca",
                       "persistentUuid": "d3423401-8c1c-4ee0-aa18-c6391b7f63fa",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "164c1ad0-ce0f-44e6-8e87-f8576a5ac772",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "55e38e1b-db0a-482c-8d95-7b59a9903ceb",
                       "type": "number",
                       "value": 0
                     }
@@ -214588,12 +213334,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "683624a8-baa6-456c-92d8-eeaf8233ef57",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "e7aeeba6-b770-4145-86c2-86224728c8e5",
                       "type": "number",
@@ -214739,12 +213479,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "626bda9f-f2a5-473d-b3d5-42e6d8fdb172",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "382a8933-1790-423a-9995-6504a3ea804f",
                       "type": "number",
                       "value": 0
                     }
@@ -215724,50 +214458,14 @@
                       "value": 0
                     },
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "22e41eb7-3078-48fc-82e6-951f922d910c",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "8c7067e1-2935-4d2f-a470-76199de83084",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "88d8917c-311f-41e5-984a-3d0f88b060cf",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "f78aa9e1-cd9c-4fd8-90f6-2bfa3a96399c",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "13e886b7-d5bb-4b3e-96e5-da41dd1f7c36",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "e33fa97a-7b83-445a-936a-2b4210b8f4d1",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "1e6a3a8b-2321-4fcc-9140-1256f30b71f2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "3e5e8d22-8a28-4899-9a41-8cba0d995d5f",
                       "type": "number",
                       "value": 0
                     }
@@ -216004,12 +214702,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "2d3cab7d-668f-47d3-872c-bc2685f2278f",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "348bf8cc-77e5-4ee1-aba0-6fbdfa4d063f",
                       "type": "number",
@@ -216142,12 +214834,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "d07b43db-3d48-4466-92bc-88eeaa1a768d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "5df86873-af1b-4573-a009-7b432ac656b5",
                   "type": "structure",
@@ -216155,12 +214841,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "f525ab79-3928-44b4-9594-128ce54a96f7",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "a7f0b7d8-5d5c-402b-86fc-a53f52705066",
                       "type": "number",
                       "value": 0
                     }
@@ -216699,53 +215379,8 @@
                       ]
                     },
                     {
-                      "folded": true,
-                      "name": "Picada",
-                      "persistentUuid": "dfc87049-d97f-411c-b20f-edd44f4c0bb7",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "folded": true,
-                          "name": "Distancia",
-                          "persistentUuid": "12da29a9-ca2c-4f4f-8b58-5d9ea2a8e8a8",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Salvas",
-                          "persistentUuid": "5c696950-45d7-410d-8e78-83b5617bbaf0",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Velocidad",
-                          "persistentUuid": "01132767-7a87-401c-a216-9528dc5b6822",
-                          "type": "number",
-                          "value": 0
-                        }
-                      ]
-                    },
-                    {
-                      "name": "RadioContraido",
-                      "persistentUuid": "f38d6b80-fb76-4119-8763-980d6a75b2cf",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "443c3133-f464-40c4-86b7-72d3fbd0cfcc",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "0745eb84-4532-4793-b27b-6006bee7033d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "5699c710-59bd-4619-9435-5113861cb0a9",
                       "type": "number",
                       "value": 0
                     },
@@ -216758,12 +215393,6 @@
                     {
                       "name": "TiempoEspera",
                       "persistentUuid": "112de658-386f-4090-9c2b-92bc22410d32",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "b178395b-077b-4e4a-8ec5-22d15609ed15",
                       "type": "number",
                       "value": 0
                     },
@@ -216818,26 +215447,8 @@
                       "value": 0
                     },
                     {
-                      "name": "GiroRafaga",
-                      "persistentUuid": "ccdc41bb-a318-45f6-9450-c77ca39dca67",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Petalos",
-                      "persistentUuid": "ded41232-1618-4a27-b946-651ddf6795de",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "ProyectilesPorRafaga",
                       "persistentUuid": "6374ec72-2fb6-4fb2-8d75-21953eeea01c",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Rafagas",
-                      "persistentUuid": "a3f22d4a-9f1a-4c32-ac9a-dd2fd66afca8",
                       "type": "number",
                       "value": 0
                     },
@@ -217002,12 +215613,6 @@
                       "value": 0
                     },
                     {
-                      "name": "Salvas",
-                      "persistentUuid": "f1aa8be5-f474-44f1-959c-aff203408ca2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "Sentido",
                       "persistentUuid": "9627121e-97d8-49c2-9b91-4527ac50c20c",
                       "type": "number",
@@ -217104,12 +215709,6 @@
                     {
                       "name": "GolpeFuente",
                       "persistentUuid": "b5bffec9-f45c-487c-88c1-06186476e095",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "f7686ac3-f5d3-4d56-9aba-2608a9122da0",
                       "type": "string",
                       "value": ""
                     },
@@ -217246,12 +215845,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "58a1ac60-6fdf-4014-b088-9d0351bb9fd5",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "folded": true,
                   "name": "Peligro",
                   "persistentUuid": "f8831030-7ec3-449d-abf5-fc1ae453fc96",
@@ -217260,12 +215853,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "ca8ab4ca-d5f2-427f-be35-77268298bfc0",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "493dd492-a202-40e5-8613-265b858b2d1a",
                       "type": "number",
                       "value": 0
                     }
@@ -217912,53 +216499,8 @@
                       ]
                     },
                     {
-                      "folded": true,
-                      "name": "Picada",
-                      "persistentUuid": "380c81cc-94d7-4552-8817-189681870504",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "folded": true,
-                          "name": "Distancia",
-                          "persistentUuid": "ba8406bb-a9c7-4fa0-b91b-8fd3069c0231",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Salvas",
-                          "persistentUuid": "367bbfae-a276-424c-9e7f-7699da3a620a",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Velocidad",
-                          "persistentUuid": "a82c1816-a9a6-4a36-826a-aaf0576eb5e1",
-                          "type": "number",
-                          "value": 0
-                        }
-                      ]
-                    },
-                    {
-                      "name": "RadioContraido",
-                      "persistentUuid": "1b878798-aa5a-4c57-8efa-bc55a9fcb4ae",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "f59e6305-c1a7-4d5c-ba1d-30c2dcd2c0b3",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "86d35f38-625e-4920-955d-e25c3d27777d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "c1581c14-40c1-4e43-873c-417b412e4dc2",
                       "type": "number",
                       "value": 0
                     },
@@ -217971,12 +216513,6 @@
                     {
                       "name": "TiempoEspera",
                       "persistentUuid": "0648b59f-25b0-4a04-9609-6fddc90c819b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "66dd0fc7-fa3e-4bed-9734-0f5fd18b90c5",
                       "type": "number",
                       "value": 0
                     },
@@ -218031,26 +216567,8 @@
                       "value": 0
                     },
                     {
-                      "name": "GiroRafaga",
-                      "persistentUuid": "1dcd99b0-04cd-4892-832f-c3ab7b669376",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Petalos",
-                      "persistentUuid": "0cbdb83e-bd30-43fd-8099-3facc1d19b33",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "ProyectilesPorRafaga",
                       "persistentUuid": "a8686164-c534-4f59-afbd-89e99c843d4e",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Rafagas",
-                      "persistentUuid": "f3efdfb0-8c12-40b7-91e7-cddec63cf85f",
                       "type": "number",
                       "value": 0
                     },
@@ -218215,12 +216733,6 @@
                       "value": 0
                     },
                     {
-                      "name": "Salvas",
-                      "persistentUuid": "d4edf5de-d704-4396-aece-90edee2ea7fe",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "Sentido",
                       "persistentUuid": "0de000fa-94eb-4ac3-87b1-8a5350e9c55b",
                       "type": "number",
@@ -218317,12 +216829,6 @@
                     {
                       "name": "GolpeFuente",
                       "persistentUuid": "ddd10ef6-fb2f-43b6-ae6c-6e3b6cb7bbc6",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "eb21e6fe-f995-442f-9f03-759822b05a5f",
                       "type": "string",
                       "value": ""
                     },
@@ -218459,12 +216965,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "cd7c4f43-0865-403b-9000-acb851d8e050",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "folded": true,
                   "name": "Peligro",
                   "persistentUuid": "84b65f07-6581-400d-948e-cad51c685693",
@@ -218473,12 +216973,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "dd98dccd-a026-4b00-a58b-56ee36450a48",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "02602405-4316-44b2-bd8a-65a4d62c2ada",
                       "type": "number",
                       "value": 0
                     }
@@ -219045,32 +217539,8 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "d564ea05-3430-478a-8ab1-18ff6921ff05",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "b5adf21c-0a3e-480b-a1f5-19b649755a6d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "c5dca3d2-35d4-4850-94c3-5143be3b9bf5",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "a53747bb-638b-4f23-af53-16020fad4717",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "6a199fe5-ddf8-44a4-bf29-80eb3e95873e",
                       "type": "number",
                       "value": 0
                     }
@@ -219301,12 +217771,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "7a456c65-166b-4d33-be28-eb76c63a0090",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "f9207e0c-02fb-4af9-8d17-b9509f9cf1db",
                       "type": "number",
@@ -219447,12 +217911,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "1dc32b83-3ae6-4515-bcee-2314a148551e",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "3c176a52-f60d-498b-a610-b5f2fd5f2ed3",
                       "type": "number",
                       "value": 0
                     }
@@ -221015,18 +219473,6 @@
                   "persistentUuid": "79dac4d4-5f72-4e6f-8d0b-5d72f3269b5b",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "38d5ff8a-62e2-4db0-bf5f-556d82a91d25",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "25a81028-5464-4321-847d-4993907971b2",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221072,18 +219518,6 @@
                   "persistentUuid": "b665c921-de51-459b-a60f-ee45f8056c38",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "25914737-b7ff-4fed-b446-fd83243f3cf9",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "ed11f11d-5dea-4bb5-b39f-498bb7ac19ab",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221129,18 +219563,6 @@
                   "persistentUuid": "ea64f9f5-90d8-4dda-9d6a-e2fdb09841ab",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "1659bb47-80ad-4a81-9657-4fd310fef5a5",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "ef255856-ace2-4e40-93e4-d6e3e25d9533",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221186,18 +219608,6 @@
                   "persistentUuid": "0c7d240b-1136-4cec-b84d-5fa2c54aa0b3",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "6c0b9f66-e862-4561-8fb1-9a91871abeb7",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "96c362f2-e74e-4e67-814f-a07a82611b64",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221243,18 +219653,6 @@
                   "persistentUuid": "7be0137f-ae93-4813-a76f-b0208ad26432",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "6b3c4cfc-1e1d-4ba5-b460-fa5001d5cc51",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "52618aeb-710e-42fb-bad5-6f6c1bf2c09a",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221300,18 +219698,6 @@
                   "persistentUuid": "c2966c92-8980-4be1-8340-b83d151ef51a",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "2604251b-9ecc-4e79-bc9b-a9cf6a7cc838",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "fc70d867-5450-41b1-ad95-2f819c5ae67a",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221357,18 +219743,6 @@
                   "persistentUuid": "eae1777e-a359-4792-af34-82315e1cfc1d",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "2a3e7040-5de0-4457-a824-89a4d936eb12",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "4c4302ab-c316-419b-95e3-696e175af936",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221414,18 +219788,6 @@
                   "persistentUuid": "bb9156d0-2522-434d-ab87-6e7c9ed79d50",
                   "type": "number",
                   "value": 255
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "e2212bed-d2b5-4aaf-8aba-2a08f5ed9aaa",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "VelX",
-                  "persistentUuid": "0cab1268-d17b-4343-a3ab-3de71cf746c4",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             }
@@ -221464,18 +219826,6 @@
               "persistentUuid": "eea0da72-fec5-4ce4-9c86-e25c87a1bc09",
               "type": "number",
               "value": 1
-            },
-            {
-              "name": "MejoraId",
-              "persistentUuid": "4018f9e0-50ea-42cd-bbfd-3ba5a507b22e",
-              "type": "string",
-              "value": ""
-            },
-            {
-              "name": "Nivel",
-              "persistentUuid": "25ae6f27-35d8-4c16-9643-1144a0daf1ab",
-              "type": "number",
-              "value": 0
             },
             {
               "name": "EscDesde",
@@ -222096,7 +220446,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Reacción en cadena .png",
+                      "image": "CartaMejora_ReaccionCadena_01.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -224364,12 +222714,6 @@
                   "persistentUuid": "64f0eea1-36b8-41de-a55a-734b9e7ccbfc",
                   "type": "number",
                   "value": 0
-                },
-                {
-                  "name": "Perforacion",
-                  "persistentUuid": "690b534b-24ea-4830-a743-dd603b385375",
-                  "type": "number",
-                  "value": 0
                 }
               ]
             },
@@ -224395,12 +222739,6 @@
                   "persistentUuid": "45e73659-c64f-4ca2-9892-1c624003cb8f",
                   "type": "string",
                   "value": ""
-                },
-                {
-                  "name": "Configurada",
-                  "persistentUuid": "2ad7184b-d063-4ea5-9fd3-18b3b1912a0d",
-                  "type": "number",
-                  "value": 0
                 },
                 {
                   "name": "FaseAleatoria",
@@ -224970,12 +223308,6 @@
                   "value": ""
                 },
                 {
-                  "name": "Configurada",
-                  "persistentUuid": "ba41f101-890f-49cf-b607-5b3352e3c797",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "FaseAleatoria",
                   "persistentUuid": "004177a5-afd1-4e75-bd12-804f0ba52949",
                   "type": "number",
@@ -225484,12 +223816,6 @@
                   "persistentUuid": "704eaf0a-a298-4c07-bc17-c2bd0c73a361",
                   "type": "string",
                   "value": ""
-                },
-                {
-                  "name": "Configurada",
-                  "persistentUuid": "e39e8e42-20df-41bf-881c-7be39ab7d32d",
-                  "type": "number",
-                  "value": 0
                 },
                 {
                   "name": "FaseAleatoria",
@@ -228280,66 +226606,6 @@
               "type": "structure",
               "children": [
                 {
-                  "name": "Activo",
-                  "persistentUuid": "9a2cf53e-f320-4f97-a18e-903f0b27085f",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Adelante",
-                  "persistentUuid": "ec5e3fed-b6b3-4c48-b834-6d180ed175e8",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Dueno",
-                  "persistentUuid": "382e6f24-fa4c-4b7a-b5ef-337fac60c9fb",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Duracion",
-                  "persistentUuid": "60685089-d8a6-4344-9f5c-fb7f8afa96b3",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "OffsetAng",
-                  "persistentUuid": "d2ccee0b-ea41-4fe2-adde-dfa1b9cb5a0c",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Preset",
-                  "persistentUuid": "de89f7a0-a061-49b7-b6e7-ed6689e07f77",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Punto",
-                  "persistentUuid": "e7f9db2a-326a-4422-831d-b71aec0b7b31",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "Restos",
-                  "persistentUuid": "9e778680-5ef3-4f20-969b-b4f073b3f16e",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Seguir",
-                  "persistentUuid": "e957cdde-10fc-490c-b970-e9828b889b8b",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Slot",
-                  "persistentUuid": "0f1fc621-d148-474a-bac1-be2f0af6a6dd",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Tiempo",
                   "persistentUuid": "9003315d-1400-49a7-9984-860e0c6b182a",
                   "type": "number",
@@ -230648,20 +228914,8 @@
                       "value": 0
                     },
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "c9ed6f13-6a73-4a6e-a359-90cbe21ed813",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "68639998-aab3-4e1b-868b-42d8b9b09a28",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "6412dc3e-6beb-46f2-8d12-f8b7ef5a85cd",
                       "type": "number",
                       "value": 0
                     },
@@ -230672,38 +228926,14 @@
                       "value": 0
                     },
                     {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "0e351430-0263-4e76-abad-0c508e03ce0c",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoCerrado",
                       "persistentUuid": "5da9a618-2bb0-41fd-b180-70815b6708c2",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "4ece1255-0be6-4492-9e41-97222e57d470",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "95e3e15d-226e-42bf-880d-ffb562089104",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "22ac3912-2bcf-41af-b96a-1d8c2debd419",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "6d1755b0-e2bc-4241-9702-bdf02197df44",
                       "type": "number",
                       "value": 0
                     },
@@ -230949,12 +229179,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "9019b91d-71a2-4a0e-832f-060028a3571a",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "b7ed075b-77d8-4c68-a5e3-af6f3321a3ca",
                       "type": "number",
@@ -231100,12 +229324,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "b96a844e-2c8b-4e05-9007-12efa3185c7d",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "7d172750-3acf-46b9-b26d-86489b34b360",
                       "type": "number",
                       "value": 0
                     }
@@ -232157,26 +230375,8 @@
                       "value": 110
                     },
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "5761e8d1-3ed1-45be-8e54-efdf0a874ffd",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "594a8cab-1840-44d7-9887-727ca34bfbfd",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "83e9e772-4c17-4bbf-ba9d-608eee068d33",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "6545bb73-b5ce-4230-aa73-3ce502bf2e1f",
                       "type": "number",
                       "value": 0
                     },
@@ -232185,12 +230385,6 @@
                       "persistentUuid": "a6f7842a-08b2-4250-94f7-604ce9d393bd",
                       "type": "number",
                       "value": 3
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "f56906aa-3db7-481a-8a05-0c3a121bb16e",
-                      "type": "number",
-                      "value": 0
                     },
                     {
                       "name": "TiempoEspera",
@@ -232203,18 +230397,6 @@
                       "persistentUuid": "be211dd8-b5be-4bb7-8f3a-57cfb21ada11",
                       "type": "number",
                       "value": 0.6
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "dd716f99-0c3b-4ae1-b572-6edf2a9d8ff7",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "2e9225f6-312b-407a-8ae9-7633d3e1aac8",
-                      "type": "number",
-                      "value": 0
                     },
                     {
                       "name": "YMax",
@@ -232446,12 +230628,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "6f85a502-c38f-4699-8128-9eff84cdd0b8",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "1f1c1c49-b185-4859-8ba0-2678d9b9c427",
                       "type": "number",
@@ -232597,12 +230773,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "b9b8d733-45c8-42e0-ba60-a53fb987fc68",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "0c0dac23-a878-4686-a844-8bdc583b8fd4",
                       "type": "number",
                       "value": 0
                     }
@@ -233366,20 +231536,8 @@
                       "value": 0
                     },
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "34967969-36e3-423b-8614-9e25d0e589b2",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "5c6f929b-567b-43a3-b84a-e5bd0bc93529",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "RadioOrbital",
-                      "persistentUuid": "1d55cafa-5e65-47a3-ab55-04f7c38abb27",
                       "type": "number",
                       "value": 0
                     },
@@ -233390,20 +231548,8 @@
                       "value": 0
                     },
                     {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "4f311114-a8df-4014-8dd2-e763189359e3",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoBarrido",
                       "persistentUuid": "8fb68474-6439-4d97-a4aa-0abc827d6dc7",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "6a4ba502-7258-4164-afa6-f73db092364f",
                       "type": "number",
                       "value": 0
                     },
@@ -233422,18 +231568,6 @@
                     {
                       "name": "TiempoMarca",
                       "persistentUuid": "f94c5594-7b9a-4b47-950b-9f1e3ef5012b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "c331883f-320f-473e-9531-4c9c02e30a91",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoOrbita",
-                      "persistentUuid": "0a21145c-b4eb-4c92-8430-9e994980e1ba",
                       "type": "number",
                       "value": 0
                     },
@@ -233703,12 +231837,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "d008cd8d-bee9-4971-bed4-ebf630b17c48",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "7cd366f3-3329-4c7b-8240-e2ccca9c1276",
                       "type": "number",
@@ -233841,12 +231969,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "609faf05-4f1a-4e7b-aaa3-6405dff04f27",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "97ce54f8-5261-45b1-a8bb-3982ed6f25a4",
                   "type": "structure",
@@ -233854,12 +231976,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "e78261ef-f9f5-41a6-97cd-6ba226b90d0b",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "f3a9ee7a-9271-42dc-9ece-b651730d9c99",
                       "type": "number",
                       "value": 0
                     }
@@ -234665,12 +232781,6 @@
                   "type": "structure",
                   "children": [
                     {
-                      "name": "RadioContraido",
-                      "persistentUuid": "ce27c68c-4050-46e5-a34a-ffbef408bfc9",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "RadioImpacto",
                       "persistentUuid": "dd61cb59-2459-445a-b4a5-5f5e877740f4",
                       "type": "number",
@@ -234695,28 +232805,10 @@
                       "value": 40
                     },
                     {
-                      "name": "TiempoApagado",
-                      "persistentUuid": "260aa06f-77e0-4b56-8fa0-1d7eb218df0a",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "TiempoContraccion",
-                      "persistentUuid": "4f237e4e-2e25-4688-8e88-78db2bf05c65",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
                       "name": "TiempoMarca",
                       "persistentUuid": "a992ce0d-a245-4931-bc42-dbe955c65c43",
                       "type": "number",
                       "value": 0.6
-                    },
-                    {
-                      "name": "TiempoOculto",
-                      "persistentUuid": "563f5340-163d-48ac-8b4e-321726aa5db8",
-                      "type": "number",
-                      "value": 0
                     },
                     {
                       "name": "TiempoOrbita",
@@ -234996,12 +233088,6 @@
                       "value": ""
                     },
                     {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "e260a989-3d6b-421b-8218-4c7c6d799369",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "cd84afbc-4023-4ed4-9fd0-c8a87b707a0b",
                       "type": "number",
@@ -235134,12 +233220,6 @@
                   "value": ""
                 },
                 {
-                  "name": "ObjetivoY",
-                  "persistentUuid": "6422e172-934a-4196-8fda-4ac07a20f334",
-                  "type": "number",
-                  "value": 0
-                },
-                {
                   "name": "Peligro",
                   "persistentUuid": "3c9b20a3-3f2c-4391-a379-58dc26f55731",
                   "type": "structure",
@@ -235147,12 +233227,6 @@
                     {
                       "name": "Activo",
                       "persistentUuid": "c0f6c279-7378-43fb-ac6b-cd0b3bb97ab6",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Id",
-                      "persistentUuid": "4661b8ef-de2d-4b02-ba4f-13ea10810752",
                       "type": "number",
                       "value": 0
                     }
@@ -237822,18 +235896,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "29897eba-5eae-4bd6-88da-15873a3250ca",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "020a7d0b-2b32-41a5-b8f1-9458a768138e",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "71446da8-be14-4d33-8b5c-3010c1ba183d",
                       "type": "number",
@@ -238101,10 +236163,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -243874,18 +241932,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "0b1dd1cb-d687-4b69-a667-4e8491fa7b72",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "674d97fd-da0a-4622-b13b-e34f079f21a5",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "8ee5e551-0085-454b-a88a-fdb134fe8d22",
                       "type": "number",
@@ -244153,10 +242199,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -248150,18 +246192,6 @@
                       "value": 1
                     },
                     {
-                      "name": "GolpeFuente",
-                      "persistentUuid": "a5f50fa3-2333-4f7a-9033-5e96f5983e5d",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "GolpeHabilidad",
-                      "persistentUuid": "74ec27b0-f2de-414d-8434-e419731398fc",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
                       "name": "GolpeId",
                       "persistentUuid": "9527866b-2565-4584-b7d3-27f4b4b4605a",
                       "type": "number",
@@ -248429,10 +246459,6 @@
               "IsFlashing": false,
               "FlashDuration": 0,
               "EffectName": ""
-            },
-            {
-              "name": "Tween",
-              "type": "Tween::TweenBehavior"
             }
           ],
           "animations": [
@@ -253685,23 +251711,6 @@
                   ],
                   "actions": [],
                   "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Jugador",
-                            "Habilidades[Temporal.UI.Habilidades.NombreHab].Desbloqueada",
-                            "=",
-                            "Perfil.Progreso.Habilidades[Temporal.UI.Habilidades.NombreHab].Desbloqueada"
-                          ]
-                        }
-                      ]
-                    },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
@@ -266046,28 +264055,6 @@
                                 "Combate.ID",
                                 "=",
                                 "Temporal.Jugador.Disparos.ContadorID * (1 - min(1, ProyectilesJugador.Combate.IdPadre)) + ProyectilesJugador.Combate.IdPadre"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "ProyectilesJugador",
-                                "Patron.OrigenX",
-                                "=",
-                                "ProyectilesJugador.X()"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "ProyectilesJugador",
-                                "Patron.OrigenY",
-                                "=",
-                                "ProyectilesJugador.Y()"
                               ]
                             },
                             {
@@ -283622,17 +281609,6 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Comportamientos.Peligro.Id",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
                             "value": "SetStringObjectVariable"
                           },
                           "parameters": [
@@ -283789,17 +281765,6 @@
                               "parameters": [
                                 "Grp_Enemigos",
                                 "Comportamientos.Peligro.Activo",
-                                "=",
-                                "0"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                "Comportamientos.Peligro.Id",
                                 "=",
                                 "0"
                               ]
@@ -284952,17 +282917,6 @@
                         },
                         {
                           "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Comportamientos.Peligro.Id",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
                             "value": "SetStringObjectVariable"
                           },
                           "parameters": [
@@ -285128,17 +283082,6 @@
                       "parameters": [
                         "Grp_Enemigos",
                         "Comportamientos.Peligro.Activo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Enemigos",
-                        "Comportamientos.Peligro.Id",
                         "=",
                         "0"
                       ]
@@ -289684,16 +287627,6 @@
                   "actions": [
                     {
                       "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Resultados.Progresion.MejorasElegidas[Temporal.UI.Tarjetas.Slots.MejoraElegida] ",
-                        "+",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "SetStringVariable"
                       },
                       "parameters": [
@@ -291239,28 +289172,6 @@
                                     "Animation",
                                     "=",
                                     "VariableString(ConfigGame.Combate.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)].Icono)"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetStringObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "CartaMejora",
-                                    "MejoraId",
-                                    "=",
-                                    "Temporal.UI.Tarjetas.Slots.MejoraTarjeta"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "CartaMejora",
-                                    "Nivel",
-                                    "=",
-                                    "Variable(Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta)])"
                                   ]
                                 }
                               ]
@@ -343446,44 +341357,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "folded": true,
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "VariableChildExists2"
-                              },
-                              "parameters": [
-                                "ConfigGame.Combate.Enemigos.DB[Temporal.Combate.Enemigos.Init.Nombre].Stats",
-                                "\"Picada\""
-                              ]
-                            }
-                          ],
-                          "actions": [],
-                          "events": [
-                            {
-                              "type": "BuiltinCommonInstructions::ForEachChildVariable",
-                              "iterableVariableName": "ConfigGame.Combate.Enemigos.DB[Temporal.Combate.Enemigos.Init.Nombre].Stats.Picada",
-                              "valueIteratorVariableName": "Temporal.Combate.Enemigos.Init.Valor",
-                              "keyIteratorVariableName": "Temporal.Combate.Enemigos.Init.Clave",
-                              "conditions": [],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "SetNumberObjectVariable"
-                                  },
-                                  "parameters": [
-                                    "Grp_Enemigos",
-                                    "Stats.ComportamientoEspecial.Picada[VariableString(Temporal.Combate.Enemigos.Init.Clave)]",
-                                    "=",
-                                    "Temporal.Combate.Enemigos.Init.Valor"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
                         }
                       ]
                     }
@@ -355623,17 +353496,6 @@
                             },
                             {
                               "type": {
-                                "value": "SetStringObjectVariable"
-                              },
-                              "parameters": [
-                                "Grp_FondoAmbiente",
-                                "Fondo.Slot",
-                                "=",
-                                "Temporal.Ambiente.Tmp.Slot"
-                              ]
-                            },
-                            {
-                              "type": {
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
@@ -355641,17 +353503,6 @@
                                 "Fondo.Factor",
                                 "=",
                                 "Temporal.Ambiente.Tmp.Capa.Factor"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetNumberObjectVariable"
-                              },
-                              "parameters": [
-                                "Grp_FondoAmbiente",
-                                "Fondo.VelX",
-                                "=",
-                                "Temporal.Ambiente.Tmp.Capa.VelX"
                               ]
                             },
                             {
@@ -363977,17 +361828,6 @@
                                 "=",
                                 "\"\""
                               ]
-                            },
-                            {
-                              "type": {
-                                "value": "SetStringObjectVariable"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                "Stats.Salud.GolpeHabilidad",
-                                "=",
-                                "\"\""
-                              ]
                             }
                           ]
                         }
@@ -365034,28 +362874,6 @@
                             "=",
                             "0"
                           ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "Stats.Salud.GolpeFuente",
-                            "=",
-                            "\"\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "Stats.Salud.GolpeHabilidad",
-                            "=",
-                            "\"\""
-                          ]
                         }
                       ]
                     }
@@ -365807,17 +363625,6 @@
                         "=",
                         "Temporal.Combate.PeticionDano.Fuente"
                       ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Enemigos",
-                        "Stats.Salud.GolpeHabilidad",
-                        "=",
-                        "Temporal.Combate.PeticionDano.Habilidad"
-                      ]
                     }
                   ]
                 },
@@ -366352,28 +364159,6 @@
                         "Stats.Salud.GolpeId",
                         "=",
                         "Temporal.Combate.PeticionDano.SigId"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Bosses",
-                        "Stats.Salud.GolpeFuente",
-                        "=",
-                        "Temporal.Combate.PeticionDano.Fuente"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Bosses",
-                        "Stats.Salud.GolpeHabilidad",
-                        "=",
-                        "Temporal.Combate.PeticionDano.Habilidad"
                       ]
                     }
                   ]
@@ -389968,27 +387753,6 @@
                     },
                     {
                       "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "RaizDragon",
-                        "Comportamientos.Peligro.Id",
-                        "=",
-                        "Temporal.Combate.Peligros.SiguienteId"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Peligros.SiguienteId",
-                        "+",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -390192,17 +387956,6 @@
                           "parameters": [
                             "RaizDragon",
                             "Comportamientos.Peligro.Activo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "RaizDragon",
-                            "Comportamientos.Peligro.Id",
                             "=",
                             "0"
                           ]
@@ -390516,27 +388269,6 @@
                         "Flor_Explosiva",
                         "Comportamientos.Peligro.Activo",
                         "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Flor_Explosiva",
-                        "Comportamientos.Peligro.Id",
-                        "=",
-                        "Temporal.Combate.Peligros.SiguienteId"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Peligros.SiguienteId",
-                        "+",
                         "1"
                       ]
                     },
@@ -391002,17 +388734,6 @@
                     },
                     {
                       "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Flor_Explosiva",
-                        "Comportamientos.Peligro.Id",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -391088,17 +388809,6 @@
                       "parameters": [
                         "Flor_Explosiva",
                         "Comportamientos.Peligro.Activo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Flor_Explosiva",
-                        "Comportamientos.Peligro.Id",
                         "=",
                         "0"
                       ]
@@ -394875,27 +392585,6 @@
                     },
                     {
                       "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Enredadera_Acechante",
-                        "Comportamientos.Peligro.Id",
-                        "=",
-                        "Temporal.Combate.Peligros.SiguienteId"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Peligros.SiguienteId",
-                        "+",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -395628,17 +393317,6 @@
                           "parameters": [
                             "Enredadera_Acechante",
                             "Comportamientos.Peligro.Activo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Enredadera_Acechante",
-                            "Comportamientos.Peligro.Id",
                             "=",
                             "0"
                           ]
@@ -438853,118 +436531,6 @@
         }
       ],
       "eventsBasedObjects": []
-    },
-    {
-      "author": "Tristan Rhodes (tristan@victrisgames.com)",
-      "category": "Visual effect",
-      "dimension": "",
-      "extensionNamespace": "",
-      "fullName": "Flash layer",
-      "gdevelopVersion": ">=5.5.222",
-      "helpPath": "",
-      "iconUrl": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiBpZD0ibWRpLWZsYXNoLW91dGxpbmUiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNNywySDE3TDEzLjUsOUgxN0wxMCwyMlYxNEg3VjJNOSw0VjEySDEyVjE0LjY2TDE0LDExSDEwLjI0TDEzLjc2LDRIOVoiIC8+PC9zdmc+",
-      "name": "FlashLayer",
-      "previewIconUrl": "https://resources.gdevelop-app.com/assets/Icons/flash-outline.svg",
-      "shortDescription": "Show a layer for a set duration then automatically hide it.",
-      "version": "0.3.0",
-      "description": [
-        "Useful to make a temporary effect (flash on hit, flickering lights, lightning flash, show text like Batman and Robin \"Bam!\", etc)",
-        "",
-        "It is recommended to select a layer on the top, and one that is hidden by default."
-      ],
-      "origin": {
-        "identifier": "FlashLayer",
-        "name": "gdevelop-extension-store"
-      },
-      "tags": [
-        "effect",
-        "vfx",
-        "layer",
-        "flash"
-      ],
-      "authorIds": [
-        "gqDaZjCfevOOxBYkK6zlhtZnXCg1"
-      ],
-      "dependencies": [],
-      "globalVariables": [],
-      "sceneVariables": [],
-      "eventsFunctions": [
-        {
-          "description": "Make a layer visible for a specified duration, and then hide the layer.",
-          "fullName": "Flash layer",
-          "functionType": "Action",
-          "name": "FlashLayer",
-          "sentence": "Make layer _PARAM1_ visible for _PARAM2_ seconds",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "LayerVisible"
-                  },
-                  "parameters": [
-                    "",
-                    "Layer"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ShowLayer"
-                  },
-                  "parameters": [
-                    "",
-                    "Layer"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Wait"
-                  },
-                  "parameters": [
-                    "Duration"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "HideLayer"
-                  },
-                  "parameters": [
-                    "",
-                    "Layer"
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": [
-            {
-              "description": "Layer",
-              "name": "Layer",
-              "type": "layer"
-            },
-            {
-              "description": "Duration (in seconds)",
-              "name": "Duration",
-              "type": "expression"
-            }
-          ],
-          "objectGroups": []
-        }
-      ],
-      "eventsFunctionsFolderStructure": {
-        "folderName": "__ROOT",
-        "children": [
-          {
-            "functionName": "FlashLayer"
-          }
-        ]
-      },
-      "eventsBasedBehaviors": [],
-      "eventsBasedObjects": []
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -438987,9 +436553,6 @@
           },
           {
             "itemName": "Flash"
-          },
-          {
-            "itemName": "FlashLayer"
           }
         ]
       }
