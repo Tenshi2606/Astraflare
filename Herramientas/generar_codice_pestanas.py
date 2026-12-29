@@ -9,7 +9,7 @@ SAL = os.path.join(RAIZ, 'sprites', 'Bestiario')
 LADO, MARCO = 64, 76
 BORDES = {'': ((74, 88, 140), 2), 'Sel': ((255, 214, 92), 3)}
 ICONOS = {  # sección: imagen
-    'CodiceCriaturas': 'sprites/Hexaptero_Esmeralda/Hexaptero_Esmeralda_Idle_01.png',
+    'CodiceCriaturas': 'sprites/Enemigos/Constelacion1/Bosque/Hexaptero_Esmeralda/Hexaptero_Esmeralda_Idle_01.png',
     'CodiceMejoras': 'iconos_mejoras/icono_FuegoVoraz.png',
     'CodiceFusiones': 'iconos_mejoras/icono_Supernova.png',
 }

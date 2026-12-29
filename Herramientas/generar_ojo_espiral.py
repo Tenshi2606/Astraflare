@@ -7,11 +7,11 @@ ORIGEN = {
     'Idle': ['OjoDelBosque_Idle_01.png', 'OjoDelBosque_Idle_02.png', 'OjoDelBosque_Idle_03.png', 'OjoDelBosque_Idle_04.png'],
     'Dead': ['OjoDelBosque_Dead_06.png', 'OjoDelBosque_Dead_05.png', 'OjoDelBosque_Dead_04.png', 'OjoDelBosque_Dead_03.png', 'OjoDelBosque_Dead_02.png', 'OjoDelBosque_Dead_01.png'],
 }
-SALIDA = 'assets/sprites/OjoDelBosqueEspiral'
+SALIDA = 'assets/sprites/Enemigos/Constelacion1/Bosque/OjoDelBosqueEspiral'
 os.makedirs(SALIDA, exist_ok=True)
 for anim, archivos in ORIGEN.items():
     for i, f in enumerate(archivos):
-        im = Image.open('assets/sprites/OjoDelBosque/' + f).convert('RGBA')
+        im = Image.open('assets/sprites/Enemigos/Constelacion1/Bosque/OjoDelBosque/' + f).convert('RGBA')
         px = im.load()
         for y in range(im.height):
             for x in range(im.width):

@@ -4,8 +4,8 @@ import colorsys, os, sys
 from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-ORIGEN = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, 'assets', 'sprites', 'Hexaptero_Esmeralda')
-OUT = os.path.join(RAIZ, 'assets', 'sprites', 'Hexaptero_Zafiro')
+ORIGEN = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, 'assets', 'sprites', 'Enemigos/Constelacion1/Bosque/Hexaptero_Esmeralda')
+OUT = os.path.join(RAIZ, 'assets', 'sprites', 'Enemigos/Constelacion1/BosqueNoche/Hexaptero_Zafiro')
 SPRITES = {'Idle': 3, 'Dead': 5}
 
 os.makedirs(OUT, exist_ok=True)

@@ -618,3 +618,63 @@ Base: guardado de Tenshi (proyectiles del jugador, paquete Android, posición de
 - Costo de Mejoras arriba tras el primer dialogo: causa hallada (el panel movia el texto antes de capturar su posicion base).
 - Musica en silencio: causa NO reproducida. Corregido el vigilante (solo cubria Creditos y no detectaba una pista detenida) y la musica bajo dialogos.
 - Balance (valores de partida): Fision 2 crias y 25 %; Gatos Radiactivos 160 %, 4 proyectiles al 50 %; Infierno onda cada 0,7 s; Supernova secundarias 60 %; Tartaro 80 %; Jauria 100 %; Festin cura 6.
+
+## 2026-12-28 - Jefes nuevos, enemigos del bosque nocturno y orden (sin probar en juego)
+- **Ataques congelados al morir un jefe:** causa hallada en el archivo: el estado "Cinematica" paraba todo lo que solo corria en "Jugando". Ahora terminan su recorrido sin dano (ver Arquitectura).
+- Hexaptero Zafiro en zigzag con picado (35 %); nuevos Semillero Blindado, Hongo Mortero, Enredadera Acechante y Polilla de Esporas; jefes Flora (2 fases) y Arbol Guardian (3 fases). Arte provisional generado por script. Balance sin probar.
+- **Corregido, `Invocacion`:** en el borde izquierdo la direccion quedaba fija en -1 y el jefe podia quedarse pegado; ahora rebota en los dos lados.
+- Orden: 171 variables a carpetas y listas largas de eventos en grupos con nombre. Comprobado que la secuencia de eventos es identica antes y despues, salvo las rutas.
+- Guardado: solo campos nuevos; `Perfil` y `Guardado` sin cambios de nombre.
+
+## 2026-12-28 (r62) - Arreglos del bosque nocturno (sin probar en juego)
+- **Enredadera flotando (causa hallada en el archivo):** el punto Centro era automatico (mitad del sprite) y el giro desplazaba toda la planta 770 px. Centro = Origen (la punta): la cola queda siempre fuera del borde.
+- **Ramas del Arbol sin dano sin perforacion (causa hallada en el archivo):** estaban dentro de la mascara del tronco y `Jugador_Disparos` destruia la bala contra el jefe intangible. Las balas lo atraviesan mientras haya ramas; ramas de 0,62 a 0,9 y mas abajo y separadas.
+- **Esfera de Fuego contra jefe intangible:** su choque directo le hacia dano y explotaba en el. Faltaba comprobar `Intangible` = 0; anadido.
+- **Bug potencial, el Arbol no entra tras Flora:** causa SIN demostrar. Hipotesis: la entrada espera a que no haya enemigos, balas ni colectables, y Semillero, Hongo y Enredadera tardan mucho en irse o no se les puede danar. Se anade un tope de espera de 6 s. Para confirmarlo: jugar `BosqueNoche` hasta 800 m; si vuelve a fallar, anotar que queda en pantalla.
+- Polillas: orbita con distancia minima y velocidad limitada; solo se lanzan tras el aviso. Hongo: esporas entre X 170-550 e Y 450-950.
+- Objetos de Game en carpetas por nivel. Guardado sin cambios.
+
+## 2026-12-28 (r64) - Segundo jefe: parpadeo y no aparece (corregido, sin probar en juego)
+- **Causa (demostrada en los eventos y en el codigo de la vista previa):** `Cinematicas.Estado.Marca` y `Camara.Salida` quedaban de la entrada del jefe anterior. La siguiente `BossEntrada` se daba por terminada en su primer fotograma, antes de que el generador creara al jefe, y se volvia a pedir sin fin.
+- **Arreglo:** `Efectos_Cinematicas` 2.3 reinicia `Marca` = -1 y `Salida` = 0 al iniciar cualquier cinematica.
+- Regla: un estado de cinematica que decide su cierre se reinicia al iniciar, no donde lo consume un jefe.
+- **r65:** Tenshi volvio a verlo, pero su vista previa (06:55) seguia sin el arreglo de r64: GDevelop tenia abierto el proyecto anterior. Un modelo del ciclo reproduce lo observado: Tronco > Brote funciona (la entrada del Tronco dura 5 s, la corta `DuracionMax` y `Salida` no llega a 1), Flora > Arbol entra en bucle; con el arreglo aparecen todos.
+- **Umbrales cruzados:** si la distancia ya superaba el umbral de dos jefes salia el ultimo de la lista (el final) y el otro se perdia. Ahora sale el primero.
+- Nuevo `Herramientas/validar_niveles.py`. Resultado: sin errores. Avisos: `Cueva` (oculto) tiene el jefe final en 300, igual que su ultimo tramo, y los tramos 0 y 4 del tutorial no tienen enemigos (guiado).
+
+## 2026-12-28 (r66) - Bosque Hexa: Eclipse, Hexaptero Vengativo y orden (sin probar en juego)
+- **Hongo Mortero disparaba al borde (causa hallada en el archivo y en el codigo de la vista previa):** el indice `k` del bucle no estaba declarado y GDevelop compilaba `TargetX` = 0. Lo mismo en `Orbita` (petalos de Flora saliendo todos del mismo angulo). Declarado en los dos; el validador ya lo detecta.
+- Hongo: esporas repartidas alrededor del jugador. Zafiro: velocidad y zigzag distintos por individuo, picado con aceleracion y frenada, menos picados (35 -> 25 %).
+- Nuevos: jefe Hexaptero Vengativo, nivel `BosqueNoche` (Bosque Hexa: Eclipse), niebla, esporas y esporas de peligro. `TestNoche` = la prueba oculta anterior con los tres jefes. Vidas, danos y tramos sin equilibrar.
+- Orden: 15 `Enemigo_*`, `Bosses_Ataques`, `Bosses_Piezas`, `Boss_BroteGuardian`, `Combate_Portales`; objetos e imagenes por constelacion y nivel. Comprobado: con los enlaces expandidos, la secuencia de eventos es identica antes y despues.
+- Guardado compatible: `Proximamente` queda en guardados antiguos sin efecto; quien ya abrio la prueba tiene `BosqueNoche` desbloqueado.
+- Provisional: arte del jefe, niebla y esporas; musica de jefe reutilizada (Tronco para el Hexaptero, Brote para Flora y Arbol); sin dialogos en el nivel nuevo.
+
+## 2026-12-28 (r67) - Rendimiento, opciones gráficas y volumen general (sin probar en juego ni en móvil)
+Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas de FPS:** falta probar en un móvil de gama baja.
+- **Filtro CRT repetido por capa:** 8 pasadas de pantalla completa en Game y 4 en Menu; ahora 1. El HUD recibe el mismo filtro y viñeta que el mundo.
+- **Luces:** cada una era un objeto de iluminación con su malla y un bucle por fotograma; ahora sprites movidos en un solo bloque JS.
+- **Balas enemigas y enemigos por lotes**, y 44 bucles más que recorrían todo para descartar casi todo.
+- **`Combate_DanoPeticion`** se copiaba entero en 31 sitios con las tres ramas; partido por objetivo (unos 8 MB menos de código generado, estimado).
+- Nuevo: submenú Gráficos, `Mostrar FPS`, volumen General. Partidas guardadas compatibles: lo que falta toma Calidad Alta y volumen 100.
+- Fugas: ninguna de memoria encontrada en los bloques JS; el bucle de balas podía dejar enlaces de balas ya borradas, ya no.
+- **Pendiente, no tocado:** texturas en memoria, unos 88 MB en Menu y 148 MB en Game (estimado por tamaño de imagen). Si un móvil de 2 GB sigue mal con Calidad Baja, lo siguiente es reducir los fondos grandes.
+
+## 2026-12-28 (r68) - Orden de jefes del bosque nocturno y Matriarca en tres fases (sin probar en juego)
+- **Orden real** (`BosqueNoche` y `TestNoche`): Hexáptero Primigenio 700, Corazón del Bosque 1330, Matriarca de la Naturaleza 2060 con `EsFinal` 1. Nombres visibles nuevos en es/en/pt; identificadores internos iguales, guardados compatibles. Los apuntes anteriores usan los nombres viejos.
+- **Matriarca:** ya existían abanico, invocación, órbita de pétalos y nubes de esporas (convertidos). Espinas de carril, pétalos cuchilla, hexápteros fantasma, ráfaga de pétalos y todo lo de fases 2 y 3 son nuevos. Retirados: esporas flotantes y semillas suspendidas.
+- **Derrotas únicas** por datos para los tres jefes; el Tronco usa los mismos campos.
+- **FPS:** abajo a la derecha, ya no tapa la versión.
+- Validación estática: validadores del repositorio y `probar_guiones.py` (26 guiones con salida, jugador al 56 % de su velocidad máxima; no incluye abanicos, órbitas ni enemigos a la vez).
+- **Pendiente en juego:** vida (9000 / 14000 / 24000), daño, duración del combate, lectura de avisos, transiciones y las tres derrotas. Arte provisional.
+
+## 2026-12-29 (r69) - Ajustes de combate, HUD y Códice (sin probar en juego)
+- **Espina al revés:** `ProyectilesEnemigos_Espina_01.png` apuntaba arriba y el código gira los proyectiles suponiendo que apuntan abajo. Imagen volteada y origen movido a la punta; afecta también a las espinas del Brote.
+- **Nombre del jefe sobre la barra:** a 60 px "Matriarca de la Naturaleza" medía 667 px en una caja de 560, pasaba a dos líneas y la primera tapaba la barra. Ahora 40 px, debajo de la barra.
+- **Enemigos antes del jefe:** ya no se borran los que están en pantalla. El jefe espera a que caigan.
+- **Salva Prismática y Dispersión Nuclear:** proyectiles intercambiados, también en sus fusiones (Aurora Prismática, Fisión en Cadena). El de Dispersión se desvanece durante todo el vuelo.
+- **Identificadores:** `Flora` -> `Matriarca_Naturaleza`, `ArbolGuardian` -> `Corazon_Bosque`, `Hexaptero_Vengativo` -> `Hexaptero_Primigenio` (objetos, datos, textos, imágenes). Las partidas viejas pierden el registro de esos tres jefes (decisión de Tenshi).
+- **Matriarca más agresiva:** pausa 1,2 -> 0,65 s, escala por fase 0,18 -> 0,28, disparo entre ataques, descansos más cortos y espaciados, ataques encadenados y proyectiles más rápidos.
+- **Códice:** visibles los 5 enemigos y 3 jefes del bosque nocturno. `Gravitator` y `Phantasma` siguen ocultos: solo salen en el nivel de prueba.
+- Sangrado no lo aplica ninguna mejora todavía; sus partículas están listas.
+- Adornos de Habilidades apoyados en la repisa.

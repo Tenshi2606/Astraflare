@@ -5,6 +5,7 @@ Tambien busca "Elegir objetos enlazados a X" (accion) sin X elegido antes: si no
 en escena no filtra nada, y un Borrar detras borra TODAS las instancias.
 Tambien busca escrituras en el "valor" de un ForEachChildVariable: si el hijo es una estructura,
 GDevelop la pasa por REFERENCIA y escribir en ella cambia los datos originales.
+Tambien busca bucles "Repetir" cuyo indice no esta declarado como variable: la expresion que lo usa vale 0 entera.
 Uso (desde la raiz del proyecto): python3 Herramientas/validar_campos_opcionales.py [proyecto.json]
 """
 import json, sys
@@ -124,8 +125,24 @@ def revisar_iteradores(p):
     return [f'{d}: escribe en "{r}", que es el valor de un ForEachChildVariable' for d, r in escrituras
             if any(r == v or r.startswith((v + '.', v + '[')) for v in valores)]
 
+def revisar_indices(p):
+    glob = {v['name'] for v in p['variables']}
+    escena = {l['name']: {v['name'] for v in l['variables']} for l in p['layouts']}
+    malos = []
+    def mirar(eventos, donde, vistas):
+        for e in eventos:
+            d = donde + ('/' + e['name'] if e.get('name') else '')
+            g = vistas | {v['name'] for v in e.get('variables', [])}
+            i = e.get('loopIndexVariable')
+            if i and i not in g:
+                malos.append(f'{d}: indice de bucle "{i}" sin declarar (variable local del propio evento)')
+            mirar(e.get('events', []), d, g)
+    for x in p['layouts'] + p['externalEvents']:
+        mirar(x['events'], x['name'], glob | escena.get(x.get('associatedLayout', x['name']), set()))
+    return malos
+
 if __name__ == '__main__':
     proyecto = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
-    malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto) + revisar_iteradores(proyecto)
+    malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto) + revisar_iteradores(proyecto) + revisar_indices(proyecto)
     print('\n'.join(malos) or 'OK')
     sys.exit(1 if malos else 0)
