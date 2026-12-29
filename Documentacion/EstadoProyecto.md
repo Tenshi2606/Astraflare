@@ -811,3 +811,13 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 2. Icono propio para `JugadorDoble`.
 3. Diálogos cooperativos antes y después de cada jefe (solo datos: campo `Coop`).
 4. Quitar el menú de prueba de 10 toques antes de publicar.
+
+## 2026-12-29 (r79) — arreglos de reconexión, música, marcas y sala (prueba en teléfono pendiente)
+
+- **Reconexión:** el anfitrión se detiene con «Reconectando invitado...» mientras el invitado elige sus niveles pendientes. Antes seguía jugando a propósito (`alcanza`, r73). Reproducido y corregido en navegador con 1 y 3 niveles pendientes. `Protocolo` 9: los dos teléfonos necesitan esta versión.
+- **Bug potencial (causa no demostrada): música callada al volver al menú.** No se reprodujo en navegador, ni en la r77 ni en la r78. Medida: música por Web Audio y vigilante que comprueba que la pista avanza (4 fallos provocados, los 4 recuperados). Para confirmarlo falta repetir la primera victoria y el primer fragmento en el teléfono.
+- **Música del teléfono:** requiere prueba en Android; en navegador no se puede comprobar el foco de audio.
+- **Cosecha de Guerra (corregido):** `Combate_Enemigos` creaba `Moneda` sin poner la animación `EsenciaGuerra` (el campo `Animacion` de la DB no se leía): caía, pero con aspecto de moneda. Comprobado: cae y da carga.
+- **Marcas:** 6 animaciones pasan de `ProyectilesEnemigos` a `MarcasProyectil`. Comprobado contra la r77: mismas 8 marcas en posición, tamaño y golpe, y combate determinista idéntico en Bosque y BosqueNoche. La memoria de imágenes no cambia: es orden, no ahorro.
+- **Lanzallamas (balance pendiente):** Fuego Voraz nv1-3: cono +25 → +30 %, onda 50 → 150 %, quemadura 15 → 30 %; explosión nv3 150 → 250. Infierno Eterno: cono +50 %, onda 60 → 200 %, quemadura 20 → 40 %, explosión 220 → 350. Textos actualizados en es, en y pt.
+- **Otros:** bordes con estrellas, ventanas de la sala, mejoras propias al 65 %, barra de vida debajo, 7 diálogos del Bosque con el doble, opción «Mi música».

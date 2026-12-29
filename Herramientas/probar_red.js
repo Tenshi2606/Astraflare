@@ -62,7 +62,7 @@ function Banco(gdjs, proyecto) {
   const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
   const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
-  const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", ["ProyectilesEnemigos"]], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
+  const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", G("Grp_ProyectilesEnemigos")], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
   const b = {
     sc: null, gdjs, sonidos: [], desfase: 0,
     v(r, dentro) { const p = r.split("."); let x = (dentro ? dentro.vars : p[0] === "Temporal" || p[0] === "ConfigGame" ? b.sc.vars : game.vars).get(p[0]); for (const k of p.slice(1)) x = x.getChild(k); return x; },
@@ -267,11 +267,12 @@ async function guion(A, B, avanzar, cortar) {
   ok(B.s("Temporal.Red.Boton") === "Regreso" && B.s("Temporal.Red.Aviso") === "Red_HayPartida", "y al invitado le sale Volver a la partida");
   A.v(M + "NivelActual").setNumber(5); B.v("Temporal.Red.Pedido").setString("Volver"); await avanzar(8);
   ok(A.s("Temporal.Red.Codigo") === sala && B.s("Temporal.Red.Estado") === "Conectado" && B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "vuelve a la misma sala y partida");
-  B.abrir("Game"); let espera = 0; A.logica = () => { espera += A.n("Temporal.Red.Esperar"); }; await avanzar(4);
+  ok(A.n("Temporal.Red.Esperar") === 0, "mientras solo carga, el anfitrion sigue jugando");
+  B.abrir("Game"); await avanzar(4);
   ok(B.n("MejorasRun.Vida.Nivel", J(B)) === 3 && B.n("Barra.Energia", J(B)) === 40, "conserva sus mejoras y su energia");
-  ok(B.n(M + "NivelActual") === 4 && B.n(M + "CartasPendientes") === 3 && espera === 0 && A.n("Temporal.Red.MultDano") === 1, "recibe los niveles que faltan como cartas, sin detener al anfitrion");
+  ok(B.n(M + "NivelActual") === 4 && B.n(M + "CartasPendientes") === 3 && A.n("Temporal.Red.Esperar") === 1 && A.s("Temporal.Red.Aviso") === "Red_SocioVuelve" && B.n("Temporal.Red.Esperar") === 0, "recibe los niveles que faltan como cartas y el anfitrion espera con su aviso");
   B.v(M + "CartasPendientes").setNumber(0); B.v(M + "NivelActual").setNumber(5); await avanzar(2); // el ultimo nivel sube de la forma normal
-  ok(espera === 0 && A.n("Temporal.Red.MultDano") === 0.5 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "y al terminar de elegir juegan los dos"); A.logica = null;
+  ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.MultDano") === 0.5 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "y al terminar de elegir juegan los dos");
   // Carta RevivirCompanero, en los dos sentidos y solo si hace falta
   J(A).setPosition(100, 200); J(B).setPosition(600, 1000);
   B.v("Temporal.Red.Caido").setNumber(2); await avanzar(1); ok(A.n("Temporal.Red.MultDano") === 1, "con un espectador, el otro juega con todo normal");

@@ -20,7 +20,7 @@ patrones = {n: d for f in cfg['Generador']['Patrones']['DB'].values() for n, d i
 proy, guiones = cfg['Combate']['Proyectiles']['DB'], jefes['Guiones']
 for n, d in proy.items():
     for h in (d['Ruptura']['TipoHijo'] if d['Ruptura']['Edad'] else '', d['Emite']['Tipo']): pide(not h or h in proy, 'proyectil', n, 'suelta uno inexistente:', h)
-    pide(d['Animacion'] in anims['ProyectilesEnemigos'], 'proyectil', n, 'sin animacion', d['Animacion'])
+    pide(d['Animacion'] in anims[d.get('Objeto', 'ProyectilesEnemigos')], 'proyectil', n, 'sin animacion', d['Animacion'])
 for n, l in guiones['DB'].items():
     for s in l: pide(s['Tipo'] in proy, 'guion', n, 'proyectil inexistente', s['Tipo'])
 for q in guiones['Pools'].values():
