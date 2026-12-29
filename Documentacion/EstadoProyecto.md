@@ -695,3 +695,12 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Corrige r70:** las habilidades del compañero ya se dibujan. **Límites que siguen:** el invitado no recibe fragmentos de jefe; sin TURN; las partículas de quemadura y veneno que aplica el otro no se ven; Tutorial sin adaptar.
 - Validación: validadores del repositorio, `probar_red.js` (47 comprobaciones, 40 repeticiones, relojes distintos y mensajes desordenados) y el mismo guion con la extensión P2P real en Chromium (salvo el corte). **No** se ha abierto el juego.
 - **Pendiente en juego:** FPS y datos con los dos disparando mucho, lectura de la pantalla, tamaño y altura de la flecha, volumen de lo del compañero, individual sin cambios.
+
+## 2026-12-29 (r72) — cooperativo completo y textos en sus ventanas (prueba en juego pendiente)
+- **Caída:** luz que parpadea, 20 s para el rescate, espectador con botón Salir. **Desconexiones** con aviso y cuenta atrás. **Invitado:** solo guarda monedas. **Constelación** la elige el anfitrión; sin Tutorial. Reglas en Arquitectura "Cooperativo P2P".
+- **Igual en los dos teléfonos:** partículas de estado (también sobre piezas de jefe), sonidos, temblores, alerta de jefe, borde de jefe y fragmentos (solo dibujo para el invitado).
+- **Eliminado:** `Hab_QuemaFuego`, sus recursos `Quema_Llama_*` y los campos `QuemaTam` / `QuemaAngulo` de `FuegoVoraz`. `Hab_QuemaZona` (daño) sigue.
+- **Textos:** ajuste general por datos (Arquitectura "Textos dentro de su caja"). Se salían «Matriarca de la Naturaleza» y «Enredadera Acechante» en la ficha y las celdas del Códice; la descripción de Mejoras llegaba al borde. Medidos en es/en/pt con la misma versión mayor de PIXI (v7).
+- **`Protocolo` 3:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el mismo guion con WebRTC real en un navegador, `probar_textos.js` y los validadores. **Falta en el juego:** todo lo visual, dos teléfonos con datos móviles y la salida como espectador.
+- **Límites:** sin TURN, algunas redes móviles no conectarán. El guardado de un invitado cuya app se cierra a mitad de partida no cambia (no se escribe nada).

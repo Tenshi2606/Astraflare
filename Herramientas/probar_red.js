@@ -20,6 +20,7 @@ function Banco(gdjs, proyecto) {
     getAsBoolean() { return !!this.x; }
     setNumber(n) { this.t = "number"; this.x = n; } setString(s) { this.t = "string"; this.x = s; } setBoolean(b) { this.t = "boolean"; this.x = b; }
     add(n) { this.setNumber(this.getAsNumber() + n); } sub(n) { this.add(-n); }
+    fromJSObject(o) { this.h = new Map(); this.x = 0; if (o !== null && typeof o === "object") { this.t = Array.isArray(o) ? "array" : "structure"; for (const k of Object.keys(o)) { const c = new Var(); c.fromJSObject(o[k]); this.h.set(k, c); } } else { this.t = typeof o; this.x = o; } return this; }
     toJSObject() { return this.t === "structure" ? Object.fromEntries([...this.h].map(([k, c]) => [k, c.toJSObject()])) : this.t === "array" ? [...this.h.values()].map((c) => c.toJSObject()) : this.x; }
   }
   class Vars {
@@ -61,10 +62,10 @@ function Banco(gdjs, proyecto) {
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
   const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", ["ProyectilesEnemigos"]], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
   const b = {
-    sc: null, sonidos: [], desfase: 0,
+    sc: null, gdjs, sonidos: [], desfase: 0,
     v(r, dentro) { const p = r.split("."); let x = (dentro ? dentro.vars : p[0] === "Temporal" || p[0] === "ConfigGame" ? b.sc.vars : game.vars).get(p[0]); for (const k of p.slice(1)) x = x.getChild(k); return x; },
     n: (r, d) => b.v(r, d).getAsNumber(), s: (r, d) => b.v(r, d).getAsString(),
-    abrir(nombre) { b.sc = Escena(nombre); if (nombre === "Game") { const j = b.sc.createObject("Jugador"); j.setPosition(360, 1000); b.sc.createObject("Jugador_Hitbox"); b.v("Salud.Salud", j).setNumber(1000); b.v("StatsFinales.Stats.VidaMax", j).setNumber(1000); b.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando"); b.v("Temporal.Jugador.Mejoras.NivelActual").setNumber(1); b.v("Temporal.Partida.Escenario.Actual").setString(b.s("Escenario.EscenarioSeleccionado")); } },
+    abrir(nombre) { b.v("Escenario.Transiciones.Solicitud.Destino").setString(""); b.sc = Escena(nombre); if (nombre === "Game") { const j = b.sc.createObject("Jugador"); j.setPosition(360, 1000); b.sc.createObject("Jugador_Hitbox"); b.v("Salud.Salud", j).setNumber(1000); b.v("StatsFinales.Stats.VidaMax", j).setNumber(1000); b.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando"); b.v("Temporal.Jugador.Mejoras.NivelActual").setNumber(1); b.v("Temporal.Partida.Escenario.Actual").setString(b.s("Escenario.EscenarioSeleccionado")); } },
     // Lo minimo de los eventos del juego que la red necesita: Combate_Dano y Recompensas_Colectables.
     juego() {
       if (b.s("Temporal.Partida.Flujo.MenuEstado") !== "Jugando") return;
@@ -108,6 +109,8 @@ async function guion(A, B, avanzar, cortar) {
   ok(A.s("Temporal.Red.Estado") === "Conectado" && B.s("Temporal.Red.Estado") === "Conectado" && B.s("Temporal.Red.Rol") === "Invitado", "se conectan");
   A.v("Escenario.EscenarioSeleccionado").setString("Bosque"); A.abrir("Game"); await avanzar(2);
   ok(A.n("Temporal.Red.Esperar") === 1, "el anfitrion espera a que entre el invitado");
+  const dinero = (X) => X.n("Perfil.Economia.MonedasTotales"), frag = (X) => X.n("Perfil.Economia.FragmentosTotales");
+  B.v("Perfil.Economia.MonedasTotales").setNumber(100); B.v("Perfil.Economia.FragmentosTotales").setNumber(5);
   ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game" && B.s("Escenario.EscenarioSeleccionado") === "Bosque", "el invitado sigue al mismo nivel");
   B.abrir("Game"); await avanzar(1.5);
   ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "partida en marcha, dano a la mitad");
@@ -117,6 +120,18 @@ async function guion(A, B, avanzar, cortar) {
   const c = B.sc.getObjects("Hexaptero_Esmeralda")[0]; ok(c && Math.abs(c.x - 300) < 2, "el enemigo aparece en el invitado");
   B.v("Comportamientos.DBAplicada", c).setNumber(1); await avanzar(0.6);
   ok(B.n("Stats.Salud.VidaBase", c) === 100, "con la vida del anfitrion");
+  ok(B.n("Temporal.Red.SinGuardar") === 1 && A.n("Temporal.Red.SinGuardar") === 0, "el invitado no escribe su partida mientras juega");
+  // Estados y sonidos de uno en el otro; objetos no previstos
+  A.v("Stats.Estados.DoT.Quemadura.T", e).setNumber(9); B.v("Stats.Estados.DoT.Veneno.T", c).setNumber(9); B.sonidos.length = 0;
+  A.logica = () => { A.logica = null; const son = A.gdjs.evtTools.sound; A.gdjs.astraRed.oir(A.sc, true); son.playSound(A.sc, "sfx_ficha.wav", false, 0.4, 1); A.v("Temporal.Combate.Feedback.Shake.Pendientes.JefeMuere"); A.gdjs.astraRed.oir(A.sc, false); son.playSound(A.sc, "sfx_xp.ogg", false, 0.4, 1); };
+  await avanzar(1);
+  ok(B.n("Stats.Estados.Red.Quemadura", c) === 1 && A.n("Stats.Estados.Red.Veneno", e) === 1 && B.n("Stats.Estados.Red.Veneno", c) === 0, "cada uno ve los estados que puso el otro");
+  ok(B.sonidos.join() === "sfx_ficha.wav", "el invitado oye lo que solo suena en el anfitrion, y nada mas");
+  A.v("Stats.Estados.DoT.Quemadura.T", e).setNumber(0); B.v("Stats.Estados.DoT.Veneno.T", c).setNumber(0); await avanzar(0.6);
+  ok(B.n("Stats.Estados.Red.Quemadura", c) === 0 && A.n("Stats.Estados.Red.Veneno", e) === 0, "y se apagan con ellos");
+  const intruso = A.sc.createObject("BotonPausa"); A.v("Comportamientos.DBAplicada", intruso).setNumber(1);
+  A.logica = () => A.gdjs.astraRed.capturar(A.sc, "Enemigo", [intruso]); await avanzar(0.5); A.logica = null; intruso.deleteFromScene();
+  ok(B.sc.getObjects("BotonPausa").length === 0 && B.sc.getObjects("Hexaptero_Esmeralda").length === 1, "no se crea un objeto que no esta en la lista de su clase");
   golpe(() => B.v("Stats.Salud.VidaBase", c).sub(30)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", e) === 70 && B.n("Stats.Salud.VidaBase", c) === 70, "el golpe del invitado baja la vida una sola vez");
   B.v("Temporal.Partida.Resultados.Combate.DanoCausado").setNumber(0); A.logica = () => { A.logica = null; A.v("Stats.Salud.DanoPendiente", e).add(10); }; golpe(() => B.v("Stats.Salud.DanoPendiente", c).add(5)); await avanzar(1);
@@ -183,16 +198,41 @@ async function guion(A, B, avanzar, cortar) {
   B.v("Temporal.Red.Caido").setNumber(1); await avanzar(5); ok(B.s("Temporal.Red.Orden") === "Levantar", "el anfitrion cerca levanta al invitado");
   B.v("Temporal.Red.Orden").setString(""); B.v("Temporal.Red.Caido").setNumber(0); await avanzar(1);
   // Corte breve
-  if (cortar) { cortar(true); await avanzar(5); ok(A.n("Temporal.Red.Esperar") === 1 && B.s("Temporal.Red.Aviso") === "Red_Inestable", "corte: los dos se detienen"); cortar(false); await avanzar(8); ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0, "se recupera sola"); }
-  A.v("Temporal.Red.Caido").setNumber(1); B.v("Temporal.Red.Caido").setNumber(1); await avanzar(1);
+  if (cortar) {
+    cortar(true); await avanzar(5);
+    ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.Companero.Activo") === 0 && A.n("Temporal.Red.Objetivo") === 0 && A.s("Temporal.Red.Aviso") === "Red_SocioAusente" && eco(A, "Jugador").length === 1, "sin noticias del invitado el anfitrion sigue, nadie lo busca y su nave queda quieta");
+    ok(B.n("Temporal.Red.Esperar") === 1 && B.s("Temporal.Red.Aviso") === "Red_Inestable" && B.n("Temporal.Red.Cuenta") > 0, "y el invitado espera con cuenta atras");
+    cortar(false); await avanzar(12); ok(A.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1 && B.n("Temporal.Red.Esperar") === 0, "se recupera sola");
+    // Plazo agotado: espectador, sin detener a su companero
+    J(A).setPosition(100, 200); B.v("Temporal.Red.Caido").setNumber(1); await avanzar(10); ok(B.n("Temporal.Red.Plazo") < 11 && B.n("Temporal.Red.Plazo") > 7 && B.s("Temporal.Red.Orden") === "", "caido: el plazo corre");
+    await avanzar(11); ok(B.s("Temporal.Red.Orden") === "Espectador", "sin rescate queda de espectador"); B.v("Temporal.Red.Orden").setString(""); B.v("Temporal.Red.Caido").setNumber(2);
+    B.v("Temporal.Partida.Flujo.MenuEstado").setString("Pausa"); await avanzar(1); ok(B.s("Temporal.Red.Boton") === "Espectador" && A.n("Temporal.Red.Esperar") === 0 && A.s("Temporal.Red.Orden") === "", "tiene boton de salir y no detiene la partida"); B.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando");
+  } else B.v("Temporal.Red.Caido").setNumber(1);
+  A.v("Temporal.Partida.Economia.MonedasTotales").setNumber(50); await avanzar(1); B.v("Perfil.Economia.FragmentosTotales").setNumber(9); B.v("Perfil.Progreso.Bestiario.Prueba").setNumber(3);
+  A.v("Temporal.Red.Caido").setNumber(1); await avanzar(1);
   ok(A.s("Temporal.Red.Orden") === "Derrota", "los dos caidos: derrota");
   A.v("Temporal.Red.Orden").setString(""); A.v("Temporal.Partida.Flujo.MenuEstado").setString("Derrota"); await avanzar(1); ok(B.s("Temporal.Red.Orden") === "Derrota", "derrota tambien en el invitado");
   B.v("Temporal.Partida.Flujo.MenuEstado").setString("Derrota"); await avanzar(1);
+  ok(dinero(B) === 150 && frag(B) === 5 && !B.v("Perfil.Progreso.Bestiario").hasChild("Prueba") && B.n("Temporal.Red.SinGuardar") === 0 && B.n("Guardado.SolicitudGuardado") === 1, "el invitado solo se queda con las monedas");
   // Segunda partida y salida a medias
-  A.abrir("Menu Principal"); B.abrir("Menu Principal"); await avanzar(1); ok(A.s("Temporal.Red.Estado") === "Conectado", "la sala sigue tras la partida");
-  B.v("Escenario.Transiciones.Solicitud.Destino").setString(""); A.abrir("Game"); await avanzar(1.5); B.abrir("Game"); await avanzar(1.5); ok(B.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Companero.Activo") === 1, "segunda partida");
+  A.abrir("Menu Principal"); B.abrir("Menu Principal"); await avanzar(1); ok(A.s("Temporal.Red.Estado") === "Conectado" && dinero(B) === 150, "la sala sigue tras la partida y no se cobra dos veces");
+  A.v("Escenario.EscenarioSeleccionado").setString("Tutorial"); A.abrir("Game"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "", "el cooperativo no lleva al tutorial");
+  A.v("Temporal.Partida.Escenario.Actual").setString("Bosque"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "y si a otro nivel"); B.abrir("Game"); await avanzar(1.5); ok(B.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Companero.Activo") === 1, "segunda partida");
   B.abrir("Menu Principal"); await avanzar(2);
   ok(A.s("Temporal.Red.Rol") === "Solo" && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.Esperar") === 0 && B.s("Temporal.Red.Rol") === "Solo", "si el invitado sale, el anfitrion sigue solo con su dano normal");
+  if (!cortar) return;
+  // El anfitrion se pierde o se va a mitad de partida: aviso y nada guardado
+  for (const [corta, aviso] of [[true, "Red_AnfitrionPerdido"], [false, "Red_AnfitrionSalio"]]) {
+    A.abrir("Menu Principal"); A.v("Temporal.Red.Pedido").setString("Crear"); await avanzar(4);
+    B.sc.createObject("RedEntrada").texto = A.s("Temporal.Red.Codigo"); B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(8);
+    A.v("Escenario.EscenarioSeleccionado").setString("Bosque"); A.abrir("Game"); await avanzar(1.5); B.abrir("Game"); await avanzar(1.5);
+    A.v("Temporal.Partida.Economia.MonedasTotales").setNumber(70); await avanzar(1); B.v("Perfil.Economia.FragmentosTotales").setNumber(9);
+    if (corta) { cortar(true); await avanzar(46); cortar(false); } else { A.abrir("Menu Principal"); await avanzar(2); }
+    ok(B.n("Temporal.Red.Esperar") === 1 && B.n("Temporal.Red.SinGuardar") === 1 && B.s("Escenario.Transiciones.Solicitud.Destino") === "Menu Principal", "sin anfitrion la partida del invitado se cierra");
+    B.abrir("Menu Principal"); const orig = B.logica; let pag = ""; B.logica = () => { pag = pag || B.s("Temporal.Red.Pagina"); }; await avanzar(1); B.logica = orig;
+    ok(pag === "RedSala" && B.s("Temporal.Red.Aviso") === aviso && dinero(B) === 150 && frag(B) === 5, "vuelve a la sala con el aviso (" + aviso + ") y sin guardar nada");
+    if (corta) ok(A.s("Temporal.Red.Rol") === "Solo" && A.n("Temporal.Red.MultDano") === 1, "y el anfitrion sigue solo");
+  }
 }
 
 if (typeof module !== "undefined" && require.main === module) {
@@ -203,7 +243,7 @@ if (typeof module !== "undefined" && require.main === module) {
   const P2P = () => {
     let id = "", colas = {}, con = new Set();
     const yo = { id: () => id, entra: (n, d, de) => (colas[n] = colas[n] || []).push([d, de]), con };
-    return { yo, overrideId: (i) => { id = i; }, useDefaultBrokerServer: () => red.set(id, yo), disconnectFromAll: () => { con.forEach((c) => red.get(c) && red.get(c).con.delete(id)); con.clear(); }, isReady: () => true, onError: () => false, getLastError: () => "",
+    return { yo, overrideId: (i) => { id = i; }, useCustomICECandidate: () => {}, useDefaultBrokerServer: () => red.set(id, yo), disconnectFromAll: () => { con.forEach((c) => red.get(c) && red.get(c).con.delete(id)); con.clear(); }, isReady: () => true, onError: () => false, getLastError: () => "",
       connect: (o) => { if (!corte && red.has(o)) { con.add(o); red.get(o).con.add(id); } }, getConnectionInstance: (o) => (con.has(o) ? {} : undefined), disconnectFromPeer: (o) => { con.delete(o); if (red.get(o)) red.get(o).con.delete(id); },
       sendDataTo: (o, n, d) => { if (con.has(o)) vuelo.push([reloj.t + 40 + Math.random() * 60, o, n, d, id]); }, // desordena los mensajes a proposito
       getEvent: (n) => ({ isTriggered: () => !!(colas[n] || []).length, getData: () => colas[n][0][0], getSender: () => colas[n][0][1], popData: () => colas[n].shift() }) };

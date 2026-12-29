@@ -1,0 +1,7 @@
+// Prueba del ajuste de textos a su caja (Interfaz_MotorMenus, grupo 5) con textos falsos: ancho = letras * tamano / 2. Uso: node Herramientas/probar_textos.js
+const fs=require('fs'),p=JSON.parse(fs.readFileSync(__dirname+'/../Astraflare.json'));let c;(function f(l){for(const e of l){if(Array.isArray(e.inlineCode)&&e.inlineCode.join().includes('AjusteTexto'))c=e.inlineCode.join('\n');if(e.events)f(e.events)}})(p.externalEvents.flatMap(e=>e.events));
+class T{constructor(s,t){this.s=s;this.t=t;this.e=1}getScaleX(){return this.e}getScaleY(){return this.e}getCharacterSize(){return this.t}setCharacterSize(x){this.t=x}getString(){return this.s}isWrapping(){return false}getWidth(){return this.s.length*this.t/2*this.e}getHeight(){return this.t*this.e}}
+const V=o=>({getChild:k=>V(o[k]),getAllChildren:()=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,V(v)])),getAsNumber:()=>o});
+const t=new T('x'.repeat(30),42),sc={getObjects:n=>n==='A'?[t]:[],getGame:()=>({getVariables:()=>({get:()=>V({UI:{AjusteTexto:{A:{Ancho:400,Alto:0,Min:10},B:{Ancho:1,Alto:1,Min:1}}}})})})};
+const run=()=>new Function('runtimeScene',c)(sc),A=require('assert');
+run();A(t.getWidth()<=400&&t.t>25);const a=t.t;run();A.equal(t.t,a);t.s='corto';run();A.equal(t.t,42);t.s='x'.repeat(30);t.e=.5;run();A.equal(t.t,a);t.t=34;t.s='hola';run();A.equal(t.t,34);t.s='x'.repeat(500);run();A(t.t>=9.9&&t.t<=10);console.log('ajustador OK');
