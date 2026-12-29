@@ -713,3 +713,14 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Limpieza:** la muerte durante la espera de una carta ya no resta el nivel (la carta queda pendiente). No se encontraron objetos, recursos ni variables sin uso nuevos.
 - **`Protocolo` 4:** los dos teléfonos necesitan esta versión.
 - **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el guion con WebRTC real hasta la carta de revivir, validadores, y medidas de textos y botones en es/en/pt. **Falta en el juego:** todo lo visual, el ritmo de carga y dos teléfonos con datos móviles.
+
+## 2026-12-29 (r74) — élites en el invitado, PC, 3 fuegos y jefes más duros (prueba en juego pendiente)
+- **Invitado:** no llegaban los efectos de élite, los destellos de aviso, las barras de las piezas de jefe ni el estado oculto (veía a la Enredadera y a la Raíz Dragón esperando escondidas). Todo viaja ahora. Sus bajas cuentan en el Códice.
+- **Revivir:** la partida espera a quien elige cartas al levantarse. «Llama amiga» cura a quien la elige si el compañero ya está en pie (antes se perdía).
+- **Habilidad:** 3 fuegos. Enfriamiento Ardiente llena 2 de 3.
+- **PC:** la nave sigue al ratón, cursor oculto, Esc pausa, continúa y vuelve. **Móvil:** sin bandas negras.
+- **Jefes de `BosqueNoche`:** Corazón del Bosque 14000 → 26000 de vida, ramas 1500 → 3000, menos pausa, ataques encadenados en fase 3 y `Final` con Eclipse al 15 %. Matriarca 24000 → 46000, más encadenados y `Final` al 18 %.
+- **Cartas:** Fuego Voraz +25 % de daño del Lanzallamas desde el nivel 1 (`Niveles[].DanoMult`); Reacción en Cadena encadena siempre (`RetardoCadena`); Infierno Eterno hace retroceder las balas (`Niveles[3].Retroceso`).
+- **Menús:** Opciones: Sonido, General, Gráficos, Tutorial, Créditos, Volver. Cooperativo pasa debajo de Comenzar.
+- **`Protocolo` 5:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js`, `probar_guiones.py`, validadores, textos en es/en/pt y franjas de pantalla en un navegador. **Falta en el juego:** tacto del ratón, ritmo de los fuegos, balance de jefes y dos teléfonos.
