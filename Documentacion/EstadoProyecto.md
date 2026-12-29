@@ -678,3 +678,9 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Códice:** visibles los 5 enemigos y 3 jefes del bosque nocturno. `Gravitator` y `Phantasma` siguen ocultos: solo salen en el nivel de prueba.
 - Sangrado no lo aplica ninguna mejora todavía; sus partículas están listas.
 - Adornos de Habilidades apoyados en la repisa.
+
+## 2026-12-29 (r70) - Prototipo cooperativo P2P (sin probar en juego)
+- Decisión de Tenshi: dentro de este proyecto, cada jugador elige su carta, daño de ambos a la mitad.
+- Validación: validadores del repositorio, `probar_red.js` (29 comprobaciones, con mensajes desordenados) y el mismo guion, salvo el corte de conexión, con la extensión P2P real entre dos páginas de Chromium y un servidor local. **No** se ha abierto el juego ni probado en teléfonos.
+- **Límites conocidos:** hace falta Internet para emparejar; sin servidor TURN, algunas redes móviles no conectarán; más de 30 s sin conexión termina la partida del invitado; el invitado no recibe fragmentos de jefe; las habilidades del compañero no se dibujan (sí sus disparos); la atracción de Gravitator solo afecta al anfitrión; el nivel Tutorial no está adaptado.
+- **Pendiente en juego:** consumo de datos y FPS en móvil, vida de enemigos y jefes con dos jugadores, lectura de la pantalla con dos naves, que el individual siga igual.

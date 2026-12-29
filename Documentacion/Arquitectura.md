@@ -576,3 +576,17 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 - `Temporal.Jugador.Disparos.Salva`: CentralMultDano → Central.MultDano, CentralVidaUtil → Central.VidaUtil, Centrales → Central.Cantidad, DivAlcance → Hijos.Alcance, DivAngulo → Hijos.Angulo, DivBusca → Hijos.Busca, DivCant → Hijos.Cantidad, DivEscala → Hijos.Escala, DivGen → Hijos.Gen, DivMult → Hijos.Mult.
 - `Temporal.UI.Ventanas.Mejoras`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NivelX → Texto.NivelX, NivelY → Texto.NivelY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
 - `Temporal.UI.Ventanas.Habilidades`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
+
+## Cooperativo P2P (2026-12-29, r70, prototipo, prueba en juego pendiente)
+Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia nave (movimiento, disparos, mejoras, golpes que recibe); el **anfitrión** manda en enemigos, vida, jefes, oleadas, botín, XP, rescates y final. Las cartas las sortea y elige cada uno en su teléfono.
+- **Externos:** `Red_Conexion` (primero en las dos escenas; contiene el módulo `gdjs.astraRed` y la acción real de P2P), `Red_Juego` (antes de `Interfaz_DerrotaVictoria`), `Menu_Cooperativo` (junto a `Sistema_DebugMenu`).
+- **Estado para los eventos:** `Temporal.Red` (`Rol` Solo/Anfitrion/Invitado, `Esperar`, `Caido`, `Orden`, `MultDano`, `Objetivo`, `Companero`). Con `Rol` = Solo todas las guardas dejan pasar y `MultDano` vale 1.
+- **Ajustes:** `Datos.Red` (daño `MultDano` 0.5, `Hz`, `Tiempos`, `Limites.DanoPorSegundo`, `Revivir`, aspecto del compañero). Si cambia el formato de los mensajes, subir `Protocolo`.
+- **Añadir contenido:** un enemigo o jefe viaja solo con estar en `Grp_Enemigos` / `Grp_Bosses`. Una variable de objeto que el invitado necesite: añadir su ruta a `Datos.Red.Clases.<Clase>.Vars`. Una de escena (número o texto): a `Datos.Red.Espejo`. Un objeto decorativo de ataque: al grupo `Grp_RedDecorado`.
+- **Proyectiles enemigos:** viajan las emisiones de `Proyectiles.Cola`, no las balas. Las que orbitan se copian (estado `Red`). Un ataque que cree balas sin pasar por la cola ni orbitar no se verá en el invitado.
+- **Daño al jugador:** todo debe pasar por colisión local o por `Danio.Pendiente`. Un ataque por distancia, como Phantasma, necesita su variante con `Temporal.Red.GolpeCompanero`.
+- **Daño del invitado:** llega acumulado por enemigo; el anfitrión ignora muertos e intangibles y limita el total por segundo. Es un tope, no una comprobación de cada golpe.
+- **Mitad de daño:** `Combate_DanoPreparar` (y las detonaciones de estado). La energía y el daño de una pieza rota a su jefe no se reducen.
+- **Espera:** `MenuEstado` = `EsperaRed` congela a quien espera (cartas, pausa, cinemática, diálogo o corte del otro). `EsperaRed` nunca cuenta como ocupado: así no se bloquean los dos.
+- **Caída:** 1 de vida, `Movimiento.Estado` 2. El otro cerca 3 s lo levanta; los dos caídos = Derrota.
+- **Prueba:** `node Herramientas/probar_red.js` (dos teléfonos simulados con este proyecto). Ejecutarla al tocar el módulo o `Datos.Red`.
