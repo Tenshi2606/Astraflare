@@ -748,9 +748,9 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Se queda a propósito:** voces `voz_*` (se cargan por nombre), 19 PNG que usan los scripts de `Herramientas/`, las dos plantillas, los campos `Descarga*` a 0 y los niveles ocultos.
 ### Bugs potenciales nuevos (sin corregir)
 Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
-- **P-r76-1. El tope de invocaciones del jefe no limita.** `Bosses_Ataques` 1.7.12.2 usa la condición de variable con una suma (`Boss.Invocar.Vivos + ...Tamano`) y GDevelop la lee como 0. Impacto: puede haber más enemigos que `MaxVivos`. Arreglo: «Comparar dos números».
-- **P-r76-2. La capa de efectos no sigue la cámara lenta.** `Sistema_EstadosGame` 2.11 usa `Efectos_VFX` sin comillas y GDevelop recibe un nombre vacío. Arreglo: `"Efectos_VFX"`.
-- **P-r76-3. Avisos al jugar:** falta la fuente `8BitOperatorPlus8Regular.fnt` en dos variantes de `PanelSpriteContinuousBar`, un Tween recibe la curva `0`, y se pide una textura sin nombre. Origen de los dos últimos sin localizar.
+- **P-r76-1 (corregido en r77). El tope de invocaciones del jefe no limita.** `Bosses_Ataques` 1.7.12.2 usa la condición de variable con una suma (`Boss.Invocar.Vivos + ...Tamano`) y GDevelop la lee como 0. Impacto: puede haber más enemigos que `MaxVivos`. Arreglo: «Comparar dos números».
+- **P-r76-2 (corregido en r77). La capa de efectos no sigue la cámara lenta.** `Sistema_EstadosGame` 2.11 usa `Efectos_VFX` sin comillas y GDevelop recibe un nombre vacío. Arreglo: `"Efectos_VFX"`.
+- **P-r76-3 (corregido en r77, salvo la textura sin nombre). Avisos al jugar:** falta la fuente `8BitOperatorPlus8Regular.fnt` en dos variantes de `PanelSpriteContinuousBar`, un Tween recibe la curva `0`, y se pide una textura sin nombre. Origen de los dos últimos sin localizar.
 - **Nota:** los atajos D1–D6 de la sección 3 ya no describen el juego. Hoy el menú de prueba se abre con 10 toques (`Escenario.Debug.ToquesMin`) y saldría en la versión publicada.
 ### Mejoras técnicas recomendadas (sin aplicar, por prioridad)
 1. **Memoria:** reducir `Hexaptero_Primigenio`, `Corazon_Bosque` y `CartaMejora`; a la larga, una escena por constelación. Cifras en Arquitectura «Coste de añadir contenido».
@@ -766,3 +766,26 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - Exportado con GDevelop 5.7.290 (r75 y r76, mismos avisos) y jugado de forma automática, con vida del jugador forzada y jefes debilitados: todas las páginas del menú, Bosque y Bosque Hexa hasta la victoria, los dos niveles de prueba, Lanzallamas y Esfera de Fuego. 0 excepciones.
 - El coste por fotograma en ese entorno no cambió: la limpieza ordena, no acelera de forma medible.
 - **Falta:** teléfono real, aspecto visual y dos teléfonos en cooperativo.
+
+## 2026-12-29 (r77) — cooperativo, mejoras por datos y validador (prueba en dos teléfonos pendiente)
+### Cooperativo (`Protocolo` 7: los dos teléfonos necesitan esta versión)
+- **Derrota y resurrección:** `Dead` → luz parpadeante (`Caido`, animación nueva del Jugador) → `Dead` al revés, quieto e inmune. El último fotograma original son solo chispas: la luz añade encima la estrella del fotograma 9. Arte por script: `generar_jugador_caido.py`.
+- **Congelación temporal:** frena enemigos, jefe y balas en los dos teléfonos, la elija quien la elija.
+- **Botón de habilidad:** transparente en los dos teléfonos si cualquiera de las dos naves está encima.
+- **Cinemáticas:** entrada y muerte de jefe y salida de victoria con las dos naves lado a lado.
+### Corregido (causa vista en el código generado; sin reproducir antes en un teléfono)
+- P-r76-1 (tope de invocaciones) y P-r76-2 (capa de efectos).
+- **Curva `0`:** `VariableString()` solo lee variables de escena y las curvas están en globales. Ventanas y mapa saltaban sin animarse; ahora usan `GlobalVariableString()`.
+- **Jefe pegado al borde izquierdo en ataques de disparo:** `Bosses_Ataques` 1.8.6 usaba el operador `*=`, que no existe; GDevelop lo cambiaba por `=` y la dirección quedaba en -1. Ahora `*`.
+- **«O» con ramas sin el objeto:** joystick (`Jugador_Control` 1.7) y `Enemigo_Dorado`.
+### Orden
+- Daño e inicio de enemigos como funciones: fuera `Combate_DanoPreparar` y `Combate_DanoLimpiar`. Código de `Game`: 18,4 → 11,6 MB.
+- Mejoras y fusiones en `Datos.Mejoras`; Códice automático. Con esto quedan hechos los puntos 2, 3 y 6 de la lista de r76.
+### Comprobado
+- Exportado con GDevelop 5.7.290. Partidas con azar fijo, r76 frente a daño y mejoras nuevos: mismos resultados en cada muestra (Bosque y Bosque Hexa, con y sin mejoras).
+- Dos partidas conectadas en navegador (red simulada): derrota, rescate, congelación, botón, jefe y victoria.
+- El validador, con un proyecto estropeado a propósito, detecta cada olvido. Pruebas de red, guardado, guiones y textos: OK.
+- **Falta:** dos teléfonos reales, cómo se ven la luz y las ventanas animadas, y el balance de los jefes que invocan (ahora con tope) y del que se quedaba en el borde.
+### Visto y no tocado
+- En individual, `Efectos_Cinematicas` 1.6.7 coloca la nave de golpe en vez de deslizarla.
+- Sigue el aviso «textura sin nombre»: viene de objetos vacíos de extensiones y no afecta al juego.
