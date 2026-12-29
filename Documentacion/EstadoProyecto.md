@@ -693,5 +693,5 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - El invitado ve los fogonazos y la destrucción de los cañones de jefe y la estela de los jefes que vuelan.
 - Objetos `Companero` y `DisparoCompanero` eliminados: los sustituyen los ecos.
 - **Corrige r70:** las habilidades del compañero ya se dibujan. **Límites que siguen:** el invitado no recibe fragmentos de jefe; sin TURN; las partículas de quemadura y veneno que aplica el otro no se ven; Tutorial sin adaptar.
-- Validación: validadores del repositorio, `probar_red.js` (46 comprobaciones, 40 repeticiones, relojes distintos y mensajes desordenados) y el mismo guion con la extensión P2P real en Chromium (salvo el corte). **No** se ha abierto el juego.
+- Validación: validadores del repositorio, `probar_red.js` (47 comprobaciones, 40 repeticiones, relojes distintos y mensajes desordenados) y el mismo guion con la extensión P2P real en Chromium (salvo el corte). **No** se ha abierto el juego.
 - **Pendiente en juego:** FPS y datos con los dos disparando mucho, lectura de la pantalla, tamaño y altura de la flecha, volumen de lo del compañero, individual sin cambios.
