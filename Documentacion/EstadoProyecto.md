@@ -704,3 +704,12 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **`Protocolo` 3:** los dos teléfonos necesitan esta versión.
 - **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el mismo guion con WebRTC real en un navegador, `probar_textos.js` y los validadores. **Falta en el juego:** todo lo visual, dos teléfonos con datos móviles y la salida como espectador.
 - **Límites:** sin TURN, algunas redes móviles no conectarán. El guardado de un invitado cuya app se cierra a mitad de partida no cambia (no se escribe nada).
+
+## 2026-12-29 (r73) — equilibrio del cooperativo, regreso a la partida y carga por cartas (prueba en juego pendiente)
+- **Equilibrio:** XP y daño a la mitad con dos naves; carga de habilidad propia de cada uno. Con una sola nave en juego, valores normales.
+- **Habilidad (también en individual):** 5 cartas sobre el botón, tope de carga por segundo, `CargaPorDisparo` 5 → 2. Enfriamiento Ardiente llena 3 de las 5 cartas (antes todas).
+- **Regreso:** causa de que no apareciera la partida: al salir el invitado, los dos deshacían la sala y el código dejaba de existir. Ahora el anfitrión la mantiene y el invitado tiene «Volver a la partida» con sus mejoras.
+- **Carta Llama amiga** (`RevivirCompanero`), menú cooperativo y sala rehechos, Habilidades desde la sala.
+- **Limpieza:** la muerte durante la espera de una carta ya no resta el nivel (la carta queda pendiente). No se encontraron objetos, recursos ni variables sin uso nuevos.
+- **`Protocolo` 4:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el guion con WebRTC real hasta la carta de revivir, validadores, y medidas de textos y botones en es/en/pt. **Falta en el juego:** todo lo visual, el ritmo de carga y dos teléfonos con datos móviles.

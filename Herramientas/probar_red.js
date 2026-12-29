@@ -58,7 +58,8 @@ function Banco(gdjs, proyecto) {
   gdjs.evtTools.sound = { playSound: (sc, archivo) => b.sonidos.push(archivo) };
   gdjs.evtTools.camera = { setCameraZoom() {}, setCameraX() {}, setCameraY() {} };
   const codigo = (function busca(es) { for (const e of es) { if (e.type.endsWith("JsCode")) return e.inlineCode; const r = busca(e.events || []); if (r) return r; } })(proyecto.externalEvents.find((e) => e.name === "Red_Conexion").events);
-  const paso = new Function("gdjs", "runtimeScene", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
+  const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
+  const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
   const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", ["ProyectilesEnemigos"]], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
   const b = {
@@ -68,6 +69,8 @@ function Banco(gdjs, proyecto) {
     abrir(nombre) { b.v("Escenario.Transiciones.Solicitud.Destino").setString(""); b.sc = Escena(nombre); if (nombre === "Game") { const j = b.sc.createObject("Jugador"); j.setPosition(360, 1000); b.sc.createObject("Jugador_Hitbox"); b.v("Salud.Salud", j).setNumber(1000); b.v("StatsFinales.Stats.VidaMax", j).setNumber(1000); b.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando"); b.v("Temporal.Jugador.Mejoras.NivelActual").setNumber(1); b.v("Temporal.Partida.Escenario.Actual").setString(b.s("Escenario.EscenarioSeleccionado")); } },
     // Lo minimo de los eventos del juego que la red necesita: Combate_Dano y Recompensas_Colectables.
     juego() {
+      const M = "Temporal.Jugador.Mejoras."; // Jugador_HabilidadesMejoras 2: subir sin abrir cartas
+      if (b.n("Temporal.Red.Adelantar") === 1 && b.n(M + "XPCorriente") >= b.n(M + "XPRequerido")) { b.v(M + "NivelActual").add(1); b.v(M + "CartasPendientes").add(1); }
       if (b.s("Temporal.Partida.Flujo.MenuEstado") !== "Jugando") return;
       for (const o of b.sc.objs.filter((o) => CLASES[0][1].includes(o.d.name) || CLASES[1][1].includes(o.d.name))) {
         const p = b.v("Stats.Salud.DanoPendiente", o);
@@ -81,7 +84,7 @@ function Banco(gdjs, proyecto) {
     },
     fotograma(logica) { const real = Date.now; Date.now = () => real() + b.desfase; try { b.correr(logica); } finally { Date.now = real; } },
     correr(logica) {
-      paso(gdjs, b.sc);
+      paso(gdjs, b.sc, almacen);
       if (b.n("Temporal.Red.PedirServidor") === 1) gdjs.evtTools.p2p.useDefaultBrokerServer();
       if (logica) logica(b);
       if (b.sc.getName() === "Game") { b.juego(); gdjs.astraRed.emisiones(b.sc); b.v("Temporal.Combate.Proyectiles.ColaN").setNumber(0); for (const [c, l] of CLASES) gdjs.astraRed.capturar(b.sc, c, b.sc.objs.filter((o) => l.includes(o.d.name)));
@@ -218,8 +221,35 @@ async function guion(A, B, avanzar, cortar) {
   A.abrir("Menu Principal"); B.abrir("Menu Principal"); await avanzar(1); ok(A.s("Temporal.Red.Estado") === "Conectado" && dinero(B) === 150, "la sala sigue tras la partida y no se cobra dos veces");
   A.v("Escenario.EscenarioSeleccionado").setString("Tutorial"); A.abrir("Game"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "", "el cooperativo no lleva al tutorial");
   A.v("Temporal.Partida.Escenario.Actual").setString("Bosque"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "y si a otro nivel"); B.abrir("Game"); await avanzar(1.5); ok(B.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Companero.Activo") === 1, "segunda partida");
+  // El invitado sale a mitad de partida: el anfitrion sigue, y puede volver con sus mejoras sin escribir el codigo
+  const M = "Temporal.Jugador.Mejoras.", sala = A.s("Temporal.Red.Codigo");
+  ok(A.n("Temporal.Red.MultXP") === 0.5 && B.n("Temporal.Red.MultXP") === 0.5, "XP a la mitad para los dos");
+  B.v("MejorasRun.Vida.Nivel", J(B)).setNumber(3); B.v("Barra.Energia", J(B)).setNumber(40); A.v(M + "NivelActual").setNumber(1); B.v(M + "NivelActual").setNumber(1); await avanzar(4);
   B.abrir("Menu Principal"); await avanzar(2);
-  ok(A.s("Temporal.Red.Rol") === "Solo" && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.Esperar") === 0 && B.s("Temporal.Red.Rol") === "Solo", "si el invitado sale, el anfitrion sigue solo con su dano normal");
+  ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.s("Temporal.Red.Estado") === "Esperando" && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.MultXP") === 1 && A.n("Temporal.Red.Esperar") === 0 && B.s("Temporal.Red.Rol") === "Solo", "si el invitado sale, el anfitrion sigue solo y con todo normal");
+  ok(B.s("Temporal.Red.Boton") === "Regreso" && B.s("Temporal.Red.Aviso") === "Red_HayPartida", "y al invitado le sale Volver a la partida");
+  A.v(M + "NivelActual").setNumber(5); B.v("Temporal.Red.Pedido").setString("Volver"); await avanzar(8);
+  ok(A.s("Temporal.Red.Codigo") === sala && B.s("Temporal.Red.Estado") === "Conectado" && B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "vuelve a la misma sala y partida");
+  B.abrir("Game"); let espera = 0; A.logica = () => { espera += A.n("Temporal.Red.Esperar"); }; await avanzar(4);
+  ok(B.n("MejorasRun.Vida.Nivel", J(B)) === 3 && B.n("Barra.Energia", J(B)) === 40, "conserva sus mejoras y su energia");
+  ok(B.n(M + "NivelActual") === 4 && B.n(M + "CartasPendientes") === 3 && espera === 0 && A.n("Temporal.Red.MultDano") === 1, "recibe los niveles que faltan como cartas, sin detener al anfitrion");
+  B.v(M + "CartasPendientes").setNumber(0); B.v(M + "NivelActual").setNumber(5); await avanzar(2); // el ultimo nivel sube de la forma normal
+  ok(espera === 0 && A.n("Temporal.Red.MultDano") === 0.5 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "y al terminar de elegir juegan los dos"); A.logica = null;
+  // Carta RevivirCompanero, en los dos sentidos y solo si hace falta
+  J(A).setPosition(100, 200); J(B).setPosition(600, 1000);
+  B.v("Temporal.Red.Caido").setNumber(2); await avanzar(1); ok(A.n("Temporal.Red.MultDano") === 1, "con un espectador, el otro juega con todo normal");
+  A.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(B.s("Temporal.Red.Orden") === "Levantar", "la carta del anfitrion revive al invitado, aunque sea espectador");
+  B.v("Temporal.Red.Orden").setString(""); B.v("Temporal.Red.Caido").setNumber(0); await avanzar(1);
+  B.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "", "sin nadie caido no hace nada");
+  A.v("Temporal.Red.Caido").setNumber(1); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "", "ni guarda la peticion anterior");
+  B.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "Levantar", "la carta del invitado revive al anfitrion");
+  A.v("Temporal.Red.Orden").setString(""); A.v("Temporal.Red.Caido").setNumber(0); await avanzar(1);
+  // Salir caido no revive al volver
+  B.v("Temporal.Red.Caido").setNumber(1); await avanzar(4); B.abrir("Menu Principal"); await avanzar(1); B.v("Temporal.Red.Pedido").setString("Volver"); await avanzar(8); B.abrir("Game"); await avanzar(2);
+  ok(B.n("Temporal.Red.Caido") === 2, "quien sale caido vuelve de espectador");
+  // El anfitrion cierra: el codigo deja de existir
+  A.abrir("Menu Principal"); await avanzar(3); B.abrir("Menu Principal"); await avanzar(1); B.sc.createObject("RedEntrada").texto = sala; B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(3);
+  ok(B.s("Temporal.Red.Boton") !== "Regreso" && B.s("Temporal.Red.Estado") !== "Conectado", "cerrada la sala, no se puede volver a ella"); B.v("Temporal.Red.Pedido").setString("Cerrar"); await avanzar(1); B.abrir("Menu Principal");
   if (!cortar) return;
   // El anfitrion se pierde o se va a mitad de partida: aviso y nada guardado
   for (const [corta, aviso] of [[true, "Red_AnfitrionPerdido"], [false, "Red_AnfitrionSalio"]]) {
@@ -231,7 +261,7 @@ async function guion(A, B, avanzar, cortar) {
     ok(B.n("Temporal.Red.Esperar") === 1 && B.n("Temporal.Red.SinGuardar") === 1 && B.s("Escenario.Transiciones.Solicitud.Destino") === "Menu Principal", "sin anfitrion la partida del invitado se cierra");
     B.abrir("Menu Principal"); const orig = B.logica; let pag = ""; B.logica = () => { pag = pag || B.s("Temporal.Red.Pagina"); }; await avanzar(1); B.logica = orig;
     ok(pag === "RedSala" && B.s("Temporal.Red.Aviso") === aviso && dinero(B) === 150 && frag(B) === 5, "vuelve a la sala con el aviso (" + aviso + ") y sin guardar nada");
-    if (corta) ok(A.s("Temporal.Red.Rol") === "Solo" && A.n("Temporal.Red.MultDano") === 1, "y el anfitrion sigue solo");
+    if (corta) ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.n("Temporal.Red.MultDano") === 1, "y el anfitrion sigue solo");
   }
 }
 
@@ -243,7 +273,7 @@ if (typeof module !== "undefined" && require.main === module) {
   const P2P = () => {
     let id = "", colas = {}, con = new Set();
     const yo = { id: () => id, entra: (n, d, de) => (colas[n] = colas[n] || []).push([d, de]), con };
-    return { yo, overrideId: (i) => { id = i; }, useCustomICECandidate: () => {}, useDefaultBrokerServer: () => red.set(id, yo), disconnectFromAll: () => { con.forEach((c) => red.get(c) && red.get(c).con.delete(id)); con.clear(); }, isReady: () => true, onError: () => false, getLastError: () => "",
+    return { yo, overrideId: (i) => { id = i; }, useCustomICECandidate: () => {}, useDefaultBrokerServer: () => red.set(id, yo), disconnectFromAll: () => { con.forEach((c) => red.get(c) && red.get(c).con.delete(id)); con.clear(); for (const [k, x] of red) if (x === yo) red.delete(k); }, isReady: () => true, onError: () => false, getLastError: () => "",
       connect: (o) => { if (!corte && red.has(o)) { con.add(o); red.get(o).con.add(id); } }, getConnectionInstance: (o) => (con.has(o) ? {} : undefined), disconnectFromPeer: (o) => { con.delete(o); if (red.get(o)) red.get(o).con.delete(id); },
       sendDataTo: (o, n, d) => { if (con.has(o)) vuelo.push([reloj.t + 40 + Math.random() * 60, o, n, d, id]); }, // desordena los mensajes a proposito
       getEvent: (n) => ({ isTriggered: () => !!(colas[n] || []).length, getData: () => colas[n][0][0], getSender: () => colas[n][0][1], popData: () => colas[n].shift() }) };
