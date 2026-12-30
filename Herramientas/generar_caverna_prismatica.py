@@ -218,8 +218,16 @@ def jugador():
         for a in range(0, 360, 40):
             x, y = (18 + 56 * q) * math.cos(math.radians(a + 9 * i)), (18 + 56 * q) * math.sin(math.radians(a + 9 * i)); z = 5 * (1 - q) + 1.5; l.gema([(x, y - z), (x + z, y), (x, y + z), (x - z, y)], ROCA if a % 80 else MAGMA, int(255 * (1 - q * .7)))
         l.guarda(f'{c}QuisteMagma_Explota_{i:02d}.png')
-    for n, (w, h, pts, col, hal) in {'Base': (24, 32, [(0, -11), (6, 0), (4, 9), (-4, 9), (-6, 0)], MAGMA, MAGMA), 'Torreta': (16, 28, [(0, -11), (3, 0), (2, 9), (-2, 9), (-3, 0)], BRASA, (255, 60, 40)), 'Francotirador': (24, 64, [(0, -27), (5, -8), (3, 24), (-3, 24), (-5, -8)], (255, 130, 200), MAGENTA)}.items():
-        for i in range(2): bala(w, h, [(x * (1 + .15 * i), y) for x, y in pts], col, hal, (255, 250, 220)).guarda(f'{c}QuisteProyectil_{n}_{i:02d}.png')
+    for n, (w, h, z, col, hal) in {'Base': (40, 60, 8, MAGMA, (255, 60, 20)), 'Torreta': (28, 48, 5.5, BRASA, (255, 60, 40)), 'Francotirador': (40, 104, 7, (255, 110, 200), MAGENTA)}.items():
+        for i in range(2):  # cometa: cola que se apaga, cuerpo de color y nucleo casi blanco para que resalte de noche
+            l = Lienzo(w, h); p = -h / 2 + z + 6; cola = h - z - 12
+            for k in range(8, 0, -1): l.disco((k % 2 - .5) * (2 * i - 1) * 2, p + cola * k / 8, z * (1 - k / 9), hal if k > 3 else col, int(230 * (1 - k / 10)), 1)
+            l.gema([(0, p - z - 3), (z, p), (z * .7, p + z), (-z * .7, p + z), (-z, p)], col, borde=(255, 235, 170), grosor=1.2); l.nucleo(0, p, z * .55 + i * .6, (255, 255, 225), 1.4)
+            l.halo(hal, 1.3, 3); l.guarda(f'{c}QuisteProyectil_{n}_{i:02d}.png')
+    for i in range(11):  # barra de vida: 0 vacia ... 10 llena
+        l = Lienzo(44, 10); l.linea([(-19, 0), (19, 0)], (255, 220, 120), 7); l.linea([(-18, 0), (18, 0)], (30, 14, 20), 5)
+        if i: l.linea([(-18, 0), (-18 + 3.6 * i, 0)], (255, 70, 50) if i < 4 else (255, 150, 40), 5)
+        l.guarda(f'{c}QuisteVida_{i:02d}.png')
     for i in range(13):  # rueda de calor: 0 vacia ... 12 llena
         q = i / 12; l = Lienzo(32); l.aro(0, 0, 11, (20, 12, 30), 5, 190); col = (int(90 + 165 * q), int(220 - 170 * q), int(255 - 215 * q))
         if i: l.aro(0, 0, 10.4, col, 3.4, 255, -90, -90 + 360 * q)
