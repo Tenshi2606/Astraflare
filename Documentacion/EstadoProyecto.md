@@ -831,7 +831,7 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - Seis enemigos: ciclo completo, daño, muerte, botín y nivel de pruebas entero.
 - Marca: +25 % exacto; pasa a otro 0,5 s después de morir; 5 s de espera si sale vivo; una sola marca.
 - Quiste: ráfaga, muerte por contacto, vuelta a los 10 s y a los 8 s, explosión de nivel 3, las dos fusiones elegidas con toques en la carta. Contra el Tronco Aeronáutico: primero la pieza, luego el jefe.
-- Cooperativo con dos juegos y red simulada: Quiste 17,5 → 8,75 y Ojo de Magma 93,8 → 46,9 (mitad, una sola vez); marca, quemadura, muerte y vuelta en los dos. El 50 % de la explosión no se midió aparte.
+- Cooperativo con dos juegos y red simulada: Quiste 17,5 → 8,75 y Ojo de Magma 93,8 → 46,9, explosión 50 → 25 (mitad, una sola vez, en los dos papeles); marca, quemadura, muerte y vuelta en los dos.
 - Validadores, guardado, textos, guiones y red: OK.
 ### Falta
 - Dos teléfonos reales, rendimiento en Android y balance jugando partidas normales.
