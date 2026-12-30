@@ -844,3 +844,14 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Limpieza:** la marca usa un recorrido por clase en vez de dos; fuera el campo `Modo` y el borrado manual de la luz. Sin variables, animaciones ni imágenes nuevas sin uso.
 - **Comprobado (navegador):** vida en los niveles 1, 3, 4 y 5 y subida de nivel con el Quiste herido; marca, Ojo de Magma y pieza de jefe; los seis enemigos y el nivel de pruebas hasta el jefe; cooperativo simulado con caída y rescate, barra en los dos lados y explosión a la mitad. La torreta y la marca suman unos 0,4 ms por fotograma en PC, sin contar el dibujo.
 - **Falta:** teléfono real y balance de la vida del Quiste.
+
+## 2026-12-30 (r82) — escudo biológico, fusiones únicas, esquiva y ataques cambiados (prueba en teléfono pendiente)
+- **Adaptación Biológica:** ya no es resistencia por golpe. Escudo del 15 / 20 / 25 % de la vida máxima; espera 6 / 5 / 4 s y se llena en 6 / 5 / 4 s. Motivo: con 1000 de vida y golpes habituales de 100 a 200, cada nivel para cerca de un golpe (150 / 200 / 250); quien recibe golpes seguidos no lo recarga, así que no equivale a una reducción fija.
+- **Ataques:** `Raiz_*` y `Carril_*` intercambian dibujos y tiempos (golpe y marca). El Corazón del Bosque («Árbol Guardián» en las rondas antiguas) usa raíces; el Brote, anillos en los carriles y raíces en el ataque apuntado.
+- **Fallo evitado:** al cambiar los dibujos, el muro del Corazón del Bosque habría quedado casi invisible 1,8 s mientras dañaba. Tiene su propia animación.
+- **Fusiones:** una carta solo sirve para una fusión, como base o como catalizador. Antes el catalizador compartido permitía Festín de Plaga y Soles Radiactivos a la vez. La carta de fusión lo avisa y, con dos listas, se elige entre ambas.
+- **Quiste:** esquiva enemigos y jefes, no disparos. Movimiento con tope de velocidad: de 48 a 13 px por fotograma como máximo. Con unos 30 hexápteros cayendo durante 60 s, de 9 y 11 golpes sin esquiva a 6 y 6 con ella (muestra pequeña).
+- **Interpretación:** «debe intentar recibir daño pero no siempre podrá hacerlo» se tomó como «intentar no recibirlo». Deja pasar los disparos hacia él, pero no los busca.
+- **Comprobado (navegador):** escudo en los tres niveles, corte de la recarga, sobrante a la vida, curación aparte, subir de nivel, muerte y resurrección; cooperativo simulado con escudos independientes, caída y rescate; fusiones con base y con catalizador compartidos; ataques de los dos jefes; Bosque, Bosque Hexa: Eclipse, Cueva y Test Caverna 80 s con todas las mejoras a la vez, sin excepciones, valores rotos ni objetos acumulados.
+- **Solo estático:** recuperar el escudo tras una reconexión.
+- **Falta:** teléfono real, dos teléfonos y balance.

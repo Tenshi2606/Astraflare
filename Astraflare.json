@@ -14195,6 +14195,14 @@
         "name": "QuisteVida_10.png",
         "smoothed": false,
         "userAdded": true
+      },
+      {
+        "file": "assets/sprites/_UI_Otros/Escudo_Jugador.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Escudo_Jugador.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -50978,29 +50986,24 @@
                           "type": "structure",
                           "children": [
                             {
-                              "name": "Inactividad",
-                              "type": "number",
-                              "value": 2.5
-                            },
-                            {
-                              "name": "ReduccionPorSegundo",
-                              "type": "number",
-                              "value": 0.08
-                            },
-                            {
-                              "name": "ResistenciaMax",
-                              "type": "number",
-                              "value": 0.3
-                            },
-                            {
-                              "name": "ResistenciaPorGolpe",
-                              "type": "number",
-                              "value": 0.06
-                            },
-                            {
                               "name": "Valor",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "EscudoPct",
+                              "type": "number",
+                              "value": 0.15
+                            },
+                            {
+                              "name": "Espera",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "Recarga",
+                              "type": "number",
+                              "value": 6
                             }
                           ]
                         },
@@ -51008,29 +51011,24 @@
                           "type": "structure",
                           "children": [
                             {
-                              "name": "Inactividad",
-                              "type": "number",
-                              "value": 3
-                            },
-                            {
-                              "name": "ReduccionPorSegundo",
-                              "type": "number",
-                              "value": 0.07
-                            },
-                            {
-                              "name": "ResistenciaMax",
-                              "type": "number",
-                              "value": 0.4
-                            },
-                            {
-                              "name": "ResistenciaPorGolpe",
-                              "type": "number",
-                              "value": 0.08
-                            },
-                            {
                               "name": "Valor",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "EscudoPct",
+                              "type": "number",
+                              "value": 0.2
+                            },
+                            {
+                              "name": "Espera",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "Recarga",
+                              "type": "number",
+                              "value": 5
                             }
                           ]
                         },
@@ -51038,29 +51036,24 @@
                           "type": "structure",
                           "children": [
                             {
-                              "name": "Inactividad",
-                              "type": "number",
-                              "value": 3.5
-                            },
-                            {
-                              "name": "ReduccionPorSegundo",
-                              "type": "number",
-                              "value": 0.06
-                            },
-                            {
-                              "name": "ResistenciaMax",
-                              "type": "number",
-                              "value": 0.5
-                            },
-                            {
-                              "name": "ResistenciaPorGolpe",
-                              "type": "number",
-                              "value": 0.1
-                            },
-                            {
                               "name": "Valor",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "EscudoPct",
+                              "type": "number",
+                              "value": 0.25
+                            },
+                            {
+                              "name": "Espera",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "Recarga",
+                              "type": "number",
+                              "value": 4
                             }
                           ]
                         }
@@ -54445,6 +54438,26 @@
                           "name": "ProyOpacidad",
                           "type": "number",
                           "value": 0.95
+                        },
+                        {
+                          "name": "EsquivaRadio",
+                          "type": "number",
+                          "value": 160
+                        },
+                        {
+                          "name": "EsquivaMax",
+                          "type": "number",
+                          "value": 120
+                        },
+                        {
+                          "name": "DistLejos",
+                          "type": "number",
+                          "value": 225
+                        },
+                        {
+                          "name": "VelSitio",
+                          "type": "number",
+                          "value": 420
                         }
                       ]
                     },
@@ -58995,6 +59008,14 @@
                       "persistentUuid": "51859e32-a327-4e8e-9425-cc5830253d03",
                       "type": "string",
                       "value": "Temporal.Jugador.Mejoras.CartasPendientes"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Pasivas.Adaptacion.Escudo"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Pasivas.Adaptacion.EscudoMax"
                     }
                   ]
                 },
@@ -63730,27 +63751,23 @@
             },
             {
               "name": "Mejora_AdaptacionBiologica_Descripcion",
-              "persistentUuid": "3828764e-4d65-43b6-8600-6820985e07bf",
               "type": "string",
-              "value": "Taking damage hardens your body"
+              "value": "Your body learns to protect itself"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel1",
-              "persistentUuid": "b2a68362-48ff-4beb-8820-73f7ea18c7f8",
               "type": "string",
-              "value": "Each hit taken grants +6% damage resistance (max 30%). After 2.5 s without taking damage, resistance drops by 8% per second"
+              "value": "Blue shield worth 15% of your max health: it takes damage before your health. After 6 s without being hit it regenerates in 6 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel2",
-              "persistentUuid": "0895795f-c908-4b89-9da8-1e86778e6d92",
               "type": "string",
-              "value": "+8% resistance per hit (max 40%); starts dropping after 3 s"
+              "value": "The shield grows to 20% of your max health; after 5 s without being hit it regenerates in 5 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel3",
-              "persistentUuid": "870ae1b7-e972-468c-a01c-85badcf4d557",
               "type": "string",
-              "value": "+10% resistance per hit (max 50%); starts dropping after 3.5 s and drops slower"
+              "value": "Final evolution: shield worth 25% of your max health; after 4 s without being hit it regenerates in 4 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nombre",
@@ -65259,6 +65276,11 @@
               "name": "Mejora_QuisteFrancotirador_Nivel1",
               "type": "string",
               "value": "The cyst fires a very precise shot every 2.2 s (300% damage). It seeks the marked enemy and burns it"
+            },
+            {
+              "name": "UI_FusionUnica",
+              "type": "string",
+              "value": "Each card can only be used in one fusion"
             }
           ]
         },
@@ -66674,27 +66696,23 @@
             },
             {
               "name": "Mejora_AdaptacionBiologica_Descripcion",
-              "persistentUuid": "ed61dc7b-c090-4bf7-861b-0e66a86d8395",
               "type": "string",
-              "value": "Recibir daño endurece tu cuerpo"
+              "value": "Tu cuerpo aprende a protegerse"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel1",
-              "persistentUuid": "34a32736-9be9-49cb-9661-0609b4ac2d61",
               "type": "string",
-              "value": "Cada golpe recibido te da +6% de resistencia al daño (máx. 30%). Tras 2,5 s sin recibir daño, la resistencia baja un 8% por segundo"
+              "value": "Escudo azul del 15% de tu vida máxima: recibe el daño antes que tu vida. Tras 6 s sin golpes se regenera en 6 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel2",
-              "persistentUuid": "f101fd13-506b-4385-80cc-8fb6e9b3756b",
               "type": "string",
-              "value": "+8% de resistencia por golpe (máx. 40%); empieza a bajar tras 3 s"
+              "value": "El escudo sube al 20% de tu vida máxima; tras 5 s sin golpes se regenera en 5 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel3",
-              "persistentUuid": "60673aec-a1b1-46a7-a928-5ee602cca63a",
               "type": "string",
-              "value": "+10% de resistencia por golpe (máx. 50%); empieza a bajar tras 3,5 s y baja más lento"
+              "value": "Evolución máxima: escudo del 25% de tu vida máxima; tras 4 s sin golpes se regenera en 4 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nombre",
@@ -68203,6 +68221,11 @@
               "name": "Mejora_QuisteFrancotirador_Nivel1",
               "type": "string",
               "value": "El quiste dispara cada 2,2 s un tiro muy preciso (300% de daño). Busca al enemigo marcado y lo quema"
+            },
+            {
+              "name": "UI_FusionUnica",
+              "type": "string",
+              "value": "Cada carta solo sirve para una fusión"
             }
           ]
         },
@@ -69618,27 +69641,23 @@
             },
             {
               "name": "Mejora_AdaptacionBiologica_Descripcion",
-              "persistentUuid": "e1cb539d-a7aa-419c-af2b-9ae52aa52426",
               "type": "string",
-              "value": "Receber dano endurece seu corpo"
+              "value": "Seu corpo aprende a se proteger"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel1",
-              "persistentUuid": "da88129e-f968-4297-b13c-fa99c502a3b8",
               "type": "string",
-              "value": "Cada golpe recebido dá +6% de resistência a dano (máx. 30%). Após 2,5 s sem receber dano, a resistência cai 8% por segundo"
+              "value": "Escudo azul de 15% da sua vida máxima: recebe o dano antes da sua vida. Após 6 s sem golpes, regenera em 6 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel2",
-              "persistentUuid": "ee3846fd-be40-4f2e-9b93-e38ccbd18fae",
               "type": "string",
-              "value": "+8% de resistência por golpe (máx. 40%); começa a cair após 3 s"
+              "value": "O escudo sobe para 20% da sua vida máxima; após 5 s sem golpes, regenera em 5 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nivel3",
-              "persistentUuid": "6ac0a9c3-89f7-4145-a187-17505d4e6113",
               "type": "string",
-              "value": "+10% de resistência por golpe (máx. 50%); começa a cair após 3,5 s e cai mais devagar"
+              "value": "Evolução máxima: escudo de 25% da sua vida máxima; após 4 s sem golpes, regenera em 4 s"
             },
             {
               "name": "Mejora_AdaptacionBiologica_Nombre",
@@ -71147,6 +71166,11 @@
               "name": "Mejora_QuisteFrancotirador_Nivel1",
               "type": "string",
               "value": "O cisto lança a cada 2,2 s um tiro muito preciso (300% de dano). Busca o inimigo marcado e o queima"
+            },
+            {
+              "name": "UI_FusionUnica",
+              "type": "string",
+              "value": "Cada carta só serve para uma fusão"
             }
           ]
         }
@@ -160191,9 +160215,8 @@
                             },
                             {
                               "name": "Animacion",
-                              "persistentUuid": "952b82f4-9fe5-4c9c-a8e9-19d220f3effe",
                               "type": "string",
-                              "value": "Raiz_Golpe"
+                              "value": "Raiz_Muro"
                             },
                             {
                               "name": "AnimacionImpacto",
@@ -172715,6 +172738,11 @@
                       "name": "Debajo",
                       "type": "number",
                       "value": 70
+                    },
+                    {
+                      "name": "Ancho",
+                      "type": "number",
+                      "value": 128
                     }
                   ]
                 },
@@ -180254,6 +180282,26 @@
                       "name": "VidaMax",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "EmpujeX",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "EmpujeY",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "SitioX",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "SitioY",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -181832,26 +181880,6 @@
                   "children": [
                     {
                       "folded": true,
-                      "name": "Adaptacion",
-                      "persistentUuid": "446a7af1-dedc-4529-90a8-577f4e8f339e",
-                      "type": "structure",
-                      "children": [
-                        {
-                          "name": "Resistencia",
-                          "persistentUuid": "b4af1ce8-6935-4268-9314-b9c0491741fb",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "UltimoGolpe",
-                          "persistentUuid": "12366750-1ec8-465d-ad39-4ace6f87c167",
-                          "type": "number",
-                          "value": -999
-                        }
-                      ]
-                    },
-                    {
-                      "folded": true,
                       "name": "CosechaGuerra",
                       "persistentUuid": "30a9e44a-679f-4325-9f65-9607f0bad9f3",
                       "type": "structure",
@@ -181866,6 +181894,37 @@
                           "name": "Sumado",
                           "type": "number",
                           "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Adaptacion",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Escudo",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "EscudoMax",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Absorbido",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Visual",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "UltimoGolpe",
+                          "type": "number",
+                          "value": -999
                         }
                       ]
                     }
@@ -184678,6 +184737,16 @@
                           "persistentUuid": "8af9f04a-572b-47df-8b1a-a88f55f07d9a",
                           "type": "string",
                           "value": ""
+                        },
+                        {
+                          "name": "Usadas",
+                          "type": "structure",
+                          "children": []
+                        },
+                        {
+                          "name": "Elegida",
+                          "type": "number",
+                          "value": 0
                         }
                       ]
                     },
@@ -194591,6 +194660,342 @@
               "directions": [
                 {
                   "looping": false,
+                  "timeBetweenFrames": 0.044,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_8.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_9.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Carril_Golpe",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
                   "timeBetweenFrames": 0.1,
                   "sprites": [
                     {
@@ -195100,342 +195505,6 @@
                     {
                       "hasCustomCollisionMask": true,
                       "image": "brote_carril_golpe_4.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Carril_Golpe",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.044,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_1.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_2.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_3.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_4.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_5.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_6.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_7.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_8.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_raiz_golpe_9.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -198048,6 +198117,846 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "Raiz_Muro",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.09,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_8.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_raiz_golpe_9.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -198366,198 +199275,6 @@
               "directions": [
                 {
                   "looping": false,
-                  "timeBetweenFrames": 0.2,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_carril_aviso_1.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_carril_aviso_2.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_carril_aviso_3.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_carril_aviso_2.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "brote_carril_aviso_3.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 32,
-                        "y": 32
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 4,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 4
-                          },
-                          {
-                            "x": 60,
-                            "y": 60
-                          },
-                          {
-                            "x": 4,
-                            "y": 60
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Carril_Marca",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
                   "timeBetweenFrames": 0.15,
                   "sprites": [
                     {
@@ -198743,6 +199460,198 @@
                     {
                       "hasCustomCollisionMask": true,
                       "image": "brote_raiz_aviso_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Carril_Marca",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.2,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_carril_aviso_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_carril_aviso_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_carril_aviso_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_carril_aviso_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 4
+                          },
+                          {
+                            "x": 60,
+                            "y": 60
+                          },
+                          {
+                            "x": 4,
+                            "y": 60
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "brote_carril_aviso_3.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -269805,6 +270714,23 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bottomMargin": 6,
+          "height": 22,
+          "leftMargin": 6,
+          "name": "EscudoJugador",
+          "persistentUuid": "f3e0eccf-2cd7-4f2f-a768-d14887b7cbb0",
+          "rightMargin": 6,
+          "texture": "Escudo_Jugador.png",
+          "tiled": false,
+          "topMargin": 6,
+          "type": "PanelSpriteObject::PanelSprite",
+          "width": 48,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
         }
       ],
       "objectsFolderStructure": {
@@ -270311,6 +271237,9 @@
                   },
                   {
                     "objectName": "BarraXP"
+                  },
+                  {
+                    "objectName": "EscudoJugador"
                   }
                 ]
               },
@@ -275497,78 +276426,6 @@
                 {
                   "type": "BuiltinCommonInstructions::Comment",
                   "color": {
-                    "b": 226,
-                    "g": 144,
-                    "r": 74,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Adaptacion Biologica: reduce el golpe con la resistencia actual (antes de sumar la de este golpe). Tope 0.9: nunca inmunidad."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Movimiento.Estado",
-                        "!=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Movimiento.Estado",
-                        "!=",
-                        "2"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.Resistencia",
-                        ">",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "=",
-                        "Temporal.Combate.Danio.Pendiente * (1 - min(Temporal.Jugador.Pasivas.Adaptacion.Resistencia, 0.9))"
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
                     "b": 109,
                     "g": 230,
                     "r": 255,
@@ -275637,6 +276494,18 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Adaptacion Biologica: el escudo se resta antes que la vida, ya con las demas reducciones aplicadas. Un golpe parado entero cuenta como golpe (inmunidad, Venganza Ignea) pero no quita vida; suena mas agudo cuanto mas para."
+                },
+                {
                   "aiGeneratedEventId": "01M85BGZST9AFQE9217TGK62Z7",
                   "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
@@ -275696,6 +276565,46 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido",
+                        "=",
+                        "min(Temporal.Combate.Danio.Pendiente, Temporal.Jugador.Pasivas.Adaptacion.Escudo)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                        "-",
+                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Danio.Pendiente",
+                        "-",
+                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "SetNumberVariable"
@@ -275790,7 +276699,7 @@
                         "sfx_dano_jugador.ogg",
                         "no",
                         "Perfil.Audio.SFX * 0.8",
-                        ""
+                        "1 + 0.4 * Temporal.Jugador.Pasivas.Adaptacion.Absorbido / max(1, Temporal.Jugador.Pasivas.Adaptacion.Absorbido + Temporal.Combate.Danio.Pendiente)"
                       ]
                     }
                   ],
@@ -275912,55 +276821,6 @@
                             "includeConfig": 0
                           },
                           "target": "Combate_EncolarExplosion"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Comment",
-                      "color": {
-                        "b": 226,
-                        "g": 144,
-                        "r": 74,
-                        "textB": 0,
-                        "textG": 0,
-                        "textR": 0
-                      },
-                      "comment": "Adaptacion Biologica: +resistencia una vez por golpe (la inmunidad impide repetir)."
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica",
-                            ">",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Pasivas.Adaptacion.Resistencia",
-                            "=",
-                            "min(Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].ResistenciaMax, Temporal.Jugador.Pasivas.Adaptacion.Resistencia + Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].ResistenciaPorGolpe)"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
-                            "=",
-                            "Temporal.Partida.Tiempo.Reloj"
-                          ]
                         }
                       ]
                     },
@@ -296294,11 +297154,10 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "NumberObjectVariable"
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
                       },
                       "parameters": [
-                        "Jugador",
-                        "Salud.Salud",
+                        "Jugador.Salud.Salud + Temporal.Jugador.Pasivas.Adaptacion.Escudo",
                         "!=",
                         "Jugador.Salud.Saludanterior"
                       ]
@@ -296331,10 +297190,11 @@
                         "Jugador",
                         "Salud.Saludanterior",
                         "=",
-                        "Jugador.Salud.Salud"
+                        "Jugador.Salud.Salud + Temporal.Jugador.Pasivas.Adaptacion.Escudo"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -296360,6 +297220,16 @@
                         ">=",
                         "Jugador.StatsFinales.Stats.VidaMax"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                        ">=",
+                        "Temporal.Jugador.Pasivas.Adaptacion.EscudoMax"
+                      ]
                     }
                   ],
                   "actions": [
@@ -296371,7 +297241,8 @@
                         "SaludJugador"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -296391,7 +297262,7 @@
                       "parameters": [
                         "SaludJugador",
                         "!=",
-                        "Jugador.StatsFinales.Stats.VidaMax",
+                        "Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax",
                         ""
                       ]
                     }
@@ -296404,11 +297275,23 @@
                       "parameters": [
                         "SaludJugador",
                         "=",
-                        "Jugador.StatsFinales.Stats.VidaMax",
+                        "Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "SaludJugador",
+                        "Resizable",
+                        "=",
+                        "ConfigGame.UI.SaludJugador.Ancho * (Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax) / max(1, Jugador.StatsFinales.Stats.VidaMax)"
+                      ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -296469,6 +297352,169 @@
                         "clamp(Jugador.X(\"Center\") - SaludJugador.Width() / 2, 6, ConfigGame.AudioCamara.Camara.Encuadre.Ancho - SaludJugador.Width() - 6)",
                         "=",
                         "min(ConfigGame.AudioCamara.Camara.Encuadre.Alto - SaludJugador.Height() - 8, Jugador.Y(\"Center\") + ConfigGame.UI.SaludJugador.Debajo)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Escudo de Adaptacion Biologica: tramo azul a continuacion de la vida, dentro de la misma barra, que se alarga lo que mide el escudo (la vida ocupa lo de siempre). Solo se ve con la barra. Los 7 px son el borde transparente de las texturas (Herramientas/generar_barra_vida.py)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "EscudoJugador"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Visible"
+                  },
+                  "parameters": [
+                    "SaludJugador"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Pasivas.Adaptacion.EscudoMax",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Pasivas.Adaptacion.Visual",
+                    "+",
+                    "(Temporal.Jugador.Pasivas.Adaptacion.Escudo - Temporal.Jugador.Pasivas.Adaptacion.Visual) * min(1, 12 * Temporal.Partida.Tiempo.Delta)"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "EscudoJugador",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "EscudoJugador",
+                        "0",
+                        "0",
+                        "\"UI\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "EscudoJugador",
+                        "=",
+                        "SaludJugador.ZOrder() + 1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "SaludJugador.Width() * Temporal.Jugador.Pasivas.Adaptacion.Visual / (Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax)",
+                        ">",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Show"
+                      },
+                      "parameters": [
+                        "EscudoJugador",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "EscudoJugador",
+                        "=",
+                        "SaludJugador.X() + SaludJugador.Width() * max(0, Jugador.Salud.Salud) / (Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax) - 7",
+                        "=",
+                        "SaludJugador.Y()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                      },
+                      "parameters": [
+                        "EscudoJugador",
+                        "Resizable",
+                        "=",
+                        "SaludJugador.Width() * Temporal.Jugador.Pasivas.Adaptacion.Visual / (Jugador.StatsFinales.Stats.VidaMax + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax) + 7"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                      },
+                      "parameters": [
+                        "EscudoJugador",
+                        "Resizable",
+                        "=",
+                        "SaludJugador.Height()"
                       ]
                     }
                   ]
@@ -305678,8 +306724,90 @@
                         "=",
                         "0"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ClearVariableChildren"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Fusion.Usadas"
+                      ]
                     }
-                  ]
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Cada carta sirve para una sola fusion: Fusion.Usadas guarda la base y el catalizador de las fusiones ya hechas y las demas recetas con esas cartas dejan de ofrecerse, de pesar y de anunciarse. Se calcula al abrir las cartas, asi tambien vale tras una reconexion."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                  "iterableVariableName": "Datos.Mejoras.Fusiones",
+                  "valueIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Receta",
+                  "keyIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Id",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.MejoraPendiente",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Slots.SlotsGenerados",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Mejoras.NivelPorMejora[VariableString(Temporal.UI.Tarjetas.Fusion.Id)]",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Fusion.Usadas[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Base)]",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Fusion.Usadas[VariableString(Temporal.UI.Tarjetas.Fusion.Receta.Catalizador)]",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "events": []
                 },
                 {
                   "folded": true,
@@ -306208,6 +307336,26 @@
                                 "=",
                                 "1"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "VariableChildExists2",
+                                "inverted": true
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Usadas",
+                                "Temporal.UI.Tarjetas.Fusion.Receta.Base"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "VariableChildExists2",
+                                "inverted": true
+                              },
+                              "parameters": [
+                                "Temporal.UI.Tarjetas.Fusion.Usadas",
+                                "Temporal.UI.Tarjetas.Fusion.Receta.Catalizador"
+                              ]
                             }
                           ],
                           "actions": [],
@@ -306688,6 +307836,26 @@
                             ">=",
                             "max(1, GlobalVariable(Datos.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].NivelCatalizador))"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "VariableChildExists2",
+                            "inverted": true
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tarjetas.Fusion.Usadas",
+                            "GlobalVariableString(Datos.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].Base)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "VariableChildExists2",
+                            "inverted": true
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tarjetas.Fusion.Usadas",
+                            "GlobalVariableString(Datos.Mejoras.Fusiones[VariableString(Temporal.UI.Tarjetas.Slots.NombreMejora)].Catalizador)"
+                          ]
                         }
                       ],
                       "actions": [
@@ -307037,7 +308205,8 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Fusion disponible: sustituye la carta del hueco ConfigGame.UI.SubidaNivel.FusionSlot (antes de marcar los Slots como generados)."
+                  "comment": "Fusion disponible: sustituye la carta del hueco ConfigGame.UI.SubidaNivel.FusionSlot (antes de marcar los Slots como generados). Con dos o mas listas ofrece dos, en huecos seguidos: como una carta solo sirve para una fusion, se elige entre ellas.",
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -307076,12 +308245,22 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Tarjetas.Fusion.Elegida",
+                        "=",
+                        "RandomInRange(0, Temporal.UI.Tarjetas.Pools.PoolFusionSize - 1)"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetStringVariable"
                       },
                       "parameters": [
                         "Temporal.UI.Tarjetas.Slots.Lista[ConfigGame.UI.SubidaNivel.FusionSlot]",
                         "=",
-                        "Temporal.UI.Tarjetas.Pools.PoolFusion[RandomInRange(0, Temporal.UI.Tarjetas.Pools.PoolFusionSize - 1)]"
+                        "Temporal.UI.Tarjetas.Pools.PoolFusion[Temporal.UI.Tarjetas.Fusion.Elegida]"
                       ]
                     },
                     {
@@ -307094,6 +308273,35 @@
                         "no",
                         "Perfil.Audio.SFX * 0.8",
                         ""
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tarjetas.Pools.PoolFusionSize",
+                            ">=",
+                            "2"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Tarjetas.Slots.Lista[ConfigGame.UI.SubidaNivel.FusionSlot + 1]",
+                            "=",
+                            "Temporal.UI.Tarjetas.Pools.PoolFusion[mod(Temporal.UI.Tarjetas.Fusion.Elegida + 1, Temporal.UI.Tarjetas.Pools.PoolFusionSize)]"
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -309497,10 +310705,11 @@
                                     "CartaEvolucion",
                                     "Text",
                                     "=",
-                                    "Textos.Activo.UI_Fusion + NewLine() + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nivel1\"]"
+                                    "Textos.Activo.UI_Fusion + NewLine() + Textos.Activo[\"Mejora_\" + VariableString(Temporal.UI.Tarjetas.Slots.MejoraTarjeta) + \"_Nivel1\"] + NewLine() + Textos.Activo.UI_FusionUnica"
                                   ]
                                 }
-                              ]
+                              ],
+                              "events": []
                             },
                             {
                               "type": "BuiltinCommonInstructions::Standard",
@@ -309802,7 +311011,28 @@
                               "iterableVariableName": "Datos.Mejoras.Fusiones",
                               "valueIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Receta",
                               "keyIteratorVariableName": "Temporal.UI.Tarjetas.Fusion.Id",
-                              "conditions": [],
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2",
+                                    "inverted": true
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Usadas",
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Base"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2",
+                                    "inverted": true
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Tarjetas.Fusion.Usadas",
+                                    "Temporal.UI.Tarjetas.Fusion.Receta.Catalizador"
+                                  ]
+                                }
+                              ],
                               "actions": [],
                               "events": [
                                 {
@@ -312704,7 +313934,8 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Adaptacion: sin golpes durante Inactividad, la resistencia baja ReduccionPorSegundo."
+                  "comment": "Adaptacion Biologica: escudo de cada jugador (Pasivas.Adaptacion). Capacidad = VidaMax * EscudoPct; al subir de nivel se regala solo la capacidad nueva. Tras Espera segundos sin golpes se llena en Recarga segundos. Al morir o caer se vacia y la espera cuenta desde que se levanta. La curacion no lo toca.",
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -312724,19 +313955,9 @@
                         "value": "NumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.Resistencia",
+                        "Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica",
                         ">",
                         "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::CompareNumbers"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Tiempo.Reloj - Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
-                        ">=",
-                        "Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].Inactividad"
                       ]
                     }
                   ],
@@ -312746,9 +313967,95 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.Resistencia",
+                        "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                        "+",
+                        "max(0, Jugador.StatsFinales.Stats.VidaMax * Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].EscudoPct - Temporal.Jugador.Pasivas.Adaptacion.EscudoMax)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.EscudoMax",
                         "=",
-                        "max(0, Temporal.Jugador.Pasivas.Adaptacion.Resistencia - Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].ReduccionPorSegundo * Temporal.Partida.Tiempo.Delta)"
+                        "Jugador.StatsFinales.Stats.VidaMax * Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].EscudoPct"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                        "=",
+                        "min(Temporal.Jugador.Pasivas.Adaptacion.Escudo, Temporal.Jugador.Pasivas.Adaptacion.EscudoMax)"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj - Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
+                            ">=",
+                            "Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].Espera"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                            "=",
+                            "min(Temporal.Jugador.Pasivas.Adaptacion.EscudoMax, Temporal.Jugador.Pasivas.Adaptacion.Escudo + Temporal.Jugador.Pasivas.Adaptacion.EscudoMax / Datos.Mejoras.DB.AdaptacionBiologica.Niveles[max(0, Temporal.Jugador.Mejoras.NivelPorMejora.AdaptacionBiologica - 1)].Recarga * Temporal.Partida.Tiempo.Delta)"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Jugador.Salud.Salud * (1 - min(1, Temporal.Red.Caido))",
+                            "<=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj"
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -395101,6 +396408,26 @@
                         "=",
                         "0"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.SitioX",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.SitioY",
+                        "=",
+                        "0"
+                      ]
                     }
                   ],
                   "events": []
@@ -395389,9 +396716,169 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Esquiva: cada enemigo o jefe a menos de EsquivaRadio (desde su borde) empuja el sitio, sobre todo hacia el lado, como mucho EsquivaMax. El sitio (SitioX/Y, respecto al jugador) se mueve a VelSitio como tope, tambien al cambiar de lado, asi que los rapidos o en grupo todavia lo alcanzan. Los disparos no los esquiva: puede parar los que iban al jugador."
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeX",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeY",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Grp_Enemigos",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.IA.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Salud.Intangible",
+                        "!=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeX",
+                        "+",
+                        "clamp(1 - (DistanceBetweenPositions(QuisteMagma.X(), QuisteMagma.Y(), Grp_Enemigos.CenterX(), Grp_Enemigos.CenterY()) - min(Grp_Enemigos.Width(), Grp_Enemigos.Height()) * 0.4) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, 0, 1) * (2 * min(1, max(0, ceil(QuisteMagma.X() - Grp_Enemigos.CenterX()))) - 1)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeY",
+                        "+",
+                        "clamp(1 - (DistanceBetweenPositions(QuisteMagma.X(), QuisteMagma.Y(), Grp_Enemigos.CenterX(), Grp_Enemigos.CenterY()) - min(Grp_Enemigos.Width(), Grp_Enemigos.Height()) * 0.4) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, 0, 1) * clamp((QuisteMagma.Y() - Grp_Enemigos.CenterY()) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, -1, 1)"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Grp_Bosses",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.IA.Flags.Muriendo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Salud.Intangible",
+                        "!=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeX",
+                        "+",
+                        "clamp(1 - (DistanceBetweenPositions(QuisteMagma.X(), QuisteMagma.Y(), Grp_Bosses.CenterX(), Grp_Bosses.CenterY()) - min(Grp_Bosses.Width(), Grp_Bosses.Height()) * 0.4) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, 0, 1) * (2 * min(1, max(0, ceil(QuisteMagma.X() - Grp_Bosses.CenterX()))) - 1)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.EmpujeY",
+                        "+",
+                        "clamp(1 - (DistanceBetweenPositions(QuisteMagma.X(), QuisteMagma.Y(), Grp_Bosses.CenterX(), Grp_Bosses.CenterY()) - min(Grp_Bosses.Width(), Grp_Bosses.Height()) * 0.4) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, 0, 1) * clamp((QuisteMagma.Y() - Grp_Bosses.CenterY()) / Datos.Mejoras.DB.QuisteMagma.Config.EsquivaRadio, -1, 1)"
+                      ]
+                    }
+                  ],
+                  "events": []
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.SitioX",
+                        "+",
+                        "clamp(clamp(Temporal.Combate.QuisteMagma.SlotX - Jugador.CenterX() + clamp(Temporal.Combate.QuisteMagma.EmpujeX, -1, 1) * Datos.Mejoras.DB.QuisteMagma.Config.EsquivaMax, -1 * Datos.Mejoras.DB.QuisteMagma.Config.DistLejos, Datos.Mejoras.DB.QuisteMagma.Config.DistLejos) - Temporal.Combate.QuisteMagma.SitioX, -1 * Datos.Mejoras.DB.QuisteMagma.Config.VelSitio * Temporal.Partida.Tiempo.Delta, Datos.Mejoras.DB.QuisteMagma.Config.VelSitio * Temporal.Partida.Tiempo.Delta)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.SitioY",
+                        "+",
+                        "clamp(clamp(Temporal.Combate.QuisteMagma.EmpujeY, -1, 1) * Datos.Mejoras.DB.QuisteMagma.Config.EsquivaMax * 0.6 - Datos.Mejoras.DB.QuisteMagma.Config.AlturaY - Temporal.Combate.QuisteMagma.SitioY, -1 * Datos.Mejoras.DB.QuisteMagma.Config.VelSitio * Temporal.Partida.Tiempo.Delta, Datos.Mejoras.DB.QuisteMagma.Config.VelSitio * Temporal.Partida.Tiempo.Delta)"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "SetXY"
@@ -395399,12 +396886,13 @@
                       "parameters": [
                         "QuisteMagma",
                         "+",
-                        "(Temporal.Combate.QuisteMagma.SlotX - QuisteMagma.X()) * min(1, Datos.Mejoras.DB.QuisteMagma.Config.Suavizado * Temporal.Partida.Tiempo.Delta)",
+                        "(clamp(Jugador.CenterX() + Temporal.Combate.QuisteMagma.SitioX, Datos.Mejoras.DB.QuisteMagma.Config.Borde, ConfigGame.AudioCamara.Camara.Encuadre.Ancho - Datos.Mejoras.DB.QuisteMagma.Config.Borde) - QuisteMagma.X()) * min(1, Datos.Mejoras.DB.QuisteMagma.Config.Suavizado * Temporal.Partida.Tiempo.Delta)",
                         "+",
-                        "(clamp(Jugador.CenterY() - Datos.Mejoras.DB.QuisteMagma.Config.AlturaY, 60, ConfigGame.AudioCamara.Camara.Encuadre.Alto - 60) - QuisteMagma.Y()) * min(1, Datos.Mejoras.DB.QuisteMagma.Config.Suavizado * Temporal.Partida.Tiempo.Delta)"
+                        "(clamp(Jugador.CenterY() + Temporal.Combate.QuisteMagma.SitioY, 60, ConfigGame.AudioCamara.Camara.Encuadre.Alto - 60) - QuisteMagma.Y()) * min(1, Datos.Mejoras.DB.QuisteMagma.Config.Suavizado * Temporal.Partida.Tiempo.Delta)"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -458858,15 +460346,15 @@
                 },
                 {
                   "assetStoreId": "",
-                  "bottomMargin": 5,
+                  "bottomMargin": 6,
                   "height": 12,
-                  "leftMargin": 5,
+                  "leftMargin": 6,
                   "name": "FillBar",
                   "persistentUuid": "7f26fcef-7e50-4748-b8f5-a45be204424f",
-                  "rightMargin": 5,
+                  "rightMargin": 6,
                   "texture": "Interior.png",
                   "tiled": false,
-                  "topMargin": 5,
+                  "topMargin": 6,
                   "type": "PanelSpriteObject::PanelSprite",
                   "width": 12,
                   "variables": [],
@@ -458898,15 +460386,15 @@
                 },
                 {
                   "assetStoreId": "",
-                  "bottomMargin": 5,
+                  "bottomMargin": 6,
                   "height": 12,
-                  "leftMargin": 5,
+                  "leftMargin": 6,
                   "name": "Buffer",
                   "persistentUuid": "838d196f-53ac-40de-9c9a-22f858c38d25",
-                  "rightMargin": 5,
+                  "rightMargin": 6,
                   "texture": "Interior_de_la_barra2_png2.png",
                   "tiled": false,
-                  "topMargin": 5,
+                  "topMargin": 6,
                   "type": "PanelSpriteObject::PanelSprite",
                   "width": 12,
                   "variables": [],
@@ -458930,15 +460418,15 @@
                 },
                 {
                   "assetStoreId": "",
-                  "bottomMargin": 5,
+                  "bottomMargin": 6,
                   "height": 16,
-                  "leftMargin": 5,
+                  "leftMargin": 6,
                   "name": "Background",
                   "persistentUuid": "7b5067ed-f634-461a-a8f6-4b610d037abb",
-                  "rightMargin": 5,
+                  "rightMargin": 6,
                   "texture": "Barra2.png",
                   "tiled": false,
-                  "topMargin": 5,
+                  "topMargin": 6,
                   "type": "PanelSpriteObject::PanelSprite",
                   "width": 16,
                   "variables": [],
