@@ -12,14 +12,14 @@ pide = lambda ok, *que: ok or errores.append(' '.join(map(str, que)))
 pide({k for k, m in mej['DB'].items() if m['Categoria'] == 'Fusion'} == set(mej['Fusiones']), 'fusiones sin receta o recetas sin mejora')
 for i, r in mej['Fusiones'].items():
     f, b, c = mej['DB'][i], mej['DB'][r['Base']], mej['DB'][r['Catalizador']]
-    pide(r['Base'] not in bases, i, 'repite base', r['Base']); bases.add(r['Base'])
+    clave = (r['Base'], float(f['Valor'])); pide(clave not in bases, i, 'repite base y Valor', *clave); bases.add(clave)  # dos fusiones de una base: distinto Valor
     pide(r['NivelBase'] <= b['MaxNivel'] and r['NivelCatalizador'] <= c['MaxNivel'], i, 'pide un nivel inalcanzable')
     pide(f['Stat'] == b['Stat'] and f['HabilidadReq'] == b['HabilidadReq'], i, 'Stat/HabilidadReq distinto al de su base')
     niveles = cfg['Combate']['Disparos']['Patrones'][b['PatronDisparo']]['Niveles'] if b['PatronDisparo'] else b['Niveles']
-    pide(len(niveles) == r['NivelBase'] + 1, i, 'sin nivel de fusion en los datos')
+    pide(len(niveles) >= r['NivelBase'] + f['Valor'], i, 'sin nivel de fusion en los datos')
     pide(all(set(n) == set(niveles[0]) for n in niveles), i, 'niveles con campos distintos')
     for a in niveles[-1].get('Animaciones', []): pide(a in anims['ProyectilesJugador'], i, 'animacion', a)
-    objeto = {'HojasHades': 'HojaHades', 'EsferasIgneas': 'EsferaIgnea', 'DetonadorAbisal': 'MinaAbisal', 'PlagaInfernal': 'PlagaZona'}.get(r['Base'])
+    objeto = {'HojasHades': 'HojaHades', 'EsferasIgneas': 'EsferaIgnea', 'DetonadorAbisal': 'MinaAbisal', 'PlagaInfernal': 'PlagaZona', 'QuisteMagma': 'QuisteMagma'}.get(r['Base'])
     for n in niveles:
         if objeto: pide(n['Animacion'] in anims[objeto], i, 'animacion', n['Animacion'])
         if 'LuzPerfil' in n: pide(n['LuzPerfil'] in luces['Habilidades'], i, 'luz', n['LuzPerfil'])

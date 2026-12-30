@@ -821,3 +821,18 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Marcas:** 6 animaciones pasan de `ProyectilesEnemigos` a `MarcasProyectil`. Comprobado contra la r77: mismas 8 marcas en posición, tamaño y golpe, y combate determinista idéntico en Bosque y BosqueNoche. La memoria de imágenes no cambia: es orden, no ahorro.
 - **Lanzallamas (balance pendiente):** Fuego Voraz nv1-3: cono +25 → +30 %, onda 50 → 150 %, quemadura 15 → 30 %; explosión nv3 150 → 250. Infierno Eterno: cono +50 %, onda 60 → 200 %, quemadura 20 → 40 %, explosión 220 → 350. Textos actualizados en es, en y pt.
 - **Otros:** bordes con estrellas, ventanas de la sala, mejoras propias al 65 %, barra de vida debajo, 7 diálogos del Bosque con el doble, opción «Mi música».
+
+## 2026-12-30 (r80) — Caverna Prismática, Marca, Quiste y pesos (prueba en teléfono pendiente)
+- `Protocolo` 10: los dos teléfonos necesitan esta versión.
+- **Corregido:** `' Carril_Marca'` con un espacio delante en la DB de proyectiles rompía la referencia a su animación.
+- **Balance:** Semilla Blindada recibe 25 % cerrada y 60 % abriéndose. Onda solar de Fuego Voraz 150 → 100 %. Hojas de Tártaro: sin destruir balas; Sangrado con daño base 5 (cada 3 cortes, la herida revienta).
+- **Probabilidades** (calculadas con los datos, hueco de su categoría): al inicio todas las habilidades 10 % y las pasivas 9 %. Con Esferas a nivel 1 / 2: 16 / 21 % (antes 24 / 27 %).
+### Comprobado (juego exportado en navegador, con objetivos colocados a mano)
+- Seis enemigos: ciclo completo, daño, muerte, botín y nivel de pruebas entero.
+- Marca: +25 % exacto; pasa a otro 0,5 s después de morir; 5 s de espera si sale vivo; una sola marca.
+- Quiste: ráfaga, muerte por contacto, vuelta a los 10 s y a los 8 s, explosión de nivel 3, las dos fusiones elegidas con toques en la carta. Contra el Tronco Aeronáutico: primero la pieza, luego el jefe.
+- Cooperativo con dos juegos y red simulada: Quiste 17,5 → 8,75 y Ojo de Magma 93,8 → 46,9 (mitad, una sola vez); marca, quemadura, muerte y vuelta en los dos. El 50 % de la explosión no se midió aparte.
+- Validadores, guardado, textos, guiones y red: OK.
+### Falta
+- Dos teléfonos reales, rendimiento en Android y balance jugando partidas normales.
+- Las balas que perforan pueden golpear varios segmentos del Ciempiés: vigilar el daño.

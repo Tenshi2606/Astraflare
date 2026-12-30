@@ -13,7 +13,7 @@ def cargar(ruta='Astraflare.json'):
     cfg = val(next(v for v in game['variables'] if v['name'] == 'ConfigGame'))
     datos, textos = (val(next(v for v in p['variables'] if v['name'] == n)) for n in ('Datos', 'Textos'))
     m = datos['Mejoras']; db, fus = m['DB'], m['Fusiones']
-    for i in db: db[i] = {**m['Plantilla'], **db[i]}; db[i]['Icono'] = db[i]['Icono'] or i
+    for i in set(db) - set(fus): db[i] = {**m['Plantilla'], **db[i]}; db[i]['Icono'] = db[i]['Icono'] or i
     for i, r in fus.items():
         if not {r['Base'], r['Catalizador']} <= set(db): raise SystemExit(f'Fusion {i}: pide una mejora que no existe: {r}')
         b, c = db[r['Base']], db[r['Catalizador']]
