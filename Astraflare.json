@@ -14107,6 +14107,94 @@
         "name": "icono_QuisteFrancotirador.png",
         "smoothed": false,
         "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_00.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_00.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_01.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_02.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_03.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_04.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_05.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_06.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_07.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_08.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_09.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sprites/QuisteMagma/QuisteVida_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "QuisteVida_10.png",
+        "smoothed": false,
+        "userAdded": true
       }
     ]
   },
@@ -54347,6 +54435,16 @@
                           "name": "Z",
                           "type": "number",
                           "value": 8
+                        },
+                        {
+                          "name": "Inmunidad",
+                          "type": "number",
+                          "value": 0.5
+                        },
+                        {
+                          "name": "ProyOpacidad",
+                          "type": "number",
+                          "value": 0.95
                         }
                       ]
                     },
@@ -54366,11 +54464,6 @@
                               "name": "Valor",
                               "type": "number",
                               "value": 1
-                            },
-                            {
-                              "name": "Modo",
-                              "type": "string",
-                              "value": "Base"
                             },
                             {
                               "name": "LuzPerfil",
@@ -54451,6 +54544,11 @@
                               "name": "ExplosionRadio",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "VidaPct",
+                              "type": "number",
+                              "value": 0.25
                             }
                           ]
                         },
@@ -54461,11 +54559,6 @@
                               "name": "Valor",
                               "type": "number",
                               "value": 2
-                            },
-                            {
-                              "name": "Modo",
-                              "type": "string",
-                              "value": "Base"
                             },
                             {
                               "name": "LuzPerfil",
@@ -54546,6 +54639,11 @@
                               "name": "ExplosionRadio",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "VidaPct",
+                              "type": "number",
+                              "value": 0.35
                             }
                           ]
                         },
@@ -54556,11 +54654,6 @@
                               "name": "Valor",
                               "type": "number",
                               "value": 3
-                            },
-                            {
-                              "name": "Modo",
-                              "type": "string",
-                              "value": "Base"
                             },
                             {
                               "name": "LuzPerfil",
@@ -54641,6 +54734,11 @@
                               "name": "ExplosionRadio",
                               "type": "number",
                               "value": 130
+                            },
+                            {
+                              "name": "VidaPct",
+                              "type": "number",
+                              "value": 0.5
                             }
                           ]
                         },
@@ -54651,11 +54749,6 @@
                               "name": "Valor",
                               "type": "number",
                               "value": 4
-                            },
-                            {
-                              "name": "Modo",
-                              "type": "string",
-                              "value": "Torreta"
                             },
                             {
                               "name": "LuzPerfil",
@@ -54736,6 +54829,11 @@
                               "name": "ExplosionRadio",
                               "type": "number",
                               "value": 130
+                            },
+                            {
+                              "name": "VidaPct",
+                              "type": "number",
+                              "value": 0.65
                             }
                           ]
                         },
@@ -54746,11 +54844,6 @@
                               "name": "Valor",
                               "type": "number",
                               "value": 5
-                            },
-                            {
-                              "name": "Modo",
-                              "type": "string",
-                              "value": "Francotirador"
                             },
                             {
                               "name": "LuzPerfil",
@@ -54831,6 +54924,11 @@
                               "name": "ExplosionRadio",
                               "type": "number",
                               "value": 130
+                            },
+                            {
+                              "name": "VidaPct",
+                              "type": "number",
+                              "value": 0.5
                             }
                           ]
                         }
@@ -65120,17 +65218,17 @@
             {
               "name": "Mejora_QuisteMagma_Nivel1",
               "type": "string",
-              "value": "Summons a cyst that fires 4 shots (70% damage) every 6 s. If touched it dies, and returns in 10 s"
+              "value": "Summons a cyst with its own health (25% of yours) that fires 4 shots (70% damage) every 6 s. If it dies, it returns in 10 s"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel2",
               "type": "string",
-              "value": "5 shots (85% damage) every 5 s"
+              "value": "5 shots (85% damage) every 5 s and more health (35% of yours)"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel3",
               "type": "string",
-              "value": "Also, it explodes on death (200% damage) and returns in 8 s"
+              "value": "More health (50% of yours). On death it explodes (200% damage) and returns in 8 s"
             },
             {
               "name": "Mejora_QuisteTorreta_Nombre",
@@ -68064,17 +68162,17 @@
             {
               "name": "Mejora_QuisteMagma_Nivel1",
               "type": "string",
-              "value": "Invoca un quiste que lanza 4 disparos (70% de daño) cada 6 s. Si lo tocan muere, y vuelve en 10 s"
+              "value": "Invoca un quiste con vida propia (25% de la tuya) que lanza 4 disparos (70% de daño) cada 6 s. Si muere, vuelve en 10 s"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel2",
               "type": "string",
-              "value": "5 disparos (85% de daño) cada 5 s"
+              "value": "5 disparos (85% de daño) cada 5 s y más vida (35% de la tuya)"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel3",
               "type": "string",
-              "value": "Además, al morir explota (200% de daño) y vuelve en 8 s"
+              "value": "Más vida (50% de la tuya). Al morir explota (200% de daño) y vuelve en 8 s"
             },
             {
               "name": "Mejora_QuisteTorreta_Nombre",
@@ -71008,17 +71106,17 @@
             {
               "name": "Mejora_QuisteMagma_Nivel1",
               "type": "string",
-              "value": "Invoca um cisto que lança 4 disparos (70% de dano) a cada 6 s. Se for tocado morre, e volta em 10 s"
+              "value": "Invoca um cisto com vida própria (25% da sua) que lança 4 disparos (70% de dano) a cada 6 s. Se morrer, volta em 10 s"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel2",
               "type": "string",
-              "value": "5 disparos (85% de dano) a cada 5 s"
+              "value": "5 disparos (85% de dano) a cada 5 s e mais vida (35% da sua)"
             },
             {
               "name": "Mejora_QuisteMagma_Nivel3",
               "type": "string",
-              "value": "Além disso, ao morrer explode (200% de dano) e volta em 8 s"
+              "value": "Mais vida (50% da sua). Ao morrer explode (200% de dano) e volta em 8 s"
             },
             {
               "name": "Mejora_QuisteTorreta_Nombre",
@@ -118505,6 +118603,9 @@
             },
             {
               "name": "QuisteMagma"
+            },
+            {
+              "name": "QuisteProyectil"
             }
           ]
         },
@@ -118813,6 +118914,9 @@
             },
             {
               "name": "QuisteCalor"
+            },
+            {
+              "name": "QuisteVida"
             }
           ]
         },
@@ -118883,6 +118987,9 @@
             },
             {
               "name": "QuisteMagma"
+            },
+            {
+              "name": "QuisteProyectil"
             }
           ]
         },
@@ -123285,7 +123392,7 @@
                             {
                               "name": "Radio",
                               "type": "number",
-                              "value": 70
+                              "value": 95
                             }
                           ]
                         },
@@ -123341,7 +123448,7 @@
                             {
                               "name": "Radio",
                               "type": "number",
-                              "value": 70
+                              "value": 95
                             }
                           ]
                         },
@@ -123397,7 +123504,63 @@
                             {
                               "name": "Radio",
                               "type": "number",
-                              "value": 70
+                              "value": 95
+                            }
+                          ]
+                        },
+                        {
+                          "name": "QuisteMunicion",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Activa",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ColorB",
+                              "type": "number",
+                              "value": 40
+                            },
+                            {
+                              "name": "ColorG",
+                              "type": "number",
+                              "value": 130
+                            },
+                            {
+                              "name": "ColorR",
+                              "type": "number",
+                              "value": 255
+                            },
+                            {
+                              "name": "Intensidad",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Limitable",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Parpadea",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ParpadeoAmplitud",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "ParpadeoVelocidad",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "Radio",
+                              "type": "number",
+                              "value": 62
                             }
                           ]
                         }
@@ -180084,6 +180247,11 @@
                     },
                     {
                       "name": "SlotX",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaMax",
                       "type": "number",
                       "value": 0
                     }
@@ -266738,6 +266906,16 @@
                   "name": "Gracia",
                   "type": "number",
                   "value": 0
+                },
+                {
+                  "name": "Vida",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "VidaMax",
+                  "type": "number",
+                  "value": 0
                 }
               ]
             }
@@ -267952,6 +268130,73 @@
                   "value": 0
                 }
               ]
+            },
+            {
+              "name": "Luz",
+              "persistentUuid": "df76aa9a-5be1-47a1-997c-7278740a20ee",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activa",
+                  "persistentUuid": "1e85d9cc-3a71-4c29-84f6-f05680df138a",
+                  "type": "boolean",
+                  "value": false
+                },
+                {
+                  "name": "Aplicado",
+                  "persistentUuid": "6e962f61-b1f8-435e-a495-9a0eb676dd82",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Color",
+                  "persistentUuid": "7f44ee3c-9855-4741-9ff6-18987f5e6867",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "FaseAleatoria",
+                  "persistentUuid": "dda61a7f-891a-462e-a8aa-ab02c18fb688",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Limitable",
+                  "persistentUuid": "408af058-d5e0-4820-9a6d-d9d3bfc84aea",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Parpadea",
+                  "persistentUuid": "d51cab63-880f-40e4-934d-6bc0cbdb9670",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoAmplitud",
+                  "persistentUuid": "ddc5eb7e-06d9-4195-8922-d15fb471c069",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoVelocidad",
+                  "persistentUuid": "ed6dfb16-8295-410b-9afb-662686702c9f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Perfil",
+                  "persistentUuid": "d2f89394-5cdc-4d9d-845e-8dc3c023a77c",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Radio",
+                  "persistentUuid": "d632ced7-79c1-4e61-a343-0b8eb38afe40",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
             }
           ],
           "effects": [],
@@ -267971,8 +268216,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 12.0,
-                        "y": 16.0
+                        "x": 20.0,
+                        "y": 14
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -267983,20 +268228,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 6.0,
-                            "y": 5.0
+                            "x": 12.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 5.0
+                            "x": 28.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 27.0
+                            "x": 28.0,
+                            "y": 26
                           },
                           {
-                            "x": 6.0,
-                            "y": 27.0
+                            "x": 12.0,
+                            "y": 26
                           }
                         ]
                       ]
@@ -268007,8 +268252,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 12.0,
-                        "y": 16.0
+                        "x": 20.0,
+                        "y": 14
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -268019,20 +268264,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 6.0,
-                            "y": 5.0
+                            "x": 12.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 5.0
+                            "x": 28.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 27.0
+                            "x": 28.0,
+                            "y": 26
                           },
                           {
-                            "x": 6.0,
-                            "y": 27.0
+                            "x": 12.0,
+                            "y": 26
                           }
                         ]
                       ]
@@ -268055,8 +268300,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 8.0,
-                        "y": 14.0
+                        "x": 14.0,
+                        "y": 11.5
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -268067,20 +268312,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 2.0,
-                            "y": 4.0
+                            "x": 8.5,
+                            "y": 3
                           },
                           {
-                            "x": 14.0,
-                            "y": 4.0
+                            "x": 19.5,
+                            "y": 3
                           },
                           {
-                            "x": 14.0,
-                            "y": 24.0
+                            "x": 19.5,
+                            "y": 21.0
                           },
                           {
-                            "x": 2.0,
-                            "y": 24.0
+                            "x": 8.5,
+                            "y": 21.0
                           }
                         ]
                       ]
@@ -268091,8 +268336,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 8.0,
-                        "y": 14.0
+                        "x": 14.0,
+                        "y": 11.5
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -268103,20 +268348,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 2.0,
-                            "y": 4.0
+                            "x": 8.5,
+                            "y": 3
                           },
                           {
-                            "x": 14.0,
-                            "y": 4.0
+                            "x": 19.5,
+                            "y": 3
                           },
                           {
-                            "x": 14.0,
-                            "y": 24.0
+                            "x": 19.5,
+                            "y": 21.0
                           },
                           {
-                            "x": 2.0,
-                            "y": 24.0
+                            "x": 8.5,
+                            "y": 21.0
                           }
                         ]
                       ]
@@ -268139,8 +268384,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 12.0,
-                        "y": 32.0
+                        "x": 20.0,
+                        "y": 13
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -268151,20 +268396,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 6.0,
-                            "y": 6.0
+                            "x": 13.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 6.0
+                            "x": 27.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 58.0
+                            "x": 27.0,
+                            "y": 24
                           },
                           {
-                            "x": 6.0,
-                            "y": 58.0
+                            "x": 13.0,
+                            "y": 24
                           }
                         ]
                       ]
@@ -268175,8 +268420,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 12.0,
-                        "y": 32.0
+                        "x": 20.0,
+                        "y": 13
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -268187,20 +268432,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 6.0,
-                            "y": 6.0
+                            "x": 13.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 6.0
+                            "x": 27.0,
+                            "y": 3
                           },
                           {
-                            "x": 18.0,
-                            "y": 58.0
+                            "x": 27.0,
+                            "y": 24
                           },
                           {
-                            "x": 6.0,
-                            "y": 58.0
+                            "x": 13.0,
+                            "y": 24
                           }
                         ]
                       ]
@@ -269018,6 +269263,548 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "QuisteVida",
+          "persistentUuid": "4943ab47-50d0-44f4-ab3e-b0691a3b6565",
+          "preScale": 1,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "0",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_00.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "1",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "2",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "3",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_03.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "4",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_04.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "5",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_05.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "6",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_06.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "7",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_07.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "8",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_08.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "9",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_09.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "10",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "QuisteVida_10.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 22,
+                        "y": 5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 4
+                          },
+                          {
+                            "x": 23,
+                            "y": 6
+                          },
+                          {
+                            "x": 21,
+                            "y": 6
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -269102,6 +269889,9 @@
                   },
                   {
                     "objectName": "VFX_MarcaCaceria"
+                  },
+                  {
+                    "objectName": "QuisteVida"
                   }
                 ]
               },
@@ -393090,24 +393880,38 @@
               ]
             },
             {
-              "type": "BuiltinCommonInstructions::Standard",
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Muerto o roto: la marca pasa a otro tras Transferencia. Fuera de pantalla con vida: espera EsperaFuera."
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Grp_Enemigos",
               "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Red.Rol",
-                    "!=",
-                    "\"Invitado\""
-                  ]
-                },
                 {
                   "type": {
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Temporal.Combate.MarcaCaceria.Activa",
+                    "Temporal.Combate.MarcaCaceria.Vivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Grp_Enemigos",
+                    "Stats.Estados.Marcado",
                     ">",
                     "0"
                   ]
@@ -393116,797 +393920,8 @@
               "actions": [],
               "events": [
                 {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Muerto o roto: la marca pasa a otro tras Transferencia. Fuera de pantalla con vida: espera EsperaFuera."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "Grp_Enemigos",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Vivo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Enemigos",
-                        "Stats.Estados.Marcado",
-                        ">",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.IA.Muriendo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.Salud.Intangible",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "StringObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Comportamientos.TipoIA",
-                            "!=",
-                            "\"Segmento\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.X",
-                            "=",
-                            "Grp_Enemigos.CenterX()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Y",
-                            "=",
-                            "Grp_Enemigos.CenterY()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Tam",
-                            "=",
-                            "clamp(max(Grp_Enemigos.Width(), Grp_Enemigos.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.IA.Muriendo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::Or"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosX"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                "<",
-                                "0"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PosX"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                ">",
-                                "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PosY"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                "<",
-                                "0"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PosY"
-                              },
-                              "parameters": [
-                                "Grp_Enemigos",
-                                ">",
-                                "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
-                              ]
-                            }
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.Estados.Marcado",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Espera",
-                            "=",
-                            "Datos.Mejoras.DB.MarcaCaceria.Config.EsperaFuera"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.Estados.Marcado",
-                            ">",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Enemigos",
-                            "Stats.Estados.Marcado",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Espera",
-                            "=",
-                            "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "PiezaBoss",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Vivo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "PiezaBoss",
-                        "Pieza.Estados.Marcado",
-                        ">",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "Pieza.Combate.VidaMax",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "Pieza.Combate.Vida",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "Pieza.Combate.Golpeable",
-                            "=",
-                            "1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.X",
-                            "=",
-                            "PiezaBoss.CenterX()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Y",
-                            "=",
-                            "PiezaBoss.CenterY()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Tam",
-                            "=",
-                            "clamp(max(PiezaBoss.Width(), PiezaBoss.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "PiezaBoss",
-                            "Pieza.Estados.Marcado",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Espera",
-                            "=",
-                            "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "Grp_Bosses",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Vivo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Bosses",
-                        "Stats.Estados.Marcado",
-                        ">",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "Stats.IA.Flags.Muriendo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "Stats.Salud.Intangible",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosX"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "PosY"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "<",
-                            "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "1"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.X",
-                            "=",
-                            "Grp_Bosses.CenterX()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Y",
-                            "=",
-                            "Grp_Bosses.CenterY()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Tam",
-                            "=",
-                            "clamp(max(Grp_Bosses.Width(), Grp_Bosses.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Vivo",
-                            "=",
-                            "0"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Grp_Bosses",
-                            "Stats.Estados.Marcado",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.MarcaCaceria.Espera",
-                            "=",
-                            "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Vivo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Espera",
-                        "<=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Objetivo.Desde.X",
-                        "=",
-                        "Jugador.CenterX()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Objetivo.Desde.Y",
-                        "=",
-                        "Jugador.CenterY()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Objetivo.Desde.Dist",
-                        "=",
-                        "Datos.Mejoras.DB.MarcaCaceria.Config.DistBusqueda"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Objetivo.Marcar",
-                        "=",
-                        "1"
-                      ]
-                    }
-                  ],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Link",
-                      "include": {
-                        "includeConfig": 0
-                      },
-                      "target": "Combate_BuscarObjetivo"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "StringVariable"
-                  },
-                  "parameters": [
-                    "Temporal.Red.Rol",
-                    "=",
-                    "\"Invitado\""
-                  ]
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "Grp_Enemigos",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.MarcaCaceria.Vivo",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Grp_Enemigos",
-                        "Stats.Estados.Marcado",
-                        ">",
-                        "0"
-                      ]
-                    },
                     {
                       "type": {
                         "value": "NumberObjectVariable"
@@ -393938,6 +393953,46 @@
                         "Comportamientos.TipoIA",
                         "!=",
                         "\"Segmento\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
                       ]
                     }
                   ],
@@ -393982,13 +394037,21 @@
                         "clamp(max(Grp_Enemigos.Width(), Grp_Enemigos.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "PiezaBoss",
+                  "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Red.Rol",
+                        "!=",
+                        "\"Invitado\""
+                      ]
+                    },
                     {
                       "type": {
                         "value": "NumberVariable"
@@ -394004,12 +394067,177 @@
                         "value": "NumberObjectVariable"
                       },
                       "parameters": [
-                        "PiezaBoss",
-                        "Pieza.Estados.Marcado",
-                        ">",
+                        "Grp_Enemigos",
+                        "Stats.IA.Muriendo",
+                        "=",
                         "0"
                       ]
                     },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Or"
+                      },
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "PosX"
+                          },
+                          "parameters": [
+                            "Grp_Enemigos",
+                            "<",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosX"
+                          },
+                          "parameters": [
+                            "Grp_Enemigos",
+                            ">",
+                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosY"
+                          },
+                          "parameters": [
+                            "Grp_Enemigos",
+                            "<",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosY"
+                          },
+                          "parameters": [
+                            "Grp_Enemigos",
+                            ">",
+                            "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Estados.Marcado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Espera",
+                        "=",
+                        "Datos.Mejoras.DB.MarcaCaceria.Config.EsperaFuera"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Red.Rol",
+                        "!=",
+                        "\"Invitado\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Vivo",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Estados.Marcado",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Enemigos",
+                        "Stats.Estados.Marcado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Espera",
+                        "=",
+                        "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "PiezaBoss",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.MarcaCaceria.Vivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "PiezaBoss",
+                    "Pieza.Estados.Marcado",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
                     {
                       "type": {
                         "value": "NumberObjectVariable"
@@ -394041,6 +394269,46 @@
                         "Pieza.Combate.Golpeable",
                         "=",
                         "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "PiezaBoss",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
                       ]
                     }
                   ],
@@ -394085,13 +394353,21 @@
                         "clamp(max(PiezaBoss.Width(), PiezaBoss.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "Grp_Bosses",
+                  "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Red.Rol",
+                        "!=",
+                        "\"Invitado\""
+                      ]
+                    },
                     {
                       "type": {
                         "value": "NumberVariable"
@@ -394101,18 +394377,65 @@
                         "=",
                         "0"
                       ]
-                    },
+                    }
+                  ],
+                  "actions": [
                     {
                       "type": {
-                        "value": "NumberObjectVariable"
+                        "value": "SetNumberObjectVariable"
                       },
                       "parameters": [
-                        "Grp_Bosses",
-                        "Stats.Estados.Marcado",
-                        ">",
+                        "PiezaBoss",
+                        "Pieza.Estados.Marcado",
+                        "=",
                         "0"
                       ]
                     },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Espera",
+                        "=",
+                        "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Grp_Bosses",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.MarcaCaceria.Vivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Grp_Bosses",
+                    "Stats.Estados.Marcado",
+                    ">",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
                     {
                       "type": {
                         "value": "NumberObjectVariable"
@@ -394133,6 +394456,46 @@
                         "Stats.Salud.Intangible",
                         "=",
                         "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "<",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto"
                       ]
                     }
                   ],
@@ -394177,8 +394540,151 @@
                         "clamp(max(Grp_Bosses.Width(), Grp_Bosses.Height()) * 1.15, Datos.Mejoras.DB.MarcaCaceria.Config.TamMin, Datos.Mejoras.DB.MarcaCaceria.Config.TamMax)"
                       ]
                     }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Red.Rol",
+                        "!=",
+                        "\"Invitado\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Vivo",
+                        "=",
+                        "0"
+                      ]
+                    }
                   ],
-                  "events": []
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Grp_Bosses",
+                        "Stats.Estados.Marcado",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.MarcaCaceria.Espera",
+                        "=",
+                        "Datos.Mejoras.DB.MarcaCaceria.Config.Transferencia"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Red.Rol",
+                    "!=",
+                    "\"Invitado\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.MarcaCaceria.Activa",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.MarcaCaceria.Vivo",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.MarcaCaceria.Espera",
+                    "<=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Objetivo.Desde.X",
+                    "=",
+                    "Jugador.CenterX()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Objetivo.Desde.Y",
+                    "=",
+                    "Jugador.CenterY()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Objetivo.Desde.Dist",
+                    "=",
+                    "Datos.Mejoras.DB.MarcaCaceria.Config.DistBusqueda"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Combate.Objetivo.Marcar",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Link",
+                  "include": {
+                    "includeConfig": 0
+                  },
+                  "target": "Combate_BuscarObjetivo"
                 }
               ]
             },
@@ -394493,13 +394999,14 @@
                     },
                     {
                       "type": {
-                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                        "value": "Create"
                       },
                       "parameters": [
-                        "QuisteMagma",
-                        "Opacity",
-                        "=",
-                        "255 * ConfigGame.Combate.Habilidades.OpacidadMejoras * Temporal.Jugador.Presencia.Opacidad"
+                        "",
+                        "QuisteVida",
+                        "Jugador.CenterX()",
+                        "Jugador.CenterY()",
+                        ""
                       ]
                     },
                     {
@@ -394507,10 +395014,20 @@
                         "value": "ScalableCapability::ScalableBehavior::SetValue"
                       },
                       "parameters": [
-                        "QuisteMagma",
+                        "QuisteVida",
                         "Scale",
                         "=",
-                        "Datos.Mejoras.DB.QuisteMagma.Config.Escala"
+                        "1.35"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "QuisteVida",
+                        "=",
+                        "Datos.Mejoras.DB.QuisteMagma.Config.Z + 1"
                       ]
                     },
                     {
@@ -394585,7 +395102,8 @@
                         "0"
                       ]
                     }
-                  ]
+                  ],
+                  "events": []
                 }
               ]
             },
@@ -394724,8 +395242,41 @@
                         "=",
                         "Datos.Mejoras.DB.QuisteMagma.Config.Escala * Temporal.Jugador.Presencia.Escala"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.QuisteMagma.VidaMax",
+                        "=",
+                        "Jugador.StatsFinales.Stats.VidaMax * Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].VidaPct"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Quiste.Vida",
+                        "+",
+                        "max(0, Temporal.Combate.QuisteMagma.VidaMax - QuisteMagma.Quiste.VidaMax)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Quiste.VidaMax",
+                        "=",
+                        "Temporal.Combate.QuisteMagma.VidaMax"
+                      ]
                     }
-                  ]
+                  ],
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -394764,7 +395315,7 @@
                           "parameters": [
                             "abs(Temporal.Combate.Objetivo.X - Jugador.CenterX())",
                             ">",
-                            "30"
+                            "Datos.Mejoras.DB.QuisteMagma.Config.DistMin"
                           ]
                         }
                       ],
@@ -394779,7 +395330,8 @@
                             "sign(Temporal.Combate.Objetivo.X - Jugador.CenterX())"
                           ]
                         }
-                      ]
+                      ],
+                      "events": []
                     }
                   ]
                 },
@@ -394859,6 +395411,35 @@
                   "conditions": [
                     {
                       "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Quiste.Gracia",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Opacity",
+                        "=",
+                        "255 * ConfigGame.Combate.Habilidades.OpacidadMejoras * Temporal.Jugador.Presencia.Opacidad * (0.75 + 0.25 * sin(Temporal.Partida.Tiempo.Reloj * 30))"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
                         "value": "AnimatableCapability::AnimatableBehavior::Name"
                       },
                       "parameters": [
@@ -394921,7 +395502,8 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Lo toca un enemigo, el jefe, una pieza o un disparo: muere. Gracia lo protege al aparecer."
+                  "comment": "Lo toca un enemigo, el jefe, una pieza o un disparo: pierde el mismo dano que perderia el jugador. Tras cada golpe, y al aparecer, Gracia lo protege y parpadea.",
+                  "events": []
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -394986,7 +395568,7 @@
                           "parameters": [
                             "Temporal.Combate.QuisteMagma.Golpe",
                             "=",
-                            "1"
+                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_Enemigos.Stats.Combate.Dano)"
                           ]
                         }
                       ]
@@ -395037,7 +395619,7 @@
                           "parameters": [
                             "Temporal.Combate.QuisteMagma.Golpe",
                             "=",
-                            "1"
+                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_Bosses.Stats.Danos.Combate.Dano)"
                           ]
                         }
                       ]
@@ -395088,7 +395670,7 @@
                           "parameters": [
                             "Temporal.Combate.QuisteMagma.Golpe",
                             "=",
-                            "1"
+                            "max(Temporal.Combate.QuisteMagma.Golpe, PiezaBoss.Pieza.Combate.DanoContacto)"
                           ]
                         }
                       ]
@@ -395150,7 +395732,7 @@
                           "parameters": [
                             "Temporal.Combate.QuisteMagma.Golpe",
                             "=",
-                            "1"
+                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_ProyectilesEnemigos.Stats.Dano)"
                           ]
                         }
                       ],
@@ -395208,12 +395790,34 @@
                       },
                       "parameters": [
                         "Temporal.Combate.QuisteMagma.Golpe",
-                        "=",
-                        "1"
+                        ">",
+                        "0"
                       ]
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Quiste.Vida",
+                        "-",
+                        "Temporal.Combate.QuisteMagma.Golpe"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteMagma",
+                        "Quiste.Gracia",
+                        "=",
+                        "Datos.Mejoras.DB.QuisteMagma.Config.Inmunidad"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "SetNumberVariable"
@@ -395222,38 +395826,6 @@
                         "Temporal.Combate.QuisteMagma.Golpe",
                         "=",
                         "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.QuisteMagma.Respawn",
-                        "=",
-                        "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].Reaparece"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetStringObjectVariable"
-                      },
-                      "parameters": [
-                        "QuisteMagma",
-                        "Quiste.Estado",
-                        "=",
-                        "\"Muriendo\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "QuisteMagma",
-                        "Animation",
-                        "=",
-                        "\"Muere\""
                       ]
                     }
                   ],
@@ -395302,16 +395874,38 @@
                       "conditions": [
                         {
                           "type": {
-                            "value": "NumberVariable"
+                            "value": "NumberObjectVariable"
                           },
                           "parameters": [
-                            "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio",
-                            ">",
+                            "QuisteMagma",
+                            "Quiste.Vida",
+                            "<=",
                             "0"
                           ]
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.QuisteMagma.Respawn",
+                            "=",
+                            "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].Reaparece"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "QuisteMagma",
+                            "Quiste.Estado",
+                            "=",
+                            "\"Muriendo\""
+                          ]
+                        },
                         {
                           "type": {
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -395320,88 +395914,127 @@
                             "QuisteMagma",
                             "Animation",
                             "=",
-                            "\"Explota\""
+                            "\"Muere\""
                           ]
                         },
                         {
                           "type": {
-                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                            "value": "Delete"
                           },
                           "parameters": [
-                            "QuisteMagma",
-                            "Scale",
-                            "=",
-                            "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio / 74"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.X",
-                            "=",
-                            "QuisteMagma.X()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Y",
-                            "=",
-                            "QuisteMagma.Y()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Radio",
-                            "=",
-                            "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Dano",
-                            "=",
-                            "Jugador.StatsFinales.Stats.Dano * Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionDano / max(0.01, Jugador.StatsFinales.Stats.DanoMult)"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Tipo",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Habilidad",
-                            "=",
-                            "\"QuisteMagma\""
+                            "QuisteVida",
+                            ""
                           ]
                         }
                       ],
                       "events": [
                         {
-                          "type": "BuiltinCommonInstructions::Link",
-                          "include": {
-                            "includeConfig": 0
-                          },
-                          "target": "Combate_EncolarExplosion"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio",
+                                ">",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                              },
+                              "parameters": [
+                                "QuisteMagma",
+                                "Animation",
+                                "=",
+                                "\"Explota\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "ScalableCapability::ScalableBehavior::SetValue"
+                              },
+                              "parameters": [
+                                "QuisteMagma",
+                                "Scale",
+                                "=",
+                                "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio / 74"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.X",
+                                "=",
+                                "QuisteMagma.X()"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Y",
+                                "=",
+                                "QuisteMagma.Y()"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Radio",
+                                "=",
+                                "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionRadio"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Dano",
+                                "=",
+                                "Jugador.StatsFinales.Stats.Dano * Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].ExplosionDano / max(0.01, Jugador.StatsFinales.Stats.DanoMult)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Tipo",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Habilidad",
+                                "=",
+                                "\"QuisteMagma\""
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Link",
+                              "include": {
+                                "includeConfig": 0
+                              },
+                              "target": "Combate_EncolarExplosion"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -395433,46 +396066,18 @@
                   ]
                 }
               ],
-              "actions": [],
-              "events": [
+              "actions": [
                 {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "QuisteMagma",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "LinkedObjects::PickObjectsLinkedTo"
-                      },
-                      "parameters": [
-                        "",
-                        "VFX_LuzUniversal",
-                        "QuisteMagma",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "VFX_LuzUniversal",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "QuisteMagma",
-                        ""
-                      ]
-                    }
-                  ],
-                  "events": []
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "QuisteMagma",
+                    ""
+                  ]
                 }
-              ]
+              ],
+              "events": []
             }
           ]
         },
@@ -395952,7 +396557,7 @@
                         "QuisteProyectil",
                         "Opacity",
                         "=",
-                        "255 * ConfigGame.Combate.Habilidades.OpacidadMejoras * Temporal.Jugador.Presencia.Opacidad"
+                        "255 * Datos.Mejoras.DB.QuisteMagma.Config.ProyOpacidad * Temporal.Jugador.Presencia.Opacidad"
                       ]
                     },
                     {
@@ -395962,7 +396567,7 @@
                       "parameters": [
                         "QuisteProyectil",
                         "=",
-                        "Datos.Mejoras.DB.QuisteMagma.Config.Z"
+                        "Datos.Mejoras.DB.QuisteMagma.Config.Z + 1"
                       ]
                     },
                     {
@@ -396061,6 +396666,17 @@
                         "Animation",
                         "=",
                         "Datos.Mejoras.DB.QuisteMagma.Niveles[Temporal.Combate.QuisteMagma.IdxNivel].Animacion + \"Tiro\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "QuisteProyectil",
+                        "Luz.Perfil",
+                        "=",
+                        "\"QuisteMunicion\""
                       ]
                     }
                   ],
@@ -396814,6 +397430,46 @@
                         ">=",
                         "Datos.Mejoras.DB.QuisteMagma.Config.ProyVida"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "QuisteProyectil",
+                        "<",
+                        "-40"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "QuisteProyectil",
+                        ">",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Alto + 40"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "QuisteProyectil",
+                        "<",
+                        "-40"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosX"
+                      },
+                      "parameters": [
+                        "QuisteProyectil",
+                        ">",
+                        "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 40"
+                      ]
                     }
                   ]
                 }
@@ -396828,13 +397484,14 @@
                     ""
                   ]
                 }
-              ]
+              ],
+              "events": []
             }
           ]
         },
         {
           "type": "BuiltinCommonInstructions::Group",
-          "name": "5) Rueda de calor (Torreta)",
+          "name": "5) Barra de vida y rueda de calor (Torreta)",
           "source": "",
           "creationTime": 0,
           "colorB": 228,
@@ -396951,6 +397608,40 @@
                     "Opacity",
                     "=",
                     "215"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "QuisteVida",
+                    "=",
+                    "QuisteMagma.X()",
+                    "=",
+                    "QuisteMagma.Y() + 36"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "QuisteVida",
+                    "Animation",
+                    "=",
+                    "ToString(ceil(clamp(QuisteMagma.Quiste.Vida / max(1, QuisteMagma.Quiste.VidaMax), 0, 1) * 10))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "QuisteVida",
+                    "Opacity",
+                    "=",
+                    "235 * Temporal.Jugador.Presencia.Opacidad"
                   ]
                 }
               ]
@@ -449891,7 +450582,9 @@
                 "}",
                 "// Enemigos y jefes",
                 "const lista = datos.Bestiario.Lista, enCodice = (n) => lista.some((e) => e.Clave === n);",
+                "const segmento = (n) => new gdjs.VariablesContainer(juego.objects.find((o) => o.name === n).variables).get(\"Comportamientos\").getChild(\"TipoIA\").getAsString() === \"Segmento\"; // parte de otro enemigo (Ciempies): sin datos propios",
                 "for (const n of grupo(\"Grp_Enemigos\")) {",
+                "  if (segmento(n)) continue;",
                 "  const d = C.Enemigos.DB[n];",
                 "  pide(d, \"Enemigo \" + n + \": falta su entrada en ConfigGame.Combate.Enemigos.DB\");",
                 "  if (!d) continue;",

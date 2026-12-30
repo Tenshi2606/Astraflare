@@ -836,3 +836,11 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 ### Falta
 - Dos teléfonos reales, rendimiento en Android y balance jugando partidas normales.
 - Las balas que perforan pueden golpear varios segmentos del Ciempiés: vigilar el daño.
+
+## 2026-12-30 (r81) — pulido de la r80 (prueba en teléfono pendiente)
+- **Corregido (reproducido en vista previa simulada):** el aviso de contenido pedía datos para `Ciempies_Segmento`. Es un tramo del Ciempiés, no un enemigo propio; `validar_contenido.py` hace ahora la misma comprobación.
+- **Quiste:** barra de vida por nivel (antes moría al primer contacto) y medio segundo de protección tras cada golpe. Cambia de lado solo si el objetivo está claramente al otro.
+- **Munición del Quiste:** cometa más grande, con luz, 95 % de opacidad; se borra al salir de pantalla.
+- **Limpieza:** la marca usa un recorrido por clase en vez de dos; fuera el campo `Modo` y el borrado manual de la luz. Sin variables, animaciones ni imágenes nuevas sin uso.
+- **Comprobado (navegador):** vida en los niveles 1, 3, 4 y 5 y subida de nivel con el Quiste herido; marca, Ojo de Magma y pieza de jefe; los seis enemigos y el nivel de pruebas hasta el jefe; cooperativo simulado con caída y rescate, barra en los dos lados y explosión a la mitad. La torreta y la marca suman unos 0,4 ms por fotograma en PC, sin contar el dibujo.
+- **Falta:** teléfono real y balance de la vida del Quiste.
