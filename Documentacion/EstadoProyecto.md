@@ -855,3 +855,29 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Comprobado (navegador):** escudo en los tres niveles, corte de la recarga, sobrante a la vida, curación aparte, subir de nivel, muerte y resurrección; cooperativo simulado con escudos independientes, caída y rescate; fusiones con base y con catalizador compartidos; ataques de los dos jefes; Bosque, Bosque Hexa: Eclipse, Cueva y Test Caverna 80 s con todas las mejoras a la vez, sin excepciones, valores rotos ni objetos acumulados.
 - **Solo estático:** recuperar el escudo tras una reconexión.
 - **Falta:** teléfono real, dos teléfonos y balance.
+
+## 2026-12-31 (r83) — rebalance del Bosque Hexa: Eclipse, números flotantes y embestidas (prueba en teléfono pendiente)
+### Auditoría (partidas de un jugador automático en navegador, semilla fija)
+- **Saturación:** la causa principal era `Espora` sin vida útil: cada Hongo mantenía unas 25 en pantalla. Con Semilleros y élites, hasta 61 proyectiles en oleada y 59 s con 20 o más en un solo tier.
+- **Economía:** el élite garantizado por tiempo seguía saliendo mientras no se cumplían las bajas del tier: 29 en un tier con jugador débil. Las partidas largas llegaban al tope de 18 mesas de cartas. La probabilidad real es 65 % (× Suerte), no 60 %: no se toca.
+- **Curva:** a la vez injusta para un jugador medio y trivial para uno fuerte (2 o 3 enemigos en pantalla desde 1350 m).
+- El Bosque normal ya alterna subidas y bajadas; la noche conserva esa forma y sus umbrales.
+### Cambios
+- `Tiers` de BosqueNoche: resistencia por categoría, presupuesto, élites, proyectiles y mínimo de enemigos. En los picos (7, 9, 11, 12, 14) aparecen más rápido con un tope de enemigos menor. Bajas necesarias: tier 12, 26 → 22; tier 14, 28 → 24. Tiers 0 y 1 igual en vida y daño.
+- Semilla Blindada: 3 → 2 ráfagas, cadencia 0,6 → 0,9 s, cerrada recibe 25 → 35 %. Hongo Mortero: anillo de 8 → 6, espora con 1,6 s de vida, espera 1,6 → 2,4 s.
+- Hexáptero Primigenio: rutas `Picado`, `PicadoDoble` y `PicadoTriple` (nueva) más rápidas; cada `VueloDepredador` termina en embestida; más peso y menos pausa.
+- Marca y Ojo de Magma: pieza de jefe, luego jefe, luego enemigos.
+- Números flotantes de daño recibido (jugador y Quiste), del escudo y propios del Quiste. Todos se ven por encima de la oscuridad.
+- **Corregido:** el número del daño a una pieza de jefe heredaba el identificador de otra entrada de la cola y podía sumarse al de otro enemigo.
+- **Corregido (reproducido):** al recibir un golpe la Enredadera se encogía a la mitad y la raíz quedaba cortada dentro de la pantalla. La RaizDragon se borraba con unos 60 px dentro.
+### Comprobado (navegador)
+- Partidas completas con jugador medio y fuerte: 14 élites, 9 y 6 mesas; máximo 28 y 15 proyectiles en oleadas, 2 y 0 s con 20 o más.
+- Débil hasta el primer jefe; medio y fuerte desde 720, 860 y 1350 m. Bosque normal con jugador medio hasta 774 m.
+- Marca contra el Brote: 25 s en piezas y al jefe al romperse, con enemigos en pantalla. Hexáptero, 40 s por fase: 5, 6 y 13 embestidas.
+- Sala: casilla oculta durante la transición y código leído al conectar. Cooperativo con dos juegos y red simulada a 1640 m: mismos enemigos y élites en los dos. Coste por fotograma: 1,8 → 1,9 ms de mediana.
+- Validadores, guardado, textos, guiones, red y vista previa simulada: OK.
+### Falta
+- Teléfono real, dos teléfonos y balance con jugadores reales: el jugador automático esquiva mal, no puede morir y sus jefes se acortan.
+- **Pendiente:** jefes con muchos proyectiles (hasta 112 un instante en el primero y 47 a 67 en el segundo). No se tocó su balance.
+### Mejoras propuestas (sin aplicar)
+1. Comprobar el botón Atrás de Android en todas las pantallas (hoy solo se escucha `Escape` en dos sitios); 2. «Qué te derrotó» en resultados; 3. opción de números flotantes y destellos; 4. brillo de proyectiles enemigos; 5. cuenta atrás al reanudar; 6. quitar el menú de prueba; 7. cargar solo el nivel elegido.
