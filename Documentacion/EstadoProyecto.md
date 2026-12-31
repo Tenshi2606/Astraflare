@@ -881,3 +881,18 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Pendiente:** jefes con muchos proyectiles (hasta 112 un instante en el primero y 47 a 67 en el segundo). No se tocó su balance.
 ### Mejoras propuestas (sin aplicar)
 1. Comprobar el botón Atrás de Android en todas las pantallas (hoy solo se escucha `Escape` en dos sitios); 2. «Qué te derrotó» en resultados; 3. opción de números flotantes y destellos; 4. brillo de proyectiles enemigos; 5. cuenta atrás al reanudar; 6. quitar el menú de prueba; 7. cargar solo el nivel elegido.
+
+## 2026-12-31 (r84) — Carta de amor, «Te derrotó», opciones, objetivos repartidos y orden general (prueba en teléfono pendiente)
+### Cambios (`Protocolo` 11: los dos teléfonos necesitan esta versión)
+- Carta de amor: colectable de élites (40 % × Suerte, tope 18 por partida) y carta instantánea; ojos rojos, rayo de 7,5 s y canción propia de 8 s. Melodía y letra originales: no usa la de «California».
+- Resultados de Derrota: «Te derrotó: <nombre>». Opciones para ocultar números y textos flotantes.
+- Marca y Esferas Ígneas: los dos jugadores eligen objetivos distintos mientras se pueda.
+- Unas 900 variables sueltas en carpetas; daño recibido, reducción y escudos en una sola tabla. Recetas en Arquitectura "(r84)".
+### Comprobado (juego exportado en navegador)
+- La canción y el rayo acaban a la vez (8,01 s), también tras una pausa y con la música a 0; dos seguidas esperan turno; morir a mitad corta los dos.
+- El rayo daña con fuente `Proyeccion`; un escudo opcional de prueba en un enemigo se gasta antes que la vida.
+- Con las opciones apagadas no se crea ningún texto. Sin aviso rojo en la vista previa. Todos los validadores y pruebas en OK.
+- Misma semilla que en la r83: partida idéntica antes de añadir la carta. Con ella cambia el azar al morir un élite.
+### Falta
+- Teléfono: oír la canción (no se ha escuchado, solo medido), rendimiento del rayo, y dos teléfonos reales para los objetivos repartidos.
+- Balance del rayo (100 de daño por segundo) y si el 40 % por élite cansa: con muchos élites la canción sonará a menudo. Se baja con `Chance` o `MaxPorPartida`.

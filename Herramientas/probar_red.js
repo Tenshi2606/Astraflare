@@ -240,6 +240,7 @@ async function guion(A, B, avanzar, cortar) {
   ok(A.n("Temporal.Red.Esperar") === 1, "sigue esperando mientras elige"); B.v("Temporal.Partida.Flujo.MenuEstado").setString("EsperaRed"); await avanzar(1);
   ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0, "nadie se queda bloqueado"); B.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando");
   A.logica = () => { A.logica = null; A.v("Temporal.UI.Mesa.Pendientes").add(1); }; await avanzar(1); ok(B.n("Temporal.UI.Mesa.Pendientes") === 1, "la mesa de cartas llega a los dos");
+  A.logica = () => { A.logica = null; A.v("Temporal.Jugador.Proyeccion.Recogidas").add(1); }; await avanzar(1); ok(B.n("Temporal.Jugador.Proyeccion.Pendientes") === 1, "la carta de amor que recoge uno proyecta a los dos");
   A.v("Temporal.UI.Mesa.Pendientes").setNumber(0); B.v("Temporal.UI.Mesa.Pendientes").setNumber(0); await avanzar(1);
   // Caida y rescate
   B.v("Temporal.Red.Caido").setNumber(1); await avanzar(5); ok(B.s("Temporal.Red.Orden") === "Levantar", "el anfitrion cerca levanta al invitado");

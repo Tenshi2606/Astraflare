@@ -14203,6 +14203,112 @@
         "name": "Escudo_Jugador.png",
         "smoothed": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/sprites/CartaAmor/CartaAmor_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "CartaAmor_0.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/CartaMejora/CartaMejora_CartaAmor_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "CartaMejora_CartaAmor_01.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/iconos_mejoras/icono_CartaAmor.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icono_CartaAmor.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Carga_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Carga_0.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Carga_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Carga_1.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Carga_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Carga_2.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Ojos_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Ojos_0.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Ojos_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Ojos_1.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Rayo_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Rayo_0.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Rayo_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Rayo_1.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Rayo_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Rayo_2.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/sprites/Hab_Proyeccion/Proyeccion_Rayo_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Proyeccion_Rayo_3.png",
+        "userAdded": true,
+        "smoothed": false
+      },
+      {
+        "file": "assets/musica/MusicaProyeccion.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "MusicaProyeccion.ogg",
+        "userAdded": true,
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false
       }
     ]
   },
@@ -55881,6 +55987,42 @@
                       "value": 2
                     }
                   ]
+                },
+                {
+                  "name": "CartaAmor",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Categoria",
+                      "type": "string",
+                      "value": "Instantaneo"
+                    },
+                    {
+                      "name": "MaxNivel",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Peso",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "Stat",
+                      "type": "string",
+                      "value": "Proyeccion"
+                    },
+                    {
+                      "name": "TipoEfecto",
+                      "type": "string",
+                      "value": "Canal"
+                    },
+                    {
+                      "name": "Valor",
+                      "type": "number",
+                      "value": 1
+                    }
+                  ]
                 }
               ]
             },
@@ -57314,6 +57456,49 @@
                   "persistentUuid": "99e3f56f-5415-4b4c-9e12-57a38579ec70",
                   "type": "number",
                   "value": 0.8
+                }
+              ]
+            },
+            {
+              "name": "Especiales",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Canal",
+                  "type": "number",
+                  "value": 91
+                },
+                {
+                  "name": "Atenuar",
+                  "type": "number",
+                  "value": 0.02
+                },
+                {
+                  "name": "DB",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Proyeccion",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Recurso",
+                          "type": "string",
+                          "value": "MusicaProyeccion.ogg"
+                        },
+                        {
+                          "name": "Volumen",
+                          "type": "number",
+                          "value": 45
+                        },
+                        {
+                          "name": "Duracion",
+                          "type": "number",
+                          "value": 8
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -66196,6 +66381,16 @@
               "name": "Btn_Textos_1",
               "type": "string",
               "value": "Floating texts: ON"
+            },
+            {
+              "name": "Mejora_CartaAmor_Nombre",
+              "type": "string",
+              "value": "Love Letter"
+            },
+            {
+              "name": "Mejora_CartaAmor_Descripcion",
+              "type": "string",
+              "value": "You project yourself: your eyes light up and fire a laser beam while the song lasts"
             }
           ]
         },
@@ -69181,6 +69376,16 @@
               "name": "Btn_Textos_1",
               "type": "string",
               "value": "Textos flotantes: SÍ"
+            },
+            {
+              "name": "Mejora_CartaAmor_Nombre",
+              "type": "string",
+              "value": "Carta de Amor"
+            },
+            {
+              "name": "Mejora_CartaAmor_Descripcion",
+              "type": "string",
+              "value": "Te proyectas: tus ojos se encienden y lanzan un rayo láser mientras dura la canción"
             }
           ]
         },
@@ -72166,6 +72371,16 @@
               "name": "Btn_Textos_1",
               "type": "string",
               "value": "Textos flutuantes: SIM"
+            },
+            {
+              "name": "Mejora_CartaAmor_Nombre",
+              "type": "string",
+              "value": "Carta de Amor"
+            },
+            {
+              "name": "Mejora_CartaAmor_Descripcion",
+              "type": "string",
+              "value": "Você se projeta: seus olhos se acendem e disparam um raio laser enquanto a canção dura"
             }
           ]
         }
@@ -79626,6 +79841,22 @@
                       "persistentUuid": "97a9ec54-2f37-46e7-96ef-fffa0503a999",
                       "type": "number",
                       "value": -1
+                    }
+                  ]
+                },
+                {
+                  "name": "Especial",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Id",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "T",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 }
@@ -94844,6 +95075,35 @@
                     {
                       "hasCustomCollisionMask": false,
                       "image": "icono_QuisteFrancotirador.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CartaAmor",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.3,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CartaAmor.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -119647,6 +119907,9 @@
             },
             {
               "name": "TableroCartas"
+            },
+            {
+              "name": "CartaAmor"
             }
           ]
         },
@@ -119747,6 +120010,12 @@
             },
             {
               "name": "QuisteProyectil"
+            },
+            {
+              "name": "CartaAmor"
+            },
+            {
+              "name": "Hab_Proyeccion"
             }
           ]
         },
@@ -119907,6 +120176,9 @@
             },
             {
               "name": "TableroCartas"
+            },
+            {
+              "name": "CartaAmor"
             }
           ]
         },
@@ -119944,6 +120216,9 @@
             },
             {
               "name": "Hab_EsferaFuego"
+            },
+            {
+              "name": "Hab_Proyeccion"
             }
           ]
         },
@@ -120058,6 +120333,9 @@
             },
             {
               "name": "QuisteVida"
+            },
+            {
+              "name": "Hab_Proyeccion"
             }
           ]
         },
@@ -120131,6 +120409,9 @@
             },
             {
               "name": "QuisteProyectil"
+            },
+            {
+              "name": "Hab_Proyeccion"
             }
           ]
         },
@@ -123392,6 +123673,74 @@
                               "value": 110
                             }
                           ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "CartaAmor",
+                          "persistentUuid": "73b30011-bf73-4330-b282-75502077468c",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Activa",
+                              "persistentUuid": "11583c5d-41bc-4ad7-8521-82478d4748d8",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ColorB",
+                              "persistentUuid": "a263664d-2475-4968-a376-0bdae914eb03",
+                              "type": "number",
+                              "value": 110
+                            },
+                            {
+                              "name": "ColorG",
+                              "persistentUuid": "4f1680e3-8d10-4d39-a453-2f22d0b909e5",
+                              "type": "number",
+                              "value": 70
+                            },
+                            {
+                              "name": "ColorR",
+                              "persistentUuid": "3c2bb972-73b6-4fe3-9dad-d07e6733f69d",
+                              "type": "number",
+                              "value": 255
+                            },
+                            {
+                              "name": "Intensidad",
+                              "persistentUuid": "c62cd770-e5d5-4470-9d51-ccb20be3ae8a",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Limitable",
+                              "persistentUuid": "7b859c60-5568-4a5c-9ed5-e0c6b525ea06",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Parpadea",
+                              "persistentUuid": "eb19b3b6-9f94-4ebe-b75b-1a7b042d2a91",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ParpadeoAmplitud",
+                              "persistentUuid": "ff5e049c-f968-4196-ae1e-f6cb301cc29d",
+                              "type": "number",
+                              "value": 20
+                            },
+                            {
+                              "name": "ParpadeoVelocidad",
+                              "persistentUuid": "a0b28536-294a-4584-b3dd-745e14c32d2b",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "Radio",
+                              "persistentUuid": "e0542533-68ab-4122-88f7-b2b402ba625b",
+                              "type": "number",
+                              "value": 110
+                            }
+                          ]
                         }
                       ]
                     },
@@ -124707,6 +125056,74 @@
                               "name": "Radio",
                               "type": "number",
                               "value": 62
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "Proyeccion",
+                          "persistentUuid": "61377501-5a41-4517-bffb-199c7f16d5b6",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Activa",
+                              "persistentUuid": "5dba1082-ad98-4a86-bf39-b5b0b63fddec",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ColorB",
+                              "persistentUuid": "581140af-6a7b-430e-a785-81543f88ad89",
+                              "type": "number",
+                              "value": 40
+                            },
+                            {
+                              "name": "ColorG",
+                              "persistentUuid": "15c48eca-21e5-44db-8c06-41dc47fd3435",
+                              "type": "number",
+                              "value": 40
+                            },
+                            {
+                              "name": "ColorR",
+                              "persistentUuid": "bd5fa363-43e5-42df-82ad-307bfbe4898f",
+                              "type": "number",
+                              "value": 255
+                            },
+                            {
+                              "name": "Intensidad",
+                              "persistentUuid": "81337f8c-22e7-4910-98e5-ba36bbaf74cf",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Limitable",
+                              "persistentUuid": "62646d5a-54fa-485f-86c5-a8f3b1d9a542",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Parpadea",
+                              "persistentUuid": "fb232129-0547-4e0a-b088-319c62d997a9",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ParpadeoAmplitud",
+                              "persistentUuid": "15f8b2ff-002e-45dc-891e-e1ae78a4faee",
+                              "type": "number",
+                              "value": 30
+                            },
+                            {
+                              "name": "ParpadeoVelocidad",
+                              "persistentUuid": "6e3eadbf-6f04-4380-b55e-9a5ce833a36b",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "Radio",
+                              "persistentUuid": "e31a2c39-b1ca-4365-a3ab-38c2fc17ccb8",
+                              "type": "number",
+                              "value": 190
                             }
                           ]
                         }
@@ -147554,6 +147971,64 @@
                               "persistentUuid": "a7994fce-2f70-4a96-a30d-41ddddf2b067",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Elite",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "DesvioX",
+                                  "type": "number",
+                                  "value": -30
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "name": "CartaAmor",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Animacion",
+                              "type": "string",
+                              "value": "CartaAmor"
+                            },
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "CartaAmor"
+                            },
+                            {
+                              "name": "TipoEfecto",
+                              "type": "string",
+                              "value": "Proyeccion"
+                            },
+                            {
+                              "name": "Valor",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Chance",
+                              "type": "number",
+                              "value": 40
+                            },
+                            {
+                              "name": "MaxPorPartida",
+                              "type": "number",
+                              "value": 18
+                            },
+                            {
+                              "name": "Elite",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "DesvioX",
+                                  "type": "number",
+                                  "value": 30
+                                }
+                              ]
                             }
                           ]
                         }
@@ -154450,6 +154925,57 @@
                               "persistentUuid": "aec1d955-4747-40d1-8ca2-b7f7ccf26c12",
                               "type": "number",
                               "value": 0.6
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Proyeccion",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "BonoDano",
+                              "type": "string",
+                              "value": "ProyeccionDanoBonus"
+                            },
+                            {
+                              "name": "Cancion",
+                              "type": "string",
+                              "value": "Proyeccion"
+                            },
+                            {
+                              "name": "Carga",
+                              "type": "number",
+                              "value": 0.5
+                            },
+                            {
+                              "name": "Cierre",
+                              "type": "number",
+                              "value": 0.25
+                            },
+                            {
+                              "name": "Dano",
+                              "type": "number",
+                              "value": 25
+                            },
+                            {
+                              "name": "PresetImpacto",
+                              "type": "string",
+                              "value": "Lanzallamas"
+                            },
+                            {
+                              "name": "TickDano",
+                              "type": "number",
+                              "value": 0.25
+                            },
+                            {
+                              "name": "Ancho",
+                              "type": "number",
+                              "value": 56
+                            },
+                            {
+                              "name": "OpacidadBrillo",
+                              "type": "number",
+                              "value": 255
                             }
                           ]
                         }
@@ -182292,15 +182818,29 @@
                       ]
                     },
                     {
-                      "name": "Tablero",
-                      "persistentUuid": "2b9c1ad2-c9be-40f8-9e53-ec1ae0a07906",
+                      "name": "Elite",
                       "type": "structure",
                       "children": [
                         {
+                          "name": "Tipo",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
                           "name": "Sueltos",
-                          "persistentUuid": "fd8f9826-5460-49f5-af8b-1849d3d474ae",
-                          "type": "number",
-                          "value": 0
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "TableroCartas",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "CartaAmor",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
                         }
                       ]
                     }
@@ -183963,6 +184503,11 @@
                           "name": "QuisteFrancotirador",
                           "type": "number",
                           "value": 0
+                        },
+                        {
+                          "name": "CartaAmor",
+                          "type": "number",
+                          "value": 0
                         }
                       ]
                     },
@@ -184233,6 +184778,22 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "name": "Proyeccion",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Pendientes",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Recogidas",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
                 }
               ]
             },
@@ -184317,6 +184878,22 @@
                       "persistentUuid": "4f65306b-1a3f-4e04-8e18-426aec6a4fb7",
                       "type": "number",
                       "value": -1
+                    }
+                  ]
+                },
+                {
+                  "name": "Especial",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Id",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "T",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 }
@@ -190329,6 +190906,11 @@
                       "name": "MarcaCaceriaNivel",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "ProyeccionDanoBonus",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 }
@@ -190657,6 +191239,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190699,6 +191286,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190741,6 +191333,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190795,6 +191392,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190837,6 +191439,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190879,6 +191486,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190934,6 +191546,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 98,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -190976,6 +191593,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 100,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191018,6 +191640,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 100,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191060,6 +191687,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 100,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191114,6 +191746,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 94,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191156,6 +191793,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 92,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191198,6 +191840,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 92,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191240,6 +191887,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 92,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191294,6 +191946,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191336,6 +191993,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191378,6 +192040,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191420,6 +192087,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191462,6 +192134,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191504,6 +192181,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191546,6 +192228,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191588,6 +192275,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191630,6 +192322,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191672,6 +192369,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191714,6 +192416,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191768,6 +192475,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191810,6 +192522,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191852,6 +192569,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191894,6 +192616,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191936,6 +192663,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -191978,6 +192710,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192020,6 +192757,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192062,6 +192804,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192104,6 +192851,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192146,6 +192898,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192188,6 +192945,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192242,6 +193004,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192296,6 +193063,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192338,6 +193110,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192380,6 +193157,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192422,6 +193204,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192464,6 +193251,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192506,6 +193298,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192548,6 +193345,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192590,6 +193392,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192632,6 +193439,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192686,6 +193498,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192728,6 +193545,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192770,6 +193592,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192812,6 +193639,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192854,6 +193686,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192896,6 +193733,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192938,6 +193780,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -192980,6 +193827,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -193022,6 +193874,11 @@
                           "name": "Disparo",
                           "x": 96,
                           "y": 68
+                        },
+                        {
+                          "name": "Ojos",
+                          "x": 96,
+                          "y": 72.5
                         }
                       ],
                       "originPoint": {
@@ -232398,6 +233255,54 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "CartaAmor",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "CartaMejora_CartaAmor_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 100,
+                        "y": 310
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 620
+                          },
+                          {
+                            "x": 0,
+                            "y": 620
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -236191,6 +237096,35 @@
                     {
                       "hasCustomCollisionMask": false,
                       "image": "icono_QuisteFrancotirador.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "CartaAmor",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "icono_CartaAmor.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -274643,6 +275577,760 @@
           "variables": [],
           "effects": [],
           "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "CartaAmor",
+          "persistentUuid": "4d244d97-28e0-4386-9a86-dbd91970f1ea",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Colectable",
+              "persistentUuid": "ee10deba-79b4-4e97-91c4-1cc658d8799f",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Red",
+                  "persistentUuid": "38d4fb31-c291-47ab-8343-4a66ebd68eb5",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Tipo",
+                  "persistentUuid": "4e678f26-babd-4eb6-bdfb-6b4c9f4955d7",
+                  "type": "string",
+                  "value": "CartaAmor"
+                },
+                {
+                  "name": "Valor",
+                  "persistentUuid": "15ba617a-ba4d-421b-bb3a-c41b134f0f80",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "YaRecogida",
+                  "persistentUuid": "3c68e387-43e0-4506-8621-1c200cb91beb",
+                  "type": "boolean",
+                  "value": false
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Iman",
+              "persistentUuid": "543f39aa-33e8-4c81-9949-a5d0881f90dc",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activo",
+                  "persistentUuid": "47f472ac-7c33-4e37-95a1-21a5defa534b",
+                  "type": "boolean",
+                  "value": false
+                },
+                {
+                  "name": "Red",
+                  "persistentUuid": "24475cb1-1d42-4b6d-8b37-75f258c7f860",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Luz",
+              "persistentUuid": "6aa3b453-341b-4d67-b572-5afb7bef2f91",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activa",
+                  "persistentUuid": "81294a19-1d83-42e5-a06e-3d1685173879",
+                  "type": "boolean",
+                  "value": false
+                },
+                {
+                  "name": "Color",
+                  "persistentUuid": "cc9b58c9-8983-4fc5-aabe-43cb83b11199",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Configurada",
+                  "persistentUuid": "3667de60-37d0-4729-a7d2-6880638f0603",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "FaseAleatoria",
+                  "persistentUuid": "8305a1dc-d744-4f6b-9f8f-757bf7bfe209",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Limitable",
+                  "persistentUuid": "b47a7a3e-bdef-4cf6-b684-30f1ac154a2d",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Parpadea",
+                  "persistentUuid": "105b4d8e-faec-4284-a551-e01fcf89ebe1",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoAmplitud",
+                  "persistentUuid": "eee7ea91-9538-4027-ba40-b598cc04fe03",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoVelocidad",
+                  "persistentUuid": "215eb6ea-29fa-4300-977e-e28106bb18f5",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Radio",
+                  "persistentUuid": "c95be74b-8449-4609-a2f6-0721eec5548b",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Tween",
+              "type": "Tween::TweenBehavior"
+            }
+          ],
+          "animations": [
+            {
+              "name": "CartaAmor",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "CartaAmor_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 30,
+                        "y": 21
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Hab_Proyeccion",
+          "persistentUuid": "a0eb3e34-f354-474b-8b26-542a8e78d004",
+          "preScale": 1,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Extra",
+              "persistentUuid": "328dad9d-f83b-4bd7-bc97-5e8b150fc2b4",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Bloquea",
+                  "persistentUuid": "8b704a00-ad10-45ee-b94c-a7d3bda20cd3",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Escala",
+                  "persistentUuid": "f93d1450-4b08-4095-86e5-eaef205c6ad6",
+                  "type": "number",
+                  "value": 1
+                },
+                {
+                  "name": "Id",
+                  "persistentUuid": "83be75de-9b19-4e45-a1bc-21e89d062d73",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Init",
+                  "persistentUuid": "09cc6e67-c55a-4474-b2fc-10bf19eacea0",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Golpe",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "persistentUuid": "dcf824df-2f58-40ff-824e-05cff2337c09",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Empuje",
+                      "persistentUuid": "feb0805d-8c93-40c5-87c4-bde82bfef8d6",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "MultDano",
+                      "persistentUuid": "971eb674-cb76-4865-9011-b8f1081d8fc2",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Quema",
+                      "persistentUuid": "96346ddf-ddb6-48b3-90a5-fbb982a25eaf",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TickDano",
+                      "persistentUuid": "1a2b2cf2-ba1b-4872-8aaf-8b3c4902dd7a",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoTick",
+                      "persistentUuid": "6796f857-b173-4a40-ac71-4c7e648cd3c8",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "Vida",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Duracion",
+                      "persistentUuid": "d1fda926-0339-4e2a-af7b-5b762db22deb",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "T",
+                      "persistentUuid": "4f9044c9-7e91-4351-840c-0da66812b65b",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Luz",
+              "persistentUuid": "003245c5-4665-45c7-905f-c5e4f84c5b20",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activa",
+                  "persistentUuid": "7fbd8077-6eb5-4b1b-8cbd-dfca1c5f9ca2",
+                  "type": "boolean",
+                  "value": false
+                },
+                {
+                  "name": "Aplicado",
+                  "persistentUuid": "f703fd04-a429-42aa-bae7-ef577c4f6f83",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Color",
+                  "persistentUuid": "52b02071-5a60-4b7b-8064-c2a9ea732fe7",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "FaseAleatoria",
+                  "persistentUuid": "c7dd9fb9-affb-408d-a69f-efe551cb1bb4",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Limitable",
+                  "persistentUuid": "293cb10d-fe77-494c-abf8-b0723bff23b3",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Parpadea",
+                  "persistentUuid": "1c81c1a1-2cbc-4b27-9e22-e29767ce9daf",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoAmplitud",
+                  "persistentUuid": "e641f7fb-f401-4739-b969-e35231667ed2",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoVelocidad",
+                  "persistentUuid": "d3aee392-23d3-4ad1-91f2-fee2e86258bc",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Perfil",
+                  "persistentUuid": "a40bffe5-2f21-4c08-bc8e-476aee7f0339",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "Radio",
+                  "persistentUuid": "789f1f0d-4c4b-4008-b1a9-ba546c8991f5",
+                  "type": "number",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Rayo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.05,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Carga",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.13,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Proyeccion_Carga_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Proyeccion_Carga_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Proyeccion_Carga_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Ojos",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.06,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Proyeccion_Ojos_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": []
+                    },
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Proyeccion_Ojos_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 32,
+                        "y": 32
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Brillo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.05,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Proyeccion_Rayo_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 28,
+                        "y": 320
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 0
+                          },
+                          {
+                            "x": 51,
+                            "y": 320
+                          },
+                          {
+                            "x": 5,
+                            "y": 320
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -274689,6 +276377,9 @@
                   },
                   {
                     "objectName": "Hab_Lanzallamas"
+                  },
+                  {
+                    "objectName": "Hab_Proyeccion"
                   }
                 ]
               },
@@ -274975,6 +276666,9 @@
                   },
                   {
                     "objectName": "TableroCartas"
+                  },
+                  {
+                    "objectName": "CartaAmor"
                   }
                 ]
               }
@@ -282155,7 +283849,7 @@
                       "colorR": 184,
                       "creationTime": 0,
                       "folded": true,
-                      "name": "7.2.1) Lanzallamas + Fuego Voraz (modulo Habilidad_Lanzallamas; antes del ejecutor)",
+                      "name": "7.2.1) Lanzallamas + Fuego Voraz y Proyeccion (modulos Habilidad_*; antes del ejecutor)",
                       "source": "",
                       "type": "BuiltinCommonInstructions::Group",
                       "events": [
@@ -282181,6 +283875,13 @@
                                 "includeConfig": 0
                               },
                               "target": "Habilidad_Lanzallamas"
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Link",
+                              "include": {
+                                "includeConfig": 0
+                              },
+                              "target": "Habilidad_Proyeccion"
                             }
                           ]
                         }
@@ -307634,73 +309335,93 @@
                                 "textG": 0,
                                 "textR": 0
                               },
-                              "comment": "Tablero de cartas: cualquier elite puede soltarlo (Chance x Suerte, tope por partida en Colectables.DB.TableroCartas). Al recogerlo abre Interfaz_MesaCartas."
+                              "comment": "Botin de elites: todo colectable de Colectables.DB con el campo Elite puede caer (Chance x Suerte, tope MaxPorPartida; Elite.DesvioX lo separa de los demas). Colectable nuevo = entrada con Elite + rama por TipoEfecto en Recompensas_Colectables."
                             },
                             {
-                              "type": "BuiltinCommonInstructions::Standard",
-                              "conditions": [
+                              "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                              "iterableVariableName": "ConfigGame.Combate.Colectables.DB",
+                              "valueIteratorVariableName": "",
+                              "keyIteratorVariableName": "Temporal.Combate.Recompensas.Elite.Tipo",
+                              "conditions": [],
+                              "actions": [],
+                              "events": [
                                 {
-                                  "type": {
-                                    "value": "StringVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Red.Rol",
-                                    "!=",
-                                    "\"Invitado\""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "NumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Combate.Recompensas.Tablero.Sueltos",
-                                    "<",
-                                    "ConfigGame.Combate.Colectables.DB.TableroCartas.MaxPorPartida"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "BuiltinCommonInstructions::CompareNumbers"
-                                  },
-                                  "parameters": [
-                                    "RandomInRange(1, 100)",
-                                    "<=",
-                                    "min(100, ConfigGame.Combate.Colectables.DB.TableroCartas.Chance * Jugador.StatsFinales.Stats.Suerte)"
-                                  ]
-                                }
-                              ],
-                              "actions": [
-                                {
-                                  "type": {
-                                    "value": "Create"
-                                  },
-                                  "parameters": [
-                                    "",
-                                    "TableroCartas",
-                                    "Temporal.Combate.Recompensas.Colectables.PosX",
-                                    "Temporal.Combate.Recompensas.Colectables.PosY",
-                                    ""
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetZOrder"
-                                  },
-                                  "parameters": [
-                                    "TableroCartas",
-                                    "=",
-                                    "ConfigGame.Combate.Capas.Colectables"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "SetNumberVariable"
-                                  },
-                                  "parameters": [
-                                    "Temporal.Combate.Recompensas.Tablero.Sueltos",
-                                    "+",
-                                    "1"
+                                  "type": "BuiltinCommonInstructions::Standard",
+                                  "conditions": [
+                                    {
+                                      "type": {
+                                        "value": "StringVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Red.Rol",
+                                        "!=",
+                                        "\"Invitado\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "VariableChildExists2"
+                                      },
+                                      "parameters": [
+                                        "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Elite.Tipo]",
+                                        "\"Elite\""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Recompensas.Elite.Sueltos[Temporal.Combate.Recompensas.Elite.Tipo]",
+                                        "<",
+                                        "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Elite.Tipo].MaxPorPartida"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                                      },
+                                      "parameters": [
+                                        "RandomInRange(1, 100)",
+                                        "<=",
+                                        "min(100, ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Elite.Tipo].Chance * Jugador.StatsFinales.Stats.Suerte)"
+                                      ]
+                                    }
+                                  ],
+                                  "actions": [
+                                    {
+                                      "type": {
+                                        "value": "CreateByName"
+                                      },
+                                      "parameters": [
+                                        "",
+                                        "Grp_Colectables",
+                                        "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Elite.Tipo].NombreObjeto",
+                                        "Temporal.Combate.Recompensas.Colectables.PosX + ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Elite.Tipo].Elite.DesvioX",
+                                        "Temporal.Combate.Recompensas.Colectables.PosY",
+                                        ""
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetZOrder"
+                                      },
+                                      "parameters": [
+                                        "Grp_Colectables",
+                                        "=",
+                                        "ConfigGame.Combate.Capas.Colectables"
+                                      ]
+                                    },
+                                    {
+                                      "type": {
+                                        "value": "SetNumberVariable"
+                                      },
+                                      "parameters": [
+                                        "Temporal.Combate.Recompensas.Elite.Sueltos[Temporal.Combate.Recompensas.Elite.Tipo]",
+                                        "+",
+                                        "1"
+                                      ]
+                                    }
                                   ]
                                 }
                               ]
@@ -317200,7 +318921,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "MejoraAplicada vive un fotograma; Canal: Cura/Moneda/Energia/Revivir despachado por Stat."
+                  "comment": "MejoraAplicada vive un fotograma; Canal: Cura/Moneda/Energia/Revivir/Proyeccion despachado por Stat."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -317409,6 +319130,33 @@
                                 "Datos.Mejoras.DB.Curacion.Valor"
                               ]
                             }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Datos.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraAplicada)].Stat",
+                            "=",
+                            "\"Proyeccion\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Jugador.Proyeccion.Pendientes",
+                            "+",
+                            "Datos.Mejoras.DB[VariableString(Temporal.UI.Tarjetas.Slots.MejoraAplicada)].Valor"
                           ]
                         }
                       ]
@@ -319629,6 +321377,55 @@
                                 "Temporal.UI.Mesa.Pendientes",
                                 "+",
                                 "1"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
+                          },
+                          "comment": "Carta de amor: una proyeccion pendiente (Habilidad_Proyeccion). Recogidas solo sube: la red se la da tambien al companero."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Colectables.TipoTemp].TipoEfecto",
+                                "=",
+                                "\"Proyeccion\""
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Proyeccion.Pendientes",
+                                "+",
+                                "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Colectables.TipoTemp].Valor"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Proyeccion.Recogidas",
+                                "+",
+                                "ConfigGame.Combate.Colectables.DB[Temporal.Combate.Recompensas.Colectables.TipoTemp].Valor"
                               ]
                             }
                           ]
@@ -360576,6 +362373,18 @@
                     "+",
                     "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "+",
+                    "Jugador.X() - Temporal.Jugador.Seguimiento.X",
+                    "+",
+                    "Jugador.Y() - Temporal.Jugador.Seguimiento.Y"
+                  ]
                 }
               ]
             },
@@ -383025,6 +384834,38 @@
                     "  if (m && !lista) sm.unloadAudio(c.recurso, false);",
                     "  M.iniciar(rs);",
                     "};",
+                    "// Cancion especial (Datos.Musica.Especiales.DB[<Id>]): suena una vez en su propio canal mientras Temporal.Musica.Especial.Id la pida y se este",
+                    "// jugando; en pausa, cartas o cinematicas se detiene y luego sigue. Especial.T = segundo por el que va: quien la pide se guia por el y acaban",
+                    "// a la vez. Sin sonido (volumen 0, cargando) T avanza con el reloj de la partida. Quitar el Id antes del final la funde; tras Duracion solo queda su cola.",
+                    "M.especial = function (rs) {",
+                    "  const e = temporal(rs, [\"Musica\", \"Especial\"]), conf = datos(rs, [\"Musica\", \"Especiales\"]);",
+                    "  if (!e || !conf) return;",
+                    "  const sm = rs.getSoundManager(), ch = numDe(conf, \"Canal\", 91), DB = conf.getChild(\"DB\"), id = strDe(e, \"Id\", \"\");",
+                    "  if (P.escena !== rs) { P.escena = rs; P.esp = null; for (const k in DB.getAllChildren()) sm.loadAudio(DB.getChild(k).getChild(\"Recurso\").getAsString(), false); }",
+                    "  if (P.esp && P.esp.id !== id) {",
+                    "    const s = P.esp.s, vivo = P.esp.t < P.esp.dur - 0.1; P.esp = null;",
+                    "    if (vivo) { if (s.playing()) { s.fade(s.getVolume(), 0, 200); s.once(\"fade\", () => s.stop()); } else detener(s); }",
+                    "  }",
+                    "  if (!id || !DB.hasChild(id)) return;",
+                    "  const c = DB.getChild(id), t = e.getChild(\"T\"), m = perfil(rs, R.perfilMusica), mia = perfil(rs, [\"Opciones\", \"MiMusica\"]);",
+                    "  if (strDe(temporal(rs, [\"Partida\", \"Flujo\"]), \"MenuEstado\", \"\") !== \"Jugando\") { if (P.esp && P.esp.s.playing()) P.esp.s.pause(); return; }",
+                    "  const vol = (m ? m.getAsNumber() : 100) * numDe(c, \"Volumen\", 100) / 100 * (mia && mia.getAsNumber() === 1 ? numDe(datos(rs, R.opciones), \"ConMiMusica\", 1) : 1);",
+                    "  if (!P.esp && vol > 0) {",
+                    "    S.playSoundOnChannel(rs, c.getChild(\"Recurso\").getAsString(), ch, false, vol, 1);",
+                    "    P.esp = { id: id, s: sm.getSoundOnChannel(ch), t: 0, dur: numDe(c, \"Duracion\", 0), vol: vol };",
+                    "  }",
+                    "  const s = P.esp && P.esp.s;",
+                    "  let ahoraT = t.getAsNumber() + numDe(temporal(rs, [\"Partida\", \"Tiempo\"]), \"Delta\", 0);",
+                    "  if (s) {",
+                    "    if (P.esp.vol !== vol) { P.esp.vol = vol; S.setSoundOnChannelVolume(rs, ch, vol); }",
+                    "    if (s.paused() && s.isLoaded() && t.getAsNumber() < P.esp.dur) s.play();",
+                    "    const pos = s.isLoaded() && s.playing() ? s.getSeek() : -1;",
+                    "    if (pos > ahoraT - 0.25) ahoraT = Math.max(t.getAsNumber(), pos);",
+                    "    else if (pos >= 0 && !P.esp.salto) { P.esp.salto = true; s.setSeek(ahoraT); }  // empezo tarde: se pone al dia una vez",
+                    "    P.esp.t = ahoraT;",
+                    "  }",
+                    "  t.setNumber(ahoraT);",
+                    "};",
                     "Object.assign(P, M);"
                   ],
                   "parameterObjects": "",
@@ -383538,6 +385379,37 @@
           "parameters": []
         },
         {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "M4b) Cancion especial (Temporal.Musica.Especial)",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Una cancion que suena una sola vez por encima de la musica del nivel (que baja a Especiales.Atenuar). Uso: Especial.T = 0 y Especial.Id = clave de Datos.Musica.Especiales.DB; al terminar, Id vacio."
+            },
+            {
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": "gdjs.projectFireMusic.especial(runtimeScene);",
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
+            }
+          ],
+          "parameters": []
+        },
+        {
           "colorB": 180,
           "colorG": 120,
           "colorR": 40,
@@ -383659,6 +385531,43 @@
                     "Temporal.Musica.Volumen.Atenuacion",
                     "=",
                     "Temporal.Musica.Volumen.Atenuacion * Datos.Musica.Opciones.ConMiMusica"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "!=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Volumen.Atenuacion",
+                    "=",
+                    "Temporal.Musica.Volumen.Atenuacion * Datos.Musica.Especiales.Atenuar"
                   ]
                 }
               ]
@@ -389333,6 +391242,16 @@
                     "Temporal.Combate.LimpiezaHabilidades.Solicitud",
                     "=",
                     "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "=",
+                    "\"\""
                   ]
                 }
               ],
@@ -401691,6 +403610,662 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "associatedLayout": "Game",
+      "name": "Habilidad_Proyeccion",
+      "events": [
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "1) Configuracion",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Carta de amor: los ojos se encienden (Carga), sale el rayo doble hacia arriba y suena su cancion; todo dura lo mismo. Datos: Habilidades.DB.Proyeccion y Datos.Musica.Especiales.DB[Cancion]."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Para lanzarla desde cualquier sitio: Temporal.Jugador.Proyeccion.Pendientes + 1. Si ya hay una, espera su turno. Dano, ticks y fin: ejecutor comun 7.2.2 de Jugador_Control. Corte por caida, derrota o victoria: Habilidades_Limpieza."
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "2) Fin",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Hab_Proyeccion",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Cancion"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "3) Inicio",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Proyeccion.Pendientes",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Hab_Proyeccion",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Jugador.Proyeccion.Pendientes",
+                    "-",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.Id",
+                    "=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Cancion"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Musica.Especial.T",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Hab_Proyeccion",
+                        "Jugador.PointX(\"Ojos\")",
+                        "Jugador.PointY(\"Ojos\")",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Animation",
+                        "=",
+                        "\"Rayo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "=",
+                        "5"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Id",
+                        "=",
+                        "\"Proyeccion\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Vida.Duracion",
+                        "=",
+                        "Datos.Musica.Especiales.DB[VariableString(ConfigGame.Combate.Habilidades.DB.Proyeccion.Cancion)].Duracion"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Opacity",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Hab_Proyeccion",
+                        "Jugador.PointX(\"Ojos\")",
+                        "Jugador.PointY(\"Ojos\")",
+                        "\"Luces\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Animation",
+                        "=",
+                        "\"Brillo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "=",
+                        "5"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Id",
+                        "=",
+                        "\"Proyeccion\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Vida.Duracion",
+                        "=",
+                        "Datos.Musica.Especiales.DB[VariableString(ConfigGame.Combate.Habilidades.DB.Proyeccion.Cancion)].Duracion"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Opacity",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Hab_Proyeccion",
+                        "Jugador.PointX(\"Ojos\")",
+                        "Jugador.PointY(\"Ojos\")",
+                        "\"Efectos_VFX\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Animation",
+                        "=",
+                        "\"Carga\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "=",
+                        "6"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Id",
+                        "=",
+                        "\"Proyeccion\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Extra.Vida.Duracion",
+                        "=",
+                        "Datos.Musica.Especiales.DB[VariableString(ConfigGame.Combate.Habilidades.DB.Proyeccion.Cancion)].Duracion"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Luz.Perfil",
+                        "=",
+                        "\"Proyeccion\""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "4) Seguir a la nave y al tiempo de la cancion",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Extra.Vida.T copia el punto por el que va la cancion (sin sonido, el reloj de la partida): el rayo y el acorde final acaban a la vez."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Vida.T",
+                    "=",
+                    "Temporal.Musica.Especial.T"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "=",
+                    "Jugador.PointX(\"Ojos\")",
+                    "=",
+                    "Jugador.PointY(\"Ojos\")"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Animation",
+                    "=",
+                    "\"Carga\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Vida.T",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Carga"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Animation",
+                    "=",
+                    "\"Ojos\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "El rayo se dibuja dos veces: Rayo (capa base, bajo las balas; el unico que dana) y Brillo (la misma imagen en la capa Luces: ilumina el rayo y las balas que lo cruzan, sin taparlas). Llega al borde de arriba y se cierra al acabar."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Animation",
+                    "=",
+                    "\"Rayo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Vida.T",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Carga"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Opacity",
+                    "=",
+                    "255"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Golpe.TickDano",
+                    "=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.TickDano"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Animation",
+                    "=",
+                    "\"Brillo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Vida.T",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Carga"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Opacity",
+                    "=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.OpacidadBrillo"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Extra.Vida.T",
+                    ">=",
+                    "ConfigGame.Combate.Habilidades.DB.Proyeccion.Carga"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Or"
+                  },
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::Name"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Animation",
+                        "=",
+                        "\"Rayo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::Name"
+                      },
+                      "parameters": [
+                        "Hab_Proyeccion",
+                        "Animation",
+                        "=",
+                        "\"Brillo\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Resizable",
+                    "=",
+                    "max(1, Hab_Proyeccion.Y() - CameraBorderTop(\"\") + 40)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "Hab_Proyeccion",
+                    "Resizable",
+                    "=",
+                    "max(1, ConfigGame.Combate.Habilidades.DB.Proyeccion.Ancho * min(1, (Hab_Proyeccion.Extra.Vida.Duracion - Hab_Proyeccion.Extra.Vida.T) / ConfigGame.Combate.Habilidades.DB.Proyeccion.Cierre))"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         }
       ]
     },
@@ -448281,7 +450856,7 @@
                 "    Object.assign(S, {",
                 "      n: 0, nSocio: 0, comp: null, reps: new Map(), tumbas: new Map(), indice: new Map(), ents: [], orbes: new Set(),",
                 "      cola: [], colaIn: [], golpes: {}, lotes: [], tiros: [], balas: [], vistos: new Set(), ecos: new Map(), ecosOut: [], ecosVistos: new Set(), choques: [],",
-                "      hadas: [], buzon: [], hMundo: 0, hEcos: 0, racha: 0, tSonido: {}, mesa: 0, mesaPrev: 0, mesaVista: 0,",
+                "      hadas: [], buzon: [], hMundo: 0, hEcos: 0, racha: 0, tSonido: {}, mesa: 0, mesaPrev: 0, mesaVista: 0, proyVista: 0,",
                 "      lev: 0, levVisto: 0, alza: false, fin: \"\", finSocio: \"\", rev: 0, cupo: 0, extraMonedas: 0, monedasAplicadas: null,",
                 "      camara: null, camaraPuesta: false, zona: [0, 0, 0], objetivo: 0, tObjetivo: 0, ack: 0, plazo: -1, sonidos: [], temblor: new Set(), marcados: [], ausente: false, xpSocio: null, toca: false, instantanea: null, orden: \"\",",
                 "      entrando: false, alcanza: false, caidoPrev: 0, pideLev: 0, pideVisto: null, dlg: null, dlgN: 0, dlgLeido: 0, juntos: false, doble: null, cine: \"\", mundoVisto: false, construir: null, tCopiaVuelta: 0",
@@ -448570,7 +451145,7 @@
                 "",
                 "  // ---------- Invitado: el mundo que manda el anfitrion ----------",
                 "  function leerMundo(scene, m, viejo) {",
-                "    if (!S.mundoVisto) { S.mundoVisto = true; S.mesaVista = esNum(m.mt) ? m.mt : 0; S.levVisto = esNum(m.lv) ? m.lv : 0; } // lo anterior a su llegada no cuenta",
+                "    if (!S.mundoVisto) { S.mundoVisto = true; S.mesaVista = esNum(m.mt) ? m.mt : 0; S.proyVista = esNum(m.py) ? m.py : 0; S.levVisto = esNum(m.lv) ? m.lv : 0; } // lo anterior a su llegada no cuenta",
                 "    if (Array.isArray(m.c)) for (const b of m.c.slice(0, 96)) if (S.colaIn.length < 96) S.colaIn.push(b);",
                 "    if (esNum(m.g) && m.g > num(esc(scene), \"Temporal.Combate.Danio.Pendiente\")) { v(esc(scene), \"Temporal.Combate.Danio.Pendiente\").setNumber(m.g); v(esc(scene), \"Temporal.Combate.Danio.Fuente\").setString(String(m.gf || \"\")); }",
                 "    const caido = caidoDe(scene);",
@@ -448586,6 +451161,7 @@
                 "      mon.setNumber(m.mo + S.extraMonedas); S.monedasAplicadas = mon.getAsNumber();",
                 "    }",
                 "    if (esNum(m.mt) && m.mt > S.mesaVista) { if (caido < 2) v(s, \"Temporal.UI.Mesa.Pendientes\").add(Math.min(5, m.mt - S.mesaVista)); S.mesaVista = m.mt; }",
+                "    if (esNum(m.py) && m.py > S.proyVista) { if (!caido) v(s, \"Temporal.Jugador.Proyeccion.Pendientes\").add(Math.min(5, m.py - S.proyVista)); S.proyVista = m.py; }",
                 "    S.xpSocio = Array.isArray(m.x) && m.x.every(esNum) ? m.x : null;",
                 "    S.zona = Array.isArray(m.fi) && m.fi.length === 3 && m.fi.every(esNum) ? m.fi : [0, 0, 0];",
                 "    S.camara = Array.isArray(m.k) && m.k.every(esNum) ? m.k : null;",
@@ -449293,7 +451869,7 @@
                 "        if (S.sonidos.length) { m.sn = S.sonidos; S.sonidos = []; }",
                 "        if (S.temblor.size) { m.sh = [...S.temblor]; S.temblor.clear(); }",
                 "        m.m = cfg.Espejo.map((ruta) => leer(v(s, ruta)));",
-                "        m.mo = num(s, \"Temporal.Partida.Economia.MonedasTotales\"); m.mt = S.mesa; m.lv = S.lev; if (num(s, \"Temporal.Combate.Boss.Salida.Estado\") >= 1) m.fv = 1; m.r = r2(S.rev); m.pz = r2(S.plazo); m.a = S.ack;",
+                "        m.mo = num(s, \"Temporal.Partida.Economia.MonedasTotales\"); m.mt = S.mesa; m.py = num(s, \"Temporal.Jugador.Proyeccion.Recogidas\"); m.lv = S.lev; if (num(s, \"Temporal.Combate.Boss.Salida.Estado\") >= 1) m.fv = 1; m.r = r2(S.rev); m.pz = r2(S.plazo); m.a = S.ack;",
                 "        m.x = [m.nl, r2(num(s, \"Temporal.Jugador.Mejoras.XPCorriente\"))];",
                 "        if (S.dlg) m.dg = [S.dlg.n, S.dlg.id];",
                 "        if (num(s, ZONA + \"Y\") > 0) m.fi = CAMPOS_ZONA.map((k) => r0(num(s, ZONA + k)));",
@@ -455121,6 +457697,9 @@
           {
             "folderName": "Mejoras",
             "children": [
+              {
+                "itemName": "Habilidad_Proyeccion"
+              },
               {
                 "itemName": "Habilidad_PlagaInfernal"
               },

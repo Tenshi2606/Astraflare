@@ -723,3 +723,28 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - **Números flotantes:** en la capa `Efectos_VFX` (la capa base queda oscurecida por `Luces`). Tipos nuevos `QuisteMagma`, `DanoRecibido` y `DanoEscudo`. Una habilidad con un tipo de su mismo nombre en `NumerosFlotantes.Tipos` saca su daño en un número aparte.
 - **Squash:** lo que mida más de `SquashStretch.TamMax` (400 px) no se aplasta.
 - **Casilla del código** (`RedEntrada`): es un campo del sistema y se dibuja sobre el juego; se esconde fuera del estado `Reposo` de la transición.
+
+## Variables por carpetas, segunda pasada (r84, 2026-12-31)
+- Unas 900 definiciones sueltas pasaron a subestructuras. La lista completa vieja → nueva está en `Herramientas/mapa_variables_r84.txt` y la aplicó `Herramientas/mover_variables.py`. **Los apuntes anteriores a esta fecha pueden citar la ruta vieja: manda ese mapa.**
+- No se movió nada de `Guardado` ni de los campos existentes de `Perfil`, así que las partidas guardadas siguen valiendo.
+
+## Daño y defensa en un solo sitio (r84, `Sistema_ReferenciasJs`)
+- **Recibir golpes:** tabla `defensas` {Jugador, Quiste} = {Golpe, Defensa, Resistencia, Escudo}. `recibir(escena, quien, clase, objetos)` anota el golpe y su fuente; `defender(escena, quien)` aplica reducción, resistencia y escudo. Un aliado o torreta nuevos = una entrada en la tabla + sus colisiones llamando a `recibir`.
+- **Hacer daño a enemigos, jefes y piezas:** como siempre, `Combate_DanoEnemigo/Jefe/Pieza`. Dos campos opcionales nuevos, válidos en cualquiera: `Stats.Salud.Escudo` {Escudo, Absorbido, UltimoGolpe} (en piezas `Pieza.Combate.Escudo`), que se gasta antes que la vida, y `Stats.Estados.Defensa.<Fuente>`, multiplicador de lo recibido.
+- **Quién golpeó:** todo proyectil enemigo lleva `Extra.Control.Fuente` y la cola de disparos `Fuente`. Un emisor nuevo debe escribirla o la derrota no sabrá qué nombre poner.
+- **«Te derrotó»:** `Temporal.Partida.Resultados.Combate.Fuente` → `Bestiario_<Objeto>_Nombre` o `Boss_<Objeto>_Nombre`, primera línea de los resultados de Derrota.
+
+## Objetivos repartidos (r84, `gdjs.projectFireObjetivos`)
+- `buscar`, `elegir`, `marcas` y `esferas`. En cooperativo la Marca y las Esferas Ígneas descartan lo que ya tiene el compañero y solo lo repiten si no queda otro. Una habilidad nueva que elija blanco pasa por `Combate_BuscarObjetivo`.
+
+## Opciones de números y textos (r84)
+- `Perfil.Opciones.NumerosFlotantes` y `TextosFlotantes` (1 por defecto), menú General en las dos escenas. El filtro está en `Efectos_NumerosFlotantes`: lo oculto no llega a crearse.
+
+## Carta de amor y proyección (r84)
+- **Botín de élites por datos:** cualquier colectable de `ConfigGame.Combate.Colectables.DB` con el campo `Elite` {DesvioX} lo sueltan los élites con `Chance` × Suerte y tope `MaxPorPartida` (cuenta en `Temporal.Combate.Recompensas.Elite.Sueltos`). Colectable nuevo = objeto en `Grp_Colectables`, entrada en la DB, luz en `Luces.Colectables` y rama por `TipoEfecto` en `Recompensas_Colectables`.
+- **Lanzar una proyección desde cualquier sitio:** `Temporal.Jugador.Proyeccion.Pendientes` + 1. Lo hacen el colectable y la carta instantánea `CartaAmor` (Stat "Proyeccion"). Si ya hay una activa, espera su turno.
+- **Hoja `Habilidad_Proyeccion`**, objeto `Hab_Proyeccion` en tres copias: `Rayo` (capa base, el que daña, bajo las balas), `Brillo` (la misma imagen en la capa Luces: ilumina el rayo y lo que lo cruza sin taparlo) y `Carga`/`Ojos` (Efectos_VFX). Nace en el punto `Ojos`, añadido a todos los fotogramas del jugador. Daño, ticks y fin: ejecutor común de `Grp_Habilidades`. Ajustes en `Habilidades.DB.Proyeccion` (Dano 25 cada 0,25 s, Carga, Cierre, Ancho).
+- **Cooperativo:** la que recoge uno proyecta a los dos (`Proyeccion.Recogidas`, campo `py` del mensaje); la carta instantánea solo a quien la elige.
+- **Canción especial, reutilizable:** `Datos.Musica.Especiales.DB[<Id>]` {Recurso, Volumen, Duracion}. Se pide con `Temporal.Musica.Especial.T` = 0 y `.Id` = clave; suena una vez en el canal 91, baja la música del nivel a `Especiales.Atenuar`, se para en pausa y cartas y sigue donde iba. `Especial.T` es el segundo por el que va: quien la usa se guía por él y acaban a la vez. Con la música a 0, T avanza con el reloj de la partida.
+- **Generadores:** `generar_carta_amor.py` y `generar_musica_proyeccion.py` (si cambia la duración, cambiar también `Duracion`).
+- **Probar:** exportar y `node Herramientas/jugar.js <build> Herramientas/probar_proyeccion.js`.
