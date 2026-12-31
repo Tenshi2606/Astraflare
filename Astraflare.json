@@ -57602,6 +57602,58 @@
                       "value": 2
                     }
                   ]
+                },
+                {
+                  "name": "NumerosFlotantes",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Grafica",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Preset",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Texto",
+                      "type": "string",
+                      "value": "Btn_Numeros_"
+                    },
+                    {
+                      "name": "Valores",
+                      "type": "number",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "name": "TextosFlotantes",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Grafica",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Preset",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Texto",
+                      "type": "string",
+                      "value": "Btn_Textos_"
+                    },
+                    {
+                      "name": "Valores",
+                      "type": "number",
+                      "value": 2
+                    }
+                  ]
                 }
               ]
             }
@@ -59339,6 +59391,10 @@
                           "persistentUuid": "1d0f9ab2-1ed4-4f35-83a1-0b8b79281011",
                           "type": "string",
                           "value": "Luz.Radio"
+                        },
+                        {
+                          "type": "string",
+                          "value": "Extra.Control.Fuente"
                         }
                       ]
                     }
@@ -59765,7 +59821,7 @@
             {
               "name": "Protocolo",
               "type": "number",
-              "value": 10
+              "value": 11
             },
             {
               "name": "Regreso",
@@ -61921,6 +61977,16 @@
             {
               "name": "Vibracion",
               "persistentUuid": "efb6e069-a4f6-4f37-b933-6c44dc441138",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "name": "NumerosFlotantes",
+              "type": "number",
+              "value": 1
+            },
+            {
+              "name": "TextosFlotantes",
               "type": "number",
               "value": 1
             }
@@ -66105,6 +66171,31 @@
               "name": "Flotante_DanoEscudo_Sufijo",
               "type": "string",
               "value": ""
+            },
+            {
+              "name": "UI_DerrotadoPor",
+              "type": "string",
+              "value": "Defeated by"
+            },
+            {
+              "name": "Btn_Numeros_0",
+              "type": "string",
+              "value": "Damage numbers: OFF"
+            },
+            {
+              "name": "Btn_Numeros_1",
+              "type": "string",
+              "value": "Damage numbers: ON"
+            },
+            {
+              "name": "Btn_Textos_0",
+              "type": "string",
+              "value": "Floating texts: OFF"
+            },
+            {
+              "name": "Btn_Textos_1",
+              "type": "string",
+              "value": "Floating texts: ON"
             }
           ]
         },
@@ -69065,6 +69156,31 @@
               "name": "Flotante_DanoEscudo_Sufijo",
               "type": "string",
               "value": ""
+            },
+            {
+              "name": "UI_DerrotadoPor",
+              "type": "string",
+              "value": "Te derrotó"
+            },
+            {
+              "name": "Btn_Numeros_0",
+              "type": "string",
+              "value": "Números flotantes: NO"
+            },
+            {
+              "name": "Btn_Numeros_1",
+              "type": "string",
+              "value": "Números flotantes: SÍ"
+            },
+            {
+              "name": "Btn_Textos_0",
+              "type": "string",
+              "value": "Textos flotantes: NO"
+            },
+            {
+              "name": "Btn_Textos_1",
+              "type": "string",
+              "value": "Textos flotantes: SÍ"
             }
           ]
         },
@@ -72025,6 +72141,31 @@
               "name": "Flotante_DanoEscudo_Sufijo",
               "type": "string",
               "value": ""
+            },
+            {
+              "name": "UI_DerrotadoPor",
+              "type": "string",
+              "value": "Derrotado por"
+            },
+            {
+              "name": "Btn_Numeros_0",
+              "type": "string",
+              "value": "Números flutuantes: NÃO"
+            },
+            {
+              "name": "Btn_Numeros_1",
+              "type": "string",
+              "value": "Números flutuantes: SIM"
+            },
+            {
+              "name": "Btn_Textos_0",
+              "type": "string",
+              "value": "Textos flutuantes: NÃO"
+            },
+            {
+              "name": "Btn_Textos_1",
+              "type": "string",
+              "value": "Textos flutuantes: SIM"
             }
           ]
         }
@@ -83077,6 +83218,86 @@
                       ]
                     },
                     {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "NumerosFlotantes"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_Numeros_1"
+                        },
+                        {
+                          "name": "Destino",
+                          "type": "string",
+                          "value": "NumerosFlotantes"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "TextosFlotantes"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_Textos_1"
+                        },
+                        {
+                          "name": "Destino",
+                          "type": "string",
+                          "value": "TextosFlotantes"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
                       "persistentUuid": "1a5c9d1a-29ee-4229-a04c-6b880407bbca",
                       "type": "structure",
                       "children": [
@@ -83141,7 +83362,7 @@
                       "name": "BaseY",
                       "persistentUuid": "3b61ae14-3fb4-4448-875e-a4a5b12f4448",
                       "type": "number",
-                      "value": 570
+                      "value": 470
                     },
                     {
                       "name": "Escala",
@@ -83153,7 +83374,7 @@
                       "name": "Separacion",
                       "persistentUuid": "77d9ea13-8b48-428b-bd17-22857b4f98fc",
                       "type": "number",
-                      "value": 130
+                      "value": 115
                     }
                   ]
                 }
@@ -177011,6 +177232,11 @@
                       "persistentUuid": "e4050927-d4d7-4144-95a0-484279da6e02",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Fuente",
+                      "type": "string",
+                      "value": ""
                     }
                   ]
                 },
@@ -179960,6 +180186,11 @@
                               "persistentUuid": "dfde0ecc-7975-4567-a5c2-908133633c15",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180015,6 +180246,11 @@
                               "persistentUuid": "c7704b33-bbcc-42e2-8933-3b2adffe3e73",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180070,6 +180306,11 @@
                               "persistentUuid": "7240f42d-88ac-4890-bb35-cc363ca4eff5",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180125,6 +180366,11 @@
                               "persistentUuid": "d9e138f2-2fac-46ab-bd16-b34b1a619fea",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180180,6 +180426,11 @@
                               "persistentUuid": "ce048f01-b065-4f23-a8f5-894459ff3d76",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180235,6 +180486,11 @@
                               "persistentUuid": "a82d68c2-3686-40a2-8c4b-660a63bdf6e6",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180290,6 +180546,11 @@
                               "persistentUuid": "03f79feb-870d-47b7-ac67-a6a61d7ca52e",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180345,6 +180606,11 @@
                               "persistentUuid": "34651d57-47b3-42b0-9683-3254385fecbe",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180400,6 +180666,11 @@
                               "persistentUuid": "cb7a6fe1-ee46-4d3c-8907-4393cac5b214",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180455,6 +180726,11 @@
                               "persistentUuid": "5c573a7a-52d1-4e07-b14d-ba9e830784d2",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180510,6 +180786,11 @@
                               "persistentUuid": "a0167a51-571a-4c76-a2f2-0193655265a1",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180565,6 +180846,11 @@
                               "persistentUuid": "137e766c-7e6b-4f92-91cf-a011a5efea50",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180620,6 +180906,11 @@
                               "persistentUuid": "e3e9b6e4-a8c6-48ba-ad3a-272cb2cc2879",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180675,6 +180966,11 @@
                               "persistentUuid": "7b334dac-a8c3-4c57-a309-aa273272e549",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180730,6 +181026,11 @@
                               "persistentUuid": "b97bcea0-7791-4216-a88a-d2ce492ea287",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180785,6 +181086,11 @@
                               "persistentUuid": "1b3c9512-5ccd-48c1-8a9d-8711db5a2d9f",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180840,6 +181146,11 @@
                               "persistentUuid": "67a4ea8a-2574-48cb-9c4d-9fa5908d239d",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180895,6 +181206,11 @@
                               "persistentUuid": "9f0d7f7e-117f-4765-85de-ff700b93dbe2",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -180950,6 +181266,11 @@
                               "persistentUuid": "0feda754-1327-4331-aad8-a53a9bbd8db2",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181005,6 +181326,11 @@
                               "persistentUuid": "ee95ad0d-7c47-47d8-9eae-4f4dc7dde215",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181060,6 +181386,11 @@
                               "persistentUuid": "cc77b5f6-9a74-49ea-8071-3e8f54a67feb",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181115,6 +181446,11 @@
                               "persistentUuid": "af057cc3-b849-44af-bdef-31438407d5c1",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181170,6 +181506,11 @@
                               "persistentUuid": "b5301a7c-1611-423e-8adb-c45602c7b462",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181225,6 +181566,11 @@
                               "persistentUuid": "7601dd33-8cc9-4636-9521-15bb110fae24",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181280,6 +181626,11 @@
                               "persistentUuid": "6a086370-c134-482c-88f4-11a7ae97b031",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181335,6 +181686,11 @@
                               "persistentUuid": "6cbb11d8-e200-451a-9cd2-b9d7be98f3a9",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181390,6 +181746,11 @@
                               "persistentUuid": "1931e806-3902-4e84-b815-6e6cd58fbdcf",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181445,6 +181806,11 @@
                               "persistentUuid": "7c582504-333a-4a51-8469-ee91b0625329",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181500,6 +181866,11 @@
                               "persistentUuid": "38c0a81d-8ac2-463b-a47b-671288673f15",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181555,6 +181926,11 @@
                               "persistentUuid": "787ac7f0-356e-4e31-a59c-619ee782d1cb",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181610,6 +181986,11 @@
                               "persistentUuid": "ef9c1821-26f3-40c4-a64a-67bcd64d7785",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         },
@@ -181665,6 +182046,11 @@
                               "persistentUuid": "5c3f0dda-75f4-4fc2-bf19-b28e99407613",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Fuente",
+                              "type": "string",
+                              "value": ""
                             }
                           ]
                         }
@@ -181956,8 +182342,19 @@
                   "children": [
                     {
                       "name": "Golpe",
-                      "type": "number",
-                      "value": 0
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Pendiente",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Fuente",
+                          "type": "string",
+                          "value": ""
+                        }
+                      ]
                     },
                     {
                       "name": "IdxNivel",
@@ -183885,6 +184282,11 @@
                       "name": "Estado",
                       "type": "string",
                       "value": "Normal"
+                    },
+                    {
+                      "name": "Mods",
+                      "type": "structure",
+                      "children": []
                     }
                   ]
                 }
@@ -184513,6 +184915,11 @@
                           "persistentUuid": "dcd44055-bf9c-4ed7-a24a-2c66aabfb968",
                           "type": "number",
                           "value": 0
+                        },
+                        {
+                          "name": "Fuente",
+                          "type": "string",
+                          "value": ""
                         }
                       ]
                     },
@@ -184798,6 +185205,11 @@
                       "persistentUuid": "a74e4415-28ad-476f-9e2d-bd648cef5ad5",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Fuente",
+                      "type": "string",
+                      "value": ""
                     }
                   ]
                 },
@@ -185753,6 +186165,11 @@
                     {
                       "name": "Tipo",
                       "persistentUuid": "c1f6c8e6-0352-4a75-8be4-3ba833d84b67",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Cabecera",
                       "type": "string",
                       "value": ""
                     }
@@ -187607,6 +188024,76 @@
                       ]
                     },
                     {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "NumerosFlotantes"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_Numeros_1"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "TextosFlotantes"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_Textos_1"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
                       "persistentUuid": "d1bf46f8-4220-413f-8a62-e82eb738e177",
                       "type": "structure",
                       "children": [
@@ -187665,7 +188152,7 @@
                       "name": "BaseY",
                       "persistentUuid": "77d83666-4e99-4e0d-b890-dcbc18617372",
                       "type": "number",
-                      "value": 520
+                      "value": 420
                     },
                     {
                       "name": "Escala",
@@ -187677,7 +188164,7 @@
                       "name": "Separacion",
                       "persistentUuid": "68f8dcad-9e50-4976-9416-4d70fa5952ef",
                       "type": "number",
-                      "value": 130
+                      "value": 115
                     }
                   ]
                 },
@@ -196238,6 +196725,11 @@
                       "persistentUuid": "a07205c6-eb0c-4b73-9542-c70ee242c877",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "Fuente",
+                      "type": "string",
+                      "value": ""
                     }
                   ]
                 },
@@ -201163,6 +201655,11 @@
                     {
                       "name": "Tipo",
                       "persistentUuid": "4edf6406-38c4-511e-b08b-adbc00ebee94",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Fuente",
                       "type": "string",
                       "value": ""
                     }
@@ -279904,65 +280401,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Resistencia por estado del jugador: Temporal.Jugador.Defensa.Estado elige el multiplicador en ConfigGame.Combate.Jugador.Resistencia (Normal 1). Un estado nuevo = una entrada. La invulnerabilidad va aparte."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Movimiento.Estado",
-                        "!=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Movimiento.Estado",
-                        "!=",
-                        "2"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "VariableChildExists2"
-                      },
-                      "parameters": [
-                        "ConfigGame.Combate.Jugador.Resistencia",
-                        "Temporal.Jugador.Defensa.Estado"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "*",
-                        "ConfigGame.Combate.Jugador.Resistencia[Temporal.Jugador.Defensa.Estado]"
-                      ]
-                    }
-                  ]
+                  "comment": "Dano al jugador: las colisiones llaman a recibir() y aqui defender() aplica la reduccion y el escudo (Sistema_ReferenciasJs, defensas.Jugador). Reduccion = ConfigGame.Combate.Jugador.Resistencia[Temporal.Jugador.Defensa.Estado] (Normal 1) por cada Temporal.Jugador.Defensa.Mods.<fuente> (una mejora que reduzca dano = un multiplicador ahi). La invulnerabilidad va aparte."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -280035,232 +280474,27 @@
                       ]
                     }
                   ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido",
-                        "=",
-                        "min(Temporal.Combate.Danio.Pendiente, Temporal.Jugador.Pasivas.Adaptacion.Escudo)"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.Escudo",
-                        "-",
-                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Jugador.Pasivas.Adaptacion.UltimoGolpe",
-                        "=",
-                        "Temporal.Partida.Tiempo.Reloj"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "-",
-                        "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Resultados.Combate.DanoRecibido",
-                        "+",
-                        "min(Temporal.Combate.Danio.Pendiente, Jugador.Salud.Salud)"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Salud.Salud",
-                        "-",
-                        "Temporal.Combate.Danio.Pendiente"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Movimiento.Estado",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Flash::FlashEffect::Flash"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "FlashEffect",
-                        "Jugador.Salud.Inmunidad + Jugador.StatsFinales.Revive.InmunidadExtra",
-                        "\"DañoFeel\"",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Feedback.Shake.Pendientes.DanoJugador",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Feedback.Hitstop.Pendientes.DanoJugador",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Partida.Marcas.Inmunidad",
-                        "=",
-                        "Temporal.Partida.Tiempo.Reloj"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "Jugador",
-                        "Visual.Dano.Timer",
-                        "=",
-                        "ConfigGame.Combate.Jugador.Animacion.DanoDuracion"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "PlaySound"
-                      },
-                      "parameters": [
-                        "",
-                        "sfx_dano_jugador.ogg",
-                        "no",
-                        "Perfil.Audio.SFX * 0.8",
-                        "1 + 0.4 * Temporal.Jugador.Pasivas.Adaptacion.Absorbido / max(1, Temporal.Jugador.Pasivas.Adaptacion.Absorbido + Temporal.Combate.Danio.Pendiente)"
-                      ]
-                    }
-                  ],
+                  "actions": [],
                   "events": [
                     {
-                      "type": "BuiltinCommonInstructions::Comment",
-                      "color": {
-                        "b": 230,
-                        "g": 110,
-                        "r": 30,
-                        "textB": 255,
-                        "textG": 255,
-                        "textR": 255
-                      },
-                      "comment": "Venganza Ignea nv1 (Tipo 4): al recibir dano encola explosion centrada en el jugador. Una vez por impacto (Pendiente se consume en este mismo evento); Enfriamiento config. como seguro extra. nv2/nv3: ver Jugador_Disparos 7.2 y Control 8."
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "gdjs.projectFireRefs.defender(runtimeScene, \"Jugador\");",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "Jugador",
-                            "MejorasRun.Bonos.RepresaliaNivel",
-                            ">",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
-                          },
-                          "parameters": [
-                            "Temporal.Partida.Tiempo.Reloj - Jugador.Habilidades.Represalia.Ultima",
-                            ">=",
-                            "Jugador.Habilidades.Represalia.Enfriamiento"
-                          ]
-                        }
-                      ],
+                      "conditions": [],
                       "actions": [
                         {
                           "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.X",
-                            "=",
-                            "Jugador.PointX(\"Center\")"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Y",
-                            "=",
-                            "Jugador.PointY(\"Center\")"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Radio",
-                            "=",
-                            "Jugador.Habilidades.Represalia.Radio"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Dano",
-                            "=",
-                            "Jugador.Habilidades.Represalia.Dano + Jugador.Habilidades.Represalia.DanoPorNivel * (Jugador.MejorasRun.Bonos.RepresaliaNivel - 1)"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Tipo",
-                            "=",
-                            "4"
+                            "Temporal.Partida.Resultados.Combate.DanoRecibido",
+                            "+",
+                            "min(Temporal.Combate.Danio.Pendiente, Jugador.Salud.Salud)"
                           ]
                         },
                         {
@@ -280269,239 +280503,445 @@
                           },
                           "parameters": [
                             "Jugador",
-                            "Habilidades.Represalia.Ultima",
+                            "Salud.Salud",
+                            "-",
+                            "Temporal.Combate.Danio.Pendiente"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Jugador",
+                            "Movimiento.Estado",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "Flash::FlashEffect::Flash"
+                          },
+                          "parameters": [
+                            "Jugador",
+                            "FlashEffect",
+                            "Jugador.Salud.Inmunidad + Jugador.StatsFinales.Revive.InmunidadExtra",
+                            "\"DañoFeel\"",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Feedback.Shake.Pendientes.DanoJugador",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Feedback.Hitstop.Pendientes.DanoJugador",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Marcas.Inmunidad",
                             "=",
                             "Temporal.Partida.Tiempo.Reloj"
                           ]
                         },
                         {
                           "type": {
-                            "value": "SetStringVariable"
+                            "value": "SetNumberObjectVariable"
                           },
                           "parameters": [
-                            "Temporal.Combate.Explosiones.Solicitud.Habilidad",
+                            "Jugador",
+                            "Visual.Dano.Timer",
                             "=",
-                            "\"Represalia\""
+                            "ConfigGame.Combate.Jugador.Animacion.DanoDuracion"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_dano_jugador.ogg",
+                            "no",
+                            "Perfil.Audio.SFX * 0.8",
+                            "1 + 0.4 * Temporal.Jugador.Pasivas.Adaptacion.Absorbido / max(1, Temporal.Jugador.Pasivas.Adaptacion.Absorbido + Temporal.Combate.Danio.Pendiente)"
                           ]
                         }
                       ],
                       "events": [
                         {
-                          "type": "BuiltinCommonInstructions::Link",
-                          "include": {
-                            "includeConfig": 0
-                          },
-                          "target": "Combate_EncolarExplosion"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "NumberVariable"
-                          },
-                          "parameters": [
-                            "Perfil.Opciones.Vibracion",
-                            "=",
-                            "1"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "DeviceVibration::StartVibration"
-                          },
-                          "parameters": [
-                            "ConfigGame.UI.Vibracion.DanoJugador"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Comment",
-                      "color": {
-                        "b": 109,
-                        "g": 230,
-                        "r": 255,
-                        "textB": 0,
-                        "textG": 0,
-                        "textR": 0
-                      },
-                      "comment": "Numeros flotantes del dano recibido: rojo lo que baja la vida, azul lo que para el escudo."
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Danio.Pendiente",
-                            ">=",
-                            "0.5"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Danio.Pendiente",
+                                ">",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Resultados.Combate.Fuente",
+                                "=",
+                                "Temporal.Combate.Danio.Fuente"
+                              ]
+                            }
                           ]
                         },
                         {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 230,
+                            "g": 110,
+                            "r": 30,
+                            "textB": 255,
+                            "textG": 255,
+                            "textR": 255
                           },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.N",
-                            "<",
-                            "ConfigGame.UI.NumerosFlotantes.MaxCola"
-                          ]
-                        }
-                      ],
-                      "actions": [
+                          "comment": "Venganza Ignea nv1 (Tipo 4): al recibir dano encola explosion centrada en el jugador. Una vez por impacto (Pendiente se consume en este mismo evento); Enfriamiento config. como seguro extra. nv2/nv3: ver Jugador_Disparos 7.2 y Control 8."
+                        },
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
-                            "=",
-                            "Jugador.PointX(\"Center\")"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Jugador",
+                                "MejorasRun.Bonos.RepresaliaNivel",
+                                ">",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj - Jugador.Habilidades.Represalia.Ultima",
+                                ">=",
+                                "Jugador.Habilidades.Represalia.Enfriamiento"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.X",
+                                "=",
+                                "Jugador.PointX(\"Center\")"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Y",
+                                "=",
+                                "Jugador.PointY(\"Center\")"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Radio",
+                                "=",
+                                "Jugador.Habilidades.Represalia.Radio"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Dano",
+                                "=",
+                                "Jugador.Habilidades.Represalia.Dano + Jugador.Habilidades.Represalia.DanoPorNivel * (Jugador.MejorasRun.Bonos.RepresaliaNivel - 1)"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Tipo",
+                                "=",
+                                "4"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberObjectVariable"
+                              },
+                              "parameters": [
+                                "Jugador",
+                                "Habilidades.Represalia.Ultima",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Explosiones.Solicitud.Habilidad",
+                                "=",
+                                "\"Represalia\""
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Link",
+                              "include": {
+                                "includeConfig": 0
+                              },
+                              "target": "Combate_EncolarExplosion"
+                            }
                           ]
                         },
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
-                            "=",
-                            "Jugador.PointY(\"Center\") - Jugador.Height() / 2"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Opciones.Vibracion",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "DeviceVibration::StartVibration"
+                              },
+                              "parameters": [
+                                "ConfigGame.UI.Vibracion.DanoJugador"
+                              ]
+                            }
                           ]
                         },
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
+                          "type": "BuiltinCommonInstructions::Comment",
+                          "color": {
+                            "b": 109,
+                            "g": 230,
+                            "r": 255,
+                            "textB": 0,
+                            "textG": 0,
+                            "textR": 0
                           },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
-                            "=",
-                            "Temporal.Combate.Danio.Pendiente"
+                          "comment": "Numeros flotantes del dano recibido: rojo lo que baja la vida, azul lo que para el escudo."
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Danio.Pendiente",
+                                ">=",
+                                "0.5"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "<",
+                                "ConfigGame.UI.NumerosFlotantes.MaxCola"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
+                                "=",
+                                "Jugador.PointX(\"Center\")"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
+                                "=",
+                                "Jugador.PointY(\"Center\") - Jugador.Height() / 2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
+                                "=",
+                                "Temporal.Combate.Danio.Pendiente"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
+                                "=",
+                                "\"DanoRecibido\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "+",
+                                "1"
+                              ]
+                            }
                           ]
                         },
                         {
-                          "type": {
-                            "value": "SetStringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
-                            "=",
-                            "\"DanoRecibido\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.N",
-                            "+",
-                            "1"
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
-                          },
-                          "parameters": [
-                            "Temporal.Jugador.Pasivas.Adaptacion.Absorbido",
-                            ">=",
-                            "0.5"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::CompareNumbers"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.N",
-                            "<",
-                            "ConfigGame.UI.NumerosFlotantes.MaxCola"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
-                            "=",
-                            "Jugador.PointX(\"Center\")"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
-                            "=",
-                            "Jugador.PointY(\"Center\") - Jugador.Height() / 2"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
-                            "=",
-                            "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetStringVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
-                            "=",
-                            "\"DanoEscudo\""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
-                            "=",
-                            "0"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Feedback.NumerosFlotantes.N",
-                            "+",
-                            "1"
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Pasivas.Adaptacion.Absorbido",
+                                ">=",
+                                "0.5"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "<",
+                                "ConfigGame.UI.NumerosFlotantes.MaxCola"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].X",
+                                "=",
+                                "Jugador.PointX(\"Center\")"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Y",
+                                "=",
+                                "Jugador.PointY(\"Center\") - Jugador.Height() / 2"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
+                                "=",
+                                "Temporal.Jugador.Pasivas.Adaptacion.Absorbido"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Tipo",
+                                "=",
+                                "\"DanoEscudo\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Id",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Feedback.NumerosFlotantes.N",
+                                "+",
+                                "1"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -280570,6 +281010,16 @@
                         "Temporal.Combate.Danio.Pendiente",
                         "=",
                         "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Danio.Fuente",
+                        "=",
+                        "\"\""
                       ]
                     }
                   ]
@@ -280683,16 +281133,14 @@
                       ]
                     }
                   ],
-                  "actions": [
+                  "actions": [],
+                  "events": [
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "=",
-                        "max(Temporal.Combate.Danio.Pendiente, Grp_Enemigos.Stats.Combate.Dano)"
-                      ]
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Jugador\", \"Enemigo\", objects);",
+                      "parameterObjects": "Grp_Enemigos",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 },
@@ -280790,16 +281238,14 @@
                       ]
                     }
                   ],
-                  "actions": [
+                  "actions": [],
+                  "events": [
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "=",
-                        "max(Temporal.Combate.Danio.Pendiente, PiezaBoss.Pieza.Combate.Ataque.Contacto)"
-                      ]
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Jugador\", \"Pieza\", objects);",
+                      "parameterObjects": "PiezaBoss",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 }
@@ -280905,16 +281351,14 @@
                       ]
                     }
                   ],
-                  "actions": [
+                  "actions": [],
+                  "events": [
                     {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "Temporal.Combate.Danio.Pendiente",
-                        "=",
-                        "max(Temporal.Combate.Danio.Pendiente, Grp_Bosses.Stats.Danos.Combate.Dano)"
-                      ]
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Jugador\", \"Jefe\", objects);",
+                      "parameterObjects": "Grp_Bosses",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 }
@@ -304304,6 +304748,104 @@
                   ]
                 },
                 {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Cabecera del rendimiento: en la derrota, quien quito la ultima vida (Resultados.Combate.Fuente = objeto del enemigo o del jefe; su nombre sale de Bestiario_<Objeto>_Nombre o Boss_<Objeto>_Nombre)."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.FinSecuencia.Cabecera",
+                        "=",
+                        "Textos.Activo.UI_RendimientoTotal + \":\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.FinSecuencia.Tipo",
+                        "=",
+                        "\"Derrota\""
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Textos.Activo",
+                            "\"Bestiario_\" + Temporal.Partida.Resultados.Combate.Fuente + \"_Nombre\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.FinSecuencia.Cabecera",
+                            "=",
+                            "Textos.Activo.UI_DerrotadoPor + \": \" + Textos.Activo[\"Bestiario_\" + Temporal.Partida.Resultados.Combate.Fuente + \"_Nombre\"]"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "Textos.Activo",
+                            "\"Boss_\" + Temporal.Partida.Resultados.Combate.Fuente + \"_Nombre\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.FinSecuencia.Cabecera",
+                            "=",
+                            "Textos.Activo.UI_DerrotadoPor + \": \" + Textos.Activo[\"Boss_\" + Temporal.Partida.Resultados.Combate.Fuente + \"_Nombre\"]"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [
@@ -304315,7 +304857,7 @@
                         "TextoRendimiento",
                         "Text",
                         "=",
-                        "Textos.Activo.UI_RendimientoTotal + \":\" + NewLine() + Textos.Activo.UI_NivelAlcanzado + \": \" + ToString(Temporal.Jugador.Mejoras.NivelActual) + NewLine() + Textos.Activo.UI_EliteDerrotados + \": \" + ToString(Temporal.Partida.Resultados.Combate.EliteDerrotados) + NewLine() + Textos.Activo.UI_JefesDerrotados + \": \" + ToString(Temporal.Partida.Resultados.Combate.JefesDerrotados) + NewLine() + Textos.Activo.UI_HabilidadUsada + \": \" + VariableString(Temporal.Partida.Resultados.Progresion.HabilidadUsada)"
+                        "Temporal.UI.FinSecuencia.Cabecera + NewLine() + Textos.Activo.UI_NivelAlcanzado + \": \" + ToString(Temporal.Jugador.Mejoras.NivelActual) + NewLine() + Textos.Activo.UI_EliteDerrotados + \": \" + ToString(Temporal.Partida.Resultados.Combate.EliteDerrotados) + NewLine() + Textos.Activo.UI_JefesDerrotados + \": \" + ToString(Temporal.Partida.Resultados.Combate.JefesDerrotados) + NewLine() + Textos.Activo.UI_HabilidadUsada + \": \" + VariableString(Temporal.Partida.Resultados.Progresion.HabilidadUsada)"
                       ]
                     }
                   ]
@@ -324961,6 +325503,16 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                    "=",
+                                    "Grp_Bosses.ObjectName()"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "SetNumberVariable"
                                   },
                                   "parameters": [
@@ -330356,6 +330908,16 @@
                                         },
                                         {
                                           "type": {
+                                            "value": "SetStringVariable"
+                                          },
+                                          "parameters": [
+                                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                            "=",
+                                            "Grp_ProyectilesEnemigos.Extra.Control.Fuente"
+                                          ]
+                                        },
+                                        {
+                                          "type": {
                                             "value": "SetNumberVariable"
                                           },
                                           "parameters": [
@@ -330867,6 +331429,16 @@
                                 "=",
                                 "Grp_ProyectilesEnemigos.Extra.Combate.DanoBase"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                "=",
+                                "Grp_ProyectilesEnemigos.Extra.Control.Fuente"
+                              ]
                             }
                           ],
                           "events": [
@@ -331112,21 +331684,11 @@
                       "actions": [],
                       "events": [
                         {
-                          "type": "BuiltinCommonInstructions::ForEach",
-                          "object": "Grp_ProyectilesEnemigos",
-                          "conditions": [],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "SetNumberVariable"
-                              },
-                              "parameters": [
-                                "Temporal.Combate.Danio.Pendiente",
-                                "=",
-                                "max(Temporal.Combate.Danio.Pendiente, Grp_ProyectilesEnemigos.Stats.Dano)"
-                              ]
-                            }
-                          ]
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Jugador\", \"Proyectil\", objects);",
+                          "parameterObjects": "Grp_ProyectilesEnemigos",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
                         },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
@@ -331933,6 +332495,17 @@
                             },
                             {
                               "type": {
+                                "value": "SetStringObjectVariable"
+                              },
+                              "parameters": [
+                                "Grp_ProyectilesEnemigos",
+                                "Extra.Control.Fuente",
+                                "=",
+                                "Temporal.Combate.Proyectiles.Cola[q].Fuente"
+                              ]
+                            },
+                            {
+                              "type": {
                                 "value": "SetNumberObjectVariable"
                               },
                               "parameters": [
@@ -332060,6 +332633,16 @@
                               },
                               "parameters": [
                                 "Temporal.Combate.Proyectiles.Cola[q].Tipo",
+                                "=",
+                                "\"\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Proyectiles.Cola[q].Fuente",
                                 "=",
                                 "\"\""
                               ]
@@ -352567,12 +353150,205 @@
                     "textG": 0,
                     "textR": 0
                   },
+                  "comment": "Opciones del jugador: p = lo que se muestra (0 numero, 1 palabra, 2 los dos, segun Tipos[t].Palabra). Con una opcion apagada queda solo la otra mitad; f = 2 = nada que mostrar."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "p",
+                        "=",
+                        "ConfigGame.UI.NumerosFlotantes.Tipos[t].Palabra"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "p",
+                        "=",
+                        "2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Opciones.NumerosFlotantes",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "p",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "p",
+                        "=",
+                        "2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Perfil.Opciones.TextosFlotantes",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "p",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Or"
+                      },
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::And"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "p",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Opciones.NumerosFlotantes",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::And"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "p",
+                                "=",
+                                "1"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Perfil.Opciones.TextosFlotantes",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "f",
+                        "=",
+                        "2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
                   "comment": "Fusion: si el mismo emisor (Id) y Tipo ya tiene un texto vivo y abierto, se suma a el en vez de crear otro (Tipos[t].Fusionar = 1; tope FusionMax)."
                 },
                 {
                   "folded": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "f",
+                        "=",
+                        "0"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "BuiltinCommonInstructions::CompareNumbers"
@@ -352785,7 +353561,7 @@
                             "value": "BuiltinCommonInstructions::CompareNumbers"
                           },
                           "parameters": [
-                            "ConfigGame.UI.NumerosFlotantes.Tipos[t].Palabra",
+                            "p",
                             "=",
                             "1"
                           ]
@@ -352813,7 +353589,7 @@
                             "value": "BuiltinCommonInstructions::CompareNumbers"
                           },
                           "parameters": [
-                            "ConfigGame.UI.NumerosFlotantes.Tipos[t].Palabra",
+                            "p",
                             "=",
                             "2"
                           ]
@@ -353293,7 +354069,7 @@
                             "value": "BuiltinCommonInstructions::CompareNumbers"
                           },
                           "parameters": [
-                            "ConfigGame.UI.NumerosFlotantes.Tipos[t].Palabra",
+                            "p",
                             "=",
                             "1"
                           ]
@@ -353321,7 +354097,7 @@
                             "value": "BuiltinCommonInstructions::CompareNumbers"
                           },
                           "parameters": [
-                            "ConfigGame.UI.NumerosFlotantes.Tipos[t].Palabra",
+                            "p",
                             "=",
                             "2"
                           ]
@@ -353412,6 +354188,11 @@
                 },
                 {
                   "name": "f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "p",
                   "type": "number",
                   "value": 0
                 }
@@ -365522,7 +366303,7 @@
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::JsCode",
-                  "inlineCode": "// REGISTRO CENTRAL DE RUTAS Y HELPERS PARA JsCode (ProjectFire)\n// Los JsCode no se actualizan al renombrar variables desde GDevelop. Por eso TODA ruta/nombre de variable\n// usado como texto dentro de un JsCode vive SOLO aqui. Si renombras una variable en GDevelop, cambia\n// unicamente la cadena correspondiente en este bloque.\n// Tambien aloja la logica compartida (copiar drops, purgar mejoras de pools): los JsCode de los sistemas solo la invocan.\n// Se publica en gdjs.projectFireRefs (global del runtime) al iniciar la escena Game.\n// Debe ejecutarse antes que los JsCode que lo consumen: este evento esta enlazado el primero en \"7) Eventos Externos\".\ngdjs.projectFireRefs = (function () {\n  // Rutas COMPLETAS desde la raiz de runtimeScene.getVariables() (variables de escena).\n  const escena = {\n    // Temporal.Generador.Enemigo (Combate_Generador: limite por tipo)\n    GenEnemigoNombreElegido: [\"Temporal\", \"Generador\", \"Enemigo\", \"NombreElegido\"],\n    GenEnemigoConteoElegido: [\"Temporal\", \"Generador\", \"Enemigo\", \"ConteoElegido\"],\n    GenEnemigoCabe: [\"Temporal\", \"Generador\", \"Enemigo\", \"Cabe\"],\n    GenPresupuesto: [\"Temporal\", \"Generador\", \"Opcionales\", \"Presupuesto\"],\n    // Temporal.Generador.Patron / Pools (Combate_Generador: limite por tipo en patrones)\n    GenPatronElegido: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"Elegido\"],\n    GenPatronFamilia: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"Familia\"],\n    GenPatronLimitesOk: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"LimitesOk\"],\n    GenPoolEnemigos: [\"Temporal\", \"Generador\", \"Pools\", \"PoolEnemigosActual\"],\n    GenPoolEnemigosLimite: [\"Temporal\", \"Generador\", \"Pools\", \"PoolEnemigosActualLimite\"],\n    // ConfigGame.Generador.Patrones.DB[<familia>][<patron>].Miembros[i].Enemigo\n    PatronesDB: [\"ConfigGame\", \"Generador\", \"Patrones\", \"DB\"],\n    // Temporal.Combate.Recompensas.Drop.TablaDropsCopia (Combate_Enemigos / Combate_Generador: bosses)\n    DropTablaCopia: [\"Temporal\", \"Combate\", \"Recompensas\", \"Drop\", \"TablaDropsCopia\"],\n    // ConfigGame.Combate.Enemigos (Combate_EnemigosInit): DB[<enemigo>] y DropsPerfiles[<perfil>]\n    EnemigosDB: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DB\"],\n    EnemigosDropsPerfiles: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DropsPerfiles\"],\n    // ConfigGame.Combate.Enemigos.DropsXP[<perfil>].Normal/.Elite: entradas de XP con TierMin/TierMax; tier = Temporal.Generador.Estado.TierActual\n    EnemigosDropsXP: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DropsXP\"],\n    GenTierActual: [\"Temporal\", \"Generador\", \"Estado\", \"TierActual\"],\n    // Golpes (Combate_DanoEnemigo / _DanoJefe / _DanoPieza)\n    Peticion: [\"Temporal\", \"Combate\", \"PeticionDano\"],\n    EstadosDB: [\"ConfigGame\", \"Combate\", \"Estados\", \"DB\"],\n    Carga: [\"ConfigGame\", \"Combate\", \"Carga\"],\n    CargaPendiente: [\"Temporal\", \"Jugador\", \"Carga\", \"Pendiente\"],\n    MultDano: [\"Temporal\", \"Red\", \"Mult\", \"Dano\"],\n    Flotantes: [\"Temporal\", \"Combate\", \"Feedback\", \"NumerosFlotantes\"],\n    FlotantesTipos: [\"ConfigGame\", \"UI\", \"NumerosFlotantes\", \"Tipos\"],\n    FlotantesMaxCola: [\"ConfigGame\", \"UI\", \"NumerosFlotantes\", \"MaxCola\"],\n    // Temporal.UI.Tarjetas (Jugador_HabilidadesMejoras: purga de pools)\n    TarjetasRaiz: [\"Temporal\", \"UI\", \"Tarjetas\"],\n    TarjetasSlots: [\"Temporal\", \"UI\", \"Tarjetas\", \"Slots\"],\n    TarjetasPools: [\"Temporal\", \"UI\", \"Tarjetas\", \"Pools\"],\n    TarjetasValorAPurgar: [\"Temporal\", \"UI\", \"Tarjetas\", \"Slots\", \"ValorAPurgar\"],\n    // Temporal.Partida.Flujo.PausaAuto (Sistema_EstadosGame: pausa automatica al minimizar)\n    FlujoPausaAuto: [\"Temporal\", \"Partida\", \"Flujo\", \"PausaAuto\"]\n  };\n\n  // Rutas COMPLETAS desde la raiz de instancia.getVariables() (variables de objeto de Grp_Enemigos / Grp_Bosses).\n  const objeto = {\n    DropsNormal: [\"Recompensas\", \"TablaDrops\"],\n    DropsElite: [\"Recompensas\", \"TablaDropsElite\"],\n    // Perfil de luz de los objetos de Grp_ConLuz (Efectos_Luces): Radio, Color, Parpadea, ParpadeoVelocidad, ParpadeoAmplitud, FaseAleatoria\n    Luz: [\"Luz\"]\n  };\n\n  // Donde guarda cada clase de objetivo lo que necesita un golpe (rutas en el objeto). Clase nueva = una entrada + un evento externo\n  // de una linea como Combate_DanoEnemigo. Detalle: carpeta de los desgloses y de Golpe*; Bloquea: si alguna vale distinto de 0 no hay carga.\n  const dianas = {\n    Enemigo: { Vida: \"Stats.Salud.VidaBase\", Dano: \"Stats.Salud.Dano.Pendiente\", Detalle: \"Stats.Salud\", Estados: \"Stats.Estados\",\n      Muriendo: \"Stats.IA.Muriendo\", Bloquea: [\"Stats.Salud.Intangible\"], Debil: \"Stats.Estados.Debil.Mult\",\n      Estado: \"Comportamientos.Estado\", Marca: \"Stats.Estados.Marcado\" },\n    Jefe: { Vida: \"Stats.Salud.VidaBase\", Dano: \"Stats.Salud.Dano.Pendiente\", Detalle: \"Stats.Salud\", Estados: \"Stats.Estados\",\n      Muriendo: \"Stats.IA.Flags.Muriendo\", Bloquea: [\"Stats.Salud.Intangible\"], EsJefe: true, Marca: \"Stats.Estados.Marcado\" },\n    Pieza: { Vida: \"Pieza.Combate.Vida\", Dano: \"Pieza.Combate.Dano.Pendiente\", Detalle: \"Pieza.Combate\", Estados: \"Pieza.Estados\",\n      VidaMax: \"Pieza.Combate.VidaMax\", SinDesglose: true, EsJefe: true, Marca: \"Pieza.Estados.Marcado\" }\n  };\n  // Combate_EnemigosInit: carpeta de Enemigos.DB[<enemigo>].Stats -> carpeta del enemigo. Una carpeta que falta se omite.\n  const statsEnemigo = {\n    Salud: \"Stats.Salud\", Combate: \"Stats.Combate\", Movimiento: \"Stats.Movimiento\", Disparo: \"Stats.Disparo\", ComportamientoEspecial: \"Stats.ComportamientoEspecial\",\n    Aviso: \"Stats.ComportamientoEspecial.Aviso\", Entrada: \"Stats.ComportamientoEspecial.Entrada\", Patrulla: \"Stats.ComportamientoEspecial.Patrulla\"\n  };\n\n  // Nombres de campos que se acceden de forma dinamica (hijos de una entrada elegida en tiempo de ejecucion).\n  const campos = {\n    EnemigoAmenaza: \"Amenaza\",\n    PatronMiembros: \"Miembros\",\n    MiembroEnemigo: \"Enemigo\",\n    EnemigoDropsPerfil: \"DropsPerfil\",\n    PerfilDropsNormal: \"Normal\",\n    PerfilDropsElite: \"Elite\"\n  };\n\n  // Pools de tarjetas a purgar, en orden: [nombre del pool, nombre de su contador] (hijos de escena.TarjetasPools).\n  const tarjetasPoolsAPurgar = [\n    [\"PoolHabilidad\", \"PoolHabilidadSize\"],\n    [\"PoolPasiva\", \"PoolPasivaSize\"],\n    [\"PoolInstantaneo\", \"PoolInstantaneoSize\"],\n    [\"PoolOverflow\", \"PoolOverflowSize\"]\n  ];\n\n  // Devuelve la variable en \"ruta\" (misma secuencia get()/getChild() que se escribia a mano).\n  function resolver(contenedor, ruta) {\n    let v = contenedor.get(ruta[0]);\n    for (let i = 1; i < ruta.length; i++) v = v.getChild(ruta[i]);\n    return v;\n  }\n\n  // true si TODA la ruta existe (sin crear hijos): has() en la raiz y hasChild() en cada nivel.\n  function existe(contenedor, ruta) {\n    if (!contenedor.has(ruta[0])) return false;\n    let v = contenedor.get(ruta[0]);\n    for (let i = 1; i < ruta.length; i++) {\n      if (!v.hasChild(ruta[i])) return false;\n      v = v.getChild(ruta[i]);\n    }\n    return true;\n  }\n\n\n  // ================= HELPERS COMPARTIDOS =================\n\n  // Vacia \"dst\" y le copia (copia profunda) cada elemento de \"src\". Devuelve false si falta src o dst.\n  function copiarArray(src, dst) {\n    if (src === null || dst === null) return false;\n    // Vaciar desde el final evita reubicar los elementos restantes.\n    for (let i = dst.getChildrenCount() - 1; i >= 0; i--) {\n      dst.removeAtIndex(i);\n    }\n    const count = src.getChildrenCount();\n    for (let i = 0; i < count; i++) {\n      dst.pushVariableCopy(src.getChildAt(i));\n    }\n    return true;\n  }\n\n  // Drops de una instancia (Grp_Enemigos / Grp_Bosses): objeto.DropsNormal -> escena.DropTablaCopia.\n  function dropsAEscena(runtimeScene, instancia) {\n    const vars = instancia.getVariables();\n    const sceneVars = runtimeScene.getVariables();\n    if (!existe(vars, objeto.DropsNormal) || !existe(sceneVars, escena.DropTablaCopia)) return false;\n    return copiarArray(\n      resolver(vars, objeto.DropsNormal),\n      resolver(sceneVars, escena.DropTablaCopia)\n    );\n  }\n\n  // Elite: objeto.DropsElite -> objeto.DropsNormal de la MISMA instancia (el boton normal pasa a ser el de elite).\n  function dropsEliteANormal(instancia) {\n    const vars = instancia.getVariables();\n    if (!existe(vars, objeto.DropsElite) || !existe(vars, objeto.DropsNormal)) return false;\n    return copiarArray(resolver(vars, objeto.DropsElite), resolver(vars, objeto.DropsNormal));\n  }\n\n  // Reglas de composicion (Combate_Generador): Enemigos.DB[<tipo>].Amenaza = puntos de artilleria o control de zona; la suma de los vivos\n  // mas los nuevos ({tipo: cantidad}) no pasa de Tiers[i].Presupuesto (0 o ausente = sin limite). Un tipo sin Amenaza cabe siempre.\n  function amenazaCabe(runtimeScene, nuevos) {\n    const sceneVars = runtimeScene.getVariables(), tope = resolver(sceneVars, escena.GenPresupuesto).getAsNumber();\n    if (tope <= 0) return true;\n    const db = resolver(sceneVars, escena.EnemigosDB).getAllChildren();\n    let nueva = 0, viva = 0;\n    for (const tipo in db) {\n      if (!db[tipo].hasChild(campos.EnemigoAmenaza)) continue;\n      const puntos = db[tipo].getChild(campos.EnemigoAmenaza).getAsNumber();\n      nueva += puntos * (nuevos[tipo] || 0);\n      viva += puntos * runtimeScene.getObjects(tipo).length;\n    }\n    return nueva === 0 || viva + nueva <= tope;\n  }\n\n  // Copia Enemigos.DB[<objeto>] a los enemigos nuevos (DBAplicada = 0): IA, estadisticas y drops de su perfil. Si no esta en la DB no toca nada.\n  function enemigosIniciar(runtimeScene, instancias) {\n    const sceneVars = runtimeScene.getVariables(), db = resolver(sceneVars, escena.EnemigosDB);\n    for (const instancia of instancias) {\n      const vars = instancia.getVariables(), v = (ruta) => resolver(vars, ruta.split(\".\"));\n      if (v(\"Comportamientos.DBAplicada\").getAsNumber() !== 0 || !db.hasChild(instancia.getName())) continue;\n      const entrada = db.getChild(instancia.getName()), stats = entrada.getChild(\"Stats\");\n      dropsPreparar(sceneVars, vars, entrada);\n      v(\"Comportamientos.TipoIA\").setString(entrada.getChild(\"TipoIA\").getAsString());\n      v(\"Comportamientos.Estado\").setString(entrada.getChild(\"EstadoInicial\").getAsString());\n      v(\"Stats.Disparo.TipoProyectil\").setString(entrada.getChild(\"TipoProyectil\").getAsString());\n      v(\"Comportamientos.DBAplicada\").setNumber(1);\n      for (const grupo in statsEnemigo) {\n        if (!stats.hasChild(grupo)) continue;\n        const origen = stats.getChild(grupo).getAllChildren(), destino = v(statsEnemigo[grupo]);\n        for (const clave in origen) {\n          // La velocidad que ya trae el enemigo (patrones, elites) manda sobre la de la DB.\n          if (grupo === \"Movimiento\" && clave === \"VelocidadBase\" && destino.getChild(clave).getAsNumber() !== 0) continue;\n          destino.getChild(clave).setNumber(origen[clave].getAsNumber());\n        }\n      }\n    }\n  }\n\n  // Resistencia por estado: Enemigos.DB.<Objeto>.Resistencia.<Comportamientos.Estado> multiplica el dano recibido (menos de 1 protege, mas de 1\n  // debilita, lo que falta vale 1). La Marca de Caceria guarda en el objetivo su dano adicional (0.25 = +25 %).\n  function multRecibido(d, db, o, vars) {\n    const v = (ruta) => resolver(vars, ruta.split(\".\"));\n    let m = 1 + v(d.Marca).getAsNumber();\n    if (d.Estado && db.hasChild(o.getName()) && db.getChild(o.getName()).hasChild(\"Resistencia\")) {\n      const r = db.getChild(o.getName()).getChild(\"Resistencia\"), k = v(d.Estado).getAsString();\n      if (r.hasChild(k)) m *= r.getChild(k).getAsNumber();\n    }\n    return m;\n  }\n\n  // Objetivo inmune (Intangible 1): el golpe se detecta pero no hace dano; sale el texto \"Invulnerable\", uno por objetivo (se fusiona).\n  // Sin texto con Intangible 2 (fuera de juego) ni si el jefe esta cubierto por sus piezas (mandan las piezas).\n  function avisarInmune(sceneVars, o, vars) {\n    const n = (ruta) => resolver(vars, ruta.split(\".\")).getAsNumber();\n    if (n(\"Stats.Salud.Intangible\") !== 1) return;\n    if (vars.get(\"Stats\").getChild(\"Salud\").hasChild(\"IntangiblePorEscudo\") && n(\"Stats.Salud.IntangiblePorEscudo\") * (1 - n(\"Stats.IA.Flags.NucleoCerrado\")) !== 0) return;\n    const f = resolver(sceneVars, escena.Flotantes), cola = f.getChild(\"N\"), id = resolver(vars, [\"Visual\", \"IdFlotante\"]);\n    if (cola.getAsNumber() >= resolver(sceneVars, escena.FlotantesMaxCola).getAsNumber()) return;\n    if (id.getAsNumber() === 0) { f.getChild(\"IdSig\").add(1); id.setNumber(f.getChild(\"IdSig\").getAsNumber()); }\n    const t = f.getChild(\"Pool\").getChild(String(cola.getAsNumber()));\n    t.getChild(\"X\").setNumber(o.getCenterXInScene()); t.getChild(\"Y\").setNumber(o.getCenterYInScene());\n    t.getChild(\"Valor\").setNumber(0); t.getChild(\"Tipo\").setString(\"Invulnerable\"); t.getChild(\"Id\").setNumber(id.getAsNumber());\n    cola.add(1);\n  }\n\n  // Enemigo hecho de varios objetos (Comportamientos.Cabeza = objeto que tiene la vida, mismo Comportamientos.Cuerpo): el golpe va a la cabeza.\n  function cabezaDe(runtimeScene, o) {\n    const c = o.getVariables().get(\"Comportamientos\");\n    if (!c.hasChild(\"Cabeza\")) return o;\n    const id = c.getChild(\"Cuerpo\").getAsNumber();\n    return runtimeScene.getObjects(c.getChild(\"Cabeza\").getAsString()).find((x) => x.getVariables().get(\"Comportamientos\").getChild(\"Cuerpo\").getAsNumber() === id) || null;\n  }\n\n  // Cuerpo articulado: cada segmento (Comportamientos.Indice 1..n) va detras del anterior a la distancia Separacion de la cabeza. Si la cabeza\n  // muere o se va, sus segmentos se apagan solos (Invocado 2). Si la cabeza salta de sitio, el cuerpo entra detras de ella.\n  function cuerpoSeguir(runtimeScene, segmento) {\n    const cuerpos = new Map();\n    for (const o of runtimeScene.getObjects(segmento)) {\n      const c = o.getVariables().get(\"Comportamientos\"), id = c.getChild(\"Cuerpo\").getAsNumber();\n      if (c.getChild(\"Invocado\").getAsNumber() === 2) continue;\n      if (!cuerpos.has(id)) cuerpos.set(id, []);\n      cuerpos.get(id).push(o);\n    }\n    for (const lista of cuerpos.values()) {\n      const cabeza = cabezaDe(runtimeScene, lista[0]);\n      if (!cabeza || cabeza.getVariables().get(\"Stats\").getChild(\"IA\").getChild(\"Muriendo\").getAsNumber() === 1) {\n        for (const o of lista) {\n          o.getVariables().get(\"Comportamientos\").getChild(\"Invocado\").setNumber(2);\n          o.getVariables().get(\"Stats\").getChild(\"Salud\").getChild(\"Intangible\").setNumber(2);\n          o.getVariables().get(\"Stats\").getChild(\"Combate\").getChild(\"Dano\").setNumber(0);\n        }\n        continue;\n      }\n      const indice = (o) => o.getVariables().get(\"Comportamientos\").getChild(\"Indice\").getAsNumber();\n      const paso = cabeza.getVariables().get(\"Stats\").getChild(\"ComportamientoEspecial\").getChild(\"Separacion\").getAsNumber();\n      lista.sort((a, b) => indice(a) - indice(b));\n      const rumbo = (cabeza.getAngle() + 90) * Math.PI / 180, salto = Math.hypot(lista[0].getX() - cabeza.getX(), lista[0].getY() - cabeza.getY()) > paso * 4;\n      let ax = cabeza.getX(), ay = cabeza.getY(), nueva = lista[0].getX() === ax && lista[0].getY() === ay;\n      for (const o of lista) {\n        if (salto || nueva) o.setPosition(ax - Math.cos(rumbo) * paso, ay - Math.sin(rumbo) * paso);\n        const dx = ax - o.getX(), dy = ay - o.getY(), d = Math.hypot(dx, dy);\n        if (d > paso) o.setPosition(ax - dx / d * paso, ay - dy / d * paso);\n        if (d > 0.01) o.setAngle(Math.atan2(dy, dx) * 180 / Math.PI - 90);\n        ax = o.getX(); ay = o.getY();\n      }\n    }\n  }\n\n  // UNA peticion de dano (Temporal.Combate.PeticionDano) a los objetivos elegidos por el evento que enlaza. Al final vacia la peticion;\n  // UltimoTotal y UltimoCritico quedan para el llamador. El dano real lo aplican Combate_Dano y Bosses_Piezas.\n  function golpear(runtimeScene, clase, objetivos) {\n    const d = dianas[clase], sceneVars = runtimeScene.getVariables(), e = (ruta) => resolver(sceneVars, ruta);\n    const p = e(escena.Peticion), num = (k) => p.getChild(k).getAsNumber(), txt = (k) => p.getChild(k).getAsString();\n    const estados = e(escena.EstadosDB), flotantes = e(escena.FlotantesTipos), carga = e(escena.Carga), red = e(escena.MultDano).getAsNumber(), jugador = runtimeScene.getObjects(\"Jugador\")[0];\n    const tipo = txt(\"Tipo\"), estado = txt(\"Estado\"), critico = num(\"Critico\"), quema = num(\"Quema\"), habilidad = txt(\"Habilidad\");\n    const base = num(\"Cantidad\") * num(\"Mult\") * red, db = e(escena.EnemigosDB), hechos = new Set();\n    p.getChild(\"SigId\").add(1);\n    p.getChild(\"UltimoTotal\").setNumber(base);\n    p.getChild(\"UltimoCritico\").setNumber(critico);\n    const regla = !d.SinDesglose && estado !== \"\" && estados.hasChild(estado) ? estados.getChild(estado) : null, r = (k) => regla.getChild(k).getAsNumber();\n    const estadoDano = regla && num(\"EstadoDano\") <= 0 ? r(\"DanoBase\") * num(\"Mult\") : num(\"EstadoDano\");\n    // Carga de la habilidad por dano efectivo: min(total, vida restante) * PorHabilidad[Habilidad] * CargaPorDisparo / Dano.\n    let porDano = 0;\n    if (jugador && carga.getChild(\"PorHabilidad\").hasChild(habilidad)) {\n      const j = jugador.getVariables();\n      porDano = carga.getChild(\"PorHabilidad\").getChild(habilidad).getAsNumber() * resolver(j, [\"Barra\", \"CargaPorDisparo\"]).getAsNumber()\n        / Math.max(1, resolver(j, [\"StatsFinales\", \"Stats\", \"Dano\"]).getAsNumber()) * (d.EsJefe ? carga.getChild(\"MultBoss\").getAsNumber() : 1);\n    }\n    for (const tocado of objetivos) {\n      const o = d.Estado ? cabezaDe(runtimeScene, tocado) : tocado;\n      if (!o || hechos.has(o)) continue; // un golpe por peticion, aunque toque varios segmentos\n      hechos.add(o);\n      const vars = o.getVariables(), v = (ruta) => resolver(vars, ruta.split(\".\")), n = (ruta) => v(ruta).getAsNumber();\n      const vida = n(d.Vida), dano = v(d.Dano), previo = dano.getAsNumber(), vivo = !d.Muriendo || n(d.Muriendo) === 0;\n      if ((d.Bloquea || []).some((x) => n(x) !== 0)) { if (vivo && !estados.hasChild(tipo)) avisarInmune(sceneVars, o, vars); continue; }\n      const mult = multRecibido(d, db, o, vars), total = base * mult;\n      dano.add(total);\n      if (porDano > 0 && vivo && vida > 0 && (!d.VidaMax || n(d.VidaMax) > 0)) {\n        e(escena.CargaPendiente).add(porDano * Math.min(Math.max(vida - previo, 0), total));\n      }\n      if (!d.SinDesglose) {\n        if (tipo === \"Explosion\") v(d.Detalle + \".Dano.Explosion\").add(total);\n        if (critico === 1) v(d.Detalle + \".Dano.Critico\").add(total);\n        if (estados.hasChild(tipo)) { v(d.Detalle + \".Dano.Estado\").add(total); v(d.Detalle + \".Dano.EstadoTipo\").setString(tipo); }\n        // Habilidad con tipo propio en NumerosFlotantes.Tipos (Quiste de Magma): su dano sale en un numero aparte, por la misma via que los estados.\n        else if (tipo !== \"Explosion\" && critico !== 1 && flotantes.hasChild(habilidad)) { v(d.Detalle + \".Dano.Estado\").add(total); v(d.Detalle + \".Dano.EstadoTipo\").setString(habilidad); }\n      }\n      if (regla && vivo && vida > 0) {\n        const dot = v(d.Estados + \".DoT\").getChild(estado), c = (k) => dot.getChild(k);\n        if (c(\"T\").getAsNumber() <= 0) { c(\"Acum\").setNumber(0); c(\"Tick\").setNumber(r(\"Intervalo\")); }\n        c(\"Acum\").setNumber(Math.min(c(\"Acum\").getAsNumber() + 1, r(\"MaxAcum\")));\n        c(\"T\").setNumber(r(\"Duracion\"));\n        c(\"Dano\").setNumber(estadoDano);\n        c(\"Habilidad\").setString(habilidad);\n        if (r(\"DetonaEn\") > 0 && c(\"Acum\").getAsNumber() >= r(\"DetonaEn\")) {\n          const detona = estadoDano * r(\"DetonacionMult\") * red * mult;\n          dano.add(detona);\n          v(d.Detalle + \".Dano.Estado\").add(detona);\n          v(d.Detalle + \".Dano.EstadoTipo\").setString(estado);\n          c(\"Acum\").setNumber(0); c(\"T\").setNumber(0); c(\"Tick\").setNumber(0);\n        }\n      }\n      // Atribucion: la primera peticion que vuelve letal lo pendiente se queda la muerte.\n      const g = v(d.Detalle);\n      if (g.getChild(\"Golpe\").getChild(\"Id\").getAsNumber() === 0 && vida - dano.getAsNumber() * (1 + (d.Debil ? n(d.Debil) : 0)) <= 0) {\n        g.getChild(\"Golpe\").getChild(\"Id\").setNumber(num(\"SigId\"));\n        g.getChild(\"Golpe\").getChild(\"Fuente\").setString(txt(\"Fuente\"));\n        g.getChild(\"Golpe\").getChild(\"Habilidad\").setString(habilidad);\n      }\n      if (quema > 0 && vivo) v(d.Estados + \".QuemaFV.T\").setNumber(quema);\n    }\n    for (const k of [\"Cantidad\", \"Total\", \"Quema\", \"EstadoDano\", \"Carga\", \"Critico\"]) p.getChild(k).setNumber(0);\n    for (const k of [\"Fuente\", \"Habilidad\", \"Tipo\", \"Estado\"]) p.getChild(k).setString(\"\");\n    p.getChild(\"Mult\").setNumber(1);\n  }\n\n  // Drops de la instancia: DB[<enemigo>].DropsPerfil -> DropsPerfiles[<perfil>].Normal / .Elite, mas los de XP del tier.\n  function dropsPreparar(sceneVars, vars, entrada) {\n    const perfiles = resolver(sceneVars, escena.EnemigosDropsPerfiles), perfil = entrada.getChild(campos.EnemigoDropsPerfil).getAsString();\n    if (!perfiles.hasChild(perfil)) return;\n    const tablas = perfiles.getChild(perfil);\n    for (const par of [[campos.PerfilDropsNormal, objeto.DropsNormal], [campos.PerfilDropsElite, objeto.DropsElite]]) {\n      if (tablas.hasChild(par[0]) && existe(vars, par[1])) copiarArray(tablas.getChild(par[0]), resolver(vars, par[1]));\n    }\n    dropsXPAnadir(sceneVars, vars, perfil);\n  }\n\n  // Anade a las tablas de la instancia las entradas de XP de DropsXP[perfil] cuyo rango de tier incluye el tier actual.\n  function dropsXPAnadir(sceneVars, vars, perfil) {\n    if (!existe(sceneVars, escena.EnemigosDropsXP) || !existe(sceneVars, escena.GenTierActual)) return;\n    const tabla = resolver(sceneVars, escena.EnemigosDropsXP);\n    if (!tabla.hasChild(perfil)) return;\n    const tier = Math.max(0, resolver(sceneVars, escena.GenTierActual).getAsNumber());\n    const origen = tabla.getChild(perfil);\n    const pares = [[campos.PerfilDropsNormal, objeto.DropsNormal], [campos.PerfilDropsElite, objeto.DropsElite]];\n    for (const par of pares) {\n      if (!origen.hasChild(par[0]) || !existe(vars, par[1])) continue;\n      const src = origen.getChild(par[0]);\n      const dst = resolver(vars, par[1]);\n      for (let i = 0; i < src.getChildrenCount(); i++) {\n        const e = src.getChildAt(i);\n        if (tier >= e.getChild(\"TierMin\").getAsNumber() && tier <= e.getChild(\"TierMax\").getAsNumber()) dst.pushVariableCopy(e);\n      }\n    }\n  }\n\n  // Quita todas las apariciones de \"valor\" en un pool (array de strings) y actualiza su contador si existe.\n  function purgarValorEnPool(poolVar, sizeVar, valor) {\n    for (let i = poolVar.getChildrenCount() - 1; i >= 0; i--) {\n      const child = poolVar.getChild(i);\n      if (child && child.getAsString() === valor) {\n        poolVar.removeAtIndex(i);\n      }\n    }\n    if (sizeVar) {\n      sizeVar.setNumber(poolVar.getChildrenCount());\n    }\n  }\n\n  // Purga Temporal.UI.Tarjetas.Slots.ValorAPurgar de todos los pools de tarjetas existentes (tarjetasPoolsAPurgar).\n  // No hace nada si falta la estructura (Tarjetas/Slots/Pools) o si ValorAPurgar esta vacio.\n  function purgarMejoraElegida(runtimeScene) {\n    const vars = runtimeScene.getVariables();\n    if (!existe(vars, escena.TarjetasRaiz)) return;\n    if (!existe(vars, escena.TarjetasSlots) || !existe(vars, escena.TarjetasPools)) return;\n    const valor = resolver(vars, escena.TarjetasValorAPurgar).getAsString();\n    if (!valor || valor.trim() === \"\") return;\n    const pools = resolver(vars, escena.TarjetasPools);\n    for (const par of tarjetasPoolsAPurgar) {\n      if (pools.hasChild(par[0])) {\n        purgarValorEnPool(pools.getChild(par[0]), pools.hasChild(par[1]) ? pools.getChild(par[1]) : null, valor);\n      }\n    }\n  }\n\n  // Luces (VFX_LuzUniversal, sprite radial aditivo de radio 1/2 ancho): una pasada por fotograma, sin bucles de eventos.\n  // Dueno = objeto enlazado (LinkedObjects). El aspecto se fija una vez por instancia: el motor recicla sprites, por eso se compara el id.\n  function lucesSeguir(runtimeScene) {\n    const luces = runtimeScene.getObjects(\"VFX_LuzUniversal\");\n    if (!luces) return;\n    const enlaces = gdjs.LinksManager.getManager(runtimeScene);\n    const t = runtimeScene.getTimeManager().getTimeFromStart() / 1000;\n    for (let i = luces.length - 1; i >= 0; i--) {\n      const luz = luces[i];\n      let dueno = null;\n      for (const o of enlaces.getObjectsLinkedWith(luz)) { dueno = o; break; }\n      if (!dueno) { luz.deleteFromScene(runtimeScene); continue; }\n      const v = resolver(dueno.getVariables(), objeto.Luz);\n      const nueva = luz.projectFireLuzId !== luz.id;\n      const parpadea = v.getChild(\"Parpadea\").getAsNumber() === 1;\n      if (nueva) {\n        luz.projectFireLuzId = luz.id;\n        luz.setBlendMode(1);\n        luz.setColor(v.getChild(\"Color\").getAsString());\n      }\n      if (nueva || parpadea) {\n        let radio = v.getChild(\"Radio\").getAsNumber();\n        if (parpadea) radio += Math.sin(t * v.getChild(\"ParpadeoVelocidad\").getAsNumber() + v.getChild(\"FaseAleatoria\").getAsNumber()) * v.getChild(\"ParpadeoAmplitud\").getAsNumber();\n        const lado = Math.max(1, radio * 2);\n        luz.setWidth(lado);\n        luz.setHeight(lado);\n      }\n      luz.setPosition(dueno.getCenterXInScene(), dueno.getCenterYInScene());\n    }\n  }\n\n  // Pausa automatica: un solo listener global (sobrevive a cambios de escena); marca cuando la pagina se oculta\n  // y el siguiente fotograma de Game lo pasa a escena.FlujoPausaAuto (Sistema_EstadosGame lo convierte en \"Pausa\").\n  if (!gdjs.projectFirePausaAuto) {\n    gdjs.projectFirePausaAuto = { oculto: false };\n    if (typeof document !== \"undefined\") {\n      document.addEventListener(\"visibilitychange\", function () {\n        if (document.hidden) gdjs.projectFirePausaAuto.oculto = true;\n        // Silencio global mientras la app esta oculta (navegador/PWA y respaldo de Android); Howler.mute no toca el volumen de las opciones.\n        if (typeof Howler !== \"undefined\") Howler.mute(document.hidden);\n      });\n    }\n  }\n  function pausaAutoPaso(runtimeScene) {\n    if (!gdjs.projectFirePausaAuto.oculto) return;\n    gdjs.projectFirePausaAuto.oculto = false;\n    const vars = runtimeScene.getVariables();\n    if (existe(vars, escena.FlujoPausaAuto)) resolver(vars, escena.FlujoPausaAuto).setNumber(1);\n  }\n\n  return {\n    escena: escena, objeto: objeto, campos: campos, tarjetasPoolsAPurgar: tarjetasPoolsAPurgar,\n    resolver: resolver, existe: existe,\n    copiarArray: copiarArray, dropsAEscena: dropsAEscena, dropsEliteANormal: dropsEliteANormal, amenazaCabe: amenazaCabe, enemigosIniciar: enemigosIniciar, golpear: golpear, cuerpoSeguir: cuerpoSeguir,\n    purgarValorEnPool: purgarValorEnPool, purgarMejoraElegida: purgarMejoraElegida, lucesSeguir: lucesSeguir, pausaAutoPaso: pausaAutoPaso\n  };\n})();",
+                  "inlineCode": "// REGISTRO CENTRAL DE RUTAS Y HELPERS PARA JsCode (ProjectFire)\n// Los JsCode no se actualizan al renombrar variables desde GDevelop. Por eso TODA ruta/nombre de variable\n// usado como texto dentro de un JsCode vive SOLO aqui. Si renombras una variable en GDevelop, cambia\n// unicamente la cadena correspondiente en este bloque.\n// Tambien aloja la logica compartida (copiar drops, purgar mejoras de pools): los JsCode de los sistemas solo la invocan.\n// Se publica en gdjs.projectFireRefs (global del runtime) al iniciar la escena Game.\n// Debe ejecutarse antes que los JsCode que lo consumen: este evento esta enlazado el primero en \"7) Eventos Externos\".\ngdjs.projectFireRefs = (function () {\n  // Rutas COMPLETAS desde la raiz de runtimeScene.getVariables() (variables de escena).\n  const escena = {\n    // Temporal.Generador.Enemigo (Combate_Generador: limite por tipo)\n    GenEnemigoNombreElegido: [\"Temporal\", \"Generador\", \"Enemigo\", \"NombreElegido\"],\n    GenEnemigoConteoElegido: [\"Temporal\", \"Generador\", \"Enemigo\", \"ConteoElegido\"],\n    GenEnemigoCabe: [\"Temporal\", \"Generador\", \"Enemigo\", \"Cabe\"],\n    GenPresupuesto: [\"Temporal\", \"Generador\", \"Opcionales\", \"Presupuesto\"],\n    // Temporal.Generador.Patron / Pools (Combate_Generador: limite por tipo en patrones)\n    GenPatronElegido: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"Elegido\"],\n    GenPatronFamilia: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"Familia\"],\n    GenPatronLimitesOk: [\"Temporal\", \"Generador\", \"Patron\", \"Eleccion\", \"LimitesOk\"],\n    GenPoolEnemigos: [\"Temporal\", \"Generador\", \"Pools\", \"PoolEnemigosActual\"],\n    GenPoolEnemigosLimite: [\"Temporal\", \"Generador\", \"Pools\", \"PoolEnemigosActualLimite\"],\n    // ConfigGame.Generador.Patrones.DB[<familia>][<patron>].Miembros[i].Enemigo\n    PatronesDB: [\"ConfigGame\", \"Generador\", \"Patrones\", \"DB\"],\n    // Temporal.Combate.Recompensas.Drop.TablaDropsCopia (Combate_Enemigos / Combate_Generador: bosses)\n    DropTablaCopia: [\"Temporal\", \"Combate\", \"Recompensas\", \"Drop\", \"TablaDropsCopia\"],\n    // ConfigGame.Combate.Enemigos (Combate_EnemigosInit): DB[<enemigo>] y DropsPerfiles[<perfil>]\n    EnemigosDB: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DB\"],\n    EnemigosDropsPerfiles: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DropsPerfiles\"],\n    // ConfigGame.Combate.Enemigos.DropsXP[<perfil>].Normal/.Elite: entradas de XP con TierMin/TierMax; tier = Temporal.Generador.Estado.TierActual\n    EnemigosDropsXP: [\"ConfigGame\", \"Combate\", \"Enemigos\", \"DropsXP\"],\n    GenTierActual: [\"Temporal\", \"Generador\", \"Estado\", \"TierActual\"],\n    // Golpes (Combate_DanoEnemigo / _DanoJefe / _DanoPieza)\n    Peticion: [\"Temporal\", \"Combate\", \"PeticionDano\"],\n    EstadosDB: [\"ConfigGame\", \"Combate\", \"Estados\", \"DB\"],\n    Carga: [\"ConfigGame\", \"Combate\", \"Carga\"],\n    CargaPendiente: [\"Temporal\", \"Jugador\", \"Carga\", \"Pendiente\"],\n    MultDano: [\"Temporal\", \"Red\", \"Mult\", \"Dano\"],\n    Reloj: [\"Temporal\", \"Partida\", \"Tiempo\", \"Reloj\"],\n    JefeId: [\"Temporal\", \"Generador\", \"Boss\", \"IdBossTemp\"],\n    Flotantes: [\"Temporal\", \"Combate\", \"Feedback\", \"NumerosFlotantes\"],\n    FlotantesTipos: [\"ConfigGame\", \"UI\", \"NumerosFlotantes\", \"Tipos\"],\n    FlotantesMaxCola: [\"ConfigGame\", \"UI\", \"NumerosFlotantes\", \"MaxCola\"],\n    // Temporal.UI.Tarjetas (Jugador_HabilidadesMejoras: purga de pools)\n    TarjetasRaiz: [\"Temporal\", \"UI\", \"Tarjetas\"],\n    TarjetasSlots: [\"Temporal\", \"UI\", \"Tarjetas\", \"Slots\"],\n    TarjetasPools: [\"Temporal\", \"UI\", \"Tarjetas\", \"Pools\"],\n    TarjetasValorAPurgar: [\"Temporal\", \"UI\", \"Tarjetas\", \"Slots\", \"ValorAPurgar\"],\n    // Temporal.Partida.Flujo.PausaAuto (Sistema_EstadosGame: pausa automatica al minimizar)\n    FlujoPausaAuto: [\"Temporal\", \"Partida\", \"Flujo\", \"PausaAuto\"]\n  };\n\n  // Rutas COMPLETAS desde la raiz de instancia.getVariables() (variables de objeto de Grp_Enemigos / Grp_Bosses).\n  const objeto = {\n    DropsNormal: [\"Recompensas\", \"TablaDrops\"],\n    DropsElite: [\"Recompensas\", \"TablaDropsElite\"],\n    // Perfil de luz de los objetos de Grp_ConLuz (Efectos_Luces): Radio, Color, Parpadea, ParpadeoVelocidad, ParpadeoAmplitud, FaseAleatoria\n    Luz: [\"Luz\"]\n  };\n\n  // Donde guarda cada clase de objetivo lo que necesita un golpe (rutas en el objeto). Clase nueva = una entrada + un evento externo\n  // de una linea como Combate_DanoEnemigo. Detalle: carpeta de los desgloses y de Golpe*; Bloquea: si alguna vale distinto de 0 no hay carga.\n  const dianas = {\n    Enemigo: { Vida: \"Stats.Salud.VidaBase\", Dano: \"Stats.Salud.Dano.Pendiente\", Detalle: \"Stats.Salud\", Estados: \"Stats.Estados\",\n      Muriendo: \"Stats.IA.Muriendo\", Bloquea: [\"Stats.Salud.Intangible\"], Debil: \"Stats.Estados.Debil.Mult\",\n      Estado: \"Comportamientos.Estado\", Marca: \"Stats.Estados.Marcado\" },\n    Jefe: { Vida: \"Stats.Salud.VidaBase\", Dano: \"Stats.Salud.Dano.Pendiente\", Detalle: \"Stats.Salud\", Estados: \"Stats.Estados\",\n      Muriendo: \"Stats.IA.Flags.Muriendo\", Bloquea: [\"Stats.Salud.Intangible\"], EsJefe: true, Marca: \"Stats.Estados.Marcado\" },\n    Pieza: { Vida: \"Pieza.Combate.Vida\", Dano: \"Pieza.Combate.Dano.Pendiente\", Detalle: \"Pieza.Combate\", Estados: \"Pieza.Estados\",\n      VidaMax: \"Pieza.Combate.VidaMax\", SinDesglose: true, EsJefe: true, Marca: \"Pieza.Estados.Marcado\" }\n  };\n  // Dano que hace cada clase de atacante al tocar (ruta en el objeto). Lo lee recibir().\n  const ataques = { Enemigo: \"Stats.Combate.Dano\", Jefe: \"Stats.Danos.Combate.Dano\", Pieza: \"Pieza.Combate.Ataque.Contacto\", Proyectil: \"Stats.Dano\" };\n  // Quien recibe dano enemigo (rutas de la escena). Golpe = {Pendiente, Fuente}. Opcionales: Defensa = {Estado, Mods.<fuente>}, Resistencia.<Estado>\n  // y Escudo = {Escudo, Absorbido, UltimoGolpe}. Una torreta o un aliado nuevo = una entrada + sus colisiones con recibir().\n  const defensas = {\n    Jugador: { Golpe: [\"Temporal\", \"Combate\", \"Danio\"], Defensa: [\"Temporal\", \"Jugador\", \"Defensa\"],\n      Resistencia: [\"ConfigGame\", \"Combate\", \"Jugador\", \"Resistencia\"], Escudo: [\"Temporal\", \"Jugador\", \"Pasivas\", \"Adaptacion\"] },\n    Quiste: { Golpe: [\"Temporal\", \"Combate\", \"QuisteMagma\", \"Golpe\"] }\n  };\n  // Combate_EnemigosInit: carpeta de Enemigos.DB[<enemigo>].Stats -> carpeta del enemigo. Una carpeta que falta se omite.\n  const statsEnemigo = {\n    Salud: \"Stats.Salud\", Combate: \"Stats.Combate\", Movimiento: \"Stats.Movimiento\", Disparo: \"Stats.Disparo\", ComportamientoEspecial: \"Stats.ComportamientoEspecial\",\n    Aviso: \"Stats.ComportamientoEspecial.Aviso\", Entrada: \"Stats.ComportamientoEspecial.Entrada\", Patrulla: \"Stats.ComportamientoEspecial.Patrulla\"\n  };\n\n  // Nombres de campos que se acceden de forma dinamica (hijos de una entrada elegida en tiempo de ejecucion).\n  const campos = {\n    EnemigoAmenaza: \"Amenaza\",\n    PatronMiembros: \"Miembros\",\n    MiembroEnemigo: \"Enemigo\",\n    EnemigoDropsPerfil: \"DropsPerfil\",\n    PerfilDropsNormal: \"Normal\",\n    PerfilDropsElite: \"Elite\"\n  };\n\n  // Pools de tarjetas a purgar, en orden: [nombre del pool, nombre de su contador] (hijos de escena.TarjetasPools).\n  const tarjetasPoolsAPurgar = [\n    [\"PoolHabilidad\", \"PoolHabilidadSize\"],\n    [\"PoolPasiva\", \"PoolPasivaSize\"],\n    [\"PoolInstantaneo\", \"PoolInstantaneoSize\"],\n    [\"PoolOverflow\", \"PoolOverflowSize\"]\n  ];\n\n  // Devuelve la variable en \"ruta\" (misma secuencia get()/getChild() que se escribia a mano).\n  function resolver(contenedor, ruta) {\n    let v = contenedor.get(ruta[0]);\n    for (let i = 1; i < ruta.length; i++) v = v.getChild(ruta[i]);\n    return v;\n  }\n\n  // true si TODA la ruta existe (sin crear hijos): has() en la raiz y hasChild() en cada nivel.\n  function existe(contenedor, ruta) {\n    if (!contenedor.has(ruta[0])) return false;\n    let v = contenedor.get(ruta[0]);\n    for (let i = 1; i < ruta.length; i++) {\n      if (!v.hasChild(ruta[i])) return false;\n      v = v.getChild(ruta[i]);\n    }\n    return true;\n  }\n\n\n  // ================= HELPERS COMPARTIDOS =================\n\n  // Vacia \"dst\" y le copia (copia profunda) cada elemento de \"src\". Devuelve false si falta src o dst.\n  function copiarArray(src, dst) {\n    if (src === null || dst === null) return false;\n    // Vaciar desde el final evita reubicar los elementos restantes.\n    for (let i = dst.getChildrenCount() - 1; i >= 0; i--) {\n      dst.removeAtIndex(i);\n    }\n    const count = src.getChildrenCount();\n    for (let i = 0; i < count; i++) {\n      dst.pushVariableCopy(src.getChildAt(i));\n    }\n    return true;\n  }\n\n  // Drops de una instancia (Grp_Enemigos / Grp_Bosses): objeto.DropsNormal -> escena.DropTablaCopia.\n  function dropsAEscena(runtimeScene, instancia) {\n    const vars = instancia.getVariables();\n    const sceneVars = runtimeScene.getVariables();\n    if (!existe(vars, objeto.DropsNormal) || !existe(sceneVars, escena.DropTablaCopia)) return false;\n    return copiarArray(\n      resolver(vars, objeto.DropsNormal),\n      resolver(sceneVars, escena.DropTablaCopia)\n    );\n  }\n\n  // Elite: objeto.DropsElite -> objeto.DropsNormal de la MISMA instancia (el boton normal pasa a ser el de elite).\n  function dropsEliteANormal(instancia) {\n    const vars = instancia.getVariables();\n    if (!existe(vars, objeto.DropsElite) || !existe(vars, objeto.DropsNormal)) return false;\n    return copiarArray(resolver(vars, objeto.DropsElite), resolver(vars, objeto.DropsNormal));\n  }\n\n  // Reglas de composicion (Combate_Generador): Enemigos.DB[<tipo>].Amenaza = puntos de artilleria o control de zona; la suma de los vivos\n  // mas los nuevos ({tipo: cantidad}) no pasa de Tiers[i].Presupuesto (0 o ausente = sin limite). Un tipo sin Amenaza cabe siempre.\n  function amenazaCabe(runtimeScene, nuevos) {\n    const sceneVars = runtimeScene.getVariables(), tope = resolver(sceneVars, escena.GenPresupuesto).getAsNumber();\n    if (tope <= 0) return true;\n    const db = resolver(sceneVars, escena.EnemigosDB).getAllChildren();\n    let nueva = 0, viva = 0;\n    for (const tipo in db) {\n      if (!db[tipo].hasChild(campos.EnemigoAmenaza)) continue;\n      const puntos = db[tipo].getChild(campos.EnemigoAmenaza).getAsNumber();\n      nueva += puntos * (nuevos[tipo] || 0);\n      viva += puntos * runtimeScene.getObjects(tipo).length;\n    }\n    return nueva === 0 || viva + nueva <= tope;\n  }\n\n  // Copia Enemigos.DB[<objeto>] a los enemigos nuevos (DBAplicada = 0): IA, estadisticas y drops de su perfil. Si no esta en la DB no toca nada.\n  function enemigosIniciar(runtimeScene, instancias) {\n    const sceneVars = runtimeScene.getVariables(), db = resolver(sceneVars, escena.EnemigosDB);\n    for (const instancia of instancias) {\n      const vars = instancia.getVariables(), v = (ruta) => resolver(vars, ruta.split(\".\"));\n      if (v(\"Comportamientos.DBAplicada\").getAsNumber() !== 0 || !db.hasChild(instancia.getName())) continue;\n      const entrada = db.getChild(instancia.getName()), stats = entrada.getChild(\"Stats\");\n      dropsPreparar(sceneVars, vars, entrada);\n      v(\"Comportamientos.TipoIA\").setString(entrada.getChild(\"TipoIA\").getAsString());\n      v(\"Comportamientos.Estado\").setString(entrada.getChild(\"EstadoInicial\").getAsString());\n      v(\"Stats.Disparo.TipoProyectil\").setString(entrada.getChild(\"TipoProyectil\").getAsString());\n      v(\"Comportamientos.DBAplicada\").setNumber(1);\n      for (const grupo in statsEnemigo) {\n        if (!stats.hasChild(grupo)) continue;\n        const origen = stats.getChild(grupo).getAllChildren(), destino = v(statsEnemigo[grupo]);\n        for (const clave in origen) {\n          // La velocidad que ya trae el enemigo (patrones, elites) manda sobre la de la DB.\n          if (grupo === \"Movimiento\" && clave === \"VelocidadBase\" && destino.getChild(clave).getAsNumber() !== 0) continue;\n          destino.getChild(clave).setNumber(origen[clave].getAsNumber());\n        }\n      }\n    }\n  }\n\n  // Resistencia por estado: Enemigos.DB.<Objeto>.Resistencia.<Comportamientos.Estado> multiplica el dano recibido (menos de 1 protege, mas de 1\n  // debilita, lo que falta vale 1). La Marca de Caceria guarda en el objetivo su dano adicional (0.25 = +25 %).\n  function multRecibido(d, db, o, vars) {\n    const v = (ruta) => resolver(vars, ruta.split(\".\"));\n    const tabla = d.Estado && db.hasChild(o.getName()) && db.getChild(o.getName()).hasChild(\"Resistencia\") ? db.getChild(o.getName()).getChild(\"Resistencia\") : null;\n    return (1 + v(d.Marca).getAsNumber()) * factorDefensa(tabla, tabla ? v(d.Estado).getAsString() : \"\", hijo(v(d.Estados), \"Defensa\"));\n  }\n\n  const hijo = (v, k) => (v.hasChild(k) ? v.getChild(k) : null);\n  // Reduccion de dano comun (jugador, enemigos, jefes y piezas): tabla[estado] por el producto de \"mods\" (carpeta {<fuente>: multiplicador}).\n  function factorDefensa(tabla, estado, mods) {\n    let m = tabla && tabla.hasChild(estado) ? tabla.getChild(estado).getAsNumber() : 1;\n    if (mods) for (const k in mods.getAllChildren()) m *= mods.getChild(k).getAsNumber();\n    return m;\n  }\n  // Escudo comun {Escudo, Absorbido, UltimoGolpe}: se resta antes que la vida. Devuelve el dano que pasa.\n  function absorber(escudo, dano, reloj) {\n    const e = escudo.getChild(\"Escudo\"), a = Math.min(dano, Math.max(0, e.getAsNumber()));\n    e.sub(a);\n    escudo.getChild(\"Absorbido\").setNumber(a);\n    escudo.getChild(\"UltimoGolpe\").setNumber(reloj);\n    return dano - a;\n  }\n  // Un golpe enemigo sobre \"quien\" (defensas): se queda el mas fuerte del fotograma y quien lo dio (Fuente = objeto del enemigo o del jefe).\n  function recibir(runtimeScene, quien, clase, atacantes) {\n    const vs = runtimeScene.getVariables(), g = resolver(vs, defensas[quien].Golpe), p = g.getChild(\"Pendiente\");\n    for (const o of atacantes) {\n      const dano = resolver(o.getVariables(), ataques[clase].split(\".\")).getAsNumber();\n      if (dano <= p.getAsNumber()) continue;\n      p.setNumber(dano);\n      g.getChild(\"Fuente\").setString(clase === \"Proyectil\" ? resolver(o.getVariables(), [\"Extra\", \"Control\", \"Fuente\"]).getAsString()\n        : clase === \"Pieza\" ? resolver(vs, escena.JefeId).getAsString() : clase === \"Enemigo\" ? (cabezaDe(runtimeScene, o) || o).getName() : o.getName());\n    }\n  }\n  // Aplica a lo pendiente de \"quien\" su reduccion y su escudo. Lo que quede en Pendiente es lo que baja la vida.\n  function defender(runtimeScene, quien) {\n    const vs = runtimeScene.getVariables(), q = defensas[quien], p = resolver(vs, q.Golpe).getChild(\"Pendiente\"), f = q.Defensa && resolver(vs, q.Defensa);\n    let dano = p.getAsNumber();\n    if (f) dano *= factorDefensa(q.Resistencia && resolver(vs, q.Resistencia), f.getChild(\"Estado\").getAsString(), hijo(f, \"Mods\"));\n    if (q.Escudo) dano = absorber(resolver(vs, q.Escudo), dano, resolver(vs, escena.Reloj).getAsNumber());\n    p.setNumber(dano);\n  }\n\n  // Objetivo inmune (Intangible 1): el golpe se detecta pero no hace dano; sale el texto \"Invulnerable\", uno por objetivo (se fusiona).\n  // Sin texto con Intangible 2 (fuera de juego) ni si el jefe esta cubierto por sus piezas (mandan las piezas).\n  function avisarInmune(sceneVars, o, vars) {\n    const n = (ruta) => resolver(vars, ruta.split(\".\")).getAsNumber();\n    if (n(\"Stats.Salud.Intangible\") !== 1) return;\n    if (vars.get(\"Stats\").getChild(\"Salud\").hasChild(\"IntangiblePorEscudo\") && n(\"Stats.Salud.IntangiblePorEscudo\") * (1 - n(\"Stats.IA.Flags.NucleoCerrado\")) !== 0) return;\n    const f = resolver(sceneVars, escena.Flotantes), cola = f.getChild(\"N\"), id = resolver(vars, [\"Visual\", \"IdFlotante\"]);\n    if (cola.getAsNumber() >= resolver(sceneVars, escena.FlotantesMaxCola).getAsNumber()) return;\n    if (id.getAsNumber() === 0) { f.getChild(\"IdSig\").add(1); id.setNumber(f.getChild(\"IdSig\").getAsNumber()); }\n    const t = f.getChild(\"Pool\").getChild(String(cola.getAsNumber()));\n    t.getChild(\"X\").setNumber(o.getCenterXInScene()); t.getChild(\"Y\").setNumber(o.getCenterYInScene());\n    t.getChild(\"Valor\").setNumber(0); t.getChild(\"Tipo\").setString(\"Invulnerable\"); t.getChild(\"Id\").setNumber(id.getAsNumber());\n    cola.add(1);\n  }\n\n  // Enemigo hecho de varios objetos (Comportamientos.Cabeza = objeto que tiene la vida, mismo Comportamientos.Cuerpo): el golpe va a la cabeza.\n  function cabezaDe(runtimeScene, o) {\n    const c = o.getVariables().get(\"Comportamientos\");\n    if (!c.hasChild(\"Cabeza\")) return o;\n    const id = c.getChild(\"Cuerpo\").getAsNumber();\n    return runtimeScene.getObjects(c.getChild(\"Cabeza\").getAsString()).find((x) => x.getVariables().get(\"Comportamientos\").getChild(\"Cuerpo\").getAsNumber() === id) || null;\n  }\n\n  // Cuerpo articulado: cada segmento (Comportamientos.Indice 1..n) va detras del anterior a la distancia Separacion de la cabeza. Si la cabeza\n  // muere o se va, sus segmentos se apagan solos (Invocado 2). Si la cabeza salta de sitio, el cuerpo entra detras de ella.\n  function cuerpoSeguir(runtimeScene, segmento) {\n    const cuerpos = new Map();\n    for (const o of runtimeScene.getObjects(segmento)) {\n      const c = o.getVariables().get(\"Comportamientos\"), id = c.getChild(\"Cuerpo\").getAsNumber();\n      if (c.getChild(\"Invocado\").getAsNumber() === 2) continue;\n      if (!cuerpos.has(id)) cuerpos.set(id, []);\n      cuerpos.get(id).push(o);\n    }\n    for (const lista of cuerpos.values()) {\n      const cabeza = cabezaDe(runtimeScene, lista[0]);\n      if (!cabeza || cabeza.getVariables().get(\"Stats\").getChild(\"IA\").getChild(\"Muriendo\").getAsNumber() === 1) {\n        for (const o of lista) {\n          o.getVariables().get(\"Comportamientos\").getChild(\"Invocado\").setNumber(2);\n          o.getVariables().get(\"Stats\").getChild(\"Salud\").getChild(\"Intangible\").setNumber(2);\n          o.getVariables().get(\"Stats\").getChild(\"Combate\").getChild(\"Dano\").setNumber(0);\n        }\n        continue;\n      }\n      const indice = (o) => o.getVariables().get(\"Comportamientos\").getChild(\"Indice\").getAsNumber();\n      const paso = cabeza.getVariables().get(\"Stats\").getChild(\"ComportamientoEspecial\").getChild(\"Separacion\").getAsNumber();\n      lista.sort((a, b) => indice(a) - indice(b));\n      const rumbo = (cabeza.getAngle() + 90) * Math.PI / 180, salto = Math.hypot(lista[0].getX() - cabeza.getX(), lista[0].getY() - cabeza.getY()) > paso * 4;\n      let ax = cabeza.getX(), ay = cabeza.getY(), nueva = lista[0].getX() === ax && lista[0].getY() === ay;\n      for (const o of lista) {\n        if (salto || nueva) o.setPosition(ax - Math.cos(rumbo) * paso, ay - Math.sin(rumbo) * paso);\n        const dx = ax - o.getX(), dy = ay - o.getY(), d = Math.hypot(dx, dy);\n        if (d > paso) o.setPosition(ax - dx / d * paso, ay - dy / d * paso);\n        if (d > 0.01) o.setAngle(Math.atan2(dy, dx) * 180 / Math.PI - 90);\n        ax = o.getX(); ay = o.getY();\n      }\n    }\n  }\n\n  // UNA peticion de dano (Temporal.Combate.PeticionDano) a los objetivos elegidos por el evento que enlaza. Al final vacia la peticion;\n  // UltimoTotal y UltimoCritico quedan para el llamador. El dano real lo aplican Combate_Dano y Bosses_Piezas.\n  function golpear(runtimeScene, clase, objetivos) {\n    const d = dianas[clase], sceneVars = runtimeScene.getVariables(), e = (ruta) => resolver(sceneVars, ruta);\n    const p = e(escena.Peticion), num = (k) => p.getChild(k).getAsNumber(), txt = (k) => p.getChild(k).getAsString();\n    const estados = e(escena.EstadosDB), flotantes = e(escena.FlotantesTipos), carga = e(escena.Carga), red = e(escena.MultDano).getAsNumber(), jugador = runtimeScene.getObjects(\"Jugador\")[0];\n    const tipo = txt(\"Tipo\"), estado = txt(\"Estado\"), critico = num(\"Critico\"), quema = num(\"Quema\"), habilidad = txt(\"Habilidad\");\n    const base = num(\"Cantidad\") * num(\"Mult\") * red, db = e(escena.EnemigosDB), hechos = new Set();\n    p.getChild(\"SigId\").add(1);\n    p.getChild(\"UltimoTotal\").setNumber(base);\n    p.getChild(\"UltimoCritico\").setNumber(critico);\n    const regla = !d.SinDesglose && estado !== \"\" && estados.hasChild(estado) ? estados.getChild(estado) : null, r = (k) => regla.getChild(k).getAsNumber();\n    const estadoDano = regla && num(\"EstadoDano\") <= 0 ? r(\"DanoBase\") * num(\"Mult\") : num(\"EstadoDano\");\n    // Carga de la habilidad por dano efectivo: min(total, vida restante) * PorHabilidad[Habilidad] * CargaPorDisparo / Dano.\n    let porDano = 0;\n    if (jugador && carga.getChild(\"PorHabilidad\").hasChild(habilidad)) {\n      const j = jugador.getVariables();\n      porDano = carga.getChild(\"PorHabilidad\").getChild(habilidad).getAsNumber() * resolver(j, [\"Barra\", \"CargaPorDisparo\"]).getAsNumber()\n        / Math.max(1, resolver(j, [\"StatsFinales\", \"Stats\", \"Dano\"]).getAsNumber()) * (d.EsJefe ? carga.getChild(\"MultBoss\").getAsNumber() : 1);\n    }\n    for (const tocado of objetivos) {\n      const o = d.Estado ? cabezaDe(runtimeScene, tocado) : tocado;\n      if (!o || hechos.has(o)) continue; // un golpe por peticion, aunque toque varios segmentos\n      hechos.add(o);\n      const vars = o.getVariables(), v = (ruta) => resolver(vars, ruta.split(\".\")), n = (ruta) => v(ruta).getAsNumber();\n      const vida = n(d.Vida), dano = v(d.Dano), previo = dano.getAsNumber(), vivo = !d.Muriendo || n(d.Muriendo) === 0;\n      if ((d.Bloquea || []).some((x) => n(x) !== 0)) { if (vivo && !estados.hasChild(tipo)) avisarInmune(sceneVars, o, vars); continue; }\n      const mult = multRecibido(d, db, o, vars), escudo = hijo(v(d.Detalle), \"Escudo\"); // opcional en cualquier enemigo o jefe\n      const total = escudo ? absorber(escudo, base * mult, e(escena.Reloj).getAsNumber()) : base * mult;\n      dano.add(total);\n      if (porDano > 0 && vivo && vida > 0 && (!d.VidaMax || n(d.VidaMax) > 0)) {\n        e(escena.CargaPendiente).add(porDano * Math.min(Math.max(vida - previo, 0), total));\n      }\n      if (!d.SinDesglose) {\n        if (tipo === \"Explosion\") v(d.Detalle + \".Dano.Explosion\").add(total);\n        if (critico === 1) v(d.Detalle + \".Dano.Critico\").add(total);\n        if (estados.hasChild(tipo)) { v(d.Detalle + \".Dano.Estado\").add(total); v(d.Detalle + \".Dano.EstadoTipo\").setString(tipo); }\n        // Habilidad con tipo propio en NumerosFlotantes.Tipos (Quiste de Magma): su dano sale en un numero aparte, por la misma via que los estados.\n        else if (tipo !== \"Explosion\" && critico !== 1 && flotantes.hasChild(habilidad)) { v(d.Detalle + \".Dano.Estado\").add(total); v(d.Detalle + \".Dano.EstadoTipo\").setString(habilidad); }\n      }\n      if (regla && vivo && vida > 0) {\n        const dot = v(d.Estados + \".DoT\").getChild(estado), c = (k) => dot.getChild(k);\n        if (c(\"T\").getAsNumber() <= 0) { c(\"Acum\").setNumber(0); c(\"Tick\").setNumber(r(\"Intervalo\")); }\n        c(\"Acum\").setNumber(Math.min(c(\"Acum\").getAsNumber() + 1, r(\"MaxAcum\")));\n        c(\"T\").setNumber(r(\"Duracion\"));\n        c(\"Dano\").setNumber(estadoDano);\n        c(\"Habilidad\").setString(habilidad);\n        if (r(\"DetonaEn\") > 0 && c(\"Acum\").getAsNumber() >= r(\"DetonaEn\")) {\n          const detona = estadoDano * r(\"DetonacionMult\") * red * mult;\n          dano.add(detona);\n          v(d.Detalle + \".Dano.Estado\").add(detona);\n          v(d.Detalle + \".Dano.EstadoTipo\").setString(estado);\n          c(\"Acum\").setNumber(0); c(\"T\").setNumber(0); c(\"Tick\").setNumber(0);\n        }\n      }\n      // Atribucion: la primera peticion que vuelve letal lo pendiente se queda la muerte.\n      const g = v(d.Detalle);\n      if (g.getChild(\"Golpe\").getChild(\"Id\").getAsNumber() === 0 && vida - dano.getAsNumber() * (1 + (d.Debil ? n(d.Debil) : 0)) <= 0) {\n        g.getChild(\"Golpe\").getChild(\"Id\").setNumber(num(\"SigId\"));\n        g.getChild(\"Golpe\").getChild(\"Fuente\").setString(txt(\"Fuente\"));\n        g.getChild(\"Golpe\").getChild(\"Habilidad\").setString(habilidad);\n      }\n      if (quema > 0 && vivo) v(d.Estados + \".QuemaFV.T\").setNumber(quema);\n    }\n    for (const k of [\"Cantidad\", \"Total\", \"Quema\", \"EstadoDano\", \"Carga\", \"Critico\"]) p.getChild(k).setNumber(0);\n    for (const k of [\"Fuente\", \"Habilidad\", \"Tipo\", \"Estado\"]) p.getChild(k).setString(\"\");\n    p.getChild(\"Mult\").setNumber(1);\n  }\n\n  // Drops de la instancia: DB[<enemigo>].DropsPerfil -> DropsPerfiles[<perfil>].Normal / .Elite, mas los de XP del tier.\n  function dropsPreparar(sceneVars, vars, entrada) {\n    const perfiles = resolver(sceneVars, escena.EnemigosDropsPerfiles), perfil = entrada.getChild(campos.EnemigoDropsPerfil).getAsString();\n    if (!perfiles.hasChild(perfil)) return;\n    const tablas = perfiles.getChild(perfil);\n    for (const par of [[campos.PerfilDropsNormal, objeto.DropsNormal], [campos.PerfilDropsElite, objeto.DropsElite]]) {\n      if (tablas.hasChild(par[0]) && existe(vars, par[1])) copiarArray(tablas.getChild(par[0]), resolver(vars, par[1]));\n    }\n    dropsXPAnadir(sceneVars, vars, perfil);\n  }\n\n  // Anade a las tablas de la instancia las entradas de XP de DropsXP[perfil] cuyo rango de tier incluye el tier actual.\n  function dropsXPAnadir(sceneVars, vars, perfil) {\n    if (!existe(sceneVars, escena.EnemigosDropsXP) || !existe(sceneVars, escena.GenTierActual)) return;\n    const tabla = resolver(sceneVars, escena.EnemigosDropsXP);\n    if (!tabla.hasChild(perfil)) return;\n    const tier = Math.max(0, resolver(sceneVars, escena.GenTierActual).getAsNumber());\n    const origen = tabla.getChild(perfil);\n    const pares = [[campos.PerfilDropsNormal, objeto.DropsNormal], [campos.PerfilDropsElite, objeto.DropsElite]];\n    for (const par of pares) {\n      if (!origen.hasChild(par[0]) || !existe(vars, par[1])) continue;\n      const src = origen.getChild(par[0]);\n      const dst = resolver(vars, par[1]);\n      for (let i = 0; i < src.getChildrenCount(); i++) {\n        const e = src.getChildAt(i);\n        if (tier >= e.getChild(\"TierMin\").getAsNumber() && tier <= e.getChild(\"TierMax\").getAsNumber()) dst.pushVariableCopy(e);\n      }\n    }\n  }\n\n  // Quita todas las apariciones de \"valor\" en un pool (array de strings) y actualiza su contador si existe.\n  function purgarValorEnPool(poolVar, sizeVar, valor) {\n    for (let i = poolVar.getChildrenCount() - 1; i >= 0; i--) {\n      const child = poolVar.getChild(i);\n      if (child && child.getAsString() === valor) {\n        poolVar.removeAtIndex(i);\n      }\n    }\n    if (sizeVar) {\n      sizeVar.setNumber(poolVar.getChildrenCount());\n    }\n  }\n\n  // Purga Temporal.UI.Tarjetas.Slots.ValorAPurgar de todos los pools de tarjetas existentes (tarjetasPoolsAPurgar).\n  // No hace nada si falta la estructura (Tarjetas/Slots/Pools) o si ValorAPurgar esta vacio.\n  function purgarMejoraElegida(runtimeScene) {\n    const vars = runtimeScene.getVariables();\n    if (!existe(vars, escena.TarjetasRaiz)) return;\n    if (!existe(vars, escena.TarjetasSlots) || !existe(vars, escena.TarjetasPools)) return;\n    const valor = resolver(vars, escena.TarjetasValorAPurgar).getAsString();\n    if (!valor || valor.trim() === \"\") return;\n    const pools = resolver(vars, escena.TarjetasPools);\n    for (const par of tarjetasPoolsAPurgar) {\n      if (pools.hasChild(par[0])) {\n        purgarValorEnPool(pools.getChild(par[0]), pools.hasChild(par[1]) ? pools.getChild(par[1]) : null, valor);\n      }\n    }\n  }\n\n  // Luces (VFX_LuzUniversal, sprite radial aditivo de radio 1/2 ancho): una pasada por fotograma, sin bucles de eventos.\n  // Dueno = objeto enlazado (LinkedObjects). El aspecto se fija una vez por instancia: el motor recicla sprites, por eso se compara el id.\n  function lucesSeguir(runtimeScene) {\n    const luces = runtimeScene.getObjects(\"VFX_LuzUniversal\");\n    if (!luces) return;\n    const enlaces = gdjs.LinksManager.getManager(runtimeScene);\n    const t = runtimeScene.getTimeManager().getTimeFromStart() / 1000;\n    for (let i = luces.length - 1; i >= 0; i--) {\n      const luz = luces[i];\n      let dueno = null;\n      for (const o of enlaces.getObjectsLinkedWith(luz)) { dueno = o; break; }\n      if (!dueno) { luz.deleteFromScene(runtimeScene); continue; }\n      const v = resolver(dueno.getVariables(), objeto.Luz);\n      const nueva = luz.projectFireLuzId !== luz.id;\n      const parpadea = v.getChild(\"Parpadea\").getAsNumber() === 1;\n      if (nueva) {\n        luz.projectFireLuzId = luz.id;\n        luz.setBlendMode(1);\n        luz.setColor(v.getChild(\"Color\").getAsString());\n      }\n      if (nueva || parpadea) {\n        let radio = v.getChild(\"Radio\").getAsNumber();\n        if (parpadea) radio += Math.sin(t * v.getChild(\"ParpadeoVelocidad\").getAsNumber() + v.getChild(\"FaseAleatoria\").getAsNumber()) * v.getChild(\"ParpadeoAmplitud\").getAsNumber();\n        const lado = Math.max(1, radio * 2);\n        luz.setWidth(lado);\n        luz.setHeight(lado);\n      }\n      luz.setPosition(dueno.getCenterXInScene(), dueno.getCenterYInScene());\n    }\n  }\n\n  // Pausa automatica: un solo listener global (sobrevive a cambios de escena); marca cuando la pagina se oculta\n  // y el siguiente fotograma de Game lo pasa a escena.FlujoPausaAuto (Sistema_EstadosGame lo convierte en \"Pausa\").\n  if (!gdjs.projectFirePausaAuto) {\n    gdjs.projectFirePausaAuto = { oculto: false };\n    if (typeof document !== \"undefined\") {\n      document.addEventListener(\"visibilitychange\", function () {\n        if (document.hidden) gdjs.projectFirePausaAuto.oculto = true;\n        // Silencio global mientras la app esta oculta (navegador/PWA y respaldo de Android); Howler.mute no toca el volumen de las opciones.\n        if (typeof Howler !== \"undefined\") Howler.mute(document.hidden);\n      });\n    }\n  }\n  function pausaAutoPaso(runtimeScene) {\n    if (!gdjs.projectFirePausaAuto.oculto) return;\n    gdjs.projectFirePausaAuto.oculto = false;\n    const vars = runtimeScene.getVariables();\n    if (existe(vars, escena.FlujoPausaAuto)) resolver(vars, escena.FlujoPausaAuto).setNumber(1);\n  }\n\n  return {\n    escena: escena, objeto: objeto, campos: campos, tarjetasPoolsAPurgar: tarjetasPoolsAPurgar,\n    resolver: resolver, existe: existe,\n    copiarArray: copiarArray, dropsAEscena: dropsAEscena, dropsEliteANormal: dropsEliteANormal, amenazaCabe: amenazaCabe, enemigosIniciar: enemigosIniciar, golpear: golpear, recibir, defender, cuerpoSeguir: cuerpoSeguir,\n    purgarValorEnPool: purgarValorEnPool, purgarMejoraElegida: purgarMejoraElegida, lucesSeguir: lucesSeguir, pausaAutoPaso: pausaAutoPaso\n  };\n})();",
                   "parameterObjects": "",
                   "useStrict": true,
                   "eventsSheetExpanded": false,
@@ -400758,7 +401539,7 @@
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Combate.QuisteMagma.Golpe",
+                        "Temporal.Combate.QuisteMagma.Golpe.Pendiente",
                         "=",
                         "0"
                       ]
@@ -401412,16 +402193,14 @@
                           ]
                         }
                       ],
-                      "actions": [
+                      "actions": [],
+                      "events": [
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.QuisteMagma.Golpe",
-                            "=",
-                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_Enemigos.Stats.Combate.Dano)"
-                          ]
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Quiste\", \"Enemigo\", objects);",
+                          "parameterObjects": "Grp_Enemigos",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
                         }
                       ]
                     },
@@ -401463,16 +402242,14 @@
                           ]
                         }
                       ],
-                      "actions": [
+                      "actions": [],
+                      "events": [
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.QuisteMagma.Golpe",
-                            "=",
-                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_Bosses.Stats.Danos.Combate.Dano)"
-                          ]
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Quiste\", \"Jefe\", objects);",
+                          "parameterObjects": "Grp_Bosses",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
                         }
                       ]
                     },
@@ -401514,16 +402291,14 @@
                           ]
                         }
                       ],
-                      "actions": [
+                      "actions": [],
+                      "events": [
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.QuisteMagma.Golpe",
-                            "=",
-                            "max(Temporal.Combate.QuisteMagma.Golpe, PiezaBoss.Pieza.Combate.Ataque.Contacto)"
-                          ]
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Quiste\", \"Pieza\", objects);",
+                          "parameterObjects": "PiezaBoss",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
                         }
                       ]
                     },
@@ -401576,19 +402351,15 @@
                           ]
                         }
                       ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.QuisteMagma.Golpe",
-                            "=",
-                            "max(Temporal.Combate.QuisteMagma.Golpe, Grp_ProyectilesEnemigos.Stats.Dano)"
-                          ]
-                        }
-                      ],
+                      "actions": [],
                       "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Quiste\", \"Proyectil\", objects);",
+                          "parameterObjects": "Grp_ProyectilesEnemigos",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
+                        },
                         {
                           "type": "BuiltinCommonInstructions::Standard",
                           "conditions": [
@@ -401641,7 +402412,7 @@
                         "value": "NumberVariable"
                       },
                       "parameters": [
-                        "Temporal.Combate.QuisteMagma.Golpe",
+                        "Temporal.Combate.QuisteMagma.Golpe.Pendiente",
                         ">",
                         "0"
                       ]
@@ -401656,7 +402427,7 @@
                         "QuisteMagma",
                         "Quiste.Vida",
                         "-",
-                        "Temporal.Combate.QuisteMagma.Golpe"
+                        "Temporal.Combate.QuisteMagma.Golpe.Pendiente"
                       ]
                     },
                     {
@@ -401714,7 +402485,7 @@
                           "parameters": [
                             "Temporal.Combate.Feedback.NumerosFlotantes.Pool[Temporal.Combate.Feedback.NumerosFlotantes.N].Valor",
                             "=",
-                            "Temporal.Combate.QuisteMagma.Golpe"
+                            "Temporal.Combate.QuisteMagma.Golpe.Pendiente"
                           ]
                         },
                         {
@@ -401966,7 +402737,7 @@
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
-                            "Temporal.Combate.QuisteMagma.Golpe",
+                            "Temporal.Combate.QuisteMagma.Golpe.Pendiente",
                             "=",
                             "0"
                           ]
@@ -416099,6 +416870,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Grp_Abrojos.ObjectName()"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -416576,16 +417357,14 @@
                           ]
                         }
                       ],
-                      "actions": [
+                      "actions": [],
+                      "events": [
                         {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "Temporal.Combate.Danio.Pendiente",
-                            "=",
-                            "max(Temporal.Combate.Danio.Pendiente, Phantasma.Stats.Combate.Dano)"
-                          ]
+                          "type": "BuiltinCommonInstructions::JsCode",
+                          "inlineCode": "gdjs.projectFireRefs.recibir(runtimeScene, \"Jugador\", \"Enemigo\", objects);",
+                          "parameterObjects": "Phantasma",
+                          "useStrict": true,
+                          "eventsSheetExpanded": false
                         }
                       ]
                     },
@@ -416622,6 +417401,16 @@
                             "Temporal.Red.Golpe.Pendiente",
                             "=",
                             "max(Temporal.Red.Golpe.Pendiente, Phantasma.Stats.Combate.Dano)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Red.Golpe.Fuente",
+                            "=",
+                            "Phantasma.ObjectName()"
                           ]
                         }
                       ]
@@ -417200,6 +417989,17 @@
                             "Gravitator.X()",
                             "Gravitator.Y()",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_ProyectilesEnemigos",
+                            "Extra.Control.Fuente",
+                            "=",
+                            "Gravitator.ObjectName()"
                           ]
                         },
                         {
@@ -418868,6 +419668,16 @@
                         },
                         {
                           "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Flor_Explosiva.ObjectName()"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
@@ -420175,6 +420985,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Grp_OjoDelBosque.ObjectName()"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -420460,6 +421280,16 @@
                         "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                         "=",
                         "Grp_OjoDelBosque.Stats.Combate.Dano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Grp_OjoDelBosque.ObjectName()"
                       ]
                     },
                     {
@@ -421958,6 +422788,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Semillero_Blindado.ObjectName()"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -422687,6 +423527,16 @@
                             "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                             "=",
                             "Hongo_Mortero.Stats.Combate.Dano"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Hongo_Mortero.ObjectName()"
                           ]
                         },
                         {
@@ -424951,6 +425801,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Cangrejo_Cuarzo.ObjectName()"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -425308,6 +426168,16 @@
                         "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                         "=",
                         "Cangrejo_Cuarzo.Stats.Combate.Dano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Cangrejo_Cuarzo.ObjectName()"
                       ]
                     },
                     {
@@ -426457,6 +427327,16 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                    "=",
+                                    "Ciempies_Segmento.Comportamientos.Cabeza"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "SetNumberVariable"
                                   },
                                   "parameters": [
@@ -427061,6 +427941,16 @@
                     },
                     {
                       "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Polilla_Geoda.ObjectName()"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetNumberVariable"
                       },
                       "parameters": [
@@ -427207,6 +428097,16 @@
                         "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                         "=",
                         "Polilla_Geoda.Stats.Combate.Dano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Polilla_Geoda.ObjectName()"
                       ]
                     },
                     {
@@ -427731,6 +428631,16 @@
                         },
                         {
                           "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Sifon_Luminico.ObjectName()"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
@@ -427901,6 +428811,16 @@
                         "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                         "=",
                         "Sifon_Luminico.Stats.Combate.Dano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Sifon_Luminico.ObjectName()"
                       ]
                     },
                     {
@@ -428706,6 +429626,16 @@
                         },
                         {
                           "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Mantis_Prismatica.ObjectName()"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
@@ -428885,6 +429815,16 @@
                             "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                             "=",
                             "Mantis_Prismatica.Stats.Combate.Dano"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Mantis_Prismatica.ObjectName()"
                           ]
                         },
                         {
@@ -429344,6 +430284,16 @@
                             "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                             "=",
                             "Mantis_Prismatica.Stats.Combate.Dano"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Mantis_Prismatica.ObjectName()"
                           ]
                         },
                         {
@@ -430087,6 +431037,16 @@
                         "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                         "=",
                         "Escarabajo_Geodico.Stats.Combate.Dano"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                        "=",
+                        "Escarabajo_Geodico.ObjectName()"
                       ]
                     },
                     {
@@ -440683,6 +441643,16 @@
                         },
                         {
                           "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Grp_Bosses.ObjectName()"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetNumberVariable"
                           },
                           "parameters": [
@@ -441248,6 +442218,17 @@
                             "Grp_Bosses.CenterX()",
                             "Grp_Bosses.CenterY()",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "Grp_ProyectilesEnemigos",
+                            "Extra.Control.Fuente",
+                            "=",
+                            "Grp_Bosses.ObjectName()"
                           ]
                         },
                         {
@@ -443404,6 +444385,16 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                    "=",
+                                    "Grp_Bosses.ObjectName()"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "SetNumberVariable"
                                   },
                                   "parameters": [
@@ -443669,6 +444660,16 @@
                             "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
                             "=",
                             "Grp_Bosses.Stats.Danos.Combate.DanoProyectil"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "Grp_Bosses.ObjectName()"
                           ]
                         }
                       ],
@@ -448102,6 +449103,16 @@
                                 },
                                 {
                                   "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                                    "=",
+                                    "Temporal.Generador.Boss.IdBossTemp"
+                                  ]
+                                },
+                                {
+                                  "type": {
                                     "value": "SetNumberVariable"
                                   },
                                   "parameters": [
@@ -450267,7 +451278,7 @@
                 "  function leerMundo(scene, m, viejo) {",
                 "    if (!S.mundoVisto) { S.mundoVisto = true; S.mesaVista = esNum(m.mt) ? m.mt : 0; S.levVisto = esNum(m.lv) ? m.lv : 0; } // lo anterior a su llegada no cuenta",
                 "    if (Array.isArray(m.c)) for (const b of m.c.slice(0, 96)) if (S.colaIn.length < 96) S.colaIn.push(b);",
-                "    if (esNum(m.g) && m.g > 0) v(esc(scene), \"Temporal.Combate.Danio.Pendiente\").setNumber(Math.max(num(esc(scene), \"Temporal.Combate.Danio.Pendiente\"), m.g));",
+                "    if (esNum(m.g) && m.g > num(esc(scene), \"Temporal.Combate.Danio.Pendiente\")) { v(esc(scene), \"Temporal.Combate.Danio.Pendiente\").setNumber(m.g); v(esc(scene), \"Temporal.Combate.Danio.Fuente\").setString(String(m.gf || \"\")); }",
                 "    const caido = caidoDe(scene);",
                 "    if (esNum(m.lv) && m.lv > S.levVisto) { S.levVisto = m.lv; if (caido > 0) S.orden = \"Levantar\"; }",
                 "    leerSonidos(scene, m);",
@@ -450809,7 +451820,7 @@
                 "    S.pideVisto = c.pide;",
                 "    if (yo && !S.ausente && c.pide <= num(s, \"Temporal.Jugador.Mejoras.NivelActual\") + S.mesa) S.orden = \"Levantar\";",
                 "  }",
-                "  const CAMPOS_COLA = [\"Tipo\", \"X\", \"Y\", \"Angulo\", \"Cantidad\", \"Cono\", \"Velocidad\", \"Dano\"];",
+                "  const CAMPOS_COLA = [\"Tipo\", \"Fuente\", \"X\", \"Y\", \"Angulo\", \"Cantidad\", \"Cono\", \"Velocidad\", \"Dano\"]; // los dos primeros son texto",
                 "  function meterEnCola(s, b) {",
                 "    if (!Array.isArray(b) || typeof b[0] !== \"string\") return;",
                 "    const n = v(s, \"Temporal.Combate.Proyectiles.ColaN\"), e = v(s, \"Temporal.Combate.Proyectiles.Cola\").getChild(String(n.getAsNumber()));",
@@ -450909,7 +451920,7 @@
                 "    const s = esc(scene), n = Math.min(31, num(s, \"Temporal.Combate.Proyectiles.ColaN\")), cola = v(s, \"Temporal.Combate.Proyectiles.Cola\");",
                 "    for (let i = 0; i < n && S.cola.length < 96; i++) {",
                 "      const e = cola.getChild(String(i));",
-                "      if (e.getChild(\"Tipo\").getAsString() !== \"\") S.cola.push(CAMPOS_COLA.map((k, q) => (q ? r2(e.getChild(k).getAsNumber()) : e.getChild(k).getAsString())));",
+                "      if (e.getChild(\"Tipo\").getAsString() !== \"\") S.cola.push(CAMPOS_COLA.map((k, q) => (q > 1 ? r2(e.getChild(k).getAsNumber()) : e.getChild(k).getAsString())));",
                 "    }",
                 "  }",
                 "  // Un evento por grupo de objetos llama aqui: anadir un enemigo al grupo basta para que viaje.",
@@ -450991,7 +452002,7 @@
                 "        m.x = [m.nl, r2(num(s, \"Temporal.Jugador.Mejoras.XPCorriente\"))];",
                 "        if (S.dlg) m.dg = [S.dlg.n, S.dlg.id];",
                 "        if (num(s, ZONA + \"Y\") > 0) m.fi = CAMPOS_ZONA.map((k) => r0(num(s, ZONA + k)));",
-                "        const g = v(s, \"Temporal.Red.Golpe.Pendiente\"); if (g.getAsNumber() > 0) { m.g = g.getAsNumber(); g.setNumber(0); }",
+                "        const g = v(s, \"Temporal.Red.Golpe.Pendiente\"); if (g.getAsNumber() > 0) { m.g = g.getAsNumber(); m.gf = txt(s, \"Temporal.Red.Golpe.Fuente\"); g.setNumber(0); }",
                 "        if (txt(s, \"Temporal.Partida.Flujo.MenuEstado\") === \"Cinematica\" && ![\"\", \"InicioPartida\"].includes(txt(s, \"Temporal.Partida.Cinematicas.Estado.Actual\"))) m.k = [r2(num(s, \"Temporal.Partida.Camara.Zoom\")), r0(num(s, \"Temporal.Partida.Camara.CentroX\")), r0(num(s, \"Temporal.Partida.Camara.CentroY\"))];",
                 "        if (m.k) m.kc = txt(s, \"Temporal.Partida.Cinematicas.Estado.Actual\");",
                 "      }",
