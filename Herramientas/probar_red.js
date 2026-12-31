@@ -55,11 +55,13 @@ function Banco(gdjs, proyecto) {
     };
     return sc;
   }
-  gdjs.LinksManager = { getManager: () => ({ linkObjects: (a, b) => { (a.lk = a.lk || []).push(b); } }) };
+  gdjs.LinksManager = { getManager: () => ({ linkObjects: (a, b) => { (a.lk = a.lk || []).push(b); }, removeLinkBetween: (a, b) => { a.lk = (a.lk || []).filter((x) => x !== b); } }) };
   gdjs.evtTools.sound = { playSound: (sc, archivo) => b.sonidos.push(archivo) };
   gdjs.evtTools.camera = { setCameraZoom() {}, setCameraX() {}, setCameraY() {} };
   const codigo = (function busca(es) { for (const e of es) { if (e.type.endsWith("JsCode")) return e.inlineCode; const r = busca(e.events || []); if (r) return r; } })(proyecto.externalEvents.find((e) => e.name === "Red_Conexion").events);
   const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
+  // Los modulos comunes del juego (dano, objetivos): los usa la red para saber a que apuntan las esferas.
+  (function modulos(es) { for (const e of es) { if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.find((e) => e.name === "Sistema_ReferenciasJs").events);
   const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
   const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", G("Grp_ProyectilesEnemigos")], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];
@@ -126,6 +128,23 @@ async function guion(A, B, avanzar, cortar) {
   dialogo(A, 3); await avanzar(1); ok(A.n(D + "Red.Espera") === 1 && A.s("Temporal.Red.Aviso") === "Red_Espera_Dialogo", "quien termina antes espera y sabe por que");
   dialogo(B, 3); await avanzar(0.5); ok(A.n(D + "Red.Espera") === 0 && B.n(D + "Red.Espera") === 0, "con los dos leidos, siguen"); dialogo(A, 0); dialogo(B, 0);
   await avanzar(0.5); ok(B.s(D + "Solicitud") === "", "y no se repite");
+  // Marca de Caceria y Esferas Igneas: si las tienen los dos, objetivos distintos; el mismo solo si no hay otro
+  {
+    const MARCA = "Temporal.Jugador.Mejoras.NivelPorMejora.MarcaCaceria", ESF = "MejorasRun.Bonos.EsferasIgneasNivel", E = (X) => X.sc.getObjects("Hexaptero_Esmeralda");
+    const nuevo = (x, y) => { const o = A.sc.createObject("Hexaptero_Esmeralda"); o.setPosition(x, y); A.v("Comportamientos.DBAplicada", o).setNumber(1); A.v("Stats.Salud.VidaBase", o).setNumber(100); return o; };
+    const marcas = (X) => E(X).filter((o) => X.n("Stats.Estados.Marcado", o) > 0).length, dibujos = (X) => X.sc.getObjects("VFX_MarcaCaceria").length;
+    const l0 = [A.logica, B.logica]; for (const X of [A, B]) { X.v(MARCA).setNumber(1); X.logica = () => { X.v("Temporal.Partida.Tiempo.Delta").setNumber(0.05); X.v("Temporal.Partida.Tiempo.Reloj").add(0.05); X.gdjs.projectFireObjetivos.marcas(X.sc); }; }
+    const uno = nuevo(300, 300); await avanzar(1.5); ok(marcas(A) === 1 && marcas(B) === 1 && dibujos(A) === 1 && dibujos(B) === 1, "con un solo enemigo, las dos marcas van al mismo y no se suman"); ok(A.n("Stats.Estados.Marcado", uno) === 0.25, "la marca compartida vale lo mismo que una");
+    const dos = nuevo(420, 300); await avanzar(1.5); ok(marcas(A) === 2 && marcas(B) === 2 && dibujos(A) === 2 && dibujos(B) === 2, "al llegar otro, cada una al suyo");
+    B.v(MARCA).setNumber(0); await avanzar(1); ok(marcas(A) === 1, "si solo la tiene uno, una marca"); A.v(MARCA).setNumber(0); await avanzar(1); ok(marcas(A) === 0 && dibujos(B) === 0, "sin la mejora, ninguna");
+    // Esferas: misma posicion de los dos jugadores, el caso en que elegirian lo mismo
+    const pos = [A, B].map((X) => { const j = X.sc.getObjects("Jugador")[0], p = [j.x, j.y]; j.setPosition(360, 1000); X.v(ESF, j).setNumber(1); return p; }), esf = [A, B].map((X) => X.sc.createObject("EsferaIgnea"));
+    const lanza = (i) => { const X = [A, B][i]; X.gdjs.projectFireObjetivos.esferas(X.sc, [esf[i]]); X.v("Golpe.Activo", esf[i]).setNumber(1); }, blanco = (i) => (esf[i].lk || [])[0], cede = () => B.gdjs.projectFireObjetivos.esferasCeden(B.sc, [esf[1]]);
+    await avanzar(1); lanza(0); await avanzar(1); lanza(1); ok(blanco(0) && blanco(1) && Math.abs(blanco(0).x - blanco(1).x) > 60, "las esferas de los dos van a enemigos distintos");
+    esf[1].lk = []; B.v("Golpe.Activo", esf[1]).setNumber(0); A.v("Golpe.Activo", esf[0]).setNumber(0); await avanzar(1); lanza(0); lanza(1); await avanzar(1); cede(); ok(Math.abs(blanco(0).x - blanco(1).x) > 60, "si eligen a la vez el mismo, cede el invitado");
+    dos.deleteFromScene(); await avanzar(1); B.v("Golpe.Activo", esf[1]).setNumber(0); await avanzar(0.5); lanza(1); ok(Math.abs(blanco(1).x - 300) < 5, "con un solo enemigo, los dos al mismo");
+    esf.forEach((o) => o.deleteFromScene()); uno.deleteFromScene(); [A, B].forEach((X, i) => { const j = X.sc.getObjects("Jugador")[0]; j.setPosition(...pos[i]); X.v(ESF, j).setNumber(0); X.logica = l0[i]; }); await avanzar(1.5);
+  }
   // Enemigo, dano y muerte
   const e = A.sc.createObject("Hexaptero_Esmeralda"); e.setPosition(300, 200); A.v("Comportamientos.DBAplicada", e).setNumber(1); A.v("Stats.Salud.VidaBase", e).setNumber(100); A.v("Stats.Salud.VidaMax", e).setNumber(100);
   await avanzar(1);
