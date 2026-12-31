@@ -1,0 +1,40 @@
+# base | sub: carpeta=campos (campo o campo>nuevo)
+Temporal.Combate.QuisteMagma | Disparo=AtaqueT,CadT,Calor,Descansa,Dispara,Rafaga ; Sitio=Dist,Lado,SlotX,SitioX>X,SitioY>Y,EmpujeX,EmpujeY ; Vida=VidaMax>Max,Respawn
+Temporal.Combate.Objetivo | Filtro=Preferir,JefePrimero
+Temporal.Combate.EsferasIgneas | Formacion=Angulo,Cantidad,Idx,Orden
+Temporal.Combate.HojasHades | Formacion=Angulo,Cantidad,Idx,Orden ; Desprende=DesprendeT>T,Desprender>Pide
+Temporal.Combate.Boss.Muerte | Foco=FocoX>X,FocoY>Y,ZoomObjetivo>Zoom ; Visual=Animacion,Sufijo
+Temporal.Combate.Boss.Muerte.Pre | Tiempo=Tiempo>T,TiempoTotal>Total,Prog,Ease ; Desde=Desde>Y,AngDesde>Angulo,EscDesde>Escala,X0>X ; Limites=X1,YMax
+Temporal.Combate.Boss.Piezas | Temp=AnguloTemp>Angulo,DanoTemp>Dano,IndiceTemp>Indice,PuntoTemp>Punto,TipoTemp>Tipo ; Estado=Destruidas,EscudoVivo,FaseCreada,CrearPendiente
+Temporal.Combate.Boss.Recompensa | Temp=EscenarioTemp>Escenario,IdTemp>Id,IdxTemp>Idx,InvTemp>Inv,TipoTemp>Tipo ; Absorcion=AbsorcionFase>Fase,ArcoT,Reloj
+Temporal.Combate.Boss.Invocar | Lugar=Lado,LateralY,X
+Temporal.Combate.Boss.Salida | Tiempo=Espera,Progreso,Tiempo>T ; Ruta=Y0,YFin
+Temporal.Combate.Hadas | Tiempo=Acum,Proxima,UltimaCampanita ; Sorteo=EfectoTemp>Efecto,Elegida,IterK,R,Total
+Temporal.Partida.Cinematicas.CuentaRegresiva | Etapa=DurEtapa>Duracion,Fase,FaseMostrada>Mostrada,TiempoFase>Tiempo ; Visual=Ease,EscalaIni,Prog
+Temporal.Generador.Patron | Entrada=Lado,LateralY,MiembroLado,PatronSpawnX>SpawnX,SignoX ; Eleccion=PatronElegido>Elegido,Familia,LimitesOk
+Temporal.Musica | Pista=Actual,Objetivo,Sonando,Menu ; Volumen=Atenuacion,AtenuacionAplicada,VolumenAplicado>Aplicado,Rampa,DuracionFade
+Temporal.Jugador.Disparos.Salva | Bala=Animacion,Velocidad,VidaUtil,MultDano,PerfExtra,Curva
+Temporal.UI.Dialogo | Lectura=Linea,LineaVista,PaginaVista,Personaje ; Red=Coop,Espera ; Panel=Alfa,PopT,T
+Temporal.UI.Limite | Texto=Clave,ClaveVista,Mostrada ; Visual=Fuerza,Pulso
+Temporal.UI.PausaMejoras | Rejilla=Columnas,Pos,X,Y,Y0,YB,YM ; It=Id,Idx,Modo,Skill,Total
+Temporal.UI.RecompensasFin | Visual=Anim,EscalaMult,Pulso ; Tiempo=Espera,Reloj
+Temporal.UI.Tutorial | Paso=Cantidad,Base,Meta,Avance,Tier ; Aviso=Texto,PX,PY
+Temporal.UI.Tarjetas.Slots | Nombres=NombreMejora>Mejora,PoolNombre>Pool,PoolSizeNombre>PoolSize
+Temporal.UI.Mapa.Zoom | Pellizco=AnclaX,AnclaY,Dist,Dist0,MedX,MedY,Toques,ToquesPrev,Zoom0
+Temporal.Jugador.Movimiento | Cursor=CursorX>X,CursorY>Y,Distancia,Angulo,Fuerza
+Temporal.Red | Mult=MultDano>Dano,MultXP>XP ; Golpe=GolpeCompanero>Pendiente ; Rescate=Plazo,Revivir ; Sala=Estado,Codigo,Boton,Pagina,PedirServidor,Pedido ; Inicio=EsperaInicio>Espera,Juntos
+Stats.Salud | Dano=DanoPendiente>Pendiente,DanoCriticoPendiente>Critico,DanoEstadoPendiente>Estado,DanoEstadoTipo>EstadoTipo,DanoExplosionPendiente>Explosion ; Golpe=GolpeFuente>Fuente,GolpeId>Id,GolpeHabilidad>Habilidad,UltimoImpactoA>ImpactoA,UltimoImpactoB>ImpactoB ; Prisma=PrismaGolpes>Golpes,PrismaT>T
+Stats.Estados | Debil=DebilMult>Mult,DebilT>T ; QuemaFV=QuemaFVActiva>Activa,QuemaFVT>T ; Muerte=MuerteCadena>Cadena,MuerteFuente>Fuente ; Guardas=CadenaGolpe>Cadena,EsferaReservaT>Esfera,OndaUltimaId>Onda,ZonaGolpeT>Zona
+Pieza.Estados | Debil=DebilMult>Mult,DebilT>T ; QuemaFV=QuemaFVActiva>Activa,QuemaFVT>T ; Guardas=OndaUltimaId>Onda,ZonaGolpeT>Zona
+Pieza.Combate | Dano=DanoPendiente>Pendiente ; Ataque=DanoContacto>Contacto,DanoProyectil>Proyectil ; Golpe=GolpeFuente>Fuente,GolpeId>Id,GolpeHabilidad>Habilidad,UltimoImpactoA>ImpactoA,UltimoImpactoB>ImpactoB
+Pieza.Apuntado | Angulos=AngBoca>Boca,AngMax>Max,AngMin>Min,AngObjetivo>Objetivo,AngReposo>Reposo,LimiteAngular>Limite ; Postura=EnPostura>Activa,Hold,HoldDisparo
+Flotante | Tiempos=TArco>Arco,TFade>Fade,TFin>Fin,TInicioFade>InicioFade,Tiempo>T ; Origen=OrigenX>X,OrigenY>Y,DesplazamientoX>Desplazamiento,Dir,Altura ; Pop=Pop>T,PopN>N,PopEscala>Escala ; Color=Arco,ArcoT,Arcoiris
+Patron @ProyectilesJugador | Hijos=DivAlcance>Alcance,DivAngulo>Angulo,DivBusca>Busca,DivCant>Cantidad,DivEscala>Escala,DivGen>Gen,DivMult>Mult,Division ; Objetivo=ObjX>X,ObjY>Y,TieneObjetivo>Hay,Busqueda
+Esfera @EsferaIgnea,HojaHades | Objetivo=ObjVivo>Vivo,ObjX>X,ObjY>Y,TieneObjetivo>Hay ; Orbita=AnguloOrbita>Angulo,Radio,SlotX>X,SlotY>Y
+Extra @Hab_EsferaFuego,Hab_Lanzallamas,Grp_Habilidades,Hab_EsferaFuego_Radio,Hab_QuemaZona | Golpe=Dano,MultDano,Quema,Empuje,TickDano,TiempoTick ; Vida=Tiempo>T,Duracion
+Datos.Mejoras.DB.EsferasIgneas.Config | Orbita=OrbitaRadio>Radio,OrbitaSepar>Separ,OrbitaVel>Vel,RetornoRadio ; Proy=ProyApertura>Apertura,ProyEscala>Escala,ProyVelocidad>Velocidad,ProyVida>Vida ; Ataque=DistBusqueda,ImpactoRadio,Intervalo,PersecucionMax,Preparacion,EscalaPreparacion,Reintento,VelAtaque,VelRetorno
+Datos.Mejoras.DB.HojasHades.Config | Orbita=OrbitaRadio>Radio,RetornoRadio ; Ataque=DesprendeIntervalo,DistBusqueda,DistBusquedaJefe,GiroPersecucion,PersecucionMax,Reimpacto,VelAtaque,VelRetorno,DanoSangrado
+Datos.Mejoras.DB.PlagaInfernal.Config | Nube=NubeAcum>Acum,NubeDuracion>Duracion,NubeIntervalo>Intervalo,NubeMultDano>MultDano,NubeOpacidad>Opacidad,NubeRadio>Radio,Z ; Contagio=ContagioIntervalo>Intervalo,ContagioRadio>Radio
+Datos.Mejoras.DB.DetonadorAbisal.Config | Caida=AdelanteMax,AdelanteMin,AlturaCaida>Altura,DuracionCaida>Duracion,GiroCaida>Giro ; Atraccion=AtraccionGiro>Giro,AtraccionVel>Vel
+Datos.Mejoras.DB.QuisteMagma.Config | Sitio=AlturaY,Borde,DistMax,DistMin,DistLejos,EsquivaRadio,EsquivaMax,VelSitio,Suavizado ; Vida=Gracia,Inmunidad ; Proy=ProyVida>Vida,ProyOpacidad>Opacidad
+Datos.Mejoras.DB.MarcaCaceria.Config | Dano=DanoExtra>Enemigo,DanoExtraJefe>Jefe ; Busca=DistBusqueda>Dist,EsperaFuera,Transferencia,Revisar ; Dibujo=TamMax,TamMin,Opacidad,Z

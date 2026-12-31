@@ -74,7 +74,7 @@ function Banco(gdjs, proyecto) {
       if (b.n("Temporal.Red.Adelantar") === 1 && b.n(M + "XPCorriente") >= b.n(M + "XPRequerido")) { b.v(M + "NivelActual").add(1); b.v(M + "CartasPendientes").add(1); }
       if (b.s("Temporal.Partida.Flujo.MenuEstado") !== "Jugando") return;
       for (const o of b.sc.objs.filter((o) => CLASES[0][1].includes(o.d.name) || CLASES[1][1].includes(o.d.name))) {
-        const p = b.v("Stats.Salud.DanoPendiente", o);
+        const p = b.v("Stats.Salud.Dano.Pendiente", o);
         if (p.getAsNumber() > 0) { b.v("Stats.Salud.VidaBase", o).sub(p.getAsNumber()); b.v("Temporal.Partida.Resultados.Combate.DanoCausado").add(p.getAsNumber()); p.setNumber(0); }
       }
       for (const o of b.sc.getObjects("Hada")) if (b.n("Hada.Estado", o) === 0 && o.tocada) { b.v("Hada.Estado", o).setNumber(1); b.hadas = (b.hadas || 0) + 1; }
@@ -86,7 +86,7 @@ function Banco(gdjs, proyecto) {
     fotograma(logica) { const real = Date.now; Date.now = () => real() + b.desfase; try { b.correr(logica); } finally { Date.now = real; } },
     correr(logica) {
       paso(gdjs, b.sc, almacen);
-      if (b.n("Temporal.Red.PedirServidor") === 1) gdjs.evtTools.p2p.useDefaultBrokerServer();
+      if (b.n("Temporal.Red.Sala.PedirServidor") === 1) gdjs.evtTools.p2p.useDefaultBrokerServer();
       if (logica) logica(b);
       if (b.sc.getName() === "Game") { b.juego(); gdjs.astraRed.emisiones(b.sc); b.v("Temporal.Combate.Proyectiles.ColaN").setNumber(0); for (const [c, l] of CLASES) gdjs.astraRed.capturar(b.sc, c, b.sc.objs.filter((o) => l.includes(o.d.name)));
         const hada = (e) => b.sc.getObjects("Hada").filter((o) => b.n("Hada.Estado", o) === e);
@@ -103,28 +103,28 @@ async function guion(A, B, avanzar, cortar) {
   const golpe = (f) => { B.logica = () => { B.logica = null; f(); }; }; // como en el juego: el dano ocurre a mitad del fotograma
   B.desfase = 5e6; // los relojes de dos telefonos nunca coinciden
   A.abrir("Menu Principal"); B.abrir("Menu Principal");
-  A.v("Temporal.Red.Pedido").setString("Crear"); await avanzar(4);
-  const cod = A.s("Temporal.Red.Codigo");
-  ok(A.s("Temporal.Red.Estado") === "Esperando" && cod.length === 6, "crear sala da un codigo de 6");
+  A.v("Temporal.Red.Sala.Pedido").setString("Crear"); await avanzar(4);
+  const cod = A.s("Temporal.Red.Sala.Codigo");
+  ok(A.s("Temporal.Red.Sala.Estado") === "Esperando" && cod.length === 6, "crear sala da un codigo de 6");
   const ent = B.sc.createObject("RedEntrada");
-  ent.texto = "abc"; B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(0.3);
+  ent.texto = "abc"; B.v("Temporal.Red.Sala.Pedido").setString("Unirse"); await avanzar(0.3);
   ok(B.s("Temporal.Red.Aviso") === "Red_CodigoMal", "codigo mal escrito se rechaza");
-  ent.texto = cod.toLowerCase(); B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(8);
-  ok(A.s("Temporal.Red.Estado") === "Conectado" && B.s("Temporal.Red.Estado") === "Conectado" && B.s("Temporal.Red.Rol") === "Invitado", "se conectan");
+  ent.texto = cod.toLowerCase(); B.v("Temporal.Red.Sala.Pedido").setString("Unirse"); await avanzar(8);
+  ok(A.s("Temporal.Red.Sala.Estado") === "Conectado" && B.s("Temporal.Red.Sala.Estado") === "Conectado" && B.s("Temporal.Red.Rol") === "Invitado", "se conectan");
   A.v("Escenario.EscenarioSeleccionado").setString("Bosque"); A.abrir("Game"); await avanzar(2);
   ok(A.n("Temporal.Red.Esperar") === 1, "el anfitrion espera a que entre el invitado");
   const dinero = (X) => X.n("Perfil.Economia.MonedasTotales"), frag = (X) => X.n("Perfil.Economia.FragmentosTotales");
   B.v("Perfil.Economia.MonedasTotales").setNumber(100); B.v("Perfil.Economia.FragmentosTotales").setNumber(5);
   ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game" && B.s("Escenario.EscenarioSeleccionado") === "Bosque", "el invitado sigue al mismo nivel");
   B.abrir("Game"); await avanzar(1.5);
-  ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "partida en marcha, dano a la mitad");
+  ok(A.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Esperar") === 0 && B.n("Temporal.Red.Mult.Dano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "partida en marcha, dano a la mitad");
   // Dialogo comun: el anfitrion lo abre, el invitado recibe el mismo y nadie sigue hasta que lo leen los dos
   const D = "Temporal.UI.Dialogo.", dialogo = (X, a) => X.v(D + "Abierto").setNumber(a);
   A.v(D + "Actual").setString("Bosque_Inicio_Coop"); dialogo(A, 1); await avanzar(0.5);
-  ok(B.s(D + "Solicitud") === "Bosque_Inicio_Coop" && B.n(D + "Forzar") === 1 && A.n(D + "Espera") === 1, "el dialogo del anfitrion llega al invitado");
+  ok(B.s(D + "Solicitud") === "Bosque_Inicio_Coop" && B.n(D + "Forzar") === 1 && A.n(D + "Red.Espera") === 1, "el dialogo del anfitrion llega al invitado");
   B.v(D + "Actual").setString("Bosque_Inicio_Coop"); B.v(D + "Solicitud").setString(""); dialogo(B, 1); await avanzar(0.3);
-  dialogo(A, 3); await avanzar(1); ok(A.n(D + "Espera") === 1 && A.s("Temporal.Red.Aviso") === "Red_Espera_Dialogo", "quien termina antes espera y sabe por que");
-  dialogo(B, 3); await avanzar(0.5); ok(A.n(D + "Espera") === 0 && B.n(D + "Espera") === 0, "con los dos leidos, siguen"); dialogo(A, 0); dialogo(B, 0);
+  dialogo(A, 3); await avanzar(1); ok(A.n(D + "Red.Espera") === 1 && A.s("Temporal.Red.Aviso") === "Red_Espera_Dialogo", "quien termina antes espera y sabe por que");
+  dialogo(B, 3); await avanzar(0.5); ok(A.n(D + "Red.Espera") === 0 && B.n(D + "Red.Espera") === 0, "con los dos leidos, siguen"); dialogo(A, 0); dialogo(B, 0);
   await avanzar(0.5); ok(B.s(D + "Solicitud") === "", "y no se repite");
   // Enemigo, dano y muerte
   const e = A.sc.createObject("Hexaptero_Esmeralda"); e.setPosition(300, 200); A.v("Comportamientos.DBAplicada", e).setNumber(1); A.v("Stats.Salud.VidaBase", e).setNumber(100); A.v("Stats.Salud.VidaMax", e).setNumber(100);
@@ -150,7 +150,7 @@ async function guion(A, B, avanzar, cortar) {
   ok(B.sc.getObjects("BotonPausa").length === 0 && B.sc.getObjects("Hexaptero_Esmeralda").length === 1, "no se crea un objeto que no esta en la lista de su clase");
   golpe(() => B.v("Stats.Salud.VidaBase", c).sub(30)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", e) === 70 && B.n("Stats.Salud.VidaBase", c) === 70, "el golpe del invitado baja la vida una sola vez");
-  B.v("Temporal.Partida.Resultados.Combate.DanoCausado").setNumber(0); A.logica = () => { A.logica = null; A.v("Stats.Salud.DanoPendiente", e).add(10); }; golpe(() => B.v("Stats.Salud.DanoPendiente", c).add(5)); await avanzar(1);
+  B.v("Temporal.Partida.Resultados.Combate.DanoCausado").setNumber(0); A.logica = () => { A.logica = null; A.v("Stats.Salud.Dano.Pendiente", e).add(10); }; golpe(() => B.v("Stats.Salud.Dano.Pendiente", c).add(5)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", e) === 55 && B.n("Stats.Salud.VidaBase", c) === 55, "golpes de los dos a la vez: se ven en ambos y cuentan una vez");
   ok(B.n("Temporal.Partida.Resultados.Combate.DanoCausado") === 5, "cada uno suma solo su dano");
   A.v("Stats.Salud.VidaBase", e).setNumber(70); B.v("Stats.Salud.VidaBase", c); await avanzar(1);
@@ -204,8 +204,8 @@ async function guion(A, B, avanzar, cortar) {
   ok(jb && pb && jb.lk && jb.lk.includes(pb), "jefe y pieza enlazados");
   golpe(() => B.v("Stats.Salud.VidaBase", jb).sub(1e9)); await avanzar(1);
   ok(A.n("Stats.Salud.VidaBase", jefe) >= 0, "un golpe imposible no deja vida negativa");
-  golpe(() => B.v("Pieza.Combate.DanoPendiente", pb).setNumber(40)); await avanzar(1);
-  ok(A.n("Pieza.Combate.DanoPendiente", pz) === 40 && B.n("Pieza.Combate.DanoPendiente", pb) === 0, "dano a la pieza");
+  golpe(() => B.v("Pieza.Combate.Dano.Pendiente", pb).setNumber(40)); await avanzar(1);
+  ok(A.n("Pieza.Combate.Dano.Pendiente", pz) === 40 && B.n("Pieza.Combate.Dano.Pendiente", pb) === 0, "dano a la pieza");
   A.v("Stats.Salud.FaseActual", jefe).setNumber(2); await avanzar(1); ok(B.n("Temporal.Red.Limpiar") === 1, "cambio de fase limpia balas");
   jefe.deleteFromScene(); pz.deleteFromScene();
   // Emisiones
@@ -239,13 +239,13 @@ async function guion(A, B, avanzar, cortar) {
   // Corte breve
   if (cortar) {
     cortar(true); await avanzar(5);
-    ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.Companero.Activo") === 0 && A.n("Temporal.Red.Objetivo") === 0 && A.s("Temporal.Red.Aviso") === "Red_SocioAusente" && eco(A, "Jugador").length === 1, "sin noticias del invitado el anfitrion sigue, nadie lo busca y su nave queda quieta");
+    ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Mult.Dano") === 1 && A.n("Temporal.Red.Companero.Activo") === 0 && A.n("Temporal.Red.Objetivo") === 0 && A.s("Temporal.Red.Aviso") === "Red_SocioAusente" && eco(A, "Jugador").length === 1, "sin noticias del invitado el anfitrion sigue, nadie lo busca y su nave queda quieta");
     ok(B.n("Temporal.Red.Esperar") === 1 && B.s("Temporal.Red.Aviso") === "Red_Inestable" && B.n("Temporal.Red.Cuenta") > 0, "y el invitado espera con cuenta atras");
-    cortar(false); await avanzar(12); ok(A.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1 && B.n("Temporal.Red.Esperar") === 0, "se recupera sola");
+    cortar(false); await avanzar(12); ok(A.n("Temporal.Red.Mult.Dano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1 && B.n("Temporal.Red.Esperar") === 0, "se recupera sola");
     // Plazo agotado: espectador, sin detener a su companero
-    J(A).setPosition(100, 200); B.v("Temporal.Red.Caido").setNumber(1); await avanzar(10); ok(B.n("Temporal.Red.Plazo") < 11 && B.n("Temporal.Red.Plazo") > 7 && B.s("Temporal.Red.Orden") === "", "caido: el plazo corre");
+    J(A).setPosition(100, 200); B.v("Temporal.Red.Caido").setNumber(1); await avanzar(10); ok(B.n("Temporal.Red.Rescate.Plazo") < 11 && B.n("Temporal.Red.Rescate.Plazo") > 7 && B.s("Temporal.Red.Orden") === "", "caido: el plazo corre");
     await avanzar(11); ok(B.s("Temporal.Red.Orden") === "Espectador", "sin rescate queda de espectador"); B.v("Temporal.Red.Orden").setString(""); B.v("Temporal.Red.Caido").setNumber(2);
-    B.v("Temporal.Partida.Flujo.MenuEstado").setString("Pausa"); await avanzar(1); ok(B.s("Temporal.Red.Boton") === "Espectador" && A.n("Temporal.Red.Esperar") === 0 && A.s("Temporal.Red.Orden") === "", "tiene boton de salir y no detiene la partida"); B.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando");
+    B.v("Temporal.Partida.Flujo.MenuEstado").setString("Pausa"); await avanzar(1); ok(B.s("Temporal.Red.Sala.Boton") === "Espectador" && A.n("Temporal.Red.Esperar") === 0 && A.s("Temporal.Red.Orden") === "", "tiene boton de salir y no detiene la partida"); B.v("Temporal.Partida.Flujo.MenuEstado").setString("Jugando");
   } else B.v("Temporal.Red.Caido").setNumber(1);
   A.v("Temporal.Partida.Economia.MonedasTotales").setNumber(50); await avanzar(1); B.v("Perfil.Economia.FragmentosTotales").setNumber(9); B.v("Perfil.Progreso.Bestiario.Prueba").setNumber(3); B.v("Perfil.Progreso.Bestiario.OjoDelBosque").setNumber(7);
   A.v("Temporal.Red.Caido").setNumber(1); await avanzar(1);
@@ -255,51 +255,51 @@ async function guion(A, B, avanzar, cortar) {
   ok(dinero(B) === 150 && frag(B) === 5 && !B.v("Perfil.Progreso.Bestiario").hasChild("Prueba") && B.n("Temporal.Red.SinGuardar") === 0 && B.n("Guardado.SolicitudGuardado") === 1, "el invitado solo se queda con las monedas...");
   ok(B.n("Perfil.Progreso.Bestiario.OjoDelBosque") === 7, "...y las bajas del Codice");
   // Segunda partida y salida a medias
-  A.abrir("Menu Principal"); B.abrir("Menu Principal"); await avanzar(1); ok(A.s("Temporal.Red.Estado") === "Conectado" && dinero(B) === 150, "la sala sigue tras la partida y no se cobra dos veces");
+  A.abrir("Menu Principal"); B.abrir("Menu Principal"); await avanzar(1); ok(A.s("Temporal.Red.Sala.Estado") === "Conectado" && dinero(B) === 150, "la sala sigue tras la partida y no se cobra dos veces");
   A.v("Escenario.EscenarioSeleccionado").setString("Tutorial"); A.abrir("Game"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "", "el cooperativo no lleva al tutorial");
   A.v("Temporal.Partida.Escenario.Actual").setString("Bosque"); await avanzar(1.5); ok(B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "y si a otro nivel"); B.abrir("Game"); await avanzar(1.5); ok(B.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Companero.Activo") === 1, "segunda partida");
   // El invitado sale a mitad de partida: el anfitrion sigue, y puede volver con sus mejoras sin escribir el codigo
-  const M = "Temporal.Jugador.Mejoras.", sala = A.s("Temporal.Red.Codigo");
-  ok(A.n("Temporal.Red.MultXP") === 0.5 && B.n("Temporal.Red.MultXP") === 0.5, "XP a la mitad para los dos");
+  const M = "Temporal.Jugador.Mejoras.", sala = A.s("Temporal.Red.Sala.Codigo");
+  ok(A.n("Temporal.Red.Mult.XP") === 0.5 && B.n("Temporal.Red.Mult.XP") === 0.5, "XP a la mitad para los dos");
   B.v("MejorasRun.Vida.Nivel", J(B)).setNumber(3); B.v("Barra.Energia", J(B)).setNumber(40); A.v(M + "NivelActual").setNumber(1); B.v(M + "NivelActual").setNumber(1); await avanzar(4);
   B.abrir("Menu Principal"); await avanzar(2);
-  ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.s("Temporal.Red.Estado") === "Esperando" && A.n("Temporal.Red.MultDano") === 1 && A.n("Temporal.Red.MultXP") === 1 && A.n("Temporal.Red.Esperar") === 0 && B.s("Temporal.Red.Rol") === "Solo", "si el invitado sale, el anfitrion sigue solo y con todo normal");
-  ok(B.s("Temporal.Red.Boton") === "Regreso" && B.s("Temporal.Red.Aviso") === "Red_HayPartida", "y al invitado le sale Volver a la partida");
-  A.v(M + "NivelActual").setNumber(5); B.v("Temporal.Red.Pedido").setString("Volver"); await avanzar(8);
-  ok(A.s("Temporal.Red.Codigo") === sala && B.s("Temporal.Red.Estado") === "Conectado" && B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "vuelve a la misma sala y partida");
+  ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.s("Temporal.Red.Sala.Estado") === "Esperando" && A.n("Temporal.Red.Mult.Dano") === 1 && A.n("Temporal.Red.Mult.XP") === 1 && A.n("Temporal.Red.Esperar") === 0 && B.s("Temporal.Red.Rol") === "Solo", "si el invitado sale, el anfitrion sigue solo y con todo normal");
+  ok(B.s("Temporal.Red.Sala.Boton") === "Regreso" && B.s("Temporal.Red.Aviso") === "Red_HayPartida", "y al invitado le sale Volver a la partida");
+  A.v(M + "NivelActual").setNumber(5); B.v("Temporal.Red.Sala.Pedido").setString("Volver"); await avanzar(8);
+  ok(A.s("Temporal.Red.Sala.Codigo") === sala && B.s("Temporal.Red.Sala.Estado") === "Conectado" && B.s("Escenario.Transiciones.Solicitud.Destino") === "Game", "vuelve a la misma sala y partida");
   ok(A.n("Temporal.Red.Esperar") === 0, "mientras solo carga, el anfitrion sigue jugando");
   B.abrir("Game"); await avanzar(4);
   ok(B.n("MejorasRun.Vida.Nivel", J(B)) === 3 && B.n("Barra.Energia", J(B)) === 40, "conserva sus mejoras y su energia");
   ok(B.n(M + "NivelActual") === 4 && B.n(M + "CartasPendientes") === 3 && A.n("Temporal.Red.Esperar") === 1 && A.s("Temporal.Red.Aviso") === "Red_SocioVuelve" && B.n("Temporal.Red.Esperar") === 0, "recibe los niveles que faltan como cartas y el anfitrion espera con su aviso");
   B.v(M + "CartasPendientes").setNumber(0); B.v(M + "NivelActual").setNumber(5); await avanzar(2); // el ultimo nivel sube de la forma normal
-  ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.MultDano") === 0.5 && B.n("Temporal.Red.MultDano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "y al terminar de elegir juegan los dos");
+  ok(A.n("Temporal.Red.Esperar") === 0 && A.n("Temporal.Red.Mult.Dano") === 0.5 && B.n("Temporal.Red.Mult.Dano") === 0.5 && A.n("Temporal.Red.Companero.Activo") === 1, "y al terminar de elegir juegan los dos");
   // Carta RevivirCompanero, en los dos sentidos y solo si hace falta
   J(A).setPosition(100, 200); J(B).setPosition(600, 1000);
-  B.v("Temporal.Red.Caido").setNumber(2); await avanzar(1); ok(A.n("Temporal.Red.MultDano") === 1, "con un espectador, el otro juega con todo normal");
-  A.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(B.s("Temporal.Red.Orden") === "Levantar", "la carta del anfitrion revive al invitado, aunque sea espectador");
+  B.v("Temporal.Red.Caido").setNumber(2); await avanzar(1); ok(A.n("Temporal.Red.Mult.Dano") === 1, "con un espectador, el otro juega con todo normal");
+  A.v("Temporal.Red.Sala.Pedido").setString("Levantar"); await avanzar(1); ok(B.s("Temporal.Red.Orden") === "Levantar", "la carta del anfitrion revive al invitado, aunque sea espectador");
   B.v("Temporal.Red.Orden").setString(""); B.v("Temporal.Red.Caido").setNumber(0); await avanzar(1);
-  B.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "", "sin nadie caido no hace nada");
+  B.v("Temporal.Red.Sala.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "", "sin nadie caido no hace nada");
   A.v("Temporal.Red.Caido").setNumber(1); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "", "ni guarda la peticion anterior");
-  B.v("Temporal.Red.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "Levantar", "la carta del invitado revive al anfitrion");
+  B.v("Temporal.Red.Sala.Pedido").setString("Levantar"); await avanzar(1); ok(A.s("Temporal.Red.Orden") === "Levantar", "la carta del invitado revive al anfitrion");
   A.v("Temporal.Red.Orden").setString(""); A.v("Temporal.Red.Caido").setNumber(0); await avanzar(1);
   // Salir caido no revive al volver
-  B.v("Temporal.Red.Caido").setNumber(1); await avanzar(4); B.abrir("Menu Principal"); await avanzar(1); B.v("Temporal.Red.Pedido").setString("Volver"); await avanzar(8); B.abrir("Game"); await avanzar(2);
+  B.v("Temporal.Red.Caido").setNumber(1); await avanzar(4); B.abrir("Menu Principal"); await avanzar(1); B.v("Temporal.Red.Sala.Pedido").setString("Volver"); await avanzar(8); B.abrir("Game"); await avanzar(2);
   ok(B.n("Temporal.Red.Caido") === 2, "quien sale caido vuelve de espectador");
   // El anfitrion cierra: el codigo deja de existir
-  A.abrir("Menu Principal"); await avanzar(3); B.abrir("Menu Principal"); await avanzar(1); B.sc.createObject("RedEntrada").texto = sala; B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(3);
-  ok(B.s("Temporal.Red.Boton") !== "Regreso" && B.s("Temporal.Red.Estado") !== "Conectado", "cerrada la sala, no se puede volver a ella"); B.v("Temporal.Red.Pedido").setString("Cerrar"); await avanzar(1); B.abrir("Menu Principal");
+  A.abrir("Menu Principal"); await avanzar(3); B.abrir("Menu Principal"); await avanzar(1); B.sc.createObject("RedEntrada").texto = sala; B.v("Temporal.Red.Sala.Pedido").setString("Unirse"); await avanzar(3);
+  ok(B.s("Temporal.Red.Sala.Boton") !== "Regreso" && B.s("Temporal.Red.Sala.Estado") !== "Conectado", "cerrada la sala, no se puede volver a ella"); B.v("Temporal.Red.Sala.Pedido").setString("Cerrar"); await avanzar(1); B.abrir("Menu Principal");
   if (!cortar) return;
   // El anfitrion se pierde o se va a mitad de partida: aviso y nada guardado
   for (const [corta, aviso] of [[true, "Red_AnfitrionPerdido"], [false, "Red_AnfitrionSalio"]]) {
-    A.abrir("Menu Principal"); A.v("Temporal.Red.Pedido").setString("Crear"); await avanzar(4);
-    B.sc.createObject("RedEntrada").texto = A.s("Temporal.Red.Codigo"); B.v("Temporal.Red.Pedido").setString("Unirse"); await avanzar(8);
+    A.abrir("Menu Principal"); A.v("Temporal.Red.Sala.Pedido").setString("Crear"); await avanzar(4);
+    B.sc.createObject("RedEntrada").texto = A.s("Temporal.Red.Sala.Codigo"); B.v("Temporal.Red.Sala.Pedido").setString("Unirse"); await avanzar(8);
     A.v("Escenario.EscenarioSeleccionado").setString("Bosque"); A.abrir("Game"); await avanzar(1.5); B.abrir("Game"); await avanzar(1.5);
     A.v("Temporal.Partida.Economia.MonedasTotales").setNumber(70); await avanzar(1); B.v("Perfil.Economia.FragmentosTotales").setNumber(9);
     if (corta) { cortar(true); await avanzar(46); cortar(false); } else { A.abrir("Menu Principal"); await avanzar(2); }
     ok(B.n("Temporal.Red.Esperar") === 1 && B.n("Temporal.Red.SinGuardar") === 1 && B.s("Escenario.Transiciones.Solicitud.Destino") === "Menu Principal", "sin anfitrion la partida del invitado se cierra");
-    B.abrir("Menu Principal"); const orig = B.logica; let pag = ""; B.logica = () => { pag = pag || B.s("Temporal.Red.Pagina"); }; await avanzar(1); B.logica = orig;
+    B.abrir("Menu Principal"); const orig = B.logica; let pag = ""; B.logica = () => { pag = pag || B.s("Temporal.Red.Sala.Pagina"); }; await avanzar(1); B.logica = orig;
     ok(pag === "RedSala" && B.s("Temporal.Red.Aviso") === aviso && dinero(B) === 150 && frag(B) === 5, "vuelve a la sala con el aviso (" + aviso + ") y sin guardar nada");
-    if (corta) ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.n("Temporal.Red.MultDano") === 1, "y el anfitrion sigue solo");
+    if (corta) ok(A.s("Temporal.Red.Rol") === "Anfitrion" && A.n("Temporal.Red.Mult.Dano") === 1, "y el anfitrion sigue solo");
   }
 }
 
