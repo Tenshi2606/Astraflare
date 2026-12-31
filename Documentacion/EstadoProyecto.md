@@ -896,3 +896,12 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 ### Falta
 - Teléfono: oír la canción (no se ha escuchado, solo medido), rendimiento del rayo, y dos teléfonos reales para los objetivos repartidos.
 - Balance del rayo (100 de daño por segundo) y si el 40 % por élite cansa: con muchos élites la canción sonará a menudo. Se baja con `Chance` o `MaxPorPartida`.
+
+## 2026-12-31 (r85) — Carta de amor solo de élites, Primigenio con embestidas seguidas, más vida de noche y cañón del Quiste (prueba en teléfono pendiente)
+- **Decisiones de Tenshi:** la Carta de amor no es una mejora; un élite suelta un objeto u otro, nunca los dos; al proyectarse no se dispara. Valores suyos puestos en GDevelop y conservados: carta al 20 %, 20 tableros por partida.
+- **Canción:** nueva, balada de rock retro ternaria en Do mayor, 8,4 s, melodía y letra propias. No es una copia de «California». Medida, no escuchada.
+- **Bosque Hexa: Eclipse:** `MultiplicadorVida` por tramo 1,3 / 1,8 / 2,3 / 3 / 2,7 y, tras el Primigenio, 4,4 / 5,6 / 7,4 / 5,8 / 8,6 / 7 / 9,4 / 12 / 9 / 13 / 11 (antes 2,8 a 5,8). `KillsRequeridas` baja cerca de un 20 % desde el tramo 5: sin eso, más vida alargaba el tramo en vez de hacerlo más duro. Los jefes conservan su vida.
+- **Primigenio:** rutas un 40 % más rápidas, embestidas un 12 %, menos pausa; tras dos ataques encadena `Frenesi` y descansa 2,4 s. Jugador automático: recorre unos 600 px/s (antes 410) y embiste casi el doble; un esquivador simple no recibe más golpes que antes.
+- **Problemas de lo añadido, corregidos:** el rayo no crecía con el arma y habría sido peor que disparar en partidas avanzadas; el aviso de carril casi no se veía de noche; el brillo de los cañones del Quiste salía cortado.
+- **Comprobado simulando:** 99 élites, 21 % carta y 65 % tablero, nunca dos; 0 disparos del arma durante el rayo; canción y rayo acaban juntos, también tras pausa y sin sonido; con el Lanzallamas activo la carta espera. `Protocolo` 12: los dos teléfonos necesitan esta versión.
+- **Falta en el teléfono:** oír la canción, dureza real del nivel y del Primigenio, cooperativo.

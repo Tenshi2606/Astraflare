@@ -196,15 +196,22 @@ def proyectiles():
 
 # ---------- Quiste de Magma, su calor, su municion y la marca ----------
 def quiste(t=0, modo='Base', tiro=0):
-    l = Lienzo(64); k = [0, .8, 1.4, .8][t % 4]; r = 14 + k
+    # El canon mira hacia arriba: el juego gira el dibujo entero hacia el objetivo. Boca = punta (puntos Boca / Boca2 del objeto).
+    l = Lienzo(80); k = [0, .8, 1.4, .8][t % 4]; r = 14 + k; z = 4 * tiro  # z: retroceso del tiro
+    FUEGO = {'Base': BRASA, 'Torreta': BRASA, 'Francotirador': MAGENTA}[modo]
+    def canon(x, ancho, punta):
+        l.gema([(x - ancho, -8 + z), (x + ancho, -8 + z), (x + ancho * .8, punta + z), (x - ancho * .8, punta + z)], (135, 72, 62), borde=(40, 14, 16))
+        l.gema([(x - ancho * 1.25, punta + 5 + z), (x + ancho * 1.25, punta + 5 + z), (x + ancho * 1.25, punta + z), (x - ancho * 1.25, punta + z)], (175, 96, 74), borde=(40, 14, 16))
+        l.nucleo(x, punta + z, ancho * .5 + 2.4 * tiro, FUEGO, 1)
     ojo = {'Base': BRASA, 'Torreta': (255, 60, 40), 'Francotirador': MAGENTA}[modo]
     for a in range(20, 380, 60):
         x, y = math.cos(math.radians(a + 6 * k)), math.sin(math.radians(a + 6 * k)); l.gema([(x * r - y * 4, y * r + x * 4), (x * (r + 8), y * (r + 8)), (x * r + y * 4, y * r - x * 4)], ROCA, borde=(40, 14, 16))
     l.gema([(r * math.cos(math.radians(a)), r * math.sin(math.radians(a))) for a in range(0, 360, 36)], ROCA, borde=(40, 14, 16))
     for a in (30, 105, 170, 250, 320): l.linea([(6 * math.cos(math.radians(a)), 6 * math.sin(math.radians(a))), (r * math.cos(math.radians(a + 12)), r * math.sin(math.radians(a + 12)))], MAGMA, 1.8)
+    if modo == 'Base': canon(0, 5, -27)
     if modo == 'Torreta':
-        for x in (-7, 7): l.gema([(x - 3, -10), (x + 3, -10), (x + 2.5, -27), (x - 2.5, -27)], (120, 60, 55), borde=(40, 14, 16)); l.nucleo(x, -26, 1.8 + 2 * tiro, BRASA, 1)
-    if modo == 'Francotirador': l.gema([(-3, -8), (3, -8), (2, -31), (-2, -31)], (130, 60, 90), borde=(40, 14, 16)); l.nucleo(0, -29, 1.6 + 2.4 * tiro, MAGENTA, 1.2)
+        for x in (-7, 7): canon(x, 3.6, -29)
+    if modo == 'Francotirador': canon(0, 3.2, -36)
     l.nucleo(0, 0, 6 + tiro * 2, ojo, .9 + tiro * .6); l.disco(0, -1 - tiro, 1.8, (60, 10, 20))
     l.halo(MAGMA, .8 + tiro * .6, 2.5); return l
 def jugador():

@@ -28,29 +28,6 @@ def sobre(claro, medio, borde, rojo, k, brillo=None):
 def colectable():
     guarda(sobre((255, 232, 238, 255), (244, 170, 190, 255), (150, 40, 78, 255), (232, 28, 60, 255), 3, (255, 150, 165, 255)), "sprites", "CartaAmor", "CartaAmor_0.png")
 
-GRIS = ((255, 255, 255, 255), (216, 216, 216, 255), (150, 142, 142, 255))
-def icono(base, x0, y0, k):
-    """Sobre del que salen los dos rayos, en los grises de los demas iconos."""
-    s = sobre(GRIS[1], GRIS[2], GRIS[0], GRIS[0], k)
-    cx = x0 + s.width // 2
-    for d in (-3 * k, 3 * k):
-        for g, c in ((2 * k, GRIS[2]), (k, GRIS[0])):
-            base.paste(c, (cx + d - g // 2, y0 - 9 * k, cx + d - g // 2 + g, y0))
-    base.alpha_composite(s, (x0, y0))
-
-def cartas():
-    c = Image.open(os.path.join(A, "sprites", "CartaMejora", "CartaMejora_Curacion_01.png")).convert("RGBA")
-    for y in range(28, 148):                      # borra el icono: dentro del marco el fondo es liso por fila
-        for x in range(40, 160): c.putpixel((x, y), c.getpixel((30, y)))
-    icono(c, 50, 78, 5)
-    guarda(c, "sprites", "CartaMejora", "CartaMejora_CartaAmor_01.png")
-    i = Image.open(os.path.join(A, "iconos_mejoras", "icono_Curacion.png")).convert("RGBA")
-    fondo = i.getpixel((4, 32))
-    for y in range(8, 56):
-        for x in range(8, 56): i.putpixel((x, y), fondo)
-    icono(i, 12, 27, 2)
-    guarda(i, "iconos_mejoras", "icono_CartaAmor.png")
-
 # Rayo: bandas duras de color segun la distancia al eje. Ancho 56; el fotograma se estira hasta el borde de la pantalla.
 BANDAS = ((0.22, (255, 255, 255, 255)), (0.42, (255, 196, 190, 255)), (0.68, (255, 58, 48, 245)), (0.84, (214, 10, 28, 190)), (1.0, (150, 0, 24, 95)))
 def banda(r):
@@ -81,4 +58,4 @@ def ojos():
                     if c: img.putpixel((x, y), c)
             guarda(img, "sprites", "Hab_Proyeccion", "Proyeccion_%s_%d.png" % (nombre, f))
 
-colectable(); cartas(); rayo(); ojos()
+colectable(); rayo(); ojos()

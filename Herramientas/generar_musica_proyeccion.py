@@ -1,12 +1,12 @@
-"""Cancion de la Carta de amor: parodia original de rock de garaje cantada por un gato (melodia y letra propias, sin muestras).
+"""Cancion de la Carta de amor: parodia original en estilo balada de rock retro (compas ternario, Do mayor) cantada por un gato. Melodia, acompanamiento y letra propios, sin muestras.
 Dura lo mismo que el rayo: el acorde final cae en FIN = Datos.Musica.Especiales.DB.Proyeccion.Duracion y se corta con el.
 Uso: python3 Herramientas/generar_musica_proyeccion.py   (necesita numpy, scipy y ffmpeg)"""
 import os, subprocess
 import numpy as np
-from scipy.signal import butter, sosfilt
-SR, NEGRA = 44100, 0.5                      # 120 pulsos por minuto
-FIN, COLA = 16 * NEGRA, 0.35                # 4 compases exactos; COLA = resonancia tras el corte
-rng = np.random.default_rng(84)
+from scipy.signal import butter, fftconvolve, sosfilt
+SR, CORCHEA = 44100, 0.3                    # 200 corcheas por minuto, en grupos de tres
+FIN, COLA = 28 * CORCHEA, 0.35              # 8,4 s; COLA = resonancia tras el corte
+rng = np.random.default_rng(85)
 N = int((FIN + COLA) * SR)
 izq, der = np.zeros(N), np.zeros(N)
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -58,35 +58,54 @@ def voz(silaba, m0, dur, m1=None):
     x += filtro(rng.normal(size=n), [2500, 7000], "band") * .04
     return np.tanh(x * gan * 1.3) * env(n, .018, .05)
 
-P = NEGRA
-# Compas 1-3 en Re mayor (Re, Sol, Si menor, La) y remate en el 4. La guitarra entra con el rayo (0,5 s).
-ACORDES = [(1, 1, 38), (2, 2, 43), (4, 2, 35), (6, 2, 45), (8, 2, 38), (10, 2, 43), (12, 1, 40), (13, 1, 45)]
-for ini, largo, raiz in ACORDES:
-    for i in range(largo * 2):
-        t = (ini + i / 2) * P
-        pon(guitarra(raiz + 12, P / 2 * .92, seca=i % 2 == 1), t, .22, -.55); pon(guitarra(raiz + 12, P / 2 * .92, seca=i % 2 == 1), t + .011, .22, .55)
-        pon(bajo(raiz if raiz > 36 else raiz + 12, P / 2 * .9), t, .34)
-for b in range(1, 14):
-    pon(bombo(), b * P, .95 if b % 2 == 0 or b == 1 else .0)
-    if b % 2 == 1 and b > 1: pon(caja(), b * P, .8)
-    if b % 4 == 2: pon(bombo(), (b + 1.5) * P, .7)
-    for h in (0, .5): pon(plato(.07, 45), (b + h) * P, .28, .3)
-pon(plato(1.6, 3), P, .55, -.2); pon(plato(1.4, 3.2), 8 * P, .5, .2)
-# Carga de los ojos: barrido que sube hasta el primer golpe.
-t = np.arange(int(P * SR)) / SR
-pon(np.sin(2 * np.pi * np.cumsum(180 + 1500 * (t / P) ** 2.2) / SR) * (t / P) ** 1.3 + filtro(rng.normal(size=len(t)), 3000, "high") * (t / P) ** 3 * .3, 0, .38)
-# "¡Miau! me pro-yec-to, / miau, miau, a tu co-ra-zón / me pro-yec-to... ¡miAU!" (melodia propia)
-MELODIA = [("miau", 74, 1, 1.0, 69), ("me", 66, 2, .5), ("o", 69, 2.5, .5), ("e", 74, 3, .75), ("o", 73, 3.75, 1.1, 71),
-           ("miau", 71, 5, .5), ("miau", 74, 5.5, .5), ("a", 73, 6, .5), ("u", 71, 6.5, .5), ("o", 69, 7, .33), ("a", 71, 7.33, .33), ("o", 73, 7.66, .34),
-           ("me", 74, 8, .5), ("o", 74, 8.5, .5), ("e", 78, 9, .9), ("o", 76, 9.9, 1.0, 74),
-           ("miau", 71, 11, .5), ("miau", 74, 11.5, .5), ("iau", 76, 12, 1, 74), ("iau", 73, 13, .95, 76)]
+# Compas de 12/8 en Do mayor: C = una corchea (0,3 s). Balada de rock de los 60: tresillos, tremolo, organo, coros y mucha sala.
+C = CORCHEA
+def cuerda(m, dur):
+    """Guitarra limpia con tremolo de amplificador."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = sum(np.sin(2 * np.pi * hz(m) * k * t) * np.exp(-(1.6 + .9 * k) * t) / k ** 1.1 for k in range(1, 12))
+    return x * (1 - .35 * (.5 + .5 * np.sin(2 * np.pi * 6.6 * t))) * env(n, .003, .05)
+def organo(m, dur, sube=.06):
+    n = int(dur * SR); t = np.arange(n) / SR; giro = 1 + .0035 * np.sin(2 * np.pi * 6.2 * t)
+    fase = np.cumsum(hz(m) * giro) / SR
+    return sum(g * np.sin(2 * np.pi * k * fase) for k, g in ((.5, .5), (1, 1), (2, .6), (3, .35), (4, .2))) * env(n, sube, .08)
+# Acordes: (corchea de inicio, corcheas, bajo, notas). Do, La menor, Fa, Fa menor, Sol y Do final.
+ACORDES = [(2, 6, 36, (60, 64, 67)), (8, 6, 33, (60, 64, 69)), (14, 3, 41, (60, 65, 69)), (17, 3, 41, (60, 65, 68)), (20, 3, 43, (59, 65, 67)), (23, 5, 36, (60, 64, 67))]
+for ini, largo, raiz, notas in ACORDES:
+    fin = ini == 23; dur = (largo * C + COLA) if fin else largo * C
+    r = raiz + 12 if raiz < 40 else raiz
+    for i in range(0, largo, 3): pon(bajo(raiz, min(3 * C, dur - i * C) * (.95 if not fin else 1)), (ini + i) * C, .42)
+    if fin: pon(bajo(raiz, dur), ini * C, .2)
+    for j, m in enumerate(notas): pon(organo(m, dur), ini * C, .075, -.35 + .35 * j)
+    pon(guitarra(r, dur), ini * C, .15, -.6); pon(guitarra(r, dur), ini * C + .012, .15, .6)
+    arpegio = (notas[0], notas[1], notas[2], notas[0] + 12, notas[2], notas[1])
+    for i in range(largo if not fin else 1):
+        pon(cuerda(arpegio[i % 6], 3 * C), (ini + i) * C, .3, .25)
+    if fin:
+        for i, m in enumerate((60, 64, 67, 72, 76)): pon(cuerda(m, dur - i * .045), ini * C + i * .045, .3, .25)
+    for m in notas:                                                    # coro de "u"/"a" detras
+        x = voz("u" if ini < 14 else "a", m + (12 if m < 62 else 0), dur); pon(x, ini * C, .07, -.7); pon(x, ini * C + .017, .07, .7)
+# Bateria: bombo en 1, caja en el segundo pulso de tres, platillo en cada corchea y redoble antes del remate.
+for i in range(2, 23):
+    b = (i - 2) % 6
+    if b == 0 or b == 5: pon(bombo(), i * C, 1 if b == 0 else .55)
+    if b == 3: pon(caja(), i * C, .95)
+    pon(plato(.12, 24), i * C, .3 if b % 3 == 0 else .17, .35)
+for i, v in ((0, .45), (.5, .35), (1, .7), (1.5, .8), (20, .6), (21, .7), (21.5, .6), (22, .8), (22.33, .8), (22.66, .9)): pon(caja(), i * C, v, .15)
+for i, g in ((2, .6), (14, .5), (23, .75)): pon(plato(1.8, 2.6), i * C, g, -.2); pon(bombo(), i * C, 1)
+# Los ojos se cargan en la anacrusa.
+t = np.arange(int(2 * C * SR)) / SR; q = t / t[-1]
+pon(np.sin(2 * np.pi * np.cumsum(160 + 1300 * q ** 2.2) / SR) * q ** 1.5, 0, .22)
+# "Mi-AAAU... me pro-yec-to, / miAAAU, miau, por ti / miAAAU": melodia y letra propias, con notas largas y vibrato de cantante de balada.
+MELODIA = [("o", 67, 1, .9), ("iau", 72, 2, 4.6, 71), ("e", 67, 7, .9), ("o", 69, 8, 1.4), ("e", 72, 9.5, 1.4), ("o", 76, 11, 2.7, 74),
+           ("miau", 77, 14, 2.8, 76), ("iau", 80, 17, 1.8, 79), ("o", 77, 19, .9), ("i", 74, 20, 1.4), ("iau", 71, 21.5, 1.4, 74), ("iau", 79, 23, 5, 76)]
 for s, m, b, d, *fin in MELODIA:
-    x = voz(s, m, d * P * .96, fin[0] if fin else None); pon(x, b * P, .52); pon(x, b * P + .013, .12, -.6); pon(x, b * P + .021, .12, .6)
-# Remate: tres golpes y acorde final; todo se apaga con el rayo en FIN.
-for b, d in ((14, .3), (14.5, .3), (15, 1.0)):
-    g = guitarra(50, d * P if b < 15 else P + COLA)
-    pon(g, b * P, .36, -.5); pon(guitarra(50, len(g) / SR), b * P, .36, .5); pon(bajo(38, len(g) / SR), b * P, .4); pon(bombo(), b * P, 1); pon(caja(), b * P, .7)
-pon(plato(P + COLA, 2.5), 15 * P, .6); pon(voz("miau", 78, P, 74), 15 * P, .6)
+    x = voz(s, m, d * C * .98, fin[0] if fin else None); pon(x, b * C, .5); pon(x, b * C + .014, .11, -.6); pon(x, b * C + .023, .11, .6)
+# Sala: reverberacion por convolucion, distinta en cada lado.
+def sala(x):
+    n = int(1.5 * SR); r = filtro(filtro(rng.normal(size=n), 5200, "low"), 260, "high") * np.exp(-3.6 * np.arange(n) / SR)
+    return x + fftconvolve(x, r / np.sqrt((r ** 2).sum()))[:N] * .3
+izq, der = sala(izq), sala(der)
 
 mezcla = np.stack([izq, der], 1)
 corte = np.clip((FIN + COLA - np.arange(N) / SR) / COLA, 0, 1) ** 2.2
