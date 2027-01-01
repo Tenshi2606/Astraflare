@@ -100,7 +100,7 @@ def hacer(x):
 def correr(eventos):
     for e in eventos:
         t = e['type'].split('::')[-1]
-        if e.get('disabled') or t == 'Comment': continue
+        if e.get('disabled') or t in ('Comment', 'JsCode'): continue # el JsCode (partida en curso) se prueba en probar_partida.js
         if t == 'Group': correr(e['events']); continue
         vueltas = [None]
         if t == 'ForEachChildVariable':

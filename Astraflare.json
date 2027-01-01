@@ -63881,6 +63881,130 @@
               "persistentUuid": "90711c9d-3eae-4896-ae1d-45817db96c7e",
               "type": "number",
               "value": 3
+            },
+            {
+              "name": "Partida",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "Activo",
+                  "type": "number",
+                  "value": 1
+                },
+                {
+                  "name": "Formato",
+                  "type": "number",
+                  "value": 1
+                },
+                {
+                  "name": "Escena",
+                  "type": "array",
+                  "children": [
+                    {
+                      "type": "string",
+                      "value": "Temporal.Partida.Progreso"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Partida.Bosses"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Partida.Economia"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Partida.Resultados"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.NivelActual"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.XPCorriente"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.XPRequerido"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.CartasPendientes"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.NivelPorMejora"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.GruposElegidos"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.Espera"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.Slots.Lista"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Mejoras.Slots.Usados"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Pasivas.Adaptacion.Escudo"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Jugador.Proyeccion.Pendientes"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.UI.Mesa.Pendientes"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Combate.Recompensas.Elite.Sueltos"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Temporal.Combate.Dorado.Generados"
+                    }
+                  ]
+                },
+                {
+                  "name": "Jugador",
+                  "type": "array",
+                  "children": [
+                    {
+                      "type": "string",
+                      "value": "Salud.Salud"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Barra.Energia"
+                    },
+                    {
+                      "type": "string",
+                      "value": "Habilidades.HabilidadActiva"
+                    },
+                    {
+                      "type": "string",
+                      "value": "ArmaActual.Disparo.Patron"
+                    },
+                    {
+                      "type": "string",
+                      "value": "MejorasRun.Bonos"
+                    },
+                    {
+                      "type": "string",
+                      "value": "StatsFinales.Revive.Usados"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -63996,6 +64120,27 @@
           "persistentUuid": "5a9ddf83-d31a-4d65-be57-48d0f061a99c",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "EnCurso",
+          "type": "structure",
+          "children": [
+            {
+              "name": "Hay",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Nivel",
+              "type": "string",
+              "value": ""
+            },
+            {
+              "name": "Pedir",
+              "type": "number",
+              "value": 0
+            }
+          ]
         }
       ]
     },
@@ -65461,6 +65606,11 @@
               "persistentUuid": "ea455eb0-a94f-4211-b9c9-548d0f1710f0",
               "type": "string",
               "value": "Start"
+            },
+            {
+              "name": "Btn_ContinuarPartida",
+              "type": "string",
+              "value": "Continue run"
             },
             {
               "name": "Btn_Cooperativo",
@@ -68519,6 +68669,11 @@
               "value": "Comenzar"
             },
             {
+              "name": "Btn_ContinuarPartida",
+              "type": "string",
+              "value": "Continuar partida"
+            },
+            {
               "name": "Btn_Cooperativo",
               "persistentUuid": "f3a14ef3-0707-45e8-89ea-34d357f3bb04",
               "type": "string",
@@ -71573,6 +71728,11 @@
               "persistentUuid": "cf3b1e54-1c9f-4fe6-ad7b-cfb890f0872d",
               "type": "string",
               "value": "Começar"
+            },
+            {
+              "name": "Btn_ContinuarPartida",
+              "type": "string",
+              "value": "Continuar partida"
             },
             {
               "name": "Btn_Cooperativo",
@@ -87174,6 +87334,56 @@
                           "persistentUuid": "b87960f5-fc34-4c47-a64f-1555e5b0cd91",
                           "type": "number",
                           "value": 955
+                        }
+                      ]
+                    },
+                    {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "ContinuarPartida"
+                        },
+                        {
+                          "name": "AnchoMin",
+                          "type": "number",
+                          "value": 470
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_ContinuarPartida"
+                        },
+                        {
+                          "name": "Destino",
+                          "type": "string",
+                          "value": "ContinuarPartida"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 0.8
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 360
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 735
+                        },
+                        {
+                          "name": "SiPartida",
+                          "type": "number",
+                          "value": 1
                         }
                       ]
                     }
@@ -175202,6 +175412,42 @@
                       "persistentUuid": "57fa12b4-eb1d-489b-9312-60440fd7d62a",
                       "type": "number",
                       "value": 84
+                    },
+                    {
+                      "name": "Negado",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Activo",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Duracion",
+                          "type": "number",
+                          "value": 0.5
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 0.22
+                        },
+                        {
+                          "name": "Amplitud",
+                          "type": "number",
+                          "value": 11
+                        },
+                        {
+                          "name": "Frecuencia",
+                          "type": "number",
+                          "value": 8
+                        },
+                        {
+                          "name": "Volumen",
+                          "type": "number",
+                          "value": 0.8
+                        }
+                      ]
                     }
                   ]
                 },
@@ -190081,6 +190327,27 @@
                       "value": 0
                     }
                   ]
+                },
+                {
+                  "name": "Continuar",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activa",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Kills",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Elites",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
                 }
               ]
             },
@@ -191353,6 +191620,37 @@
                           "persistentUuid": "cb031a09-10bf-4608-81f1-e1fd7e4fbf8b",
                           "type": "number",
                           "value": 1
+                        },
+                        {
+                          "name": "Negado",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Activo",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "T",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Fuerza",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Escala",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "X",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
                         }
                       ]
                     },
@@ -288222,6 +288520,124 @@
                   "actions": [],
                   "events": [
                     {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Tocar sin energia suficiente: pide el gesto de negacion (dibujo en Interfaz_HUD 2, medidas en ConfigGame.UI.BotonHabilidad.Negado). Va antes del gatillo: despues, la energia ya estaria gastada. Mientras dura no se repite."
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "KeyFromTextJustPressed"
+                              },
+                              "parameters": [
+                                "",
+                                "\"Space\""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Jugador.Movimiento.BotonHabilidadTocado",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "ConfigGame.UI.BotonHabilidad.Negado.Activo",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Activo",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "VariableChildExists2"
+                          },
+                          "parameters": [
+                            "ConfigGame.Combate.Habilidades.DB",
+                            "Jugador.Habilidades.HabilidadActiva"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "Jugador",
+                            "Barra.Energia",
+                            "<",
+                            "ConfigGame.Combate.Habilidades.DB[Jugador.Habilidades.HabilidadActiva].CostoEnergia"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Activo",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.T",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PlaySound"
+                          },
+                          "parameters": [
+                            "",
+                            "sfx_denegado.wav",
+                            "no",
+                            "Perfil.Audio.SFX * ConfigGame.UI.BotonHabilidad.Negado.Volumen",
+                            ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
                       "folded": true,
                       "type": "BuiltinCommonInstructions::Standard",
                       "conditions": [
@@ -298319,6 +298735,16 @@
                             "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual].Tiers[Temporal.Generador.Estado.TierActual]",
                             "\"Dialogo\""
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Continuar.Activa",
+                            "=",
+                            "0"
+                          ]
                         }
                       ],
                       "actions": [
@@ -298355,7 +298781,7 @@
                         "textG": 0,
                         "textR": 0
                       },
-                      "comment": "Requisito de kills del tier aplicado (0 = sin requisito); tope = umbral del siguiente tier."
+                      "comment": "Requisito de kills del tier aplicado (0 = sin requisito); tope = umbral del siguiente tier. Al continuar una partida guardada, Partida.Continuar trae las bajas y elites que ya llevaba el tramo."
                     },
                     {
                       "type": "BuiltinCommonInstructions::Standard",
@@ -298368,7 +298794,7 @@
                           "parameters": [
                             "Temporal.Generador.Tier.KillsActuales",
                             "=",
-                            "0"
+                            "Temporal.Partida.Continuar.Kills"
                           ]
                         },
                         {
@@ -298387,6 +298813,46 @@
                           },
                           "parameters": [
                             "Temporal.Generador.Tier.DistanciaTope",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Enemigos.Elites.Creados",
+                            "=",
+                            "Temporal.Partida.Continuar.Elites"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Continuar.Kills",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Continuar.Elites",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Continuar.Activa",
                             "=",
                             "0"
                           ]
@@ -306302,6 +306768,229 @@
                     "textG": 0,
                     "textR": 0
                   },
+                  "comment": "Negacion (boton tocado sin carga): crece, se sacude de lado a lado y se pone rojo, y vuelve solo. Negado.X y Negado.Escala guardan lo ya aplicado, asi el boton siempre regresa a su sitio y tamano."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.BotonHab.Negado.Activo",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.HUD.BotonHab.Negado.T",
+                        "+",
+                        "TimeDelta()"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.T",
+                            "<",
+                            "ConfigGame.UI.BotonHabilidad.Negado.Duracion"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Fuerza",
+                            "=",
+                            "sin(3.14159 * sqrt(Temporal.UI.HUD.BotonHab.Negado.T / ConfigGame.UI.BotonHabilidad.Negado.Duracion))"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "-",
+                            "Temporal.UI.HUD.BotonHab.Negado.X"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "Scale",
+                            "/",
+                            "Temporal.UI.HUD.BotonHab.Negado.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.X",
+                            "=",
+                            "ConfigGame.UI.BotonHabilidad.Negado.Amplitud * sin(Temporal.UI.HUD.BotonHab.Negado.T * ConfigGame.UI.BotonHabilidad.Negado.Frecuencia * 6.28318) * (1 - Temporal.UI.HUD.BotonHab.Negado.T / ConfigGame.UI.BotonHabilidad.Negado.Duracion)"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Escala",
+                            "=",
+                            "1 + ConfigGame.UI.BotonHabilidad.Negado.Escala * Temporal.UI.HUD.BotonHab.Negado.Fuerza"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "+",
+                            "Temporal.UI.HUD.BotonHab.Negado.X"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "Scale",
+                            "*",
+                            "Temporal.UI.HUD.BotonHab.Negado.Escala"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.T",
+                            ">=",
+                            "ConfigGame.UI.BotonHabilidad.Negado.Duracion"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "-",
+                            "Temporal.UI.HUD.BotonHab.Negado.X"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ScalableCapability::ScalableBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "Scale",
+                            "/",
+                            "Temporal.UI.HUD.BotonHab.Negado.Escala"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.X",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Escala",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Fuerza",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.HUD.BotonHab.Negado.Activo",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "ChangeColor"
+                          },
+                          "parameters": [
+                            "IconoHabilidadBoton",
+                            "\"255;\" + ToString(round(255 - 175 * Temporal.UI.HUD.BotonHab.Negado.Fuerza)) + \";\" + ToString(round(255 - 175 * Temporal.UI.HUD.BotonHab.Negado.Fuerza))"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
                   "comment": "Dibujar Overlay de Carga (sector relleno desde el centro: Begin fill path en el centro del boton + Path arc; se oscurece la parte aun no cargada, como un reloj)"
                 },
                 {
@@ -306324,7 +307013,7 @@
                       },
                       "parameters": [
                         "OverlayCarga",
-                        "\"60;60;60\""
+                        "ToString(round(60 + 150 * Temporal.UI.HUD.BotonHab.Negado.Fuerza)) + \";\" + ToString(round(60 - 40 * Temporal.UI.HUD.BotonHab.Negado.Fuerza)) + \";\" + ToString(round(60 - 40 * Temporal.UI.HUD.BotonHab.Negado.Fuerza))"
                       ]
                     },
                     {
@@ -336712,6 +337401,155 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "3) Partida en curso (pausar, cerrar y continuar)",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Guarda la partida al pausar o al ocultar/cerrar la app, en un archivo aparte (PartidaEnCurso). Se borra al ganar o perder. Lista de datos: Guardado.Config.Partida. No entra en cooperativo ni en el tutorial."
+            },
+            {
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": "// PARTIDA EN CURSO (gdjs.projectFirePartida): guarda la partida al pausar o al ocultar/cerrar la app y la retoma desde \"Continuar partida\".\n// Va en su propio archivo (PartidaEnCurso): si fallara, el progreso (PartidaGuardada) no se toca. Que se guarda: Guardado.Config.Partida.Escena / .Jugador\n// (rutas de variables). No se guardan enemigos ni balas: se vuelve al mismo tramo; un jefe a medias empieza de nuevo. Dato nuevo de una partida = su ruta en la lista.\nif (!gdjs.projectFirePartida) gdjs.projectFirePartida = (function () {\n  const ARCHIVO = \"PartidaEnCurso\", CLAVE = \"Partida\", disco = gdjs.evtTools.storage;\n  let escena = null, menu = \"\", borrada = false;\n  const v = (vars, ruta) => { const k = ruta.split(\".\"); let n = vars.get(k[0]); for (let i = 1; i < k.length; i++) n = n.getChild(k[i]); return n; };\n  const glob = (s) => s.getGame().getVariables(), esc = (s) => s.getVariables();\n  const num = (vars, ruta) => v(vars, ruta).getAsNumber(), txt = (vars, ruta) => v(vars, ruta).getAsString();\n  const rutas = (s, k) => v(glob(s), \"Guardado.Config.Partida.\" + k).getAllChildrenArray().map((x) => x.getAsString());\n  const jugador = (s) => (s.getObjects(\"Jugador\") || [])[0];\n  function poner(n, d) { // mezcla: lo que el guardado no trae conserva su valor inicial\n    if (Array.isArray(d)) n.fromJSObject(d);\n    else if (d && typeof d === \"object\") for (const k of Object.keys(d)) poner(n.getChild(k), d[k]);\n    else if (d !== null && d !== undefined) n.fromJSObject(d);\n  }\n  // Solo partidas de un jugador, fuera del tutorial y con el guardado disponible.\n  function propia(s) {\n    const g = glob(s), e = esc(s);\n    return s.getName() === \"Game\" && num(g, \"Guardado.Config.Partida.Activo\") === 1 && num(g, \"Guardado.Config.GuardadoActivo\") !== 0 && num(g, \"Guardado.CargaHecha\") === 1 && num(g, \"Guardado.Estado.EscrituraBloqueada\") === 0 &&\n      txt(e, \"Temporal.Red.Rol\") === \"Solo\" && txt(e, \"Temporal.Partida.Escenario.Actual\") !== txt(g, \"Datos.Tutorial.Nivel\");\n  }\n  function guardar(s) {\n    try {\n      const e = esc(s), g = glob(s), j = jugador(s);\n      if (!propia(s) || !j || num(g, \"Guardado.EnCurso.Pedir\") === 1 || num(e, \"Temporal.Generador.Estado.TierActual\") < 0) return;\n      // Muerto, con el nivel ya ganado o terminado vale lo ultimo guardado.\n      if (num(e, \"Temporal.Partida.Estado.Finalizada\") === 1 || num(e, \"Temporal.Combate.Boss.Salida.Estado\") > 0 || v(j.getVariables(), \"Movimiento.Estado\").getAsNumber() === 3 || v(j.getVariables(), \"Salud.Salud\").getAsNumber() <= 0) return;\n      const d = { Formato: num(g, \"Guardado.Config.Partida.Formato\"), Nivel: txt(e, \"Temporal.Partida.Escenario.Actual\"), Escena: {}, Jugador: {},\n        Kills: num(e, \"Temporal.Generador.Tier.KillsActuales\") + num(e, \"Temporal.Partida.Continuar.Kills\"), Elites: num(e, \"Temporal.Generador.Enemigos.Elites.Creados\") + num(e, \"Temporal.Partida.Continuar.Elites\") };\n      for (const r of rutas(s, \"Escena\")) d.Escena[r] = v(e, r).toJSObject();\n      for (const r of rutas(s, \"Jugador\")) d.Jugador[r] = v(j.getVariables(), r).toJSObject();\n      // Carta ofrecida y aun sin aplicar: vuelve a la cola para no perderla.\n      const fase = txt(e, \"Temporal.UI.SubidaNivel.Fase\");\n      if (num(e, \"Temporal.Jugador.Mejoras.MejoraPendiente\") === 1 && fase !== \"Cierre\" && fase !== \"\") d.Escena[\"Temporal.Jugador.Mejoras.CartasPendientes\"] += 1;\n      disco.writeStringInJSONFile(ARCHIVO, CLAVE, JSON.stringify(d));\n    } catch (x) { console.error(\"[Partida] no se pudo guardar: \" + x.message); }\n  }\n  // Devuelve la partida guardada, o null si no hay, esta rota o ya no encaja con el juego (nivel o mejora que no existen).\n  function leer(s) {\n    const g = glob(s), t = new gdjs.Variable();\n    try {\n      disco.readStringFromJSONFile(ARCHIVO, CLAVE, s, t);\n      const d = JSON.parse(t.getAsString());\n      if (!d || d.Formato !== num(g, \"Guardado.Config.Partida.Formato\") || num(g, \"Guardado.Config.Partida.Activo\") !== 1 || num(g, \"Guardado.Config.GuardadoActivo\") === 0) return null;\n      if (!v(g, \"Datos.Escenarios.DB\").hasChild(d.Nivel) || num(g, \"Perfil.Progreso.Escenarios.\" + d.Nivel + \".Desbloqueado\") !== 1) return null;\n      const m = d.Escena[\"Temporal.Jugador.Mejoras.NivelPorMejora\"], db = v(g, \"Datos.Mejoras.DB\");\n      return d.Jugador[\"Salud.Salud\"] > 0 && Object.keys(m).every((k) => !m[k] || db.hasChild(k)) ? d : null;\n    } catch (x) { return null; }\n  }\n  const borrar = () => disco.deleteElementFromJSONFile(ARCHIVO, CLAVE);\n  function aplicar(s) {\n    const d = leer(s), e = esc(s), j = jugador(s);\n    if (!d || !j || d.Nivel !== txt(e, \"Temporal.Partida.Escenario.Actual\")) return;\n    for (const r of rutas(s, \"Escena\")) poner(v(e, r), d.Escena[r]);\n    for (const r of rutas(s, \"Jugador\")) poner(v(j.getVariables(), r), d.Jugador[r]);\n    // El director (Combate_Generador 2) vuelve a aplicar el tramo que toca por distancia y recoge ahi Continuar.Kills / .Elites.\n    for (const [r, x] of [[\"Estado.TierActual\", -1], [\"Tier.KillsActuales\", 0], [\"Tier.KillsRequeridas\", 0]]) v(e, \"Temporal.Generador.\" + r).setNumber(x);\n    v(e, \"Temporal.Generador.Dialogo.Id\").setString(\"\");\n    v(e, \"Temporal.Partida.Continuar\").fromJSObject({ Activa: 1, Kills: d.Kills || 0, Elites: d.Elites || 0 });\n  }\n  function paso(s) {\n    const g = glob(s), e = esc(s), nueva = s !== escena;\n    escena = s;\n    if (nueva) { menu = \"\"; borrada = false; }\n    if (s.getName() !== \"Game\") {\n      if (nueva) { const d = leer(s); v(g, \"Guardado.EnCurso.Hay\").setNumber(d ? 1 : 0); v(g, \"Guardado.EnCurso.Nivel\").setString(d ? d.Nivel : \"\"); v(g, \"Guardado.EnCurso.Pedir\").setNumber(0); }\n      return;\n    }\n    if (nueva) return; // el primer fotograma crea los objetos y pone los valores iniciales\n    if (num(g, \"Guardado.EnCurso.Pedir\") === 1) { v(g, \"Guardado.EnCurso.Pedir\").setNumber(0); aplicar(s); }\n    const m = txt(e, \"Temporal.Partida.Flujo.MenuEstado\");\n    if (m === \"Pausa\" && menu !== \"Pausa\") guardar(s);\n    menu = m;\n    if (!borrada && num(e, \"Temporal.Partida.Estado.Finalizada\") === 1 && propia(s)) { borrada = true; borrar(); }\n  }\n  // Al ocultar o cerrar la app ya no hay mas fotogramas: se guarda en el propio aviso del sistema.\n  const ocultar = () => { if (escena && escena.getGame().getSceneStack().getCurrentScene() === escena && escena.getName() === \"Game\") guardar(escena); };\n  if (typeof document !== \"undefined\") {\n    document.addEventListener(\"visibilitychange\", () => { if (document.hidden) ocultar(); });\n    window.addEventListener(\"pagehide\", ocultar);\n  }\n  return { paso, guardar, leer, borrar };\n})();\ngdjs.projectFirePartida.paso(runtimeScene);",
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Menu > Continuar partida (boton con SiPartida = 1). No cobra la entrada otra vez; Game recoge Guardado.EnCurso.Pedir."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"ContinuarPartida\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.EnCurso.Hay",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Red.Rol",
+                        "=",
+                        "\"Solo\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Estado",
+                        "=",
+                        "\"Reposo\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Guardado.EnCurso.Pedir",
+                        "=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.EscenarioSeleccionado",
+                        "=",
+                        "Guardado.EnCurso.Nivel"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Solicitud.Modo",
+                        "=",
+                        "\"Escena\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Solicitud.Destino",
+                        "=",
+                        "\"Game\""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
         }
       ]
     },
@@ -343021,6 +343859,62 @@
                                     "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I].SiNivel",
                                     "!=",
                                     "Escenario.EscenarioSeleccionado"
+                                  ]
+                                }
+                              ],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "Delete"
+                                  },
+                                  "parameters": [
+                                    "BotonFondo",
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "Delete"
+                                  },
+                                  "parameters": [
+                                    "TextoBoton",
+                                    ""
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Comment",
+                              "color": {
+                                "b": 109,
+                                "g": 230,
+                                "r": 255,
+                                "textB": 0,
+                                "textG": 0,
+                                "textR": 0
+                              },
+                              "comment": "SiPartida = 1: el boton solo existe con una partida a medias guardada (Guardado.EnCurso.Hay)."
+                            },
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [
+                                {
+                                  "type": {
+                                    "value": "VariableChildExists2"
+                                  },
+                                  "parameters": [
+                                    "MenuData[Temporal.Partida.Flujo.MenuEstado].Botones[I]",
+                                    "\"SiPartida\""
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Guardado.EnCurso.Hay",
+                                    "=",
+                                    "0"
                                   ]
                                 }
                               ],
