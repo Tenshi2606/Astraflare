@@ -905,3 +905,10 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Problemas de lo añadido, corregidos:** el rayo no crecía con el arma y habría sido peor que disparar en partidas avanzadas; el aviso de carril casi no se veía de noche; el brillo de los cañones del Quiste salía cortado.
 - **Comprobado simulando:** 99 élites, 21 % carta y 65 % tablero, nunca dos; 0 disparos del arma durante el rayo; canción y rayo acaban juntos, también tras pausa y sin sonido; con el Lanzallamas activo la carta espera. `Protocolo` 12: los dos teléfonos necesitan esta versión.
 - **Falta en el teléfono:** oír la canción, dureza real del nivel y del Primigenio, cooperativo.
+
+## 2027-01-01 (r86) — Botón de habilidad sin carga y continuar partida (prueba en teléfono pendiente)
+- **Hecho:** tocar la habilidad sin carga suena, crece, tiembla y se pone roja; «Continuar partida» en el menú tras cerrar el juego. Recetas en Arquitectura "(r86)".
+- **Comprobado en el juego exportado, recargando la página:** tramo 0, 1 y 5, carta pendiente con mesa de cartas y jefe nocturno a medias. Distancia, nivel, mejoras, bonos, monedas, vida, energía y arma iguales antes y después. Al morir se borra. Diez guardados rotos o antiguos se ignoran. Validadores, guardado, guiones, red y textos: OK.
+- **Límites aceptados:** una sola partida guardada (pausar otra la sustituye); «Salir al menú» desde la pausa también la conserva; cerrar el juego justo antes de morir permite volver a la última pausa.
+- **Análisis de contenido (sin cambios):** no pasar sistemas a extensiones; enemigos por comportamientos de datos; paquetes de contenido instalados con script; cargar solo el nivel elegido antes de llenar los `Proximamente`. Imágenes de `Game`, calculadas: 111 MB, unos 60 de niveles y jefes concretos.
+- **Falta en el teléfono:** cerrar desde recientes y minimizar, tacto del botón, memoria real.
