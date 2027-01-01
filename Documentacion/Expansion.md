@@ -138,3 +138,13 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - B: seis enemigos de la Caverna jugados uno a uno en el juego exportado (navegador de PC, no teléfono). Ajustes: el polvo de la Polilla cae hacia el jugador en vez de quedarse arriba; la línea de aviso del Sifón se ve más; `Amenaza` en Polilla, Sifón, Ciempiés y Cangrejo para que `Presupuesto` no junte a varios.
 - Menú de prueba (pausa): «Criatura: …» elige una criatura o jefe del nivel, «Élite» la hace élite. Grupo «3) Probar una criatura concreta» de `Sistema_DebugJuego`.
 - Siguen sin publicar: solo salen en el nivel de prueba `Cueva`.
+
+### Etapa C: Cangrejo de Cuarzo Colosal (r89, 2027-01-01)
+- Seis ataques con primitivas existentes: Embate (`Embestida`), Pinza (`Brazos`), Aplastamiento (`Vuelo`, desde fase 2), Cañón (`Disparo`), Lluvia (`Guion`, desde fase 2), Coraza (`Circulos`, recibe 35 % mientras dura). Pinzas = dos piezas golpeables (3800 de vida, 900 de daño al jefe al romperse).
+- Fases: recibe 85 % / 100 % / 110 % del daño. El embate se encadena dos veces en fase 3.
+- Cambios de eventos (`Bosses_Ataques` y `Combate_Bosses`), generales para cualquier jefe: `Coraza` por fase y ataque, `Deriva` (sigue moviéndose al disparar), `SinEstela`, y `Embestida` que golpea con el cuerpo en jefes voladores.
+### Etapa D: Coloso Geódico (r89, 2027-01-01)
+- Seis ataques: Rayo Prismático, Lanzas (carriles horizontales alternos), Refracción (prismas que se parten hacia el jugador) y Cañón del Núcleo (barridos) con `Guion`; Erupción con `Marcas`; Órbita con `Orbita`. Ningún evento nuevo.
+- Caparazón: cerrado recibe 50/65/80 % según la fase; al atacar se abre y recibe hasta el 160-176 %. Cada cambio de fase abre el caparazón y suelta un ataque propio.
+- Los dos jefes salen en los niveles ocultos `TestCueva` (1000 y 1100) y `Cueva`. Vida provisional: 9000/11000 y 14000/19000; decidir al publicar.
+- Arte provisional: `Herramientas/generar_caverna_jefes.py`.

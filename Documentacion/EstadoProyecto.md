@@ -932,3 +932,4 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Hecho:** propuesta en `Expansion.md`; botones de prueba por criatura; ajustes de Polilla, Sifón y `Amenaza` de la Caverna.
 - **Comprobado (juego exportado en navegador):** los seis enemigos aparecen solos, atacan y mueren; balas vivas de media entre 0,3 y 5,9. Validadores sin errores.
 - **Falta:** teléfono; decidir cuándo se publica la Caverna.
+- **Etapas C y D (2027-01-01):** Cangrejo de Cuarzo Colosal y Coloso Geódico. Comprobado en navegador: los 12 ataques uno a uno, pelea completa de tres fases y derrota de cada uno (balas vivas: media 17 y 10, máximo 75 y 32). El Primigenio se mueve y dispara igual que antes del cambio (traza idéntica de 2530 fotogramas). Falta: teléfono, cooperativo y equilibrio real de vida.

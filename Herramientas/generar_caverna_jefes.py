@@ -54,6 +54,34 @@ def jefes():
     C['Dead'] = muerte(colosal(0, 3, 1))
     guarda('Cangrejo_Colosal', C)
     for n, s in (('PinzaCuarzoI', -1), ('PinzaCuarzoD', 1)): pinza(s).guarda(f'{JEFES}/Cangrejo_Colosal/PiezaBoss_{n}_00.png')
+# ---------- Coloso Geodico (200 x 210, se ve al doble): roca gris por fuera, geoda encendida por dentro ----------
+ROCA_G, CUERNO = (122, 122, 140), (200, 240, 255)
+def coloso(t=0, fase=1, abre=0.0, brillo=.7, patas=0, golpe=0):
+    l = Lienzo(200, 210); b = [0, 1.5, 3, 1.5][t % 4]; nuc = [CIAN, VIOLETA, MAGENTA][fase - 1]
+    for i, (y, dy) in enumerate(((-26, -20), (4, 2), (32, 26))):  # seis patas largas
+        a = (7 * math.sin(t * 1.57 + i * 2.1) + patas) * (1 if i else -1)
+        par(l, giro([(46, y), (76, y + dy * .6 - 4), (80, y + dy * .6 + 6), (48, y + 10)], a, 46, y), PIZARRA); par(l, giro([(74, y + dy * .6 - 4), (92, y + dy * 1.5 + 6), (78, y + dy * .6 + 7)], a, 46, y), ROCA_G)
+    for x, h, w, c in ((0, 40, 12, CIAN), (24, 32, 10, VIOLETA), (44, 22, 8, MAGENTA)):  # cristales del lomo
+        for s_ in ((1,) if x == 0 else (1, -1)): l.gema([(s_ * (x - w), -44 + x * .4), (s_ * x * 1.16, -50 - h + x * .45 - b), (s_ * (x + w), -42 + x * .5)], c)
+    cuerpo = [(-44, -46), (0, -60), (44, -46), (60, -8), (52, 32), (26, 54), (-26, 54), (-52, 32), (-60, -8)]
+    l.gema(cuerpo, (60, 44, 120), grosor=2)
+    r = random.Random(3)
+    for i in range(16):  # interior de geoda
+        a = i * 6.283 / 16; x, y = 50 * math.cos(a), 46 * math.sin(a) - 2; q = .45 + .2 * r.random()
+        l.gema([(x + 9 * math.sin(a), y - 9 * math.cos(a)), (x * q, y * q), (x - 9 * math.sin(a), y + 9 * math.cos(a))], [CIAN, VIOLETA, MAGENTA][i % 3], grosor=.8)
+    l.nucleo(0, -2, 19 + 3 * brillo, nuc, .9 + brillo * .5); l.aro(0, -2, 26 + 2 * brillo, CUERNO, 2, 220)
+    g = -46 * abre - 4 * (fase - 1)
+    elitro = [(0, -60), (28, -58), (56, -34), (64, 2), (54, 36), (28, 56), (2, 52)]
+    for s_ in (1, -1):  # elitros de roca con vetas
+        m = lambda p: [(s_ * x, y) for x, y in giro(p, g, 10, -56)]
+        l.gema(m(elitro), ROCA_G, grosor=2.2)
+        for q in ([(14, -48), (34, -44), (30, -20), (12, -22)], [(36, -24), (54, -8), (46, 14), (28, 4)], [(10, 6), (26, 10), (30, 36), (12, 42)]): l.gema(m(q), (152, 150, 168), grosor=1)
+        l.linea(m([(8, -30), (26, -14), (20, 4), (40, 20), (34, 40)]), nuc, 2.6 + fase * .5, 150 + 30 * fase)
+        l.linea(m([(8, -30), (26, -14), (20, 4), (40, 20), (34, 40)]), (255, 255, 255), 1, 200)
+    l.gema([(-26, 44), (26, 44), (22, 66), (10, 74), (-10, 74), (-22, 66)], ROCA_G, grosor=1.8)  # cabeza y cuerno
+    l.gema([(-9, 62), (9, 62), (5, 84), (0, 102 - b), (-5, 84)], CUERNO, grosor=1.6)
+    for s_ in (-1, 1): l.nucleo(s_ * 15, 60, 4.5, (255, 255, 255) if golpe else nuc, 1)
+    l.halo(nuc, .5 + .5 * brillo + .2 * fase, 4); return l
 def muerte(l, n=7):
     """rota() trabaja en cuadrado: centra, rompe y recorta."""
     q = Lienzo(l.w); q.im.paste(l.im, (0, (l.w - l.h) // 2 * S)); fr = []
@@ -63,6 +91,14 @@ def muerte(l, n=7):
 def guarda(n, an):
     for a, fr in an.items():
         for i, l in enumerate(fr): l.guarda(f'{JEFES}/{n}/{n}_{a}_{i:02d}.png', getattr(l, 'alfa', 1))
+
+def jefe2():
+    C = {}
+    for f in (1, 2, 3):
+        s = '' if f == 1 else f'_F{f}'
+        C.update({'Idle' + s: [coloso(t, f) for t in range(4)], 'Preparar' + s: [coloso(0, f, .45, 1.2, -8), coloso(2, f, .7, 1.8, -8)], 'Ataque' + s: [coloso(1, f, 1, 1.5, 8), coloso(3, f, 1, 2, 8)], 'Golpe' + s: [coloso(1, f, .15, .2, 16, 1)]})
+        if f > 1: C['Cambio' + s] = [coloso(0, f - 1, .2, 1), coloso(1, f - 1, .6, 1.6), coloso(2, f, 1.1, 2.2), coloso(3, f, .8, 2.6)]
+    C['Dead'] = muerte(coloso(0, 3, 1)); guarda('Coloso_Geodico', C)
 
 def proyectiles():
     def g(n, fr):
@@ -75,5 +111,35 @@ def proyectiles():
         l = Lienzo(40, 90); l.capa(lambda d: d.rectangle(l.p([(-9, -45)])[0] + l.p([(9, 45)])[0], fill=MAGENTA + (55 + 40 * k,))); l.linea([(-10, 20), (0, 34), (10, 20)], NACAR, 3.5, 255); l.linea([(-10, 4), (0, 18), (10, 4)], MAGENTA, 3, 220); av.append(l)
     g('CuarzoLluviaAviso', av)
 
+    # Coloso: rayo (origen arriba, 700 px hacia abajo), lanza, prisma, geoda y esquirla
+    for n, k in (('PrismaRayoAviso', 0), ('PrismaRayo', 1)):
+        fr = []
+        for q in range(2):
+            l = Lienzo(72, 700)
+            if k:
+                for w, c, a in ((58 + 6 * q, VIOLETA, 120), (42, MAGENTA, 190), (28, CIAN, 255), (13, (255, 255, 255), 255)): l.linea([(0, -350), (0, 350)], c, w, a)
+            else:
+                l.linea([(0, -350), (0, 350)], CIAN, 4, 230)
+                for x in (-27, 27):
+                    for y in range(-345 + 14 * q, 350, 28): l.linea([(x, y), (x, y + 12)], VIOLETA, 2.5, 170)
+            fr.append(l)
+        g(n, fr)
+    g('LanzaGeoda', [bala(36, 110, [(0, 50), (9, 24), (7, -30), (0, -52), (-7, -30), (-9, 24)], ROCA_G, CIAN, CUERNO)])
+    av = []
+    for k in range(2):
+        l = Lienzo(36, 400); l.capa(lambda d: d.rectangle(l.p([(-10, -200)])[0] + l.p([(10, 200)])[0], fill=CIAN + (38 + 34 * k,)))
+        for y in range(-180 + 20 * k, 200, 60): l.linea([(-9, y), (0, y + 12), (9, y)], CUERNO, 3, 210)
+        av.append(l)
+    g('LanzaGeodaAviso', av)
+    g('PrismaFlotante', [bala(64, 64, giro([(0, 26), (22, -13), (-22, -13)], a), c, MAGENTA, CUERNO) for a, c in ((0, CIAN), (60, VIOLETA))])
+    fr = []
+    for k in range(3):
+        l = Lienzo(110); l.disco(0, 0, 46, VIOLETA, 50 + 30 * k); l.aro(0, 0, 46, CIAN, 3, 230); l.aro(0, 0, 14 + 12 * k, CUERNO, 2.5, 230)
+        for i in range(5): l.linea([(0, 0), (18 * math.cos(i * 1.257), 18 * math.sin(i * 1.257)), (38 * math.cos(i * 1.257 + .3), 38 * math.sin(i * 1.257 + .3))], MAGENTA, 2.2, 120 + 60 * k)
+        fr.append(l)
+    g('GeodaMarca', fr)
+    g('EsquirlaPrisma', [bala(32, 44, [(0, 18), (7, 2), (0, -18), (-7, 2)], VIOLETA, MAGENTA, CUERNO)])
+    g('NucleoPrisma', [bala(44, 44, [(15 * math.cos(i * .785 + a), 15 * math.sin(i * .785 + a)) for i in range(8)], MAGENTA, VIOLETA, CUERNO) for a in (0, .39)])
+
 if __name__ == '__main__':
-    jefes(); proyectiles()
+    jefes(); jefe2(); proyectiles()

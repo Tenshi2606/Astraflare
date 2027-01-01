@@ -795,3 +795,5 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 
 ## Probar una criatura concreta (r89, 2027-01-01)
 - Pausa (modo de prueba): `DebugCriatura` recorre `Temporal.UI.Debug.Lista` (todas, cada enemigo de los tramos del nivel, cada jefe) y `DebugElite` la hace élite. Con un enemigo elegido la distancia se congela. Eventos: `Sistema_DebugJuego`, grupo 3.
+- **Jefes, campos nuevos (r89):** `Bosses.Fases.<Jefe>.Coraza` {F1, F2, F3, Ataques{<ataque>: mult}} multiplica el daño recibido (escribe `Stats.Estados.Defensa.Coraza`). `Stats.Ataques.<id>.Deriva` = 1: el jefe volador sigue su vaivén durante ese ataque. `Stats.Movimiento.Vuelo.SinEstela` = 1: sin `EstelaJefe`.
+- **Rayos y zonas:** aviso = proyectil `Inofensivo` con `Velocidad` 0, `VidaUtil` y `Ruptura` {Cantidad 1, Cono 0, Edad} hacia el proyectil que daña. Ejemplos: `PrismaRayoAviso`, `LanzaGeodaAviso`, `GeodaMarca`.
