@@ -927,3 +927,8 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Medido (PC, sin dibujar):** la lógica se reparte entre muchos sistemas, sin un culpable único. En el teléfono el límite probable es el dibujo: unas 36 luces aditivas, desenfoque del fondo y filtro CRT. Sin medir en un teléfono.
 - **Límites:** ver `Mods.md`. Compartir mods desde dentro del juego exigiría servidor y moderación.
 - **Falta:** teléfono real (elegir archivo, reinicio desde la app, FPS) y cooperativo con mods en dos teléfonos.
+
+## 2027-01-01 (r89) — Expansión de mundos, etapas A y B (prueba en teléfono pendiente)
+- **Hecho:** propuesta en `Expansion.md`; botones de prueba por criatura; ajustes de Polilla, Sifón y `Amenaza` de la Caverna.
+- **Comprobado (juego exportado en navegador):** los seis enemigos aparecen solos, atacan y mueren; balas vivas de media entre 0,3 y 5,9. Validadores sin errores.
+- **Falta:** teléfono; decidir cuándo se publica la Caverna.

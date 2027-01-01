@@ -792,3 +792,6 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - **Todo enemigo de `Grp_Enemigos`** debe tener las variables que tienen los demás; lo comprueba `validar_contenido.py`.
 - **Usa partes internas del motor** (`ResourceLoader.privateResourceManager._resources`, `ImageManager._loadedTextures`): repetir `probar_mods.js` al actualizar GDevelop.
 - **Al añadir enemigos, jefes, niveles o proyectiles:** ejecutar `Herramientas/generar_creador_mods.py`.
+
+## Probar una criatura concreta (r89, 2027-01-01)
+- Pausa (modo de prueba): `DebugCriatura` recorre `Temporal.UI.Debug.Lista` (todas, cada enemigo de los tramos del nivel, cada jefe) y `DebugElite` la hace élite. Con un enemigo elegido la distancia se congela. Eventos: `Sistema_DebugJuego`, grupo 3.

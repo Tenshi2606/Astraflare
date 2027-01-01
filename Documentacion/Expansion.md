@@ -132,3 +132,9 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 4. **El viento no empuja al jugador.** Contradiría la regla de no quitar precisión; es ambiente y ataque.
 
 ## Estado
+
+### Etapas A y B (r89, 2027-01-01)
+- A: auditoría y fichas de este documento.
+- B: seis enemigos de la Caverna jugados uno a uno en el juego exportado (navegador de PC, no teléfono). Ajustes: el polvo de la Polilla cae hacia el jugador en vez de quedarse arriba; la línea de aviso del Sifón se ve más; `Amenaza` en Polilla, Sifón, Ciempiés y Cangrejo para que `Presupuesto` no junte a varios.
+- Menú de prueba (pausa): «Criatura: …» elige una criatura o jefe del nivel, «Élite» la hace élite. Grupo «3) Probar una criatura concreta» de `Sistema_DebugJuego`.
+- Siguen sin publicar: solo salen en el nivel de prueba `Cueva`.
