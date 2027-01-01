@@ -7,7 +7,7 @@ Comprueba el archivo antes de confiar en esta página: si no coinciden, manda el
 ## Proyecto
 - `Astraflare.json` (~8 MB), versión 0.0.1, paquete `com.prototipe.AstraFlare`, orientación vertical. Resolución de referencia 720x1280 [NV: deducida de `Escenario.Mapa.Vista.Ancho/Alto`].
 - Hay un repositorio git local en la carpeta del proyecto (un solo commit, "Initial commit").
-- Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake, Flash y FlashLayer. Comportamiento Tween en la mayoría de los objetos de interfaz.
+- Extensiones: PanelSpriteSlider, PanelSpriteContinuousBar, CameraShake y Flash (`FlashLayer` se quitó el 2026-12-29, sin uso). Comportamiento Tween solo en los objetos que lo usan.
 
 ## Escenas
 | Escena | Capas | Rol |
@@ -38,7 +38,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 ### Eventos externos que actúan como helpers (solo vía Link, no desde la escena)
 | Helper | Lo llaman | Contrato |
 |---|---|---|
-| `Combate_DanoEnemigo` / `Combate_DanoJefe` / `Combate_DanoPieza` | Jugador_Disparos, Jugador_Control, Combate_Dano, Combate_Bosses, Habilidad_* | Fijar `Temporal.Combate.PeticionDano.*` (Cantidad, Mult, Fuente, Habilidad, Tipo; opcional `Estado` + `EstadoDano` para aplicar un DoT) con los objetivos ya seleccionados. Se enlaza el del tipo de objetivo (r67: antes era uno solo, `Combate_DanoPeticion`, con `Objetivo`). Comparten `Combate_DanoPreparar` y `Combate_DanoLimpiar`. Son los únicos escritores de `Stats.Salud.DanoPendiente`. |
+| `Combate_DanoEnemigo` / `Combate_DanoJefe` / `Combate_DanoPieza` | Jugador_Disparos, Jugador_Control, Combate_Dano, Combate_Bosses, Habilidad_* | Fijar `Temporal.Combate.PeticionDano.*` (Cantidad, Mult, Fuente, Habilidad, Tipo; opcional `Estado` + `EstadoDano` para aplicar un DoT) con los objetivos ya seleccionados. Se enlaza el del tipo de objetivo (r67: antes era uno solo, `Combate_DanoPeticion`, con `Objetivo`). Cada uno es una línea que llama a `gdjs.projectFireRefs.golpear` (`Sistema_ReferenciasJs`, r77); lo que cambia entre objetivos está en su tabla `dianas`. Son los únicos escritores de `Stats.Salud.DanoPendiente`. |
 | `Combate_Dano` | Jugador_Control | Estados del objetivo (DoT de `ConfigGame.Combate.Estados.DB` por instancia, Debilitamiento), aplicación del daño, números, atribución de muerte. |
 | `Combate_EnemigosInit` | Combate_Generador, Combate_Enemigos, Combate_SpawnPatron | Copia `ConfigGame.Combate.Enemigos.DB[<objeto>]` al enemigo nuevo (`DBAplicada`). |
 | `Combate_SpawnLibre` / `Combate_SpawnPatron` | Combate_Generador, Combate_Bosses | Busca una X libre y crea la formación de un patrón. |
@@ -73,7 +73,7 @@ Regla documentada: los selectores se enlazan **antes** que `Interfaz_MotorMenus`
 |---|---|
 | `ConfigGame.Combate.Enemigos.DB` | Abrojo_Alfa, Abrojo_Beta, Enemigo_Plantilla, Flor_Explosiva, Gravitator, Hexaptero_Esmeralda, Meteoro, Phantasma, Polilla_Espiral, Tronco |
 | `ConfigGame.Combate.Enemigos.DropsPerfiles` | Basico, Avanzado |
-| `ConfigGame.Combate.Mejoras.DB` | 21 mejoras de partida, con niveles (`Niveles[n-1]`) |
+| `Datos.Mejoras` (global, r77) | `Plantilla`, `DB` (mejoras de partida, con `Niveles[n-1]`) y `Fusiones` (recetas) |
 | `ConfigGame.Combate.Colectables.DB` | Moneda, OrbeXP Verde/Rojo/Morado, EnergiaGuerra, FragmentosBosses |
 | `ConfigGame.Combate.Proyectiles.DB` | 12 tipos de proyectil enemigo |
 | `ConfigGame.Combate.Marcas.DB` | 10 tipos de marca de aviso |
@@ -118,7 +118,7 @@ Notas:
 
 ## JavaScript
 - `Sistema_ReferenciasJs` es el registro central de las rutas de variables que usan los bloques JsCode. Para renombrar una variable usada desde JS, edita solo ese bloque.
-- `Combate_EnemigosInit` usa JS para los drops del perfil.
+- `Combate_EnemigosInit` es una línea que llama a `gdjs.projectFireRefs.enemigosIniciar` (r77).
 
 ## Pendiente de documentar [NV]
 Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
@@ -138,9 +138,11 @@ Se registran como auditorías pendientes en `EstadoProyecto.md` (sección 4):
 
 ## Carga de habilidad (Fase 3, 2026-12-11)
 - **Regla:** la energía (`Jugador.Barra.Energia`) se gana por daño efectivo, no por impactos. Se calcula en `Combate_Dano<Enemigo/Jefe/Pieza>`, una vez por petición y objetivo (Para cada objeto).
-- **Fórmula:** `min(Total, vida restante del objetivo) × PorHabilidad[Habilidad] × Jugador.Barra.CargaPorDisparo / Jugador.StatsFinales.Stats.Dano`. Un disparo completo = `CargaPorDisparo` (5). El sobrante (overkill), los objetivos muriendo o intangibles y las piezas indestructibles no cargan. Jefes y piezas: `× ConfigGame.Combate.Carga.MultBoss`.
+- **Fórmula:** `min(Total, vida restante del objetivo) × PorHabilidad[Habilidad] × Jugador.Barra.CargaPorDisparo / Jugador.StatsFinales.Stats.Dano`. Un disparo completo = `CargaPorDisparo` (2 desde r73). El sobrante (overkill), los objetivos muriendo o intangibles y las piezas indestructibles no cargan. Jefes y piezas: `× ConfigGame.Combate.Carga.MultBoss`.
 - **Datos:** `ConfigGame.Combate.Carga.PorHabilidad.<Habilidad>` (clave = `PeticionDano.Habilidad`). Sin entrada = no carga (EsferaFuego y Lanzallamas no se recargan a sí mismas). Los DoT cargan según la habilidad que los aplicó.
-- **Otras fuentes (sin cambios):** Reacción en Cadena nv2 (`Combate_Enemigos` 1) y carta Enfriamiento Ardiente (`Jugador_HabilidadesMejoras` 5.3).
+- **Ritmo tipo Cuphead (r73):** todo entra en `Temporal.Jugador.Carga.Pendiente`; `Jugador_Control` 4 lo pasa a la barra con tope `ConfigGame.Combate.Carga.MaxPorSegundo` (6,25 por segundo: mínimo 16 s con cualquier mejora; r75: 20 % menos de tiempo, tope y `Barra.CargaPorDisparo` ×1,25). Guarda como mucho 1 s de sobra y nada mientras la habilidad está en uso. Fuente nueva de carga = sumar a `Pendiente`, nunca a `Barra.Energia`.
+- **Fuegos del botón (r74):** objeto `FuegoCarga` (3 instancias, `Interfaz_HUD` 4; medidas en `ConfigGame.UI.BotonHabilidad.Fuegos`). `Carga.Estado`: 0 se llena (animación `Carga`, 13 cuadros), 1 `Encender`, 2 `Arde`. Solo es dibujo: la energía sigue siendo 0-100. Arte provisional: `Herramientas/generar_fuego_carga.py`.
+- **Otras fuentes:** Reacción en Cadena nv2 (`Combate_Enemigos` 1) y carta Enfriamiento Ardiente (`Jugador_HabilidadesMejoras` 5.3).
 
 ## Desbloqueo, alerta de jefe y economía de menú (Fases 4-6, 2026-12-11)
 - **Desbloqueo:** `Sistema_Guardado` 2 → `Escenario.Mapa.Progreso.NuevoDesbloqueo` (global) → `Menu Principal` 1.3 entra en "Jugar" → `Menu_SelectorMapa` 1.3.2 lo consume y anima con `Temporal.UI.Mapa.Desbloqueo` (cámara en 1.6, aspecto bloqueado en 1.8, pop con `Estados.Escala`). Durante la animación no se puede arrastrar.
@@ -175,7 +177,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Clave antigua:** el jefe se llamaba `Nave` hasta 2026-12-22. `Sistema_Guardado` traduce esa clave al cargar (Bosses, Dialogos, Bestiario, BestiarioVisto): no borrar esas acciones ni crear otra clave que contenga "Nave".
 
 ## Habilidades nuevas y receta (2026-12-11, prueba en juego pendiente)
-- **Receta para una habilidad:** entrada `ConfigGame.Combate.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
+- **Receta para una habilidad:** entrada `Datos.Mejoras.DB.<Id>` (Config + `Niveles[]` sin `name`); Textos es/en `Mejora_<Id>_{Nombre,Descripcion,Nivel1..3}`; `Temporal.Jugador.Mejoras.NivelPorMejora.<Id>`; `Jugador.MejorasRun.Bonos.<Stat>`; `Disparos.Limites.Max*`; `Carga.PorHabilidad.<Id>`; animación en `CartaMejora` con el nombre de `Icono`; objetos + `Grp_HabilidadesEntidades`; evento externo `Habilidad_<Id>` en carpeta `Jugador/Habilidades` y Link en `Jugador_Control` 7.2.x.
 - **EsferasIgneas:** cada esfera tiene `Esfera.AnguloOrbita` (sentido alterno por `Indice` par/impar, desfase 360/Cantidad), ForEach en formación y órbita. Antes leía `Esfera.Indice` fuera de ForEach (primera instancia).
 - **HojasHades** (`Habilidad_HojasHades`, Link 7.2.5): 2/3/3 hojas orbitando a `OrbitaRadio` 150; Nv3 desprende hojas que persiguen; golpe compartido con `Golpe.ID` renovado por `Reimpacto/Cadencia` (sinergia con Cadencia). Objeto `HojaHades` (textura: Espina).
 - **PlagaInfernal** (`Habilidad_PlagaInfernal`, Link 7.2.6): Nv1 en `Jugador_Disparos` 2.1 (subevento antes del Link a `Combate_Dano<Enemigo/Jefe/Pieza>`, Enemigo y Boss) pone `PeticionDano.Estado="Veneno"`; contagio al morir y por proximidad con sensores `PlagaZona` (Tipo "Contagio", viven un fotograma); Nv3 nube (`Tipo "Nube"`, textura: Circulo de `MarcasEnemigo`) cuando el enemigo llega a `NubeAcum` acumulaciones. Solo contagia a enemigos sin veneno. Tope `Limites.MaxPlagaZonas`.
@@ -186,7 +188,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Fusión de pasivas, coste de entrada y audio (2026-12-11)
 - **Resonancia absorbe Cadencia:** 4 niveles con `DanoMult`, `Cadencia`, `DanoBasePct`, `Valor` (explosiones). La cadencia se suma en `Jugador_HabilidadesMejoras` 5.2 (`Mods.Cadencia`). `Mejoras.DB.Cadencia` conserva sus datos con `Peso 0` (no sale en cartas). Para desactivar una mejora sin borrarla: `Peso 0`.
-- **Pasivas con niveles:** Adaptación, Atracción, Cosecha y Perforación tienen 3 niveles; sus eventos leen `Niveles[max(0, NivelPorMejora.X - 1)]`.
+- **Pasivas con niveles:** Adaptación (escudo, r82), Atracción, Cosecha y Perforación tienen 3 niveles; sus eventos leen `Niveles[max(0, NivelPorMejora.X - 1)]`.
 - **Coste de entrada:** `Datos.Escenarios.DB[Id].CostoFragmentos` (0 = libre). `Menu_SelectorMapa` 4 solo acepta si `Perfil.Economia.FragmentosTotales` alcanza, lo descuenta y guarda; si no, `sfx_error`. El panel muestra el coste. Ejemplo: `Abismo` (copia de Bosque ×1.5 vida, ×1.3 daño, jefes `Abismo_*` con más fragmentos, coste 2).
 - **Audio nuevo** (`assets/sfx/*.ogg`, generados): disparo (3.1 y salvas), impacto (sustituye Golpe.mp3 en impactos), muerte de enemigo (tope 1 cada 0,06 s, `Temporal.Sonido`), explosión (`Explosion 10.aac`, tope 0,08 s), daño al jugador, subida de nivel, alerta de jefe, error. Vibración (`DeviceVibration`) en daño, subida de nivel y alerta, configurable en `ConfigGame.UI.Vibracion`.
 
@@ -203,8 +205,8 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 ## Críticos, Detonador Abisal y fusiones (2026-12-12, prueba en juego pendiente)
 - **Críticos:** `ConfigGame.Combate.Critico.{ProbBase 0.02, Mult 2, Fuentes.Disparo 1}`; stat `Jugador.StatsFinales.Stats.ProbCritico = ProbBase + MejorasRun.Bonos.CriticoBonus` (Game 3.1). Tirada por impacto en `Combate_TiradaCritico`. `Combate_Dano<Enemigo/Jefe/Pieza>`: con `Critico = 1` suma `Total` también a `Stats.Salud.DanoCriticoPendiente` (declarado en todos los objetos de `Grp_Enemigos` y `Grp_Bosses`); guarda `PeticionDano.UltimoTotal` (no se resetea; el golpe de gracia de 2.2.1.2 lo usa en vez de `Stats.Dano`); resetea `Critico` en 1.12. `Combate_Dano` encola un número `Tipo "Critico"` (estilo en `ConfigGame.UI.NumerosFlotantes.Tipos.Critico`: sin fusión, prioridad 1) y lo resta del número "Dano". Mejora `InstintoLetal` (Pasiva, Stat `CriticoBonus`, +5/10/15%).
 - **Detonador Abisal:** `Mejoras.DB.DetonadorAbisal` (Config: Intervalo, DuracionCaida, AlturaCaida, GiroCaida, AdelanteMin/Max, Escala, Z; Niveles: MaxMinas 1/2/3, Radio, MultDano). Objeto `MinaAbisal` (placeholder: imagen `PerseguidorMM`; miembro de `Grp_HabilidadesEntidades`, NO de `ProyectilesJugador`). Módulo `Habilidad_DetonadorAbisal` (Link en `Jugador_Control` 7.2.7): estados Cayendo (solo visual) > Armada > Detonar > Detonada; daño vía `Combate_EncolarExplosion` con `Habilidad = DetonadorAbisal`; tope `Disparos.Limites.MaxMinasAbisales`; con el máximo activo el temporizador se detiene.
-- **Fusiones:** registro `ConfigGame.Combate.Mejoras.Fusiones.<IdResultado> = {Base, NivelBase, Catalizador, NivelCatalizador}`. El resultado es una entrada normal de `Mejoras.DB` con `Categoria "Fusion"`, `Peso 0`, `MaxNivel 1`. `Jugador_HabilidadesMejoras` 4.5 la mete en `Pools.PoolFusion` si se cumple la receta; tras 4.8 sustituye la carta del hueco `ConfigGame.UI.SubidaNivel.FusionSlot`. UI (5.2.4.4): sello `UI_Fusion` en nombre y texto inferior; las bases con receta muestran `UI_Fusionable`. El efecto vive en el consumidor: la fusión suma +1 al Stat de la base y el módulo lee un nivel extra de `Niveles[]` (por eso `MaxNivel` de la base no cambia). Primera receta: `HojasTartaro` = HojasHades Nv3 + PerforacionInfernal Nv1 → `HojasHades.Niveles[3]` (4 hojas, 90%, desprende); `MaxHojasHades` 3 → 4.
-- **Receta para una fusión:** entrada en `Fusiones` + entrada `Mejoras.DB` (Categoria Fusion, Stat de la base, Valor 1) + nivel extra en `Niveles[]` de la base (o rama propia en su módulo si el efecto es nuevo) + textos `Mejora_<Id>_{Nombre,Descripcion,Nivel1}` es/en/pt. Sin eventos. "Evolución" sigue significando "siguiente nivel" en la carta.
+- **Fusiones:** registro `Datos.Mejoras.Fusiones.<IdResultado> = {Base, NivelBase, Catalizador, NivelCatalizador}`. El resultado es una entrada normal de `Mejoras.DB` con `Categoria "Fusion"`, `Peso 0`, `MaxNivel 1`. `Jugador_HabilidadesMejoras` 4.5 la mete en `Pools.PoolFusion` si se cumple la receta; tras 4.8 sustituye la carta del hueco `ConfigGame.UI.SubidaNivel.FusionSlot`. UI (5.2.4.4): sello `UI_Fusion` en nombre y texto inferior; las bases con receta muestran `UI_Fusionable`. El efecto vive en el consumidor: la fusión suma +1 al Stat de la base y el módulo lee un nivel extra de `Niveles[]` (por eso `MaxNivel` de la base no cambia). Primera receta: `HojasTartaro` = HojasHades Nv3 + PerforacionInfernal Nv1 → `HojasHades.Niveles[3]` (4 hojas, 90%, desprende); `MaxHojasHades` 3 → 4.
+- **Receta para una fusión:** ver «Añadir una mejora o una fusión (r77)». "Evolución" sigue significando "siguiente nivel" en la carta.
 - **Sonido de la ronda 2026-12-12:** SFX nuevos en `assets/sfx/*.wav`, generados por `Herramientas/generar_sfx_mejoras.js`. Conexiones: crítico en `Combate_TiradaCritico` (throttle `Intervalos.Critico`), mina en `Habilidad_DetonadorAbisal` (2.2.2 lanzar, 3.2.1 armar, 4.3 detonar), `Habilidad_HojasHades` 2.2.7.1 (desprende), `Habilidad_PlagaInfernal` 2.1.8 (nube, throttle), fusión en `Jugador_HabilidadesMejoras` (oferta al colocar la carta; confirmar tras 4.12), intro en `Menu Principal` 1.4.3. UI: `sfx_ui_toque` (antes switch8), `sfx_ui_mapa` (mouseclick1), `sfx_ui_alterna` (switch1).
 - **Audio 2026-12-12 (2):** música de menú por defecto = `MusicaMenuRelax.ogg` (contexto `MenuAmbiente`). Derrota: `sfx_derrota_letras.wav` se lanza al crear `TituloFin` (`Interfaz_DerrotaVictoria` 4) Secuencia de Fin; sus golpes siguen los tiempos de `Datos.UI.FinPresentacion.Titulo` (0.45/0.28/0.20 s). La gracia de reanudar (`Sistema_EstadosGame` 1.10.1) exige `Tiempo.Reloj > 1`.
 
@@ -218,10 +220,11 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 
 ## Créditos y ajustes de mejoras (2026-12-12)
 
+- Fondo (r75): animación `Creditos` de `Fondo` y capas `Estrellas`, `Brillos` y `Fugaz` en `FondosVivos.Estados.Creditos`. Arte provisional: `Herramientas/generar_fondo_creditos.py`.
 - Créditos: evento externo `Menu_Creditos` (Menu Principal, grupo B "6.6) Creditos"). Bloques en `MenuData.Creditos.Crawl.Bloques` (Clave de `Textos`, Color, Escala, Espacio); objeto `TextoCreditos`. Perspectiva: K = Focal / (Focal + distancia) da escala y altura. Un bloque nuevo = una entrada + su texto en es/en/pt.
 - Temporales con dos efectos: `Mejoras.DB[Id].StatExtra` + `ValorExtra` (misma Duracion).
 - Atracción Gravitatoria: canal `Temporal.Combate.Eventos.MonedasRecogidas` (solo Tipo Moneda) → `Efectos.AtraccionGravitatoria` (cargas) → DanoMult en 5.2.
-- Bloqueo de balas: `Proyectiles.DB[Tipo].Bloqueable` → `ProyectilesEnemigos.Extra.Combate.Bloqueable` al crear; `Habilidad_HojasHades` grupo 6 las pasa a Destruir.
+- Bloqueo de balas: `Proyectiles.DB[Tipo].Bloqueable` → `ProyectilesEnemigos.Extra.Combate.Bloqueable` al crear; desde r80 ninguna habilidad lo usa (Hojas de Tártaro ya no destruye balas).
 - Élites: efectos `Elites` (Outline) y `ElitesBrillo` (Glow) en cada enemigo, activados juntos en `Combate_Generador`.
 
 ## Ataques del Brote y música de créditos (2026-12-12)
@@ -233,7 +236,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Páginas:** `Datos.Paginas.DB.<Id> = {Fondo, Niveles[]}` + `Datos.Paginas.Orden`. Cada `Datos.Escenarios.DB[X]` tiene `Pagina` y `OcultoBase` (`Oculto` es calculado al abrir el mapa). Página nueva = entrada en `DB` y `Orden`, animación con el mismo nombre en el objeto `FondoPagina`, y `Pagina` en sus escenarios. `Niveles` va en orden de progresión: el último desbloqueado, visible y sin `SoloAviso` es el destino al abrir el mapa (Abismo, especial, va primero). Falta UI de cambio de página (`Escenario.Mapa.Pagina` es el punto de entrada).
 - **Versión:** `TextoVersion` ← `runtimeScene.getGame().getGameData().properties.version`.
 - **Música:** `gdjs.projectFireMusic.vigilar` (Sistema_Musica M5/M6) reinicia la pista objetivo si deja de sonar; solo se invoca en Créditos.
-- **VFX de habilidad:** `Hab_OndaFuego`=`Onda_Solar_*`, `Hab_QuemaFuego`=`Quema_Llama_*`; `FuegoBoton` (HUD 2.6) sigue al centro de `IconoHabilidadBoton`.
+- **VFX de habilidad:** `Hab_OndaFuego`=`Onda_Solar_*`, `FuegoBoton` (HUD 2.6) sigue al centro de `IconoHabilidadBoton`.
 
 ### Vista previa de nivel y SFX por patrón (2026-12-13)
 `VistaPreviaNivel` se crea/destruye con el panel de ventana de escenario (`Menu_SelectorMapa` g.9); su animación es el nombre del escenario. Para un nivel nuevo: añadir animación al objeto + imagen. Los SFX de patrón de disparo se eligen por `Temporal.Jugador.Disparos.Salva.Patron`; los ticks de DoT por `Temporal.Combate.Estados.Clave` con throttle `Intervalos.*Tick`.
@@ -247,7 +250,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Cartas: `Interfaz_Ventanas` 1.8.3 captura `OffX/OffY` de los textos desde el layout `Ability/Skill` la primera vez (Y del texto = centro, porque su alineación vertical es "center").
 - Música: `gdjs.projectFireMusic` guarda la pista propia (`P.ref`) y para la huérfana tras `clearAll`; no reproduce a volumen 0 y arranca al subirlo (`volumen`).
 - Ronda 3 (2026-12-16): patrones con `Lateral` = 1 (`VelocidadX`, `YMin`/`YMax`): `Combate_SpawnPatron` calcula `Temporal.Generador.Patron.Base.X/BaseY/SignoX/Lado`; `OffsetX` lateral = distancia hacia atrás, reflejada en el lado derecho; los miembros reciben `Stats.Movimiento.VelocidadX` (stat común de todos los `Grp_Enemigos`). Marcas: `AltoMult` × ancho del emisor. Muerte: animación `"Dead" + Comportamientos.Animaciones.SufijoMuerte` (Flor: "SinPetalos" tras atacar).
-- Ronda 4 (2026-12-16): `Lateral` es por miembro del patrón (0/1/−1) y `Combate_SpawnPatron` lo resuelve con `MiembroLado = Lado × Lateral`; patrones mixtos arriba+laterales. HojasHades: `Niveles[].Bloquea` decide si destruye balas. Orbes de habilidad: Glow `EstadoBrillo` + `Estados.EscalaEstado`. `Polilla_Espiral` → `OjoDelBosque` (proyectil `Semilla`).
+- Ronda 4 (2026-12-16): `Lateral` es por miembro del patrón (0/1/−1) y `Combate_SpawnPatron` lo resuelve con `MiembroLado = Lado × Lateral`; patrones mixtos arriba+laterales. HojasHades: `Niveles[].Estado` = estado que aplica cada corte (r80; `Bloquea` ya no existe). Orbes de habilidad: Glow `EstadoBrillo` + `Estados.EscalaEstado`. `Polilla_Espiral` → `OjoDelBosque` (proyectil `Semilla`).
 - Ronda 5 (2026-12-16): IA del Ojo sobre `Grp_OjoDelBosque` (OjoDelBosque + OjoDelBosqueEspiral; variante = entrada DB con `Disparo.Espiral*` > 0). Raíz por patrón: `VelocidadX` ±1 al nacer = lado fijo (patrón `RaizEnX`). Calidad de luces: `Datos.Graficos.Luces.Calidades[Perfil.Opciones.Luces].MaxLuces` sustituye a `Luces.Limites.MaxLucesActivas`. Fondo de fin: `OverlayFin` + `Datos.UI.FinPresentacion.Fondo`. Parallax: `Temporal.Ambiente.VelFondo` suavizada. Recursos ordenados en `assets/` (la raíz solo tiene el proyecto, docs y herramientas).
 - Ronda 6 (2026-12-17): luces con tope real (`Limitable` 0/1/2, `MaxLuces` 0 = sin luces, purga al cambiar la opción, `CosmeticoFraccion`) y perfil `Luces.Habilidades.<Id>`; hadas por `Colectables.DB.Hada.Variantes` (efecto en `Temporal.Jugador.Efectos[Efecto]`); `Stats.Regen` = permanente + run + `Efectos.RegenHada`; patrón `TrioLateral`; `DistanciaSpawn` en la DB de RaizDragon.
 - Invocación de jefes (2026-12-17): `Stats.Ataques[id].Pool` apunta a `ConfigGame.Generador.Patrones.Pools[Pool]` (lista de nombres de patrón); una oleada = un patrón aleatorio del pool.
@@ -270,6 +273,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - **Lógica:** `Sistema_Dialogos` (validar, abrir, mostrar línea, tocar, dibujar/cerrar) es común. Cada escena tiene su puente, que fija `Permiso` y congela el juego:
   - Game: `Efectos_Cinematicas` > Dialogo. Dentro de InicioPartida/BossEntrada se abre encima y para sus relojes; desde Jugando pide la cinemática `Dialogo`. Escala de tiempo 0 en `Sistema_EstadosGame` 1.5.
   - Menu: grupo 10.5. `MenuEstado = "Dialogo"` mientras se lee; el mapa sigue dibujado y vuelve al estado `MenuRetorno`.
+- **Diálogo solo para cooperativo (r78):** `DB.<Id>.Coop = "<OtroId>"`. En individual sale `<Id>`; jugando dos, `<OtroId>`. Sirve para cualquier gancho. La otra versión del avatar es el personaje `JugadorDoble` (animación propia en `DialogoIcono`, hoy con la misma imagen: basta cambiarla ahí). Primer caso: `Bosque_Inicio_Coop`. `validar_contenido.py` avisa si falta el diálogo, el personaje, la voz o un texto.
 - **Personaje nuevo:** PNG redondo de 192 px, animación con su nombre en `DialogoIcono` y entrada en `Personajes`.
 - **Objetos** (globales, carpeta 06_UI_y_HUD > Dialogos): DialogoFondo, DialogoPanel, DialogoIcono, DialogoNombre, DialogoTexto, DialogoContinuar.
 - **Límite:** no pedir diálogos durante BossMuerte: la coreografía `Post` usa reloj propio y no se congela.
@@ -347,15 +351,15 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Nivel nuevo en la constelación: entrada en la DB, textos `Escenario_<Id>_Nombre/_Descripcion` (es/en/pt) y añadir su Id al `SiguienteDesbloqueo` de la estrella anterior.
 
 ## Fusiones y luces de habilidades (2026-12-23, prueba en juego pendiente)
-- Nueve fusiones en `Mejoras.Fusiones`, una por habilidad base; `NivelCatalizador` = `MaxNivel` del catalizador. Al elegir una, `Jugador_HabilidadesMejoras` 4.18 suma 1 también a `NivelPorMejora[Base]`: así los disparos (que leen ese nivel) usan `Patrones[P].Niveles[3]` sin eventos propios.
-- **Fusión nueva:** receta en `Fusiones`, entrada en `Mejoras.DB` (mismos `Stat` y `HabilidadReq` que la base), cuarto nivel en los datos de la base, textos es/en/pt, carta e icono dibujados y, si cambia de aspecto, una línea en `Herramientas/generar_variantes_fusion.py`. Después `python3 Herramientas/validar_fusiones.py`.
+- Once fusiones en `Mejoras.Fusiones` (r80: Quiste de Magma tiene dos); `NivelCatalizador` = `MaxNivel` del catalizador. Al elegir una, `Jugador_HabilidadesMejoras` 4.18 suma 1 también a `NivelPorMejora[Base]`: así los disparos (que leen ese nivel) usan `Patrones[P].Niveles[3]` sin eventos propios.
+- **Fusión nueva:** ver «Añadir una mejora o una fusión (r77)». Si cambia de aspecto, una línea en `Herramientas/generar_variantes_fusion.py`.
 - Campos nuevos en `Niveles[]`: disparos `Animaciones` (lista; cada bala del abanico usa la siguiente; vacía = la del patrón); Esferas `Animacion`, `Estado`; Plaga `Animacion`, `NubeEscala`, `NubePotencia`, `NubeCura`; Detonador `Animacion`, `AtraccionRadio`, `Mecha`.
 - **Luz de habilidades** (`Efectos_Luces` 1.4b): la habilidad escribe `Luz.Perfil` desde `Niveles[].LuzPerfil`, clave de `Luces.Habilidades`. Cambiar de perfil rehace la luz. Objeto nuevo: variable `Luz`, grupos `Grp_ConLuz` y `Grp_PerfilLuzHabilidad`. Las balas usan el perfil con el nombre de su animación si existe en `Luces.Proyectiles.Jugador`; si no, el de `Patron.Tipo`.
 
 ## Códice: mejoras y fusiones (2026-12-23, prueba en juego pendiente)
 - El menú `Bestiario` (nombre interno sin cambiar, por el guardado) se muestra como "Códice". Sus pestañas son `Datos.Bestiario.Secciones`: `CodiceCriaturas`, `CodiceMejoras`, `CodiceFusiones`, cada una con {Conteo y Pista (claves de `Textos`), Progreso (1 = enseña "x/y" en la celda), Silueta (tinte de lo no descubierto), tamaños de texto}.
 - **Una sola lista:** `Datos.Bestiario.Lista[]` lleva también {Seccion, Descripcion, Detalle, Base, Catalizador}. Todas las entradas tienen todos los campos (vacíos si no aplican).
-- **Mejora o fusión nueva:** 1) línea en `Lista` con `Clave` = Id en `Mejoras.DB`, `Tipo` Mejora/Fusion y, si es fusión, `Base` y `Catalizador` iguales a `Mejoras.Fusiones`; 2) animación con esa Clave en `BestiarioPrevia` (su icono); 3) `Herramientas/validar_fusiones.py` debe decir OK (avisa si falta alguna).
+- **Mejora o fusión nueva:** el Códice se rellena solo desde `Datos.Mejoras`; ver «Añadir una mejora o una fusión (r77)». En la lista guardada solo hay criaturas y jefes.
 - **Pestañas con icono:** objeto `CodicePestana` (animaciones `<Clave>` y `<Clave>Sel`), colocado con `Datos.Bestiario.Pestanas` {X, Y, PasoX, Escala, MarcaX, MarcaY} y `Secciones.<Clave>.Orden`. El título dice la pestaña abierta.
 - **Pestaña nueva:** entrada en `Secciones` (con `Orden`) + línea en `Herramientas/generar_codice_pestanas.py` y sus 2 animaciones + texto `Btn_<Clave>` + una línea a 0 en `Interfaz_Indicadores` 3.2.7. Con 4 o más hay que bajar `PasoX` y la escala.
 - **Progreso:** `Perfil.Progreso.Bestiario.<Id>` suma 1 cada vez que se elige (`Jugador_HabilidadesMejoras`, ApplyMejora). Mismo campo que las bajas: una mejora no puede llamarse igual que una criatura.
@@ -448,7 +452,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de variables.
 | Qué | Variable (escena Game salvo indicación) |
 |---|---|
-| Mejoras y niveles (el 4.º nivel de una base es su fusión) | `ConfigGame.Combate.Mejoras.DB`, recetas en `.Fusiones` |
+| Mejoras y niveles (el 4.º nivel de una base es su fusión) | `Datos.Mejoras.DB`, recetas en `.Fusiones` |
 | Disparos fusionados o no | `ConfigGame.Combate.Disparos.Patrones.<P>.Niveles` |
 | Habilidades | `ConfigGame.Combate.Habilidades.DB` y global `Datos.HabilidadesDB` |
 | Botón de habilidad | `ConfigGame.UI.BotonHabilidad` (`FuegoEscala`, `Tapado`, `Indicador`); tamaño y sitio en la instancia `IconoHabilidadBoton` (capa UI) |
@@ -568,7 +572,7 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 - `ConfigGame.UI.SubidaNivel`: ColorBase → Seleccion.ColorBase, ColorSel → Seleccion.ColorSel, EscalaSeleccion → Seleccion.Escala, EscalaVecina → Vecinas.Escala, OpacidadVecina → Vecinas.Opacidad, Empuje → Vecinas.Empuje, EasingEmpuje → Vecinas.Easing, FlashDuracion → Flash.Duracion, FlashEfecto → Flash.Efecto.
 - `Temporal.Combate.Boss`: DanoPiezaTemp → Piezas.DanoTemp, EscudoVivo → Piezas.EscudoVivo, PiezasDestruidas → Piezas.Destruidas, ColaPiezasN → Piezas.ColaN, ColaPiezas → Piezas.Cola.
 - `Temporal.Combate.Boss.Invocar`: DestX → Destino.X, DestY → Destino.Y, OrigenX → Origen.X, OrigenY → Origen.Y.
-- `Temporal.Combate.Boss.Muerte.Pre`: JugadorY0 → Jugador.Y0, JugadorY1 → Jugador.Y1, ProgJ → Jugador.Prog.
+- `Temporal.Combate.Boss.Muerte.Pre`: JugadorY0, JugadorY1 y ProgJ ya no existen (r78, sustituidos por `Cinematicas.Zona`).
 - `Temporal.Combate.Feedback.Hitstop`: MejorNombre → Mejor.Nombre, MejorPrioridad → Mejor.Prioridad, NombreIter → Iter.Nombre, ValorIter → Iter.Valor, EscalaObjetivo → Escalas.Objetivo, EscalaVigente → Escalas.Vigente.
 - `Temporal.Combate.Feedback.Vignette`: Mejor → Mejor.Intensidad, MejorPreset → Mejor.Preset, NombreIter → Iter.Nombre, ValorIter → Iter.Valor.
 - `Temporal.Combate.Recompensas.Iman`: SpawnX → Spawn.X, SpawnY → Spawn.Y.
@@ -576,3 +580,176 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 - `Temporal.Jugador.Disparos.Salva`: CentralMultDano → Central.MultDano, CentralVidaUtil → Central.VidaUtil, Centrales → Central.Cantidad, DivAlcance → Hijos.Alcance, DivAngulo → Hijos.Angulo, DivBusca → Hijos.Busca, DivCant → Hijos.Cantidad, DivEscala → Hijos.Escala, DivGen → Hijos.Gen, DivMult → Hijos.Mult.
 - `Temporal.UI.Ventanas.Mejoras`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NivelX → Texto.NivelX, NivelY → Texto.NivelY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
 - `Temporal.UI.Ventanas.Habilidades`: CostoY → Texto.CostoY, DescX → Texto.DescX, DescY → Texto.DescY, NombreX → Texto.NombreX, NombreY → Texto.NombreY.
+
+## Cooperativo P2P (2026-12-29, r73, prueba en juego pendiente)
+Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia nave (movimiento, disparos, mejoras, golpes que recibe); el **anfitrión** manda en enemigos, vida, jefes, oleadas, botín, XP, rescates y final. Las cartas las sortea y elige cada uno en su teléfono.
+- **Externos:** `Red_Conexion` (primero en las dos escenas; contiene el módulo `gdjs.astraRed` y la acción real de P2P), `Red_Juego` (antes de `Interfaz_DerrotaVictoria`), `Menu_Cooperativo` (junto a `Sistema_DebugMenu`).
+- **Estado para los eventos:** `Temporal.Red` (`Rol` Solo/Anfitrion/Invitado, `Esperar`, `Caido`, `Orden`, `MultDano`, `Objetivo`, `Companero`). Con `Rol` = Solo todas las guardas dejan pasar y `MultDano` vale 1.
+- **Más estado (r72):** `Caido` 0 en pie / 1 esperando rescate / 2 espectador, `Plazo`, `Cuenta` (segundos para reconectar), `Boton`, `Pagina`, `SinGuardar`.
+- **Ajustes:** `Datos.Red` (daño `MultDano` 0.5, `Hz`, `Tiempos`, `Limites.DanoPorSegundo`, `Revivir`, aspecto del compañero). Si cambia el formato de los mensajes, subir `Protocolo`.
+- **Añadir contenido:** un enemigo o jefe viaja solo con estar en `Grp_Enemigos` / `Grp_Bosses`. Una variable de objeto que el invitado necesite: añadir su ruta a `Datos.Red.Clases.<Clase>.Vars`. Una de escena (número o texto): a `Datos.Red.Espejo`. Un objeto decorativo de ataque: al grupo `Grp_RedDecorado`. Un objeto de una clase nueva o suelto: a la lista blanca `Clases.<Clase>.Objetos` o `Eco.Objetos` (admiten nombres de objeto o de grupo); lo que no esté ahí no se crea. Una habilidad: solo a `Grp_HabilidadesEntidades`. Otro efecto pegado a la nave: a `Grp_RedEco`. Su sonido en el otro teléfono (opcional): `Datos.Red.Eco.Sonidos.<Objeto>`.
+- **Réplica y eco:** la réplica (enemigos, jefes, botín, hadas) es el objeto normal con sus eventos. El eco (nave, rastro, fogonazo, habilidades del otro) es un objeto `Red_<nombre>` que el módulo crea en marcha a partir del original: solo dibujo y luz, sin eventos que lo toquen; no aparece en el editor. Solo sirve para sprites y emisores de partículas.
+- **Luz del compañero:** cada eco con `Luz.Radio` > 0 recibe su `VFX_LuzUniversal`, dentro del tope `MaxLuces` de la opción Luces.
+- **Disparos del compañero:** viaja el nacimiento (posición, dirección, velocidad, giro, impactos, luz) y cada teléfono calcula el recorrido. No hacen daño: es dibujo. Tope `Datos.Red.Disparos.Max`.
+- **Golpes del compañero:** entran por `Stats.Salud.DanoPendiente` (`Clases.<Clase>.DanoRecibe`), así `Combate_Dano` da destello y números. `DanoCausado` solo suma lo propio.
+- **Fluidez:** cada mensaje lleva la hora de salida y se aplica en orden, `Datos.Red.Colchon` (0,05 s) después del que llegó más rápido. Subirlo suaviza redes malas a cambio de retraso.
+- **Hadas:** las crea solo el anfitrión (`Clases.Hada`, `Libre` = se mueve con sus eventos en cada teléfono). Con dos naves salen dos por aparición, a lados y alturas distintas y cada una con su variante al azar. Cada nave coge una de la pareja (`Hada.Pareja` contra `Combate.Hadas.Tomada`) y el efecto es solo suyo; la que ya no puede coger se ve atenuada. Si la coge el invitado avisa una vez (`hd`) y el anfitrión la quita.
+- **Botín:** el toque marca `Colectable.Red` = 1 y la recogida mira esa marca. Cada orbe va hacia la nave en pie más cercana, con 40 px de margen para que no dude (`repartirBotin`; `Iman.Red` = 1: lo mueve el módulo y no los eventos).
+- **Colores:** `Datos.Red.Jugadores.<Rol>.Color` tiñe la flecha (`FlechaRed`) y la vida del compañero.
+- **Proyectiles enemigos:** viajan las emisiones de `Proyectiles.Cola`, no las balas. Las que orbitan se copian (estado `Red`). El golpe se resuelve en el teléfono de quien lo recibe, que avisa una vez (`choque`) para gastar la bala más cercana del mismo tipo en el otro (`Disparos.RadioChoque`). Quien destruya balas por otro motivo y quiera que se vea en los dos: llamar a `choque`. Un ataque que cree balas sin pasar por la cola ni orbitar no se verá en el invitado.
+- **Daño al jugador:** todo debe pasar por colisión local o por `Danio.Pendiente`. Un ataque por distancia, como Phantasma, necesita su variante con `Temporal.Red.GolpeCompanero`.
+- **Daño del invitado:** llega acumulado por enemigo; el anfitrión ignora muertos e intangibles y limita el total por segundo. Es un tope, no una comprobación de cada golpe.
+- **Reparto del reto (r73):** con las dos naves en juego, `MultDano` 0.5 (armas, habilidades, mejoras y estados, en `golpear` y las detonaciones) y `MultXP` 0.5 (`Recompensas_Colectables`). La carga de la habilidad es de cada uno y sigue a su daño: mitad de carga y mitad de tope. Si el otro está ausente o de espectador, todo vuelve a 1. El daño de una pieza rota a su jefe no se reduce.
+- **Subir de nivel y elegir carta van por separado (r73):** el nivel suma 1 a `Mejoras.CartasPendientes` y la carta se abre cuando se puede. Así un espectador revivido o un invitado que vuelve elige seguidas las que le faltan. `Red.Adelantar` = 1 sube niveles de golpe sin abrir nada; mientras elige esas cartas, el anfitrión no espera.
+- **Carta `RevivirCompanero` (r73):** instantánea, `Peso` 0 (nunca al azar). Con el compañero caído o espectador ocupa siempre el hueco `SubidaNivel.RevivirSlot` de las tres cartas, también en la mesa. Aplica `Red.Pedido` = "Levantar"; el invitado solo lo pide y el anfitrión comprueba que haga falta. Vida al volver: `Datos.Red.Revivir`. Arte provisional: `Herramientas/generar_carta_revivir.py`; se sustituye la imagen `CartaMejora_RevivirCompanero_01.png`.
+- **Volver a la partida (r73):** el teléfono del invitado guarda cada `Datos.Red.Regreso.Cada` s el código, una ficha y una copia de sus mejoras (rutas en `Regreso.Jugador` y `Regreso.Escena`; estado nuevo de la partida que deba conservarse = una ruta más). Al salir, por voluntad o por un corte, la sala del anfitrión sigue abierta con el mismo código y el menú Cooperativo muestra «Volver a la partida» durante `Regreso.Minutos`. Salir caído y volver no revive. Se olvida al terminar la partida o si el anfitrión la cierra. La copia vive en el teléfono del invitado: un cliente modificado podría alterarla. **Desde la r79** el anfitrión se detiene (`volviendo` en el módulo, aviso `Red_SocioVuelve`) desde que el invitado carga la partida hasta que elige todas sus cartas pendientes. Un invitado caído no lo detiene.
+- **Menú (r73):** `Menu_Cooperativo`; medidas en `ConfigGame.UI.Sala` y botones en columna derecha (`MenuData`). Las tres páginas (`Cooperativo`, `RedUnirse`, `RedSala`) usan la animación `SalaEspera` del objeto `Fondo`: para poner el fondo definitivo, cambiar solo esa imagen (720x1280; ahora repite la de Opciones). El centro izquierdo (x 15-315, y 600-1060) lo ocupan las dos naves. Un fondo animado: `ConfigGame.UI.FondosVivos.Estados.SalaEspera`. **Ventanas (r79):** `ConfigGame.UI.Sala.Ventanas.<Uso>` {X,Y,W,H,Z,Margen}: una entrada = un `PanelRed` con ese `Uso`; los textos se centran dentro.
+- **Habilidades desde la sala (r73):** cada uno usa su propio perfil y equipa cualquier habilidad desbloqueada; `Red.MenuVuelta` hace que Volver regrese a la sala.
+- **Espera:** `MenuEstado` = `EsperaRed` congela a quien espera (cartas, pausa, cinemática, diálogo o corte del otro). `EsperaRed` nunca cuenta como ocupado: así no se bloquean los dos.
+- **Caída y espectador:** 1 de vida, `Movimiento.Estado` 2. Acaba la animación `Dead`, y queda la animación `Caido` del propio Jugador: una luz pequeña que parpadea (`CaidoRapido` en los últimos `Datos.Red.Revivir.Aviso` s; r77, antes era el objeto `LuzCaida`). Levantarse es `Caido` = 3: animación `Revivir` (`Dead` al revés), quieto e inmune; al acabar, 0. Para la red el 3 cuenta como en pie, y `S.alza` impide dos rescates. La mejora Revivir hace lo mismo sola: `Revive.Activo` 1 (caído, con luz) y 2 (levantándose). El otro cerca 3 s lo levanta; el plazo (`Datos.Red.Revivir.Plazo`, 20 s) se detiene mientras lo rescatan. Sin rescate: espectador, con botón para salir; su nivel avanza y sus cartas quedan pendientes, sin detener a nadie. Si se gana, vuelve. Los dos caídos = Derrota. Lo decide siempre el anfitrión (`rescate`).
+- **Qué guarda el invitado:** solo las monedas del equipo. Al empezar se copian las ramas de `Datos.Red.Guardado.Protege`; mientras haya copia, `SinGuardar` = 1 bloquea `Sistema_Guardado`. Al terminar (o al salir como espectador) se restaura la copia y se suman las monedas a `Guardado.Suma`. Una rama nueva del perfil que el invitado no deba ganar: añadirla a `Protege`. Salir a mitad de partida o perder al anfitrión = nada.
+- **Efectos y ocultos (r74):** `Clases.<Clase>.Efectos` = efectos de imagen que el anfitrión enciende y el invitado debe ver (élites, destello de aviso); un objeto oculto viaja con opacidad 0. `Bosses_MiniBarras` se enlaza en los dos lados.
+- **Al levantarse (r74):** quien revive elige las cartas que subió caído y el otro espera; el que entra a mitad de partida no detiene a nadie. Con el nivel ganado, las cartas pendientes se descartan.
+- **Lo que guarda el invitado (r74):** monedas y bajas del Códice (`Guardado.Conserva`: `Tipos` Enemigo y Jefe). Si se pierde el anfitrión, nada.
+- **Sala estable (r75):** que entre o salga alguien ya no cambia de página: solo cambian textos y el botón «Elegir constelación» (`SiRed` = "Lista"). Los textos se calculan en `Temporal.Red.Texto` y se escriben una vez; no volver a vaciar y rellenar un `TextoRed` en el mismo fotograma.
+- **Pausa (r75):** con `EsperaRed` la escala de tiempo es 0, salvo si se sigue la cinemática del otro (`Red.Camara` = 1). Los dibujos del compañero solo avanzan en los estados de `SE_MUEVE` del módulo y con la escala de la partida.
+- **Límite para elegir carta (r75; común desde r78):** `Sistema_Limite`, ver "Límite de tiempo común". Cada teléfono cuenta lo suyo; no viaja nada. En solitario no hay límite.
+- **Entrada (r75):** `DB.InicioPartida.Entrada.Separacion` (105 px a cada lado; anfitrión a la izquierda).
+- **LAN (r75):** en la misma Wi-Fi los datos ya van directos entre teléfonos. Internet solo hace falta para emparejar (servidor de señalización de PeerJS): si cae después, la partida sigue, pero no se puede volver a entrar. Emparejar sin Internet exige que un teléfono haga de servidor de señalización con un plugin nativo; una página web no puede escuchar conexiones, y la app corre en `https://localhost`, desde donde el navegador bloquea `ws://` a otra IP. Ver `EstadoProyecto.md` r75.
+- **Desconexiones:** a los `Tiempos.Inestable` s sin noticias, el otro está ausente y tiene `Tiempos.Caida` s (40) para volver. Invitado ausente: el anfitrión sigue con daño normal, su nave queda quieta y apagada, sin apuntarle ni esperarlo. Anfitrión ausente: el invitado espera con cuenta atrás y, si no vuelve, regresa a la sala con el aviso. Si sale el invitado, la sala sigue abierta; si sale el anfitrión, se cierra.
+- **Estados:** `Clases.<Clase>.Estados` dice dónde leer quemadura, veneno y sangrado; viajan como un bit por clave de `Combate.Estados.DB` y se escriben en `Estados.Red.<Clave>`, que solo dibuja partículas. Un estado nuevo en la DB viaja solo.
+- **Sonido y temblor:** `gdjs.astraRed.oir(runtimeScene, true/false)` rodea los eventos que solo corren en el anfitrión (generador, marcas, jefes, IA de enemigos). Un bloque nuevo de ese tipo: rodearlo igual.
+- **Alerta de jefe:** `Combate_Generador` lleva fase y tiempo (en `Espejo`); `Interfaz_HUD` 8 la dibuja en los dos.
+- **Quién manda:** el anfitrión elige constelación y nivel (botón «Elegir constelación»); el Tutorial nunca se abre en cooperativo.
+- **Seguridad:** tope de mensajes por segundo, tamaño y entidades (`Datos.Red.Limites`), tipos comprobados, lista blanca de objetos y sonidos. El invitado no decide XP, cartas, botín ni final. Un cliente modificado aún puede mentir sobre su propia vida o su propio perfil: evitarlo exige un servidor.
+- **Conexión:** `Datos.Red.Servidores` = lista `{Url, Usuario, Clave}`. Trae tres STUN públicos. Algunas redes móviles bloquean la conexión directa: para ellas hace falta un TURN (con cuenta), que se añade como una entrada más, sin tocar eventos. Las claves quedan dentro del APK: usar una cuenta con límite de tráfico.
+- **Botones por contexto:** en `MenuData.<Menu>.Botones[]`, `SiRed` = solo existe si coincide con `Temporal.Red.Boton`; `SiNivel` = solo en ese nivel (Saltar tutorial).
+- **Plan a futuro:** 1) TURN con cuenta de Tenshi; 2) emojis o avisos rápidos entre los dos; 3) recompensa propia para el invitado (una rama nueva en `Guardado`, no abrir `Protege`). Más de dos jugadores exige rehacer `S.socio` / `S.comp` como lista: no está preparado.
+- **Prueba:** `node Herramientas/probar_red.js` (dos teléfonos simulados con este proyecto). Ejecutarla al tocar el módulo o `Datos.Red`.
+
+## PC y pantalla (2026-12-29, r74, prueba en juego pendiente)
+- **`Sistema_Pantalla`** (las dos escenas): publica `Temporal.Jugador.Movimiento.Raton.PC` y, solo en móvil, rellena lo que sobra de la pantalla con un cielo de estrellas (r79; colores, cantidad y tamaño de píxel en `Datos.UI.Pantalla`). Se dibuja una vez por tamaño de pantalla, sin copiar el juego. El área de juego sigue siendo 720x1280; en PC, bordes negros.
+- **Ratón:** `Jugador_Control` 1.31; ajustes en `ConfigGame.Combate.Jugador.Raton`. El cursor se oculta en 1.6 mientras se juega y aparece sobre los botones.
+- **Esc:** `MenuData.<Página>.Atras` = acción de volver; lo aplica `Interfaz_MotorMenus`. Página nueva con botón de volver = añadir `Atras`. La sala (`RedSala`) no lo lleva a propósito: salir deshace la sala.
+
+## Textos dentro de su caja (2026-12-29, r72)
+`Datos.UI.AjusteTexto.<Objeto> = {Ancho, Alto, Min}` (px sin escala, 0 = sin límite). `Interfaz_MotorMenus` 5 baja la letra de ese texto hasta que cabe, solo cuando cambia. `Ancho` es para textos sin ajuste de línea. Un texto nuevo de una ventana = una entrada. Sustituye a `ConfigGame.UI.SubidaNivel.AjusteTexto`. No incluye `DialogoTexto` (su panel ya crece). Prueba: `node Herramientas/probar_textos.js`.
+
+## Exportar y jugar sin abrir GDevelop (2026-12-29, r76)
+Sirve para comprobar un cambio en el juego real antes de probarlo a mano.
+- **Exportar:** GDevelop 5.7.290 portátil para Linux y `xvfb-run -a ./gdevelop --no-sandbox --disable-gpu --disable-update-check --run-command EXPORT_HTML5_EXTERNAL <copia>/Astraflare.json`. Tarda unos segundos y deja el juego en `<copia>/build`. Usar una copia del proyecto.
+- **Comprobar siempre** que no haya archivos vacíos: `find build -size 0`. Una exportación terminó «con éxito» con dos archivos del slider a 0 bytes y el menú Sonidos fallaba; al repetirla salió bien.
+- **Jugar:** Chromium con Playwright, avanzando fotogramas con `scene.renderAndStep(33)`.
+- No sustituye la prueba en un teléfono: no mide FPS reales ni juzga cómo se ve.
+
+## Coste de añadir contenido (medido el 2026-12-29, r76)
+- **Memoria de texturas (cifras de r76; actuales en "Memoria de imágenes"):** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
+- **Regla para un jefe nuevo:** dibujarlo pequeño y ampliarlo en el juego, como la Matriarca (96×96).
+- **Enlaces:** cada Link copia sus eventos en el código. Lo que se enlaza en muchos sitios va como función en `Sistema_ReferenciasJs` y el evento externo queda en una línea (r77: daño e inicio de enemigos; el código de `Game` bajó de 18,4 a 11,6 MB).
+
+## Añadir una mejora o una fusión (r77)
+Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) completa los datos una vez al abrir el juego.
+- **Mejora:** una entrada en `DB` solo con lo que la distingue: `Categoria`, `Peso`, `MaxNivel`, `Stat`, `Valor`, `Niveles[]`. Lo que falta sale de `Plantilla`; `Icono` vacío = el mismo Id.
+- **Fusión:** una línea en `Fusiones`: `{Base, Catalizador}`, más un nivel extra en `Niveles[]` de la base (o en su patrón de disparo). `Stat`, `HabilidadReq`, `TipoEfecto` y `Valor` se copian de la base. Opcionales: `NivelBase` y `NivelCatalizador` (si faltan, el máximo) y `Pista`. Un campo puesto a mano en `DB.<Id>` manda.
+- **En las dos:** textos `Mejora_<Id>_Nombre`, `_Descripcion` y `_Nivel1..n` en cada idioma, e imagen con ese nombre en `CartaMejora`, `IconoMejora` y `BestiarioPrevia`. El Códice se rellena solo: por categoría y nombre; las fusiones, en el orden de su base.
+- **Límite:** sin programar nada solo sirve para subir un Stat que ya exista. Un efecto con reglas propias se programa donde se lea ese Stat.
+- Los datos son globales: en expresiones se leen directos o con `GlobalVariable()`, nunca con `Variable()`.
+
+## Aviso de contenido incompleto (r77)
+- **En la vista previa:** `Sistema_Contenido` 2 revisa mejoras, fusiones, enemigos, jefes, habilidades, niveles y sus textos, y muestra en rojo lo que falta. En el juego exportado no hace nada.
+- **Completo:** `python3 Herramientas/validar_contenido.py`. Ejecuta los otros tres validadores y añade enlaces, archivos, animaciones y textos citados, operadores, `Variable()` sobre globales, variables sin declarar y condiciones «O» que dejan una acción sin objeto.
+- `Herramientas/contenido.py` repite en Python lo que hace `Sistema_Contenido` 1: si cambia uno, cambiar el otro.
+- **No revisa:** lo que está dentro de los bloques JsCode, los nombres que se construyen al jugar ni si algo está equilibrado o se ve bien.
+
+## Tiempo y posición compartidos en cooperativo (r77)
+- **Tiempo:** `Temporal.Combate.Tiempo.Lentitud` = el menor entre el efecto propio y el del compañero (`Temporal.Red.Companero.Lentitud`, mensaje `m.le`). Se calcula en `Game` 5.1.1. Todo lo que deba frenarse lee ese valor, no el efecto del jugador.
+- **Cinemáticas que recolocan (r78):** la cinemática escribe cada fotograma `Temporal.Partida.Cinematicas.Zona` {Y, X, Ancho}. `Efectos_Cinematicas` 3 baja solo la nave que esté dentro (por encima de `Y` y a menos de `Ancho` de `X`), en individual y en cada teléfono. La red lleva la zona al invitado. En la victoria cada nave sale desde donde está.
+
+## Límite de tiempo común (r78)
+`Sistema_Limite` (enlazado en `Game` tras `Sistema_Dialogos`) lleva la única cuenta atrás en pantalla.
+- **Quien lo necesita** escribe cada fotograma `Temporal.UI.Limite.Pide = "<Tipo>"` y `Clave` (si la clave cambia, el tiempo empieza de nuevo), y reacciona a `Agotado = 1`.
+- **Datos:** `Datos.UI.Limite` {Colores, Mostrar, Temblor, `Tipos.<Tipo>` {Segundos, Aviso, Urgente, X, Y, Z, Escala}}. Hoy: `Carta` (30 s) y `Dialogo` (15 s por frase, solo en cooperativo).
+
+## Cooperativo: diálogos, avisos, entrada y caídos (r78)
+- **Diálogo para los dos:** el anfitrión numera cada diálogo que abre y lo anuncia (`dg`); el invitado abre el mismo (`Dialogo.Forzar`, sin mirar si ya lo vio). Cada uno lee a su ritmo. Quien termina queda en `Dialogo.Abierto = 3` mientras `Dialogo.Espera = 1`. `UnaVez` se decide con el perfil del anfitrión.
+- **Qué hace el otro:** el mensaje lleva un código (`situacion` en el módulo) y `Datos.Red.Situaciones` {código: clave de texto} da el aviso. Una situación nueva: un código y un texto en cada idioma.
+- **Cinemáticas del anfitrión en el invitado:** `Temporal.Red.Cinematica` = su nombre. HUD y viñeta usan los datos de esa cinemática; el aviso baja a `Datos.Red.Aviso.YCinematica`.
+- **Entrada:** `Efectos_Cinematicas` 1.1 (a3), datos en `Cinematicas.DB.InicioPartida.Entrada.Division`. Cada teléfono anima su mitad; la otra es un doble en espejo (`entradaJuntos`) hasta que el compañero llega a su sitio. La cuenta atrás espera a los dos (`Red.EsperaInicio`). Quien vuelve a una partida empezada entra directo (`Red.Juntos = 0`).
+- **Caído:** `Temporal.Jugador.Presencia` {Escala, Radio, Opacidad} va de 1 a `Datos.Red.Caido` y vuelve. Una mejora que orbite al jugador debe multiplicarse por esos valores. Caído no ataca, no se cura, no recoge y no abre la mesa de cartas; el fragmento del jefe vuela hacia el compañero.
+- **Corte breve:** `Temporal.Red.Reconecta = 1` mientras se intenta recuperar al compañero; caer entonces ya no es derrota inmediata.
+
+## Memoria de imágenes (r78)
+- **Medido en navegador con el juego exportado, durante la partida:** 227 → 106 MB. En el menú, tras jugar: 227 → 187 MB.
+- `Menu Principal` suelta sus imágenes al salir (propiedad de la escena `resourcesUnloading`). `Game` no: se queda cargada para que reintentar sea inmediato.
+- `Hexaptero_Primigenio`, `Corazon_Bosque`, `EstelaJefe` y `Amb_Niebla` estaban ampliados 3 veces dentro del PNG. Ahora el PNG tiene su tamaño real y el objeto lleva "Preescala" (x3; `EstelaJefe` 1,2). **Al cambiar su arte, dibujar a 1/3 del tamaño anterior.** `generar_placeholders_bosque.py` aún los crea al tamaño antiguo.
+
+
+## Música, marcas de proyectil y diálogos con el doble (r79, 2026-12-29)
+
+- **Música:** `gdjs.projectFireMusic` usa el canal de **sonido** 90 (Web Audio), no el de música (`<audio>`). Motivo: un `<audio>` pide el foco de audio de Android y corta la música del teléfono (falta comprobarlo en un teléfono). La pista queda descomprimida en memoria (unos 11 MB por minuto en mono, el doble en estéreo): al cambiar se descarga la anterior y la siguiente se prepara durante el fundido. No usar la acción «Reproducir música» de GDevelop.
+- **`vigilar()`** mira si la posición avanza. Se recupera de: pista parada, pausa de la app que no se levantó, audio suspendido por el sistema y pista que no termina de cargar (6 s).
+- **Opción «Mi música»** (`Perfil.Opciones.MiMusica`, menú Sonidos): multiplica la música del juego por `Datos.Musica.Opciones.ConMiMusica` (0.25). GDevelop no ofrece saber si suena otra app; por eso es un botón.
+- **Marcas de proyectil:** los avisos de suelo viven en el objeto `MarcasProyectil`; los que golpean, en `ProyectilesEnemigos`. Mismas variables, y toda la lógica usa el grupo `Grp_ProyectilesEnemigos`. Marca nueva = animación en `MarcasProyectil` + `Objeto: "MarcasProyectil"` en su entrada de `Proyectiles.DB`. No van en `MarcasEnemigo` porque ese objeto se borra con su enemigo y tiene otras variables. Para crear uno a mano: «Crear por nombre» con el grupo, nunca `Create` seguido de acciones sobre el grupo.
+- **Opacidad de las mejoras propias:** `ConfigGame.Combate.Habilidades.OpacidadMejoras` (0.65) en Esferas Ígneas y sus disparos, Hojas de Hades y minas. La nube de Plaga tiene la suya (`Config.NubeOpacidad`).
+- **Barra de vida:** `ConfigGame.UI.SaludJugador.Debajo` = distancia bajo el centro de la nave.
+- **Diálogos del Bosque con el doble:** cada diálogo del Bosque tiene su versión `<Id>_Coop`; la línea nueva es de `JugadorDoble`.
+
+## Caverna Prismática, resistencias, Marca y Quiste (r80, 2026-12-30)
+- **Resistencia por estado:** `ConfigGame.Combate.Enemigos.DB.<Objeto>.Resistencia.<Estado>` = parte del daño que entra (0.25 = 25 %; más de 1 = debilitado; sin entrada = 1). La clave es el valor de `Comportamientos.Estado`. La aplica una vez `golpear` (`multRecibido`), por donde pasa todo el daño. Jugador: `ConfigGame.Combate.Jugador.Resistencia` con `Temporal.Jugador.Defensa.Estado`.
+- **Inmunes:** los contactos del jugador filtran `Intangible != 2`. Intangible 1 = se detecta el golpe, sale «¡Inmune!» y no hay daño; 2 = no se toca.
+- **Enemigos:** seis hojas `Enemigo_<Nombre>`, enlazadas en `Combate_Enemigos`. `Ciempies_Segmento` tiene `TipoIA` "Segmento": cuenta para `MaxEnemigosPantalla`, pero no se elige como objetivo ni lleva entrada en `Enemigos.DB` (el aviso de contenido y `validar_contenido.py` lo saltan). Campo opcional de proyectil `SinSonido`.
+- **Nivel `TestCueva`:** oculto, `Prueba` 1. Un enemigo por tramo; el séptimo, élites de los seis; al final, Brote Guardián.
+- **`Combate_BuscarObjetivo`** (helper por Link): fija `Temporal.Combate.Objetivo` {Desde.X/Y/Dist, Preferir, Marcar} y devuelve {Hay, X, Y, EsPieza}. Orden: marcado (si Preferir) > enemigo en pantalla > pieza golpeable > jefe. Úsalo en habilidades nuevas; Esferas y Hojas conservan el suyo.
+- **Marca de Cacería** (`Habilidad_MarcaCaceria`): una marca para los dos jugadores. La decide el anfitrión y vale si uno tiene la carta (`Temporal.Red.Companero.Marca`, campo `mc` del mensaje). El daño adicional está en `Stats.Estados.Marcado` (o `Pieza.Estados.Marcado`) y lo suma `golpear`. Sigue corriendo con el jugador caído.
+- **Quiste de Magma** (`Habilidad_QuisteMagma`): estado en `Temporal.Combate.QuisteMagma`, todo por `Niveles[]`. Decide `Calor` > 0 (torreta) y `Balas`/`Intervalo` (ráfaga). `Proy.APieza` = la bala iba a una pieza y no se gasta en el cuerpo del jefe. Cada teléfono simula el suyo y el anfitrión valida y aplica el daño una vez, como Esferas y Hojas; el otro lo ve como eco.
+- **Vida del Quiste (r81):** `Niveles[].VidaPct` × vida máxima del jugador (0,25 / 0,35 / 0,5; Torreta 0,65; Ojo 0,5). Un contacto le quita el mismo daño que al jugador; luego `Config.Inmunidad` s de protección. Al subir de nivel gana la diferencia. Barra `QuisteVida` (animaciones 0-10) y rueda `QuisteCalor`: están en `Grp_HabilidadesEntidades`, así que se limpian y viajan al compañero solas. Munición: `Config.ProyOpacidad` y perfil de luz `QuisteMunicion`.
+- **Una carta, una fusión (r82):** `Temporal.UI.Tarjetas.Fusion.Usadas` se calcula al abrir las cartas con la base y el catalizador de cada fusión ya hecha. Las demás recetas con esas cartas no entran en `PoolFusion`, no pesan (`AyudaFusion`) ni se anuncian. Hoy compiten Torreta/Ojo de Magma (Quiste) y Festín de Plaga/Soles Radiactivos (Plaga). Con dos o más fusiones listas se ofrecen dos, en `FusionSlot` y el hueco siguiente. Dos fusiones con la misma base: en `Mejoras.DB` la segunda lleva `Valor` 2 (sube el Stat dos niveles). Una fusión puede tener una entrada parcial en `Mejoras.DB`: `Sistema_Contenido` completa el resto.
+- **Pesos:** habilidades y pasivas con `Peso` 4. Extra = sinergia (2) + ayuda de fusión (1 por nivel de la pareja + espera, máximo 4) + `ConfigGame.Combate.Mejoras.Pesos.PorNivel` (2) por nivel propio. Todo el extra se limita a `Pesos.Tope` (8): nadie pasa del triple. Una mejora ya no se pone a sí misma en `SinergiaFuentes`.
+- **Placeholders:** `Herramientas/generar_caverna_prismatica.py`.
+
+## Escudo biológico, barra de vida y esquiva (r82, 2026-12-30)
+- **Adaptación Biológica:** escudo de cada jugador en `Temporal.Jugador.Pasivas.Adaptacion` {Escudo, EscudoMax, Absorbido, Visual, UltimoGolpe}. Datos en `Mejoras.DB.AdaptacionBiologica.Niveles[]`: `EscudoPct` (parte de la vida máxima), `Espera` (s sin golpes) y `Recarga` (s para llenarse).
+- **Dónde se resta:** en `Jugador_Control` grupo 5, único sitio que baja la vida por daño, después de las demás reducciones. `Combate_DanoPeticion` y `Combate_Dano*` son del daño a enemigos: no intervienen. Recarga y vaciado: `Jugador_HabilidadesMejoras` 7.7. Se vacía al morir o caer (`Red.Caido`). No viaja por la red; vuelve tras una reconexión (`Datos.Red.Regreso.Escena`).
+- **Barra:** `SaludJugador` se alarga lo que mide el escudo (`ConfigGame.UI.SaludJugador.Ancho` = solo la vida) y `EscudoJugador` dibuja el tramo azul (`Interfaz_HUD` 9). Texturas: `Herramientas/generar_barra_vida.py`.
+- **Esquiva del Quiste:** `Config.EsquivaRadio`, `EsquivaMax`, `DistLejos` y `VelSitio`. Los enemigos y jefes cercanos empujan su sitio (`SitioX/Y`, respecto al jugador); los disparos no.
+- **Muro del Corazón del Bosque:** usa la animación `Raiz_Muro` (mismos cuadros que `Raiz_Golpe`, 2,07 s). `Raiz_Golpe` dura 0,4 s y dejaría el muro casi invisible mientras aún daña.
+
+## Reglas de oleada, Marca y números flotantes (r83, 2026-12-31)
+- **Campos opcionales de un tier** (`Datos.Escenarios.DB.<nivel>.Tiers[i]`; si faltan, el nivel no cambia): `Presupuesto` (amenaza máxima viva), `MaxElites` (del tier, y uno vivo a la vez), `MaxProyectiles` (con tantos en pantalla ningún artillero empieza), `MinEnemigos` (con menos vivos la siguiente aparición tarda la mitad), `Resistencia` {Basico, Ofensivo, Defensivo, Elite} (factor sobre `MultiplicadorVida`). `Combate_Generador` 2.1.4 los copia a `Temporal.Generador.Opcionales` (0 = sin límite) y a `Dificultad.Resistencia` (1 si falta). Campo nuevo = una clave más en `Opcionales`.
+- **Datos por enemigo** (`Enemigos.DB.<tipo>`): `Categoria` (Basico, Ofensivo, Defensivo; ponla siempre) y `Amenaza` (puntos de artillería o control de zona; sin el campo no gasta presupuesto). La suma la hace `projectFireRefs.amenazaCabe`, que usan la aparición suelta y los patrones. Las invocaciones de jefe no pasan por ahí.
+- **Turno de artillería:** `Temporal.Combate.Artilleria.Libre` y `ConfigGame.Combate.Enemigos.TurnoArtilleria` (1,3 s). Lo piden Semillero (Cerrado > Abriendo) y Hongo (Plantado > Aviso). Un artillero nuevo añade las mismas dos condiciones y la acción.
+- Todo lo anterior corre en el anfitrión; el invitado recibe los enemigos como siempre. El mensaje de red no cambia (`Protocolo` 10).
+- **Objetivo con jefe:** `Combate_BuscarObjetivo` acepta `JefePrimero` = 1 (pieza > jefe > enemigos) y devuelve `Rango` (3, 2, 1). Lo usan la Marca y el Quiste con `PrefiereMarca`. La Marca revisa cada `Config.Revisar` s si hay algo mejor.
+- **Números flotantes:** en la capa `Efectos_VFX` (la capa base queda oscurecida por `Luces`). Tipos nuevos `QuisteMagma`, `DanoRecibido` y `DanoEscudo`. Una habilidad con un tipo de su mismo nombre en `NumerosFlotantes.Tipos` saca su daño en un número aparte.
+- **Squash:** lo que mida más de `SquashStretch.TamMax` (400 px) no se aplasta.
+- **Casilla del código** (`RedEntrada`): es un campo del sistema y se dibuja sobre el juego; se esconde fuera del estado `Reposo` de la transición.
+
+## Variables por carpetas, segunda pasada (r84, 2026-12-31)
+- Unas 900 definiciones sueltas pasaron a subestructuras. La lista completa vieja → nueva está en `Herramientas/mapa_variables_r84.txt` y la aplicó `Herramientas/mover_variables.py`. **Los apuntes anteriores a esta fecha pueden citar la ruta vieja: manda ese mapa.**
+- No se movió nada de `Guardado` ni de los campos existentes de `Perfil`, así que las partidas guardadas siguen valiendo.
+
+## Daño y defensa en un solo sitio (r84, `Sistema_ReferenciasJs`)
+- **Recibir golpes:** tabla `defensas` {Jugador, Quiste} = {Golpe, Defensa, Resistencia, Escudo}. `recibir(escena, quien, clase, objetos)` anota el golpe y su fuente; `defender(escena, quien)` aplica reducción, resistencia y escudo. Un aliado o torreta nuevos = una entrada en la tabla + sus colisiones llamando a `recibir`.
+- **Hacer daño a enemigos, jefes y piezas:** como siempre, `Combate_DanoEnemigo/Jefe/Pieza`. Dos campos opcionales nuevos, válidos en cualquiera: `Stats.Salud.Escudo` {Escudo, Absorbido, UltimoGolpe} (en piezas `Pieza.Combate.Escudo`), que se gasta antes que la vida, y `Stats.Estados.Defensa.<Fuente>`, multiplicador de lo recibido.
+- **Quién golpeó:** todo proyectil enemigo lleva `Extra.Control.Fuente` y la cola de disparos `Fuente`. Un emisor nuevo debe escribirla o la derrota no sabrá qué nombre poner.
+- **«Te derrotó»:** `Temporal.Partida.Resultados.Combate.Fuente` → `Bestiario_<Objeto>_Nombre` o `Boss_<Objeto>_Nombre`, primera línea de los resultados de Derrota.
+
+## Objetivos repartidos (r84, `gdjs.projectFireObjetivos`)
+- `buscar`, `elegir`, `marcas` y `esferas`. En cooperativo la Marca y las Esferas Ígneas descartan lo que ya tiene el compañero y solo lo repiten si no queda otro. Una habilidad nueva que elija blanco pasa por `Combate_BuscarObjetivo`.
+
+## Opciones de números y textos (r84)
+- `Perfil.Opciones.NumerosFlotantes` y `TextosFlotantes` (1 por defecto), menú General en las dos escenas. El filtro está en `Efectos_NumerosFlotantes`: lo oculto no llega a crearse.
+
+## Carta de amor y proyección (r84)
+- **Botín de élites por datos:** cualquier colectable de `ConfigGame.Combate.Colectables.DB` con `Elite` = 1. Cada élite suelta **uno o ninguno** (r85): una sola tirada repartida por `Chance` × Suerte. Con sumas de hasta 100 cada uno conserva su probabilidad exacta; por encima, siempre cae uno y se reparten en proporción. Al llegar a `MaxPorPartida` deja de contar (`Temporal.Combate.Recompensas.Elite.Sueltos`). Colectable nuevo = objeto en `Grp_Colectables`, entrada en la DB, luz en `Luces.Colectables` y rama por `TipoEfecto` en `Recompensas_Colectables`.
+- **Lanzar una proyección desde cualquier sitio:** `Temporal.Jugador.Proyeccion.Pendientes` + 1. Solo lo hace el colectable: la carta instantánea se quitó en r85. Espera su turno si ya hay una activa o si se está usando la habilidad. Mientras dura ocupa `Jugador.Habilidades.Extra.Activa` (`Extra.Bloquea` = 1, como el Lanzallamas): no se dispara ni se usa otra habilidad.
+- **Hoja `Habilidad_Proyeccion`**, objeto `Hab_Proyeccion` en tres copias: `Rayo` (capa base, el que daña, bajo las balas), `Brillo` (la misma imagen en la capa Luces: ilumina el rayo y lo que lo cruza sin taparlo) y `Carga`/`Ojos` (Efectos_VFX). Nace en el punto `Ojos`, añadido a todos los fotogramas del jugador. Daño, ticks y fin: ejecutor común de `Grp_Habilidades`. Ajustes en `Habilidades.DB.Proyeccion` (Dano 25 cada 0,25 s como mínimo, Carga, Cierre, Ancho; `Ventaja` 2 = con un arma mejorada, el doble del daño por segundo de su disparo).
+- **Cooperativo:** la que recoge uno proyecta a los dos (`Proyeccion.Recogidas`, campo `py` del mensaje).
+- **Canción especial, reutilizable:** `Datos.Musica.Especiales.DB[<Id>]` {Recurso, Volumen, Duracion}. Se pide con `Temporal.Musica.Especial.T` = 0 y `.Id` = clave; suena una vez en el canal 91, baja la música del nivel a `Especiales.Atenuar`, se para en pausa y cartas y sigue donde iba. `Especial.T` es el segundo por el que va: quien la usa se guía por él y acaban a la vez. Con la música a 0, T avanza con el reloj de la partida.
+- **Generadores:** `generar_carta_amor.py` y `generar_musica_proyeccion.py` (si cambia la duración, cambiar también `Duracion`).
+- **Probar:** exportar y `node Herramientas/jugar.js <build> Herramientas/probar_proyeccion.js`.
+
+## Serie antes del agotamiento, avisos visibles y cañón del Quiste (r85, 2026-12-31)
+- **`Stats.Ataques.Agotamiento.Antes`** (todos los jefes; "" = ninguno): al llegar a `Racha`, el jefe hace ese ataque y solo después se agota. El Primigenio usa `Frenesi` (Peso 0, no sale en el sorteo): primitiva `Vuelo` con el pool `Rutas.Pools.Frenesi`, 4, 5 y 6 embestidas según la fase. Añadir una embestida = dos pasos en la ruta (`Salto` fuera de pantalla y `Jugador` o `Lateral`). Mientras está agotado su vaivén va al 30 %.
+- **`Marcas.DB[Tipo].Capa`**: capa en la que se crea la marca. `Embestida` usa `Efectos_VFX` porque en la capa base la noche casi la borraba.
+- **Quiste de Magma:** gira el dibujo entero (`Config.Giro`) y la bala nace en el punto `Boca`; `Boca2` alterna en la Torreta. El arte nuevo debe tener el cañón hacia arriba y los dos puntos en cada fotograma (80 x 80, centro 40,40).

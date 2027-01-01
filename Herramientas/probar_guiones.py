@@ -11,7 +11,7 @@ def val(v):
 G = next(l for l in p['layouts'] if l['name'] == 'Game'); C = val(next(v for v in G['variables'] if v['name'] == 'ConfigGame'))['Combate']
 O = {o['name']: o for o in G['objects']}; DB = C['Proyectiles']['DB']; GU = C['Bosses']['Guiones']
 caja = {}
-for a in O['ProyectilesEnemigos']['animations']:
+for a in O['ProyectilesEnemigos']['animations'] + O['MarcasProyectil']['animations']:
     s = a['directions'][0]['sprites'][0]; q = [(m['x'] - s['originPoint']['x'], m['y'] - s['originPoint']['y']) for c in s['customCollisionMask'] for m in c]
     caja[a['name']] = [min(x for x, _ in q), max(x for x, _ in q), min(y for _, y in q), max(y for _, y in q)]
 PASO, DT, RADIO, VEL = 20, .05, 20, 420   # jugador: medio lado de su caja de golpe con margen y poco mas de la mitad de su velocidad maxima (750)

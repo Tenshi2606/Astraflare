@@ -143,6 +143,9 @@ def revisar_indices(p):
 
 if __name__ == '__main__':
     proyecto = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'Astraflare.json', encoding='utf-8'))
+    # Sistema_Contenido completa cada mejora con la plantilla al arrancar: sus campos no faltan.
+    m = {c['name']: c for v in proyecto['variables'] if v['name'] == 'Datos' for d in v['children'] if d['name'] == 'Mejoras' for c in d['children']}
+    for d in m['DB']['children']: d['children'] += [c for c in m['Plantilla']['children'] if not hijos(d, c['name'])]
     malos = revisar(proyecto) + revisar_enlaces(proyecto) + revisar_objetos_como_variable(proyecto) + revisar_iteradores(proyecto) + revisar_indices(proyecto)
     print('\n'.join(malos) or 'OK')
     sys.exit(1 if malos else 0)

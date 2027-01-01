@@ -678,3 +678,230 @@ Estudio hecho sobre el archivo y el código de la vista previa. **No hay medidas
 - **Códice:** visibles los 5 enemigos y 3 jefes del bosque nocturno. `Gravitator` y `Phantasma` siguen ocultos: solo salen en el nivel de prueba.
 - Sangrado no lo aplica ninguna mejora todavía; sus partículas están listas.
 - Adornos de Habilidades apoyados en la repisa.
+
+## 2026-12-29 (r70) - Prototipo cooperativo P2P (sin probar en juego)
+- Decisión de Tenshi: dentro de este proyecto, cada jugador elige su carta, daño de ambos a la mitad.
+- Validación: validadores del repositorio, `probar_red.js` (29 comprobaciones, con mensajes desordenados) y el mismo guion, salvo el corte de conexión, con la extensión P2P real entre dos páginas de Chromium y un servidor local. **No** se ha abierto el juego ni probado en teléfonos.
+- **Límites conocidos:** hace falta Internet para emparejar; sin servidor TURN, algunas redes móviles no conectarán; más de 30 s sin conexión termina la partida del invitado; el invitado no recibe fragmentos de jefe; las habilidades del compañero no se dibujan (sí sus disparos); la atracción de Gravitator solo afecta al anfitrión; el nivel Tutorial no está adaptado.
+- **Pendiente en juego:** consumo de datos y FPS en móvil, vida de enemigos y jefes con dos jugadores, lectura de la pantalla con dos naves, que el individual siga igual.
+
+## 2026-12-29 (r71) - Cooperativo: se ve y se siente lo del compañero (sin probar en juego)
+- Tenshi probó r70: jugable, pero faltaba ver bien al compañero. Ahora se ven su nave con luz, animaciones y rastro, sus habilidades (con sonido bajo), sus disparos con luz e impacto, y el destello y los números de sus golpes.
+- Flecha de color sobre cada nave (dorado = anfitrión, celeste = invitado). Imagen provisional: `Herramientas/generar_flecha_red.py`.
+- Hadas y botín compartidos: misma hada en los dos, efecto para ambos; el imán del invitado atrae.
+- Mensajes con reloj y colchón de 0,05 s para quitar tirones. `Protocolo` 2: los dos teléfonos necesitan esta versión.
+- El invitado ve los fogonazos y la destrucción de los cañones de jefe y la estela de los jefes que vuelan.
+- Objetos `Companero` y `DisparoCompanero` eliminados: los sustituyen los ecos.
+- **Corrige r70:** las habilidades del compañero ya se dibujan. **Límites que siguen:** el invitado no recibe fragmentos de jefe; sin TURN; las partículas de quemadura y veneno que aplica el otro no se ven; Tutorial sin adaptar.
+- Validación: validadores del repositorio, `probar_red.js` (47 comprobaciones, 40 repeticiones, relojes distintos y mensajes desordenados) y el mismo guion con la extensión P2P real en Chromium (salvo el corte). **No** se ha abierto el juego.
+- **Pendiente en juego:** FPS y datos con los dos disparando mucho, lectura de la pantalla, tamaño y altura de la flecha, volumen de lo del compañero, individual sin cambios.
+
+## 2026-12-29 (r72) — cooperativo completo y textos en sus ventanas (prueba en juego pendiente)
+- **Caída:** luz que parpadea, 20 s para el rescate, espectador con botón Salir. **Desconexiones** con aviso y cuenta atrás. **Invitado:** solo guarda monedas. **Constelación** la elige el anfitrión; sin Tutorial. Reglas en Arquitectura "Cooperativo P2P".
+- **Igual en los dos teléfonos:** partículas de estado (también sobre piezas de jefe), sonidos, temblores, alerta de jefe, borde de jefe y fragmentos (solo dibujo para el invitado).
+- **Eliminado:** `Hab_QuemaFuego`, sus recursos `Quema_Llama_*` y los campos `QuemaTam` / `QuemaAngulo` de `FuegoVoraz`. `Hab_QuemaZona` (daño) sigue.
+- **Textos:** ajuste general por datos (Arquitectura "Textos dentro de su caja"). Se salían «Matriarca de la Naturaleza» y «Enredadera Acechante» en la ficha y las celdas del Códice; la descripción de Mejoras llegaba al borde. Medidos en es/en/pt con la misma versión mayor de PIXI (v7).
+- **`Protocolo` 3:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el mismo guion con WebRTC real en un navegador, `probar_textos.js` y los validadores. **Falta en el juego:** todo lo visual, dos teléfonos con datos móviles y la salida como espectador.
+- **Límites:** sin TURN, algunas redes móviles no conectarán. El guardado de un invitado cuya app se cierra a mitad de partida no cambia (no se escribe nada).
+
+## 2026-12-29 (r73) — equilibrio del cooperativo, regreso a la partida y carga por cartas (prueba en juego pendiente)
+- **Equilibrio:** XP y daño a la mitad con dos naves; carga de habilidad propia de cada uno. Con una sola nave en juego, valores normales.
+- **Habilidad (también en individual):** 5 cartas sobre el botón, tope de carga por segundo, `CargaPorDisparo` 5 → 2. Enfriamiento Ardiente llena 3 de las 5 cartas (antes todas).
+- **Regreso:** causa de que no apareciera la partida: al salir el invitado, los dos deshacían la sala y el código dejaba de existir. Ahora el anfitrión la mantiene y el invitado tiene «Volver a la partida» con sus mejoras.
+- **Carta Llama amiga** (`RevivirCompanero`), menú cooperativo y sala rehechos, Habilidades desde la sala.
+- **Limpieza:** la muerte durante la espera de una carta ya no resta el nivel (la carta queda pendiente). No se encontraron objetos, recursos ni variables sin uso nuevos.
+- **`Protocolo` 4:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js` (dos teléfonos simulados), el guion con WebRTC real hasta la carta de revivir, validadores, y medidas de textos y botones en es/en/pt. **Falta en el juego:** todo lo visual, el ritmo de carga y dos teléfonos con datos móviles.
+
+## 2026-12-29 (r74) — élites en el invitado, PC, 3 fuegos y jefes más duros (prueba en juego pendiente)
+- **Invitado:** no llegaban los efectos de élite, los destellos de aviso, las barras de las piezas de jefe ni el estado oculto (veía a la Enredadera y a la Raíz Dragón esperando escondidas). Todo viaja ahora. Sus bajas cuentan en el Códice.
+- **Revivir:** la partida espera a quien elige cartas al levantarse. «Llama amiga» cura a quien la elige si el compañero ya está en pie (antes se perdía).
+- **Habilidad:** 3 fuegos. Enfriamiento Ardiente llena 2 de 3.
+- **PC:** la nave sigue al ratón, cursor oculto, Esc pausa, continúa y vuelve. **Móvil:** sin bandas negras.
+- **Jefes de `BosqueNoche`:** Corazón del Bosque 14000 → 26000 de vida, ramas 1500 → 3000, menos pausa, ataques encadenados en fase 3 y `Final` con Eclipse al 15 %. Matriarca 24000 → 46000, más encadenados y `Final` al 18 %.
+- **Cartas:** Fuego Voraz +25 % de daño del Lanzallamas desde el nivel 1 (`Niveles[].DanoMult`); Reacción en Cadena encadena siempre (`RetardoCadena`); Infierno Eterno hace retroceder las balas (`Niveles[3].Retroceso`).
+- **Menús:** Opciones: Sonido, General, Gráficos, Tutorial, Créditos, Volver. Cooperativo pasa debajo de Comenzar.
+- **`Protocolo` 5:** los dos teléfonos necesitan esta versión.
+- **Verificado sin el juego:** `probar_red.js`, `probar_guiones.py`, validadores, textos en es/en/pt y franjas de pantalla en un navegador. **Falta en el juego:** tacto del ratón, ritmo de los fuegos, balance de jefes y dos teléfonos.
+
+## 2026-12-29 (r75) — pulido del cooperativo y estudio de LAN (prueba en juego pendiente)
+- **Sala:** al entrar o salir alguien se cambiaba entre dos páginas (`RedSala`/`RedLista`) con su transición, y los textos se vaciaban y reescribían en cada fotograma. Ahora es una página y una sola escritura.
+- **Disparo en pausa:** el módulo seguía moviendo los disparos del compañero con la partida parada, mientras las luces ya no se actualizaban.
+- **XP:** cada orbe va a la nave más cercana. **Balas:** el golpe a uno gasta la misma bala en el otro; el disparo del otro nace ya adelantado lo que tardó el mensaje.
+- **Cartas:** 30 s en cooperativo. No hay votación: cada uno elige la suya (decisión r70). Si se acaba, vale la carta enfocada o una al azar.
+- **Hadas:** dos por aparición, una por nave, efecto propio. **Caída y resurrección:** animación `Revivir`, inmune y quieto hasta acabar, sin doble rescate; igual con la mejora Revivir (dura unos 3,4 s, antes 1,2 s).
+- **Botón de habilidad:** corona de llamas nueva (`generar_fuego_boton.py`), fuegos más altos y separados, toque circular de 84 px (`BotonHabilidad.Toque`), carga en un 20 % menos de tiempo (también en individual).
+- **Partículas (análisis estático, sin medir en un móvil):** veneno, quemadura y sangrado son sprites `VFX_Estado`, 60 como mucho (24 y 42 en los niveles bajo y medio de la opción Partículas), 0,8 s de vida, creación cada 0,16 s y un solo evento de movimiento para todos. Coste acotado y ya controlado por esa opción: no se añadió otra.
+- **Menús:** Créditos con cielo completo; fragmentos arriba a la izquierda en Habilidades.
+- **`Protocolo` 6:** los dos teléfonos necesitan esta versión.
+- **LAN con Internet:** funciona con lo que hay; los datos van directos. Con WebRTC real en un navegador y el servidor de señalización cortado a mitad de partida, el juego siguió unos 40 s hasta el fin de la prueba. **LAN sin Internet:** no se puede emparejar, y no se ha implementado. Haría falta: 1) un plugin Cordova que abra un servidor en el teléfono del anfitrión (el conocido, `cordova-plugin-websocket-server`, es de 2020); 2) permitir tráfico local sin cifrar en la app; 3) introducir la IP del anfitrión o descubrirla con otro plugin. Hay que probarlo en un APK con dos teléfonos antes de tocar el juego.
+- **Verificado sin el juego:** `probar_red.js` ampliado (hadas, balas, pausa, orbes, rescate), el guion con WebRTC real, `probar_guiones.py`, `probar_textos.js` y validadores. **Falta en el juego:** todo lo visual y dos teléfonos.
+
+## 2026-12-29 (r76) — auditoría de escalabilidad y limpieza (prueba en el teléfono pendiente)
+### Borrado (286 elementos, comprobados uno a uno; estado anterior en git, r75)
+- **203 variables de objeto y escena** que nadie leía: `Comportamientos.Peligro.Id`, `Stats.Salud.GolpeHabilidad` (enemigos y jefes; `Pieza.Combate.GolpeHabilidad` sigue), `Stats.Salud.GolpeFuente` (jefes), `ObjetivoY`, restos de `Picada` y de ráfagas en los dos Ojos, `VFX_Curacion.VFX.*` salvo `Tiempo`, `Temporal.Combate.Peligros.SiguienteId`, `Resultados.Progresion.MejorasElegidas` y otras del mismo tipo.
+- **48 datos sin efecto:** `Capas.*.VelX` (siempre 0), `Mejoras.DB.*.Umbral` (siempre 0, salvo `InstintoSupervivencia`), `Perseguidor.GiroMax`, disparo de los Ojos.
+- **28 acciones que solo escribían en esas variables y 2 eventos** sin función.
+- **27 comportamientos sin uso:** Tween en 24 objetos; Flash, FlashEffect y Tween en `ProyectilesEnemigos`. **3 efectos apagados** y la extensión `FlashLayer`.
+- **Archivos:** `VistaPreviaNivel_Proximamente_01.png` y `Astraflare.json.autosave` (este, solo de git; `.gitignore` nuevo). `Reacción en cadena .png` pasa a `assets/sprites/CartaMejora/CartaMejora_ReaccionCadena_01.png`.
+- **Se queda a propósito:** voces `voz_*` (se cargan por nombre), 19 PNG que usan los scripts de `Herramientas/`, las dos plantillas, los campos `Descarga*` a 0 y los niveles ocultos.
+### Bugs potenciales nuevos (sin corregir)
+Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
+- **P-r76-1 (corregido en r77). El tope de invocaciones del jefe no limita.** `Bosses_Ataques` 1.7.12.2 usa la condición de variable con una suma (`Boss.Invocar.Vivos + ...Tamano`) y GDevelop la lee como 0. Impacto: puede haber más enemigos que `MaxVivos`. Arreglo: «Comparar dos números».
+- **P-r76-2 (corregido en r77). La capa de efectos no sigue la cámara lenta.** `Sistema_EstadosGame` 2.11 usa `Efectos_VFX` sin comillas y GDevelop recibe un nombre vacío. Arreglo: `"Efectos_VFX"`.
+- **P-r76-3 (corregido en r77, salvo la textura sin nombre). Avisos al jugar:** falta la fuente `8BitOperatorPlus8Regular.fnt` en dos variantes de `PanelSpriteContinuousBar`, un Tween recibe la curva `0`, y se pide una textura sin nombre. Origen de los dos últimos sin localizar.
+- **Nota:** los atajos D1–D6 de la sección 3 ya no describen el juego. Hoy el menú de prueba se abre con 10 toques (`Escenario.Debug.ToquesMin`) y saldría en la versión publicada.
+### Mejoras técnicas recomendadas (sin aplicar, por prioridad)
+1. **Memoria:** reducir `Hexaptero_Primigenio`, `Corazon_Bosque` y `CartaMejora`; a la larga, una escena por constelación. Cifras en Arquitectura «Coste de añadir contenido».
+2. **Un validador de contenido:** un enemigo, jefe o mejora toca objeto, DB, enlace, grupos, tres idiomas y Códice, y nada avisa si falta algo.
+3. **Mejoras y fusiones en un solo sitio:** hoy están en `Mejoras.DB`/`Fusiones` (Game) y en `Datos.Bestiario.Lista` (global).
+4. **Ataques de jefe en la DB:** hoy viven en variables del objeto (`Stats.Ataques`); los de enemigos, en la DB.
+5. **Niveles que heredan:** Bosque/Tutorial/Abismo y BosqueNoche/TestNoche repiten unos 17 KB de datos.
+6. **Helpers de daño como funciones** en lugar de Link, para no copiar eventos.
+7. **Partir al tocarlos:** `Bosses_Ataques` (255 eventos), `Jugador_HabilidadesMejoras` (238), `Combate_Generador` (199).
+8. **Archivar** las rondas antiguas de estos documentos (133 KB y 103 KB).
+### Comprobado
+- Los 7 validadores y pruebas de `Herramientas/`: OK. Referencias rotas nuevas: 0. Recursos que faltan: 0.
+- Exportado con GDevelop 5.7.290 (r75 y r76, mismos avisos) y jugado de forma automática, con vida del jugador forzada y jefes debilitados: todas las páginas del menú, Bosque y Bosque Hexa hasta la victoria, los dos niveles de prueba, Lanzallamas y Esfera de Fuego. 0 excepciones.
+- El coste por fotograma en ese entorno no cambió: la limpieza ordena, no acelera de forma medible.
+- **Falta:** teléfono real, aspecto visual y dos teléfonos en cooperativo.
+
+## 2026-12-29 (r77) — cooperativo, mejoras por datos y validador (prueba en dos teléfonos pendiente)
+### Cooperativo (`Protocolo` 7: los dos teléfonos necesitan esta versión)
+- **Derrota y resurrección:** `Dead` → luz parpadeante (`Caido`, animación nueva del Jugador) → `Dead` al revés, quieto e inmune. El último fotograma original son solo chispas: la luz añade encima la estrella del fotograma 9. Arte por script: `generar_jugador_caido.py`.
+- **Congelación temporal:** frena enemigos, jefe y balas en los dos teléfonos, la elija quien la elija.
+- **Botón de habilidad:** transparente en los dos teléfonos si cualquiera de las dos naves está encima.
+- **Cinemáticas:** entrada y muerte de jefe y salida de victoria con las dos naves lado a lado.
+### Corregido (causa vista en el código generado; sin reproducir antes en un teléfono)
+- P-r76-1 (tope de invocaciones) y P-r76-2 (capa de efectos).
+- **Curva `0`:** `VariableString()` solo lee variables de escena y las curvas están en globales. Ventanas y mapa saltaban sin animarse; ahora usan `GlobalVariableString()`.
+- **Jefe pegado al borde izquierdo en ataques de disparo:** `Bosses_Ataques` 1.8.6 usaba el operador `*=`, que no existe; GDevelop lo cambiaba por `=` y la dirección quedaba en -1. Ahora `*`.
+- **«O» con ramas sin el objeto:** joystick (`Jugador_Control` 1.7) y `Enemigo_Dorado`.
+### Orden
+- Daño e inicio de enemigos como funciones: fuera `Combate_DanoPreparar` y `Combate_DanoLimpiar`. Código de `Game`: 18,4 → 11,6 MB.
+- Mejoras y fusiones en `Datos.Mejoras`; Códice automático. Con esto quedan hechos los puntos 2, 3 y 6 de la lista de r76.
+### Comprobado
+- Exportado con GDevelop 5.7.290. Partidas con azar fijo, r76 frente a daño y mejoras nuevos: mismos resultados en cada muestra (Bosque y Bosque Hexa, con y sin mejoras).
+- Dos partidas conectadas en navegador (red simulada): derrota, rescate, congelación, botón, jefe y victoria.
+- El validador, con un proyecto estropeado a propósito, detecta cada olvido. Pruebas de red, guardado, guiones y textos: OK.
+- **Falta:** dos teléfonos reales, cómo se ven la luz y las ventanas animadas, y el balance de los jefes que invocan (ahora con tope) y del que se quedaba en el borde.
+### Visto y no tocado
+- En individual, `Efectos_Cinematicas` 1.6.7 coloca la nave de golpe en vez de deslizarla.
+- Sigue el aviso «textura sin nombre»: viene de objetos vacíos de extensiones y no afecta al juego.
+
+## 2026-12-29 (r78) — cooperativo más claro y memoria de imágenes (prueba en dos teléfonos pendiente)
+### Cooperativo (`Protocolo` 8: los dos teléfonos necesitan esta versión)
+- **Diálogos para los dos,** con 15 s por frase y espera hasta que ambos lean. Cuenta atrás común con las cartas: `Sistema_Limite`.
+- **El invitado sabe qué pasa:** ve entrada, muerte de jefe y fragmento con el mismo encuadre y HUD, y un aviso según la situación.
+- **Entrada:** llega un avatar, se divide en dos y hablan (`Bosque_Inicio_Coop`).
+- **Caído:** mejoras pequeñas y transparentes, sin efecto de curación, sin recoger ni atacar. Antes, esferas y hojas se volvían a crear y seguían atacando.
+- **Recolocación:** solo la nave que está donde va el jefe. En la victoria salen desde donde están. También en individual, donde antes la nave se movía de golpe.
+### Otras mejoras
+- **Corte breve al caer:** si el anfitrión caía mientras el compañero reconectaba, la partida acababa en derrota (reproducido con dos juegos conectados). Ahora queda caído y lo pueden rescatar.
+- **Nave invisible en cinemáticas:** un golpe justo antes dejaba la nave parpadeando toda la escena, y al compañero podía llegarle oculta (reproducido).
+- **Memoria de imágenes** en partida: 227 → 106 MB.
+- `validar_contenido.py` revisa los diálogos; `probar_red.js` prueba el diálogo común.
+### Comprobado
+- Exportado con GDevelop 5.7.290. Dos juegos conectados en navegador (red simulada): entrada, diálogo, límite de tiempo, dos jefes, caída y rescate de cada uno, fragmento con el anfitrión caído, corte y victoria.
+- Individual, Bosque con azar fijo y sin jefe: mismos resultados que r77. 254 medidas y 6 fotos de los objetos reducidos, y el Códice: idénticos.
+- **Falta:** dos teléfonos reales y medir la memoria en uno.
+### Mejoras propuestas (sin aplicar)
+1. Cargar jefes y fondos solo del nivel elegido: siguiente recorte grande de memoria.
+2. Icono propio para `JugadorDoble`.
+3. Diálogos cooperativos antes y después de cada jefe (solo datos: campo `Coop`).
+4. Quitar el menú de prueba de 10 toques antes de publicar.
+
+## 2026-12-29 (r79) — arreglos de reconexión, música, marcas y sala (prueba en teléfono pendiente)
+
+- **Reconexión:** el anfitrión se detiene con «Reconectando invitado...» mientras el invitado elige sus niveles pendientes. Antes seguía jugando a propósito (`alcanza`, r73). Reproducido y corregido en navegador con 1 y 3 niveles pendientes. `Protocolo` 9: los dos teléfonos necesitan esta versión.
+- **Bug potencial (causa no demostrada): música callada al volver al menú.** No se reprodujo en navegador, ni en la r77 ni en la r78. Medida: música por Web Audio y vigilante que comprueba que la pista avanza (4 fallos provocados, los 4 recuperados). Para confirmarlo falta repetir la primera victoria y el primer fragmento en el teléfono.
+- **Música del teléfono:** requiere prueba en Android; en navegador no se puede comprobar el foco de audio.
+- **Cosecha de Guerra (corregido):** `Combate_Enemigos` creaba `Moneda` sin poner la animación `EsenciaGuerra` (el campo `Animacion` de la DB no se leía): caía, pero con aspecto de moneda. Comprobado: cae y da carga.
+- **Marcas:** 6 animaciones pasan de `ProyectilesEnemigos` a `MarcasProyectil`. Comprobado contra la r77: mismas 8 marcas en posición, tamaño y golpe, y combate determinista idéntico en Bosque y BosqueNoche. La memoria de imágenes no cambia: es orden, no ahorro.
+- **Lanzallamas (balance pendiente):** Fuego Voraz nv1-3: cono +25 → +30 %, onda 50 → 150 %, quemadura 15 → 30 %; explosión nv3 150 → 250. Infierno Eterno: cono +50 %, onda 60 → 200 %, quemadura 20 → 40 %, explosión 220 → 350. Textos actualizados en es, en y pt.
+- **Otros:** bordes con estrellas, ventanas de la sala, mejoras propias al 65 %, barra de vida debajo, 7 diálogos del Bosque con el doble, opción «Mi música».
+
+## 2026-12-30 (r80) — Caverna Prismática, Marca, Quiste y pesos (prueba en teléfono pendiente)
+- `Protocolo` 10: los dos teléfonos necesitan esta versión.
+- **Corregido:** `' Carril_Marca'` con un espacio delante en la DB de proyectiles rompía la referencia a su animación.
+- **Balance:** Semilla Blindada recibe 25 % cerrada y 60 % abriéndose. Onda solar de Fuego Voraz 150 → 100 %. Hojas de Tártaro: sin destruir balas; Sangrado con daño base 5 (cada 3 cortes, la herida revienta).
+- **Probabilidades** (calculadas con los datos, hueco de su categoría): al inicio todas las habilidades 10 % y las pasivas 9 %. Con Esferas a nivel 1 / 2: 16 / 21 % (antes 24 / 27 %).
+### Comprobado (juego exportado en navegador, con objetivos colocados a mano)
+- Seis enemigos: ciclo completo, daño, muerte, botín y nivel de pruebas entero.
+- Marca: +25 % exacto; pasa a otro 0,5 s después de morir; 5 s de espera si sale vivo; una sola marca.
+- Quiste: ráfaga, muerte por contacto, vuelta a los 10 s y a los 8 s, explosión de nivel 3, las dos fusiones elegidas con toques en la carta. Contra el Tronco Aeronáutico: primero la pieza, luego el jefe.
+- Cooperativo con dos juegos y red simulada: Quiste 17,5 → 8,75 y Ojo de Magma 93,8 → 46,9, explosión 50 → 25 (mitad, una sola vez, en los dos papeles); marca, quemadura, muerte y vuelta en los dos.
+- Validadores, guardado, textos, guiones y red: OK.
+### Falta
+- Dos teléfonos reales, rendimiento en Android y balance jugando partidas normales.
+- Las balas que perforan pueden golpear varios segmentos del Ciempiés: vigilar el daño.
+
+## 2026-12-30 (r81) — pulido de la r80 (prueba en teléfono pendiente)
+- **Corregido (reproducido en vista previa simulada):** el aviso de contenido pedía datos para `Ciempies_Segmento`. Es un tramo del Ciempiés, no un enemigo propio; `validar_contenido.py` hace ahora la misma comprobación.
+- **Quiste:** barra de vida por nivel (antes moría al primer contacto) y medio segundo de protección tras cada golpe. Cambia de lado solo si el objetivo está claramente al otro.
+- **Munición del Quiste:** cometa más grande, con luz, 95 % de opacidad; se borra al salir de pantalla.
+- **Limpieza:** la marca usa un recorrido por clase en vez de dos; fuera el campo `Modo` y el borrado manual de la luz. Sin variables, animaciones ni imágenes nuevas sin uso.
+- **Comprobado (navegador):** vida en los niveles 1, 3, 4 y 5 y subida de nivel con el Quiste herido; marca, Ojo de Magma y pieza de jefe; los seis enemigos y el nivel de pruebas hasta el jefe; cooperativo simulado con caída y rescate, barra en los dos lados y explosión a la mitad. La torreta y la marca suman unos 0,4 ms por fotograma en PC, sin contar el dibujo.
+- **Falta:** teléfono real y balance de la vida del Quiste.
+
+## 2026-12-30 (r82) — escudo biológico, fusiones únicas, esquiva y ataques cambiados (prueba en teléfono pendiente)
+- **Adaptación Biológica:** ya no es resistencia por golpe. Escudo del 15 / 20 / 25 % de la vida máxima; espera 6 / 5 / 4 s y se llena en 6 / 5 / 4 s. Motivo: con 1000 de vida y golpes habituales de 100 a 200, cada nivel para cerca de un golpe (150 / 200 / 250); quien recibe golpes seguidos no lo recarga, así que no equivale a una reducción fija.
+- **Ataques:** `Raiz_*` y `Carril_*` intercambian dibujos y tiempos (golpe y marca). El Corazón del Bosque («Árbol Guardián» en las rondas antiguas) usa raíces; el Brote, anillos en los carriles y raíces en el ataque apuntado.
+- **Fallo evitado:** al cambiar los dibujos, el muro del Corazón del Bosque habría quedado casi invisible 1,8 s mientras dañaba. Tiene su propia animación.
+- **Fusiones:** una carta solo sirve para una fusión, como base o como catalizador. Antes el catalizador compartido permitía Festín de Plaga y Soles Radiactivos a la vez. La carta de fusión lo avisa y, con dos listas, se elige entre ambas.
+- **Quiste:** esquiva enemigos y jefes, no disparos. Movimiento con tope de velocidad: de 48 a 13 px por fotograma como máximo. Con unos 30 hexápteros cayendo durante 60 s, de 9 y 11 golpes sin esquiva a 6 y 6 con ella (muestra pequeña).
+- **Interpretación:** «debe intentar recibir daño pero no siempre podrá hacerlo» se tomó como «intentar no recibirlo». Deja pasar los disparos hacia él, pero no los busca.
+- **Comprobado (navegador):** escudo en los tres niveles, corte de la recarga, sobrante a la vida, curación aparte, subir de nivel, muerte y resurrección; cooperativo simulado con escudos independientes, caída y rescate; fusiones con base y con catalizador compartidos; ataques de los dos jefes; Bosque, Bosque Hexa: Eclipse, Cueva y Test Caverna 80 s con todas las mejoras a la vez, sin excepciones, valores rotos ni objetos acumulados.
+- **Solo estático:** recuperar el escudo tras una reconexión.
+- **Falta:** teléfono real, dos teléfonos y balance.
+
+## 2026-12-31 (r83) — rebalance del Bosque Hexa: Eclipse, números flotantes y embestidas (prueba en teléfono pendiente)
+### Auditoría (partidas de un jugador automático en navegador, semilla fija)
+- **Saturación:** la causa principal era `Espora` sin vida útil: cada Hongo mantenía unas 25 en pantalla. Con Semilleros y élites, hasta 61 proyectiles en oleada y 59 s con 20 o más en un solo tier.
+- **Economía:** el élite garantizado por tiempo seguía saliendo mientras no se cumplían las bajas del tier: 29 en un tier con jugador débil. Las partidas largas llegaban al tope de 18 mesas de cartas. La probabilidad real es 65 % (× Suerte), no 60 %: no se toca.
+- **Curva:** a la vez injusta para un jugador medio y trivial para uno fuerte (2 o 3 enemigos en pantalla desde 1350 m).
+- El Bosque normal ya alterna subidas y bajadas; la noche conserva esa forma y sus umbrales.
+### Cambios
+- `Tiers` de BosqueNoche: resistencia por categoría, presupuesto, élites, proyectiles y mínimo de enemigos. En los picos (7, 9, 11, 12, 14) aparecen más rápido con un tope de enemigos menor. Bajas necesarias: tier 12, 26 → 22; tier 14, 28 → 24. Tiers 0 y 1 igual en vida y daño.
+- Semilla Blindada: 3 → 2 ráfagas, cadencia 0,6 → 0,9 s, cerrada recibe 25 → 35 %. Hongo Mortero: anillo de 8 → 6, espora con 1,6 s de vida, espera 1,6 → 2,4 s.
+- Hexáptero Primigenio: rutas `Picado`, `PicadoDoble` y `PicadoTriple` (nueva) más rápidas; cada `VueloDepredador` termina en embestida; más peso y menos pausa.
+- Marca y Ojo de Magma: pieza de jefe, luego jefe, luego enemigos.
+- Números flotantes de daño recibido (jugador y Quiste), del escudo y propios del Quiste. Todos se ven por encima de la oscuridad.
+- **Corregido:** el número del daño a una pieza de jefe heredaba el identificador de otra entrada de la cola y podía sumarse al de otro enemigo.
+- **Corregido (reproducido):** al recibir un golpe la Enredadera se encogía a la mitad y la raíz quedaba cortada dentro de la pantalla. La RaizDragon se borraba con unos 60 px dentro.
+### Comprobado (navegador)
+- Partidas completas con jugador medio y fuerte: 14 élites, 9 y 6 mesas; máximo 28 y 15 proyectiles en oleadas, 2 y 0 s con 20 o más.
+- Débil hasta el primer jefe; medio y fuerte desde 720, 860 y 1350 m. Bosque normal con jugador medio hasta 774 m.
+- Marca contra el Brote: 25 s en piezas y al jefe al romperse, con enemigos en pantalla. Hexáptero, 40 s por fase: 5, 6 y 13 embestidas.
+- Sala: casilla oculta durante la transición y código leído al conectar. Cooperativo con dos juegos y red simulada a 1640 m: mismos enemigos y élites en los dos. Coste por fotograma: 1,8 → 1,9 ms de mediana.
+- Validadores, guardado, textos, guiones, red y vista previa simulada: OK.
+### Falta
+- Teléfono real, dos teléfonos y balance con jugadores reales: el jugador automático esquiva mal, no puede morir y sus jefes se acortan.
+- **Pendiente:** jefes con muchos proyectiles (hasta 112 un instante en el primero y 47 a 67 en el segundo). No se tocó su balance.
+### Mejoras propuestas (sin aplicar)
+1. Comprobar el botón Atrás de Android en todas las pantallas (hoy solo se escucha `Escape` en dos sitios); 2. «Qué te derrotó» en resultados; 3. opción de números flotantes y destellos; 4. brillo de proyectiles enemigos; 5. cuenta atrás al reanudar; 6. quitar el menú de prueba; 7. cargar solo el nivel elegido.
+
+## 2026-12-31 (r84) — Carta de amor, «Te derrotó», opciones, objetivos repartidos y orden general (prueba en teléfono pendiente)
+### Cambios (`Protocolo` 11: los dos teléfonos necesitan esta versión)
+- Carta de amor: colectable de élites (40 % × Suerte, tope 18 por partida) y carta instantánea; ojos rojos, rayo de 7,5 s y canción propia de 8 s. Melodía y letra originales: no usa la de «California».
+- Resultados de Derrota: «Te derrotó: <nombre>». Opciones para ocultar números y textos flotantes.
+- Marca y Esferas Ígneas: los dos jugadores eligen objetivos distintos mientras se pueda.
+- Unas 900 variables sueltas en carpetas; daño recibido, reducción y escudos en una sola tabla. Recetas en Arquitectura "(r84)".
+### Comprobado (juego exportado en navegador)
+- La canción y el rayo acaban a la vez (8,01 s), también tras una pausa y con la música a 0; dos seguidas esperan turno; morir a mitad corta los dos.
+- El rayo daña con fuente `Proyeccion`; un escudo opcional de prueba en un enemigo se gasta antes que la vida.
+- Con las opciones apagadas no se crea ningún texto. Sin aviso rojo en la vista previa. Todos los validadores y pruebas en OK.
+- Misma semilla que en la r83: partida idéntica antes de añadir la carta. Con ella cambia el azar al morir un élite.
+### Falta
+- Teléfono: oír la canción (no se ha escuchado, solo medido), rendimiento del rayo, y dos teléfonos reales para los objetivos repartidos.
+- Balance del rayo (100 de daño por segundo) y si el 40 % por élite cansa: con muchos élites la canción sonará a menudo. Se baja con `Chance` o `MaxPorPartida`.
+
+## 2026-12-31 (r85) — Carta de amor solo de élites, Primigenio con embestidas seguidas, más vida de noche y cañón del Quiste (prueba en teléfono pendiente)
+- **Decisiones de Tenshi:** la Carta de amor no es una mejora; un élite suelta un objeto u otro, nunca los dos; al proyectarse no se dispara. Valores suyos puestos en GDevelop y conservados: carta al 20 %, 20 tableros por partida.
+- **Canción:** nueva, balada de rock retro ternaria en Do mayor, 8,4 s, melodía y letra propias. No es una copia de «California». Medida, no escuchada.
+- **Bosque Hexa: Eclipse:** `MultiplicadorVida` por tramo 1,3 / 1,8 / 2,3 / 3 / 2,7 y, tras el Primigenio, 4,4 / 5,6 / 7,4 / 5,8 / 8,6 / 7 / 9,4 / 12 / 9 / 13 / 11 (antes 2,8 a 5,8). `KillsRequeridas` baja cerca de un 20 % desde el tramo 5: sin eso, más vida alargaba el tramo en vez de hacerlo más duro. Los jefes conservan su vida.
+- **Primigenio:** rutas un 40 % más rápidas, embestidas un 12 %, menos pausa; tras dos ataques encadena `Frenesi` y descansa 2,4 s. Jugador automático: recorre unos 600 px/s (antes 410) y embiste casi el doble; un esquivador simple no recibe más golpes que antes.
+- **Problemas de lo añadido, corregidos:** el rayo no crecía con el arma y habría sido peor que disparar en partidas avanzadas; el aviso de carril casi no se veía de noche; el brillo de los cañones del Quiste salía cortado.
+- **Comprobado simulando:** 99 élites, 21 % carta y 65 % tablero, nunca dos; 0 disparos del arma durante el rayo; canción y rayo acaban juntos, también tras pausa y sin sonido; con el Lanzallamas activo la carta espera. `Protocolo` 12: los dos teléfonos necesitan esta versión.
+- **Falta en el teléfono:** oír la canción, dureza real del nivel y del Primigenio, cooperativo.

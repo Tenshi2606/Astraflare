@@ -1,4 +1,4 @@
-# Llamarada solar (Hab_OndaFuego, Fuego Voraz Nv1) y llama de quemadura (Hab_QuemaFuego). 6 cuadros 127x127 cada una.
+# Llamarada solar (Hab_OndaFuego, Fuego Voraz Nv1). 6 cuadros 127x127.
 # Uso: python3 generar_fuego_ondas.py <carpeta_salida>
 import sys, math, random
 from PIL import Image
@@ -35,21 +35,4 @@ for f in range(N):
             heat=0.95-0.55*u-0.30*(abs(th)/1.25)+0.12*(n-0.5)
             put(px,x,y,heat,a,f)
     im.save(f'{out}/Onda_Solar_{f}.png')
-# 2) Llama de quemadura: lengua de fuego vertical con base en (64,125.5).
-for f in range(N):
-    ph=f/N; im=Image.new('RGBA',(S,S),(0,0,0,0)); px=im.load()
-    for y in range(S):
-        for x in range(S):
-            dy=125-y; dx=x-63.5
-            if dy<0 or dy>112: continue
-            t=dy/112.0
-            sway=7*t*math.sin(ph*tau+t*5)+3*t*math.sin(ph*2*tau+t*11)
-            w=26*(1-t)**0.8*(0.7+0.3*math.sin(ph*tau*2+t*9))*smooth(0,0.08,t)+2
-            e=abs(dx-sway)/max(w,1e-3)
-            if e>1: continue
-            n=rnd(x//2,y//2,f)
-            a=(1-smooth(0.7,1.0,e))*(1-smooth(0.82,1.0,t))-0.25*max(0,n-0.6)*(t+e)
-            heat=1.0-0.55*t-0.35*e+0.10*(n-0.5)
-            put(px,x,y,heat,a,f)
-    im.save(f'{out}/Quema_Llama_{f}.png')
 print('ok')
