@@ -38,8 +38,8 @@ srv.listen(0, async () => {
   const foto = async (page, f) => { const u = await page.evaluate(() => { dibuja = true; paso(1, 20); dibuja = false; return document.querySelector('canvas').toDataURL('image/jpeg', 0.9); }); fs.writeFileSync(f, Buffer.from(u.split(',')[1], 'base64')); };
   const entrar = async (page, nivel, seg = 0) => {
     await hilo(page, 0.5);
-    await page.evaluate((n) => { V('Escenario.EscenarioSeleccionado').setString(n); __g.getSceneStack().replace({ sceneName: 'Game', clear: true }); }, nivel);
-    for (let i = 0; i < 400 && !(await page.evaluate(() => { paso(1); return !!sc() && sc().getName() === 'Game'; })); i++) await new Promise((r) => setTimeout(r, 50));
+    await page.evaluate((n) => { V('Escenario.EscenarioSeleccionado').setString(n); window.__vieja = sc(); V('Escenario.Transiciones.Estado').setString('Reposo'); V('Escenario.Transiciones.Solicitud.Modo').setString('Escena'); V('Escenario.Transiciones.Solicitud.Destino').setString('Game'); }, nivel); // por la transicion real: pide las imagenes del nivel
+    for (let i = 0; i < 400 && !(await page.evaluate(() => { paso(1); return !!sc() && sc() !== __vieja && sc().getName() === 'Game'; })); i++) await new Promise((r) => setTimeout(r, 50));
     for (let i = 0; i < 150 && await page.evaluate(() => { robot(10); return T('Temporal.Partida.Flujo.MenuEstado') !== 'Jugando'; }); i++);
     if (seg) await hilo(page, seg);
   };

@@ -1,0 +1,171 @@
+{
+  "Nombre": "Ejemplo",
+  "Notas": "Un enemigo nuevo hecho solo con datos, un nivel para probarlo y una mejora. Todo sale en el mapa como nivel de prueba.",
+  "Objetos": {
+    "Hexaptero_Ejemplo": {
+      "Base": "Enemigo_Plantilla",
+      "Grupos": [
+        "Grp_Enemigos"
+      ],
+      "Preescala": 2.5,
+      "Animaciones": {
+        "Idle": {
+          "Archivos": [
+            "Hexaptero_Ejemplo_Idle_0.png",
+            "Hexaptero_Ejemplo_Idle_1.png",
+            "Hexaptero_Ejemplo_Idle_2.png"
+          ],
+          "Tiempo": 0.1
+        },
+        "Aviso": {
+          "Archivos": [
+            "Hexaptero_Ejemplo_Aviso_00.png",
+            "Hexaptero_Ejemplo_Aviso_01.png"
+          ],
+          "Tiempo": 0.1
+        },
+        "Dead": {
+          "Archivos": [
+            "Hexaptero_Ejemplo_Dead_0.png",
+            "Hexaptero_Ejemplo_Dead_1.png",
+            "Hexaptero_Ejemplo_Dead_2.png",
+            "Hexaptero_Ejemplo_Dead_3.png",
+            "Hexaptero_Ejemplo_Dead_4.png"
+          ],
+          "Tiempo": 0.08
+        }
+      }
+    }
+  },
+  "Dibujos": {
+    "BestiarioPrevia": {
+      "Hexaptero_Ejemplo": {
+        "Archivos": [
+          "Hexaptero_Ejemplo_Idle_0.png",
+          "Hexaptero_Ejemplo_Idle_1.png",
+          "Hexaptero_Ejemplo_Idle_2.png"
+        ],
+        "Tiempo": 0.3
+      },
+      "CadenciaEjemplo": {
+        "Igual": "Cadencia"
+      }
+    },
+    "VistaPreviaNivel": {
+      "Ejemplo": {
+        "Igual": "TestNoche"
+      }
+    }
+  },
+  "Copiar": {
+    "Datos.Escenarios.DB.Ejemplo": "Datos.Escenarios.DB.TestNoche"
+  },
+  "Datos": {
+    "ConfigGame.Combate.Enemigos.DB": {
+      "Hexaptero_Ejemplo": {
+        "Categoria": "Ofensivo",
+        "DropsPerfil": "Basico",
+        "EstadoInicial": "Bajando",
+        "TipoIA": "Compuesto",
+        "TipoProyectil": "Espina",
+        "Stats": {
+          "Combate": {
+            "Dano": 150
+          },
+          "Salud": {
+            "VidaBase": 300
+          },
+          "Movimiento": {
+            "VelocidadBase": 170,
+            "Amplitud": 70,
+            "Periodo": 2,
+            "ParadaYMin": 200,
+            "ParadaYMax": 420,
+            "TiempoParado": 7,
+            "VelocidadLateral": 90
+          },
+          "Disparo": {
+            "Cadencia": 1.6,
+            "TiempoAviso": 0.4,
+            "ProyectilesPorRafaga": 8,
+            "AnguloCono": 360,
+            "Apuntar": 0,
+            "Giro": 15
+          }
+        }
+      }
+    },
+    "Datos.Escenarios.DB.Ejemplo": {
+      "Mapa": {
+        "X": 760,
+        "Y": 2150
+      },
+      "Enemigos": [
+        {
+          "LimitePantalla": 3,
+          "NombreObjeto": "Hexaptero_Ejemplo",
+          "Peso": 1,
+          "PuedeSerElite": 1,
+          "TierMaximo": 99,
+          "TierMinimo": 0
+        }
+      ]
+    },
+    "Datos.Mejoras.DB": {
+      "CadenciaEjemplo": {
+        "Categoria": "Pasiva",
+        "Icono": "Cadencia",
+        "MaxNivel": 1,
+        "Peso": 1,
+        "Stat": "CadenciaBonus",
+        "Valor": 0.05
+      }
+    }
+  },
+  "Anadir": {
+    "Datos.Bestiario.Lista": [
+      {
+        "Clave": "Hexaptero_Ejemplo",
+        "Nombre": "Bestiario_Hexaptero_Ejemplo_Nombre",
+        "Descripcion": "Bestiario_Hexaptero_Ejemplo_Descripcion",
+        "Detalle": "",
+        "Tipo": "Enemigo",
+        "Seccion": "CodiceCriaturas",
+        "Base": "",
+        "Catalizador": "",
+        "Escala": 1,
+        "Requeridas": 20,
+        "Oculto": 1
+      }
+    ]
+  },
+  "Textos": {
+    "es": {
+      "Escenario_Ejemplo_Nombre": "Ejemplo",
+      "Escenario_Ejemplo_Descripcion": "Nivel del paquete de ejemplo.",
+      "Bestiario_Hexaptero_Ejemplo_Nombre": "Hexáptero de ejemplo",
+      "Bestiario_Hexaptero_Ejemplo_Descripcion": "Baja en onda, se para y suelta anillos de espinas que giran.",
+      "Mejora_CadenciaEjemplo_Nombre": "Cadencia de ejemplo",
+      "Mejora_CadenciaEjemplo_Descripcion": "Disparas un poco más rápido.",
+      "Mejora_CadenciaEjemplo_Nivel1": "+5 % de cadencia"
+    },
+    "en": {
+      "Escenario_Ejemplo_Nombre": "Example",
+      "Escenario_Ejemplo_Descripcion": "Level from the example package.",
+      "Bestiario_Hexaptero_Ejemplo_Nombre": "Example Hexapter",
+      "Bestiario_Hexaptero_Ejemplo_Descripcion": "It waves down, stops and releases spinning rings of thorns.",
+      "Mejora_CadenciaEjemplo_Nombre": "Example fire rate",
+      "Mejora_CadenciaEjemplo_Descripcion": "You shoot slightly faster.",
+      "Mejora_CadenciaEjemplo_Nivel1": "+5% fire rate"
+    },
+    "pt": {
+      "Escenario_Ejemplo_Nombre": "Exemplo",
+      "Escenario_Ejemplo_Descripcion": "Fase do pacote de exemplo.",
+      "Bestiario_Hexaptero_Ejemplo_Nombre": "Hexáptero de exemplo",
+      "Bestiario_Hexaptero_Ejemplo_Descripcion": "Desce em onda, para e solta anéis de espinhos que giram.",
+      "Mejora_CadenciaEjemplo_Nombre": "Cadência de exemplo",
+      "Mejora_CadenciaEjemplo_Descripcion": "Você atira um pouco mais rápido.",
+      "Mejora_CadenciaEjemplo_Nivel1": "+5% de cadência"
+    }
+  }
+}

@@ -912,3 +912,18 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Límites aceptados:** una sola partida guardada (pausar otra la sustituye); «Salir al menú» desde la pausa también la conserva; cerrar el juego justo antes de morir permite volver a la última pausa.
 - **Análisis de contenido (sin cambios):** no pasar sistemas a extensiones; enemigos por comportamientos de datos; paquetes de contenido instalados con script; cargar solo el nivel elegido antes de llenar los `Proximamente`. Imágenes de `Game`, calculadas: 111 MB, unos 60 de niveles y jefes concretos.
 - **Falta en el teléfono:** cerrar desde recientes y minimizar, tacto del botón, memoria real.
+
+## 2027-01-01 (r87) — Imágenes por nivel, enemigos por datos y paquetes (prueba en teléfono pendiente)
+- **Hecho:** cada nivel carga solo sus imágenes; los comportamientos de enemigo actúan sobre grupos; enemigo sin eventos (`IA_Compuesto`); instalador de paquetes con ejemplo. Recetas en Arquitectura "(r87)" y `Paquetes.md`.
+- **Comprobado en el juego exportado:** todos los niveles con tramos y jefes, sin objetos sin imagen; reintentar, volver al menú y continuar partida. Con la misma semilla, posiciones, estados, vida y proyectiles de los enemigos son idénticos antes y después del cambio a grupos (9 casos). Paquete de ejemplo instalado en una copia y jugado; cuatro enemigos copiados de otros se comportan como su base. Validadores, guardado, guiones, red y textos: OK.
+- **Decisiones:** el paquete de ejemplo no está instalado en el juego. `Protocolo` sigue en 12 (los mensajes no cambian).
+- **Límites:** un comportamiento o ataque nuevo aún necesita eventos. Mods instalados por jugadores: después de publicar.
+- **Falta:** teléfono real (memoria, tiempo de entrada a un nivel), vista previa desde GDevelop y cooperativo con dos teléfonos.
+
+## 2027-01-01 (r88) — Jefes por primitivas, calidad automática y mods de jugadores (prueba en teléfono pendiente)
+- **Hecho:** ningún jefe tiene ataques con eventos propios; calidad automática; mods que el jugador crea e instala. Recetas en Arquitectura "(r88)" y `Mods.md`.
+- **Bug confirmado y corregido:** un enemigo basado en `Enemigo_Plantilla` (r87) no terminaba de morir y bloqueaba la entrada del jefe. Causa: le faltaba `Comportamientos.Animaciones.SufijoMuerte`, que se leía como "0" y `Combate_Enemigos` 1.4.6 pedía la animación "Dead0". Le faltaban otras tres variables comunes. No afectaba al juego normal: ningún nivel lo usaba. El validador ya lo detecta.
+- **Comprobado en el juego exportado:** los 5 jefes, misma secuencia y posiciones antes y después de agrupar primitivas (unos 2.400 fotogramas cada uno); calidad automática a 30 y 60 FPS simulados; 14 archivos de mod malos rechazados; mod hecho con el creador (enemigo a medida, enemigo reforzado, jefe y nivel) jugado hasta la victoria; niveles normales intactos después. Validadores, guardado, partida en curso, guiones, red, textos e imágenes: OK.
+- **Medido (PC, sin dibujar):** la lógica se reparte entre muchos sistemas, sin un culpable único. En el teléfono el límite probable es el dibujo: unas 36 luces aditivas, desenfoque del fondo y filtro CRT. Sin medir en un teléfono.
+- **Límites:** ver `Mods.md`. Compartir mods desde dentro del juego exigiría servidor y moderación.
+- **Falta:** teléfono real (elegir archivo, reinicio desde la app, FPS) y cooperativo con mods en dos teléfonos.
