@@ -68231,6 +68231,111 @@
               "name": "Btn_CalidadAuto_1",
               "type": "string",
               "value": "Auto adjust: ON"
+            },
+            {
+              "name": "Btn_Mods",
+              "type": "string",
+              "value": "Mods"
+            },
+            {
+              "name": "Mods_Ayuda",
+              "type": "string",
+              "value": "Add enemies, levels and upgrades made by players. Only install mods from people you trust."
+            },
+            {
+              "name": "Mods_Seguro",
+              "type": "string",
+              "value": "The game did not open last time, so mods were turned off."
+            },
+            {
+              "name": "Mods_Autor",
+              "type": "string",
+              "value": "By"
+            },
+            {
+              "name": "Mods_Activo",
+              "type": "string",
+              "value": "On"
+            },
+            {
+              "name": "Mods_Apagado",
+              "type": "string",
+              "value": "Off"
+            },
+            {
+              "name": "Mods_Borrar",
+              "type": "string",
+              "value": "Delete"
+            },
+            {
+              "name": "Mods_BorrarSeguro",
+              "type": "string",
+              "value": "Delete? Tap again"
+            },
+            {
+              "name": "Mods_Vacio",
+              "type": "string",
+              "value": "No mods installed."
+            },
+            {
+              "name": "Mods_Instalar",
+              "type": "string",
+              "value": "Install a mod"
+            },
+            {
+              "name": "Mods_Instalado",
+              "type": "string",
+              "value": "Installed. Restart to use it."
+            },
+            {
+              "name": "Mods_Cambiado",
+              "type": "string",
+              "value": "Restart to apply the change."
+            },
+            {
+              "name": "Mods_Reiniciar",
+              "type": "string",
+              "value": "Restart the game"
+            },
+            {
+              "name": "Mods_Volver",
+              "type": "string",
+              "value": "Back"
+            },
+            {
+              "name": "Mods_ErrArchivo",
+              "type": "string",
+              "value": "This file is not a valid mod"
+            },
+            {
+              "name": "Mods_ErrNombre",
+              "type": "string",
+              "value": "Name not valid or already used"
+            },
+            {
+              "name": "Mods_ErrRuta",
+              "type": "string",
+              "value": "The mod changes something that does not exist or is not allowed"
+            },
+            {
+              "name": "Mods_ErrTipo",
+              "type": "string",
+              "value": "A value has the wrong type"
+            },
+            {
+              "name": "Mods_ErrObjeto",
+              "type": "string",
+              "value": "An enemy or boss does not exist, or its base is repeated"
+            },
+            {
+              "name": "Mods_ErrImagen",
+              "type": "string",
+              "value": "An image is missing or not valid"
+            },
+            {
+              "name": "Mods_ErrTamano",
+              "type": "string",
+              "value": "Mods take up too much space"
             }
           ]
         },
@@ -71302,6 +71407,111 @@
               "name": "Btn_CalidadAuto_1",
               "type": "string",
               "value": "Ajuste automático: SÍ"
+            },
+            {
+              "name": "Btn_Mods",
+              "type": "string",
+              "value": "Mods"
+            },
+            {
+              "name": "Mods_Ayuda",
+              "type": "string",
+              "value": "Añade enemigos, niveles y mejoras creados por jugadores. Instala solo mods de personas en las que confíes."
+            },
+            {
+              "name": "Mods_Seguro",
+              "type": "string",
+              "value": "El juego no llegó a abrirse la última vez, así que los mods se han apagado."
+            },
+            {
+              "name": "Mods_Autor",
+              "type": "string",
+              "value": "De"
+            },
+            {
+              "name": "Mods_Activo",
+              "type": "string",
+              "value": "Activado"
+            },
+            {
+              "name": "Mods_Apagado",
+              "type": "string",
+              "value": "Apagado"
+            },
+            {
+              "name": "Mods_Borrar",
+              "type": "string",
+              "value": "Borrar"
+            },
+            {
+              "name": "Mods_BorrarSeguro",
+              "type": "string",
+              "value": "¿Borrar? Toca otra vez"
+            },
+            {
+              "name": "Mods_Vacio",
+              "type": "string",
+              "value": "No hay mods instalados."
+            },
+            {
+              "name": "Mods_Instalar",
+              "type": "string",
+              "value": "Instalar un mod"
+            },
+            {
+              "name": "Mods_Instalado",
+              "type": "string",
+              "value": "Instalado. Reinicia para usarlo."
+            },
+            {
+              "name": "Mods_Cambiado",
+              "type": "string",
+              "value": "Reinicia para aplicar el cambio."
+            },
+            {
+              "name": "Mods_Reiniciar",
+              "type": "string",
+              "value": "Reiniciar el juego"
+            },
+            {
+              "name": "Mods_Volver",
+              "type": "string",
+              "value": "Volver"
+            },
+            {
+              "name": "Mods_ErrArchivo",
+              "type": "string",
+              "value": "Este archivo no es un mod válido"
+            },
+            {
+              "name": "Mods_ErrNombre",
+              "type": "string",
+              "value": "Nombre no válido o repetido"
+            },
+            {
+              "name": "Mods_ErrRuta",
+              "type": "string",
+              "value": "El mod cambia algo que no existe o no está permitido"
+            },
+            {
+              "name": "Mods_ErrTipo",
+              "type": "string",
+              "value": "Un valor no es del tipo correcto"
+            },
+            {
+              "name": "Mods_ErrObjeto",
+              "type": "string",
+              "value": "Un enemigo o jefe no existe, o su base está repetida"
+            },
+            {
+              "name": "Mods_ErrImagen",
+              "type": "string",
+              "value": "Una imagen falta o no es válida"
+            },
+            {
+              "name": "Mods_ErrTamano",
+              "type": "string",
+              "value": "Los mods ocupan demasiado"
             }
           ]
         },
@@ -74373,6 +74583,111 @@
               "name": "Btn_CalidadAuto_1",
               "type": "string",
               "value": "Ajuste automático: SIM"
+            },
+            {
+              "name": "Btn_Mods",
+              "type": "string",
+              "value": "Mods"
+            },
+            {
+              "name": "Mods_Ayuda",
+              "type": "string",
+              "value": "Adicione inimigos, fases e melhorias criados por jogadores. Instale apenas mods de pessoas em quem você confia."
+            },
+            {
+              "name": "Mods_Seguro",
+              "type": "string",
+              "value": "O jogo não abriu da última vez, então os mods foram desligados."
+            },
+            {
+              "name": "Mods_Autor",
+              "type": "string",
+              "value": "De"
+            },
+            {
+              "name": "Mods_Activo",
+              "type": "string",
+              "value": "Ativado"
+            },
+            {
+              "name": "Mods_Apagado",
+              "type": "string",
+              "value": "Desligado"
+            },
+            {
+              "name": "Mods_Borrar",
+              "type": "string",
+              "value": "Apagar"
+            },
+            {
+              "name": "Mods_BorrarSeguro",
+              "type": "string",
+              "value": "Apagar? Toque de novo"
+            },
+            {
+              "name": "Mods_Vacio",
+              "type": "string",
+              "value": "Nenhum mod instalado."
+            },
+            {
+              "name": "Mods_Instalar",
+              "type": "string",
+              "value": "Instalar um mod"
+            },
+            {
+              "name": "Mods_Instalado",
+              "type": "string",
+              "value": "Instalado. Reinicie para usar."
+            },
+            {
+              "name": "Mods_Cambiado",
+              "type": "string",
+              "value": "Reinicie para aplicar a mudança."
+            },
+            {
+              "name": "Mods_Reiniciar",
+              "type": "string",
+              "value": "Reiniciar o jogo"
+            },
+            {
+              "name": "Mods_Volver",
+              "type": "string",
+              "value": "Voltar"
+            },
+            {
+              "name": "Mods_ErrArchivo",
+              "type": "string",
+              "value": "Este arquivo não é um mod válido"
+            },
+            {
+              "name": "Mods_ErrNombre",
+              "type": "string",
+              "value": "Nome inválido ou repetido"
+            },
+            {
+              "name": "Mods_ErrRuta",
+              "type": "string",
+              "value": "O mod altera algo que não existe ou não é permitido"
+            },
+            {
+              "name": "Mods_ErrTipo",
+              "type": "string",
+              "value": "Um valor é do tipo errado"
+            },
+            {
+              "name": "Mods_ErrObjeto",
+              "type": "string",
+              "value": "Um inimigo ou chefe não existe, ou sua base está repetida"
+            },
+            {
+              "name": "Mods_ErrImagen",
+              "type": "string",
+              "value": "Uma imagem falta ou não é válida"
+            },
+            {
+              "name": "Mods_ErrTamano",
+              "type": "string",
+              "value": "Os mods ocupam espaço demais"
             }
           ]
         }
@@ -86866,6 +87181,55 @@
                     },
                     {
                       "folded": true,
+                      "persistentUuid": "9be48a14-6a0b-4ae6-8cd7-9c5d91d63742",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "persistentUuid": "c7fe62dd-c616-4372-941e-4c7dd1505797",
+                          "type": "string",
+                          "value": "Mods"
+                        },
+                        {
+                          "name": "Clave",
+                          "persistentUuid": "8d3acd89-20d5-4f5f-9cc2-ba7699c2d696",
+                          "type": "string",
+                          "value": "Btn_Mods"
+                        },
+                        {
+                          "name": "Destino",
+                          "persistentUuid": "b6c9143a-1443-4f56-94de-40923019aac1",
+                          "type": "string",
+                          "value": "Mods"
+                        },
+                        {
+                          "name": "Escala",
+                          "persistentUuid": "98feb6e2-b812-464b-88c2-e3cd8ca7af98",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosManual",
+                          "persistentUuid": "2778a1d0-bc5a-4ef5-a9dc-11bc504dd3de",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosX",
+                          "persistentUuid": "e5fbdc01-36b9-451a-b71e-210a70b839d3",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "PosY",
+                          "persistentUuid": "c3477034-183a-4263-9a3d-cae9c234fb8b",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "folded": true,
                       "persistentUuid": "6e9e55fe-085d-4d04-857a-a3a1d4a7e7cf",
                       "type": "structure",
                       "children": [
@@ -87039,7 +87403,7 @@
                       "name": "BaseY",
                       "persistentUuid": "a95e33d1-75bc-4123-8142-ddc6d32bc0ca",
                       "type": "number",
-                      "value": 440
+                      "value": 325
                     },
                     {
                       "name": "Escala",
@@ -117552,10 +117916,17 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "0) Red (cooperativo): primero",
+          "name": "0) Mods y red (cooperativo): primero",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
+            {
+              "type": "BuiltinCommonInstructions::Link",
+              "include": {
+                "includeConfig": 0
+              },
+              "target": "Sistema_Mods"
+            },
             {
               "type": "BuiltinCommonInstructions::Link",
               "include": {
@@ -120126,6 +120497,42 @@
               "target": "Menu_Cooperativo"
             },
             {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"Mods\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "gdjs.projectFireMods.abrir(runtimeScene.getGame());",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                }
+              ]
+            },
+            {
               "aiGeneratedEventId": "01M7JYHNYSRAEY4VZGS3XTYR3X",
               "colorB": 254,
               "colorG": 19,
@@ -122095,6 +122502,15 @@
             },
             {
               "name": "Cangrejo_Cuarzo"
+            },
+            {
+              "name": "Enemigo_Plantilla"
+            },
+            {
+              "name": "Enemigo_Plantilla2"
+            },
+            {
+              "name": "Enemigo_Plantilla3"
             }
           ]
         },
@@ -122842,6 +123258,12 @@
           "objects": [
             {
               "name": "Enemigo_Plantilla"
+            },
+            {
+              "name": "Enemigo_Plantilla2"
+            },
+            {
+              "name": "Enemigo_Plantilla3"
             }
           ]
         }
@@ -158480,6 +158902,316 @@
                               "persistentUuid": "018b2d0d-7e79-457b-9514-2eddbd32aeb8",
                               "type": "string",
                               "value": "RayoLumen"
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "Enemigo_Plantilla2",
+                          "persistentUuid": "1522cd01-e285-41d8-b67d-c12d3340b3d1",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Categoria",
+                              "persistentUuid": "769de532-51e5-4ed1-b16b-b32707f7736e",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "DropsPerfil",
+                              "persistentUuid": "0018d704-a4aa-4c3d-af4c-2f0bd7c74f4a",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "EstadoInicial",
+                              "type": "string",
+                              "value": "Bajando"
+                            },
+                            {
+                              "name": "Stats",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Combate",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Dano",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Disparo",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "AnguloCono",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Angulo",
+                                      "type": "number",
+                                      "value": 90
+                                    },
+                                    {
+                                      "name": "Apuntar",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "Cadencia",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Giro",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ProyectilesPorRafaga",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "TiempoAviso",
+                                      "type": "number",
+                                      "value": 0.4
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Movimiento",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Amplitud",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMax",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMin",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Periodo",
+                                      "type": "number",
+                                      "value": 2
+                                    },
+                                    {
+                                      "name": "Seguir",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "TiempoParado",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "VelocidadBase",
+                                      "type": "number",
+                                      "value": 100
+                                    },
+                                    {
+                                      "name": "VelocidadLateral",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "VelocidadX",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Salud",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "VidaBase",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "TipoIA",
+                              "type": "string",
+                              "value": "Compuesto"
+                            },
+                            {
+                              "name": "TipoProyectil",
+                              "type": "string",
+                              "value": "Espina"
+                            }
+                          ]
+                        },
+                        {
+                          "folded": true,
+                          "name": "Enemigo_Plantilla3",
+                          "persistentUuid": "1522cd01-e285-41d8-b67d-c12d3340b3d1",
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "Categoria",
+                              "persistentUuid": "769de532-51e5-4ed1-b16b-b32707f7736e",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "DropsPerfil",
+                              "persistentUuid": "0018d704-a4aa-4c3d-af4c-2f0bd7c74f4a",
+                              "type": "string",
+                              "value": "Basico"
+                            },
+                            {
+                              "name": "EstadoInicial",
+                              "type": "string",
+                              "value": "Bajando"
+                            },
+                            {
+                              "name": "Stats",
+                              "type": "structure",
+                              "children": [
+                                {
+                                  "name": "Combate",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Dano",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Disparo",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "AnguloCono",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Angulo",
+                                      "type": "number",
+                                      "value": 90
+                                    },
+                                    {
+                                      "name": "Apuntar",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "Cadencia",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Giro",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ProyectilesPorRafaga",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "TiempoAviso",
+                                      "type": "number",
+                                      "value": 0.4
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Movimiento",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Amplitud",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMax",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMin",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Periodo",
+                                      "type": "number",
+                                      "value": 2
+                                    },
+                                    {
+                                      "name": "Seguir",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "TiempoParado",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "VelocidadBase",
+                                      "type": "number",
+                                      "value": 100
+                                    },
+                                    {
+                                      "name": "VelocidadLateral",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "VelocidadX",
+                                      "type": "number",
+                                      "value": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Salud",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "VidaBase",
+                                      "type": "number",
+                                      "value": 100
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "TipoIA",
+                              "type": "string",
+                              "value": "Compuesto"
+                            },
+                            {
+                              "name": "TipoProyectil",
+                              "type": "string",
+                              "value": "Espina"
                             }
                           ]
                         }
@@ -234706,6 +235438,17 @@
                           "value": 0
                         }
                       ]
+                    },
+                    {
+                      "name": "Marcado",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Red",
+                      "persistentUuid": "5529735e-5281-412d-a092-da992689f09d",
+                      "type": "structure",
+                      "children": []
                     }
                   ]
                 },
@@ -234867,6 +235610,12 @@
                           "persistentUuid": "cf534e92-644d-4016-8759-f903d3dae72b",
                           "type": "number",
                           "value": 0
+                        },
+                        {
+                          "name": "Critico",
+                          "persistentUuid": "5b279873-c199-4f6b-85d6-1f947cb1302a",
+                          "type": "number",
+                          "value": 0
                         }
                       ]
                     },
@@ -234978,6 +235727,12 @@
                     {
                       "name": "AnimSiguiente",
                       "persistentUuid": "01217771-59b1-4065-96cc-f2d42a6a90c0",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "SufijoMuerte",
+                      "persistentUuid": "934c8067-d5fc-4ba2-ae66-4cfa0c82586a",
                       "type": "string",
                       "value": ""
                     }
@@ -235352,7 +236107,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -282143,6 +282899,1742 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Enemigo_Plantilla2",
+          "persistentUuid": "887a7b00-23bf-4b59-9cab-19d599182796",
+          "preScale": 2.5,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "folded": true,
+              "name": "Stats",
+              "persistentUuid": "0b169123-ab46-4ea4-af42-daa6243a47b2",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Combate",
+                  "persistentUuid": "c1dfe251-95d6-4754-9816-d95e88c26f6a",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "persistentUuid": "e060a803-f867-4c46-8f7f-fd9077cc1e58",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "ComportamientoEspecial",
+                  "persistentUuid": "b67fa52a-94e0-4813-8986-46d03282dbca",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "RadioImpacto",
+                      "persistentUuid": "c29c1630-2df5-4685-806e-149ca48cbdc4",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Disparo",
+                  "persistentUuid": "8971823a-562c-45b1-95db-729ea102b20a",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "AnguloCono",
+                      "persistentUuid": "9d2a3072-ac33-45de-9de4-ebdb19fa5bc8",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Cadencia",
+                      "persistentUuid": "478e2cff-da9e-44cb-bc7a-f702f9358202",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ProyectilesPorRafaga",
+                      "persistentUuid": "02a179e4-5c0a-435b-801d-d4873f1aa45f",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Rafagas",
+                      "persistentUuid": "d284b097-66c8-4c1f-9264-660a5d3c4d61",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TipoProyectil",
+                      "persistentUuid": "4db57547-e5fa-4dc9-be42-d09b12873948",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "TiempoAviso",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Apuntar",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Angulo",
+                      "type": "number",
+                      "value": 90
+                    },
+                    {
+                      "name": "Giro",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Estados",
+                  "persistentUuid": "417d257f-0ed2-4f74-a728-8d1e2f39979b",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Debil",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Mult",
+                          "persistentUuid": "22004233-e51d-4589-92b4-3fc9500593ce",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "f6540907-d055-476f-b780-a90ea3116dba",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "DoT",
+                      "persistentUuid": "cb0b6bd2-2ad0-4f72-af9e-02c45485cfed",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "Guardas",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Cadena",
+                          "persistentUuid": "807055a0-337b-44ce-9227-2aa8d040699d",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Esfera",
+                          "persistentUuid": "41ce2cc7-5508-463f-8662-bf25e66412a3",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Onda",
+                          "persistentUuid": "1b3e570a-91cb-42c5-840a-e04daa3ebc10",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Zona",
+                          "persistentUuid": "0ac6d1e2-e26f-4110-9bff-40f2892c8dc8",
+                          "type": "number",
+                          "value": -999
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Muerte",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Cadena",
+                          "persistentUuid": "bff0fbb1-73df-44d4-805c-39efdc63d570",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Fuente",
+                          "persistentUuid": "34d4af04-6f24-412c-bfeb-c274615ee8f0",
+                          "type": "string",
+                          "value": ""
+                        }
+                      ]
+                    },
+                    {
+                      "name": "QuemaFV",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Activa",
+                          "persistentUuid": "4dec53c7-22ec-4a32-a3fc-ec00222f7d96",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "fb3038c8-3357-497f-840b-df2dcaa20f39",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Marcado",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Red",
+                      "persistentUuid": "5529735e-5281-412d-a092-da992689f09d",
+                      "type": "structure",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "IA",
+                  "persistentUuid": "e60fbefa-686a-487d-bec8-120aff2f2441",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Fase",
+                      "persistentUuid": "8c7f50bd-0d92-4332-ab9b-a80b86084cff",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Lado",
+                      "persistentUuid": "aee4e1c6-da9f-4e80-b96d-fde76bcaf7d7",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Muriendo",
+                      "persistentUuid": "ff45bf7f-aee5-4c80-91d4-ed0e0bcdb1c2",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetX",
+                      "persistentUuid": "f21c89d4-dc44-41c5-8964-94fe1fd1a5d9",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetY",
+                      "persistentUuid": "dc2909b0-152e-4449-957b-8706e0655262",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Timer",
+                      "persistentUuid": "5d747497-3218-467d-9b4c-71345be3ef10",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Reloj",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Salvas",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Movimiento",
+                  "persistentUuid": "7dded335-0b2e-4c5b-8842-9d2e7c7b2613",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "VelocidadBase",
+                      "persistentUuid": "9cbd686c-4222-4824-9694-efaa87543ef1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadX",
+                      "persistentUuid": "67b034d8-8178-48f9-9965-526ba89ea7d2",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadY",
+                      "persistentUuid": "019cdcb2-1e9a-471b-8c7c-cd56e5cd9409",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Amplitud",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Periodo",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "VelocidadLateral",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Seguir",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoParado",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Salud",
+                  "persistentUuid": "c77cadd2-50d6-4e08-aafd-abbec440abb7",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Estado",
+                          "persistentUuid": "a8027fe0-d9ca-4b62-b1dd-e8f8749346bd",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "EstadoTipo",
+                          "persistentUuid": "7e8f0f43-c557-4b6c-8b74-017092d1ec57",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Explosion",
+                          "persistentUuid": "d94507aa-8bf5-466f-8999-121daa3e5627",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Pendiente",
+                          "persistentUuid": "e2d99950-95c6-4bf3-8469-22d28f0a9de0",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Critico",
+                          "persistentUuid": "5b279873-c199-4f6b-85d6-1f947cb1302a",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "DuracionInvulnerable",
+                      "persistentUuid": "e7b869cf-1643-4e16-bde4-16465baee304",
+                      "type": "number",
+                      "value": 0.15
+                    },
+                    {
+                      "name": "Golpe",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Fuente",
+                          "persistentUuid": "8ca84626-b358-4812-a951-e633a5f19689",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Habilidad",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Id",
+                          "persistentUuid": "50eb515d-8eae-42cf-b163-138354caf1bb",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ImpactoA",
+                          "persistentUuid": "4b654f3e-b543-48d9-b5c7-33bbac735860",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ImpactoB",
+                          "persistentUuid": "23b79431-cebb-46f7-93c4-5c2a0a555c94",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Intangible",
+                      "persistentUuid": "d401dedb-283f-4b60-808f-07336b43eddd",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Invulnerable",
+                      "persistentUuid": "f590efd9-1265-4189-9615-d5b279e03690",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Prisma",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Golpes",
+                          "persistentUuid": "8ffa9691-169c-4f29-9abd-627ef880724d",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "f6c7fda4-7659-4bd8-85a4-142fec060227",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "VidaBase",
+                      "persistentUuid": "e74f55e6-11c4-4c6c-942b-3a6f6680aa4c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaMax",
+                      "persistentUuid": "7e7bdb7e-02f7-412c-a5d4-8e05f9d53835",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Comportamientos",
+              "persistentUuid": "e367cd6b-d618-4b61-bf9d-a04e5b11f611",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Animaciones",
+                  "persistentUuid": "a3e2bb1d-80de-428d-a2be-89cccca3cda2",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Anim",
+                      "persistentUuid": "d9853b89-adfd-407a-b8c2-bce4faf12ff1",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "AnimSiguiente",
+                      "persistentUuid": "9f910c89-ae6f-4db9-8206-a2eabb5aa112",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "SufijoMuerte",
+                      "persistentUuid": "934c8067-d5fc-4ba2-ae66-4cfa0c82586a",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "ContadorAccion",
+                  "persistentUuid": "e6b6c841-2e4c-4d94-9e1a-9a60390d1744",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DBAplicada",
+                  "persistentUuid": "46611916-9e2c-4c7e-bde3-fb3ef4977311",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "EsElite",
+                  "persistentUuid": "fb0c5097-558c-4618-ba13-183033dedf02",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "dcc2ea31-d7b7-4827-be08-04601e5cbecc",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "GeneradoPorPatron",
+                  "persistentUuid": "b3754ed2-55f9-418b-9e0e-3b1aed646bc6",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Invocado",
+                  "persistentUuid": "b0b15d08-c9c3-46d9-9666-0975d0f39a1f",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "MarcaPedir",
+                  "persistentUuid": "e5abb416-b976-460e-aaec-18cdaf4e7282",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "ObjetivoY",
+                  "persistentUuid": "66a22098-7267-485e-a9a7-9651b99114dc",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "folded": true,
+                  "name": "Peligro",
+                  "persistentUuid": "ecceb478-177f-4fb6-8153-fcd504f995a8",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "6e4a4ffe-0663-4a38-a2f3-be8b50cd15d7",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "TierAplicado",
+                  "persistentUuid": "50d84f7d-6a28-42f0-9371-28519eae0350",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "TipoIA",
+                  "persistentUuid": "1443a3f8-5143-49b6-9d6b-3b02428810be",
+                  "type": "string",
+                  "value": ""
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Recompensas",
+              "persistentUuid": "2084e0b6-b7d4-4a9c-b31f-274ab7bf882b",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "TablaDrops",
+                  "persistentUuid": "249daa85-f849-46cd-81e9-1f38d1a5160f",
+                  "type": "array",
+                  "children": []
+                },
+                {
+                  "folded": true,
+                  "name": "TablaDropsElite",
+                  "persistentUuid": "818d75e4-e737-4406-98c7-39dabb89dcf4",
+                  "type": "array",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Visual",
+              "persistentUuid": "82516539-f39f-40c3-98b1-b961927fd0ac",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "IdFlotante",
+                  "persistentUuid": "3daeb058-61d4-4a07-bc40-bb7bb48711dd",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "folded": true,
+                  "name": "Squash",
+                  "persistentUuid": "a3d16688-6344-4808-bca5-671538670ca7",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "6be09a6b-447c-4e2a-a3f5-b7ad86d3d8be",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "BaseX",
+                      "persistentUuid": "fda35b00-98ec-4ffd-ab59-aa0325d28c1f",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "BaseY",
+                      "persistentUuid": "487b6309-4daf-4944-86fd-1667d04a8cae",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Tiempo",
+                      "persistentUuid": "89a12516-a0c7-4f6b-bc3a-52ecc73e2453",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "disabled": true,
+              "effectType": "HslAdjustment",
+              "name": "DañoFeel",
+              "doubleParameters": {
+                "alpha": 0.55,
+                "hue": 0,
+                "lightness": 1,
+                "saturation": 0
+              },
+              "stringParameters": {},
+              "booleanParameters": {
+                "colorize": false
+              }
+            },
+            {
+              "disabled": true,
+              "effectType": "Outline",
+              "name": "Elites",
+              "doubleParameters": {
+                "padding": 4,
+                "thickness": 2.5
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [
+            {
+              "name": "FlashEffect",
+              "type": "Flash::FlashEffect",
+              "Effect": "Effect",
+              "HalfPeriodTime": 0.1,
+              "IsFlashing": false,
+              "FlashDuration": 0,
+              "EffectName": ""
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.3,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Idle_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Idle_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dead",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Dead_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Dead_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "resourcesPreloading": "manually"
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Enemigo_Plantilla3",
+          "persistentUuid": "993a0ccb-a9fd-4f85-8574-8489b8ec6451",
+          "preScale": 2.5,
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "folded": true,
+              "name": "Stats",
+              "persistentUuid": "47d775db-a4c0-4b3b-b469-d099cca6ebe5",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Combate",
+                  "persistentUuid": "44b4747a-d0bc-42ae-8439-51db03f9c8cd",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "persistentUuid": "5c3cb04b-9adb-4e14-80c8-11b83999e10a",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "ComportamientoEspecial",
+                  "persistentUuid": "289f0b0d-c9a0-41a0-8e72-989af9254d50",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "RadioImpacto",
+                      "persistentUuid": "fb26d495-8aaf-4c8f-8906-e605e42c9c86",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Disparo",
+                  "persistentUuid": "fac7d081-8b85-4be4-b268-b121148fa8e4",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "AnguloCono",
+                      "persistentUuid": "d9083e62-7de3-416e-8ca4-1467b16f65eb",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Cadencia",
+                      "persistentUuid": "9957ff26-c71e-4c53-85b2-f48692b8c6d1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ProyectilesPorRafaga",
+                      "persistentUuid": "12c25684-a5fd-4191-9e44-da6dad812ab7",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Rafagas",
+                      "persistentUuid": "ff1f720e-647f-45e7-8d6e-cd9c8a7eeb66",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TipoProyectil",
+                      "persistentUuid": "e15b1baf-9795-4c17-b7ba-ef1c54418890",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "TiempoAviso",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Apuntar",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Angulo",
+                      "type": "number",
+                      "value": 90
+                    },
+                    {
+                      "name": "Giro",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Estados",
+                  "persistentUuid": "b054ab12-9b4b-48b0-9702-2ed548976a04",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Debil",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Mult",
+                          "persistentUuid": "06ced79d-d48e-4db9-82dd-f89b3a07614a",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "f81c7b22-3858-4380-b86b-8c3b3eba0953",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "DoT",
+                      "persistentUuid": "56d52402-018b-4209-a462-4f44fa3ed434",
+                      "type": "structure",
+                      "children": []
+                    },
+                    {
+                      "name": "Guardas",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Cadena",
+                          "persistentUuid": "990cfa3e-f3fc-4106-8435-3b7f8c1d0b92",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Esfera",
+                          "persistentUuid": "653f8e5b-513e-4d47-9567-d521c62af901",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Onda",
+                          "persistentUuid": "16ec6052-0618-47ec-aa43-0b202b19d8fa",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Zona",
+                          "persistentUuid": "cff625ca-1c44-4e4f-b44c-7c00604df202",
+                          "type": "number",
+                          "value": -999
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Muerte",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Cadena",
+                          "persistentUuid": "49ba4ed0-e4d6-4a53-87d0-2c0bd80c2b66",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Fuente",
+                          "persistentUuid": "b421544e-e914-4c6e-81ab-acbf6b21cea0",
+                          "type": "string",
+                          "value": ""
+                        }
+                      ]
+                    },
+                    {
+                      "name": "QuemaFV",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Activa",
+                          "persistentUuid": "579faa58-0682-4500-bd63-95d5b24e3cd0",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "c720d039-b996-434f-99f6-5457eec54855",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Marcado",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Red",
+                      "persistentUuid": "5529735e-5281-412d-a092-da992689f09d",
+                      "type": "structure",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "IA",
+                  "persistentUuid": "a9002275-345b-4616-97ce-a3cefcbba5ed",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Fase",
+                      "persistentUuid": "6a12ed91-3f98-4522-bca6-5e26df50e8ee",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Lado",
+                      "persistentUuid": "6a43e321-698d-4bdf-8fd8-00396ed1c8e5",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Muriendo",
+                      "persistentUuid": "ce767760-addb-4242-acbb-92a394a9fd6b",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetX",
+                      "persistentUuid": "e6fa2473-be4c-4f1b-b660-26026c5245e3",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TargetY",
+                      "persistentUuid": "48583ace-8482-4ed0-96be-77d44b16c6a1",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Timer",
+                      "persistentUuid": "48320691-1a84-4685-8f85-09791eeb3fb6",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Reloj",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Salvas",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Movimiento",
+                  "persistentUuid": "de4aca80-7dbc-4647-bf5c-2105e7efae38",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "VelocidadBase",
+                      "persistentUuid": "73329d39-c801-424e-8611-ba069e88dd2c",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadX",
+                      "persistentUuid": "e2f0a94b-2ae9-48ff-b99e-458abab302cc",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadY",
+                      "persistentUuid": "39737805-7cd1-4992-ae65-e85bfde3a21d",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Amplitud",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Periodo",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "VelocidadLateral",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Seguir",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoParado",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "folded": true,
+                  "name": "Salud",
+                  "persistentUuid": "6b8effdb-7774-400d-9c79-815121502845",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Dano",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Estado",
+                          "persistentUuid": "6ed0b2f8-9fe5-4d9f-95af-508eabd6a194",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "EstadoTipo",
+                          "persistentUuid": "4a4a128e-24d2-4670-a523-364d179e52f5",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Explosion",
+                          "persistentUuid": "07c746e6-2079-40eb-adb8-0f2314ebcd42",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Pendiente",
+                          "persistentUuid": "f312048c-cd12-4c46-8917-3cd09892dc31",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Critico",
+                          "persistentUuid": "5b279873-c199-4f6b-85d6-1f947cb1302a",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "DuracionInvulnerable",
+                      "persistentUuid": "b770085c-92b5-4f3f-9c7f-ff31155fd0fa",
+                      "type": "number",
+                      "value": 0.15
+                    },
+                    {
+                      "name": "Golpe",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Fuente",
+                          "persistentUuid": "b26e49e7-cc6a-4aa4-b2fc-fdd91588a030",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Habilidad",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Id",
+                          "persistentUuid": "5d329679-8220-40fa-abd2-31d731be2c0f",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ImpactoA",
+                          "persistentUuid": "3753071b-7fed-4499-b895-ee9d8fb62f7e",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ImpactoB",
+                          "persistentUuid": "4aa779ae-3d2e-498a-8ffe-d1da2bb642f0",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Intangible",
+                      "persistentUuid": "9fd09a80-8784-4678-be71-e68893e2ff41",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Invulnerable",
+                      "persistentUuid": "fc2f2791-75ba-4fb9-89b6-c131016f27c4",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Prisma",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Golpes",
+                          "persistentUuid": "d3dbfa3a-98ec-454e-b90b-e15dc8a49f15",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "T",
+                          "persistentUuid": "e5be55ac-8cfc-4270-9d0b-fcb643095fa6",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "VidaBase",
+                      "persistentUuid": "3bf1f942-825f-4f04-992b-220bef9c555b",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaMax",
+                      "persistentUuid": "df16bd00-e1c0-4249-874c-222d50518166",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Comportamientos",
+              "persistentUuid": "28459735-4ee3-451f-b4fc-e0858a48cc95",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "Animaciones",
+                  "persistentUuid": "4597f606-d796-43bc-9ddf-dcf6d5791e4c",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Anim",
+                      "persistentUuid": "aa004e0f-83ad-4166-87d1-6f1e73c527e5",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "AnimSiguiente",
+                      "persistentUuid": "ea18e519-f663-43b5-987f-fc5104cbb0cc",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "SufijoMuerte",
+                      "persistentUuid": "934c8067-d5fc-4ba2-ae66-4cfa0c82586a",
+                      "type": "string",
+                      "value": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "ContadorAccion",
+                  "persistentUuid": "8c7be247-43cd-4764-abc4-64095a132d50",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "DBAplicada",
+                  "persistentUuid": "c0f00f03-a0bf-4150-86ef-ca4cbc2335ba",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "EsElite",
+                  "persistentUuid": "2a6b40d6-b1cd-4d32-b01b-d7a66e03948c",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Estado",
+                  "persistentUuid": "f8e489b5-4969-4bf8-ae86-d805c13c5f94",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "GeneradoPorPatron",
+                  "persistentUuid": "3cfab308-5716-4581-9084-afcd1b3b8040",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Invocado",
+                  "persistentUuid": "0cdb5268-78e6-415d-8138-0e889ba06563",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "MarcaPedir",
+                  "persistentUuid": "32c1e1ae-79d8-4c16-bc66-bfb8f1df0752",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "ObjetivoY",
+                  "persistentUuid": "397829ba-f94c-45f0-b7d7-4ba90ae0b32b",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "folded": true,
+                  "name": "Peligro",
+                  "persistentUuid": "23f39b87-d23f-429d-8549-23f8fd012ae3",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "2b644d6c-ec13-44ed-83f9-d27ec205c77e",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                },
+                {
+                  "name": "TierAplicado",
+                  "persistentUuid": "4a3dda7d-7abf-42bc-bb7b-4c436c04dce6",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "TipoIA",
+                  "persistentUuid": "1b684150-0f99-4a48-9c13-ac9bbeaf9951",
+                  "type": "string",
+                  "value": ""
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Recompensas",
+              "persistentUuid": "ff33e11f-6fb7-4370-9d39-b935ccb4492f",
+              "type": "structure",
+              "children": [
+                {
+                  "folded": true,
+                  "name": "TablaDrops",
+                  "persistentUuid": "17b2d77e-37be-4610-b028-e0eb4db43b47",
+                  "type": "array",
+                  "children": []
+                },
+                {
+                  "folded": true,
+                  "name": "TablaDropsElite",
+                  "persistentUuid": "fa1b3d6b-daf9-4381-a54a-a79d9c219a2f",
+                  "type": "array",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "folded": true,
+              "name": "Visual",
+              "persistentUuid": "049942c6-51c2-4806-9195-30c55fdf1287",
+              "type": "structure",
+              "children": [
+                {
+                  "name": "IdFlotante",
+                  "persistentUuid": "af08dddd-cfb3-431a-9b5f-6c4f16814b1b",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "folded": true,
+                  "name": "Squash",
+                  "persistentUuid": "384a0d3e-4a54-40b0-9502-a858ad8d24ed",
+                  "type": "structure",
+                  "children": [
+                    {
+                      "name": "Activo",
+                      "persistentUuid": "45ba822e-9f03-46d1-a0ed-612382787797",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "BaseX",
+                      "persistentUuid": "1c35e7cb-affa-40c4-9718-f586cd8a0b2d",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "BaseY",
+                      "persistentUuid": "b19eaf3a-1514-41b2-90b1-f58f3e9458a1",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Tiempo",
+                      "persistentUuid": "3b626937-8ea7-4a8e-ab5c-85df2e678bda",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "disabled": true,
+              "effectType": "HslAdjustment",
+              "name": "DañoFeel",
+              "doubleParameters": {
+                "alpha": 0.55,
+                "hue": 0,
+                "lightness": 1,
+                "saturation": 0
+              },
+              "stringParameters": {},
+              "booleanParameters": {
+                "colorize": false
+              }
+            },
+            {
+              "disabled": true,
+              "effectType": "Outline",
+              "name": "Elites",
+              "doubleParameters": {
+                "padding": 4,
+                "thickness": 2.5
+              },
+              "stringParameters": {
+                "color": "255;255;255"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "disabled": true,
+              "effectType": "Glow",
+              "name": "ElitesBrillo",
+              "doubleParameters": {
+                "distance": 12,
+                "innerStrength": 0,
+                "outerStrength": 2.5
+              },
+              "stringParameters": {
+                "color": "176;92;255"
+              },
+              "booleanParameters": {}
+            }
+          ],
+          "behaviors": [
+            {
+              "name": "FlashEffect",
+              "type": "Flash::FlashEffect",
+              "Effect": "Effect",
+              "HalfPeriodTime": 0.1,
+              "IsFlashing": false,
+              "FlashDuration": 0,
+              "EffectName": ""
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.3,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Idle_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Idle_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dead",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Dead_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Enemigo_Plantilla_Dead_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 24,
+                        "y": 24
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 7
+                          },
+                          {
+                            "x": 45,
+                            "y": 48
+                          },
+                          {
+                            "x": 3,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "resourcesPreloading": "manually"
         }
       ],
       "objectsFolderStructure": {
@@ -282389,6 +284881,12 @@
                   },
                   {
                     "objectName": "Boss_Plantilla"
+                  },
+                  {
+                    "objectName": "Enemigo_Plantilla2"
+                  },
+                  {
+                    "objectName": "Enemigo_Plantilla3"
                   }
                 ]
               }
@@ -282808,10 +285306,17 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "name": "0) Red (cooperativo): primero",
+          "name": "0) Mods y red (cooperativo): primero",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
+            {
+              "type": "BuiltinCommonInstructions::Link",
+              "include": {
+                "includeConfig": 0
+              },
+              "target": "Sistema_Mods"
+            },
             {
               "type": "BuiltinCommonInstructions::Link",
               "include": {
@@ -361094,7 +363599,7 @@
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::JsCode",
-                  "inlineCode": "const juego = runtimeScene.getGame(), e = juego.getVariables().get(\"Escenario\");\nif (gdjs.projectFireCarga.listo(juego, e.getChild(\"EscenarioSeleccionado\").getAsString())) e.getChild(\"Transiciones\").getChild(\"Imagenes\").setNumber(1);",
+                  "inlineCode": "const juego = runtimeScene.getGame(), e = juego.getVariables().get(\"Escenario\");\nconst nivel = e.getChild(\"EscenarioSeleccionado\").getAsString();\nif (gdjs.projectFireCarga.listo(juego, nivel) && gdjs.projectFireMods.entrar(juego, nivel)) e.getChild(\"Transiciones\").getChild(\"Imagenes\").setNumber(1);",
                   "parameterObjects": "",
                   "useStrict": true,
                   "eventsSheetExpanded": false
@@ -458536,7 +461041,7 @@
                 "  }",
                 "",
                 "  // ---------- Mensajes ----------",
-                "  const version = (scene) => cfg.Protocolo + \"|\" + scene.getGame().getGameData().properties.version;",
+                "  const version = (scene) => cfg.Protocolo + \"|\" + scene.getGame().getGameData().properties.version + gdjs.projectFireMods.huella();",
                 "  // Alguien entra: su cuenta de mensajes empieza de cero. A mitad de partida",
                 "  // no cuenta como companero (entrando) hasta estar al dia; desde que carga la escena la partida se detiene para que elija sus cartas (volviendo).",
                 "  function recibirSocio(scene) {",
@@ -465222,6 +467727,31 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "associatedLayout": "Menu Principal",
+      "name": "Sistema_Mods",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Mods que instalan los jugadores (Opciones > Mods). Va el primero en las dos escenas: cambia los datos antes de que nadie los lea. Formato: Documentacion/Mods.md. Entrada en el nivel: Sistema_Transiciones 5.1b. Cooperativo: Red_Conexion compara la huella de los mods."
+        },
+        {
+          "type": "BuiltinCommonInstructions::JsCode",
+          "inlineCode": "// Mods de jugadores: solo datos e imagenes, nunca codigo. Formato y limites en Documentacion/Mods.md; se crean con Herramientas/creador_mods.html.\ngdjs.projectFireMods = gdjs.projectFireMods || (() => {\n  const CLAVE = \"AstraflareMods\", ARRANQUE = \"AstraflareModsArranque\";\n  // shortcut: localStorage admite unos 5 MB y las partidas van ahi; pasar a IndexedDB si los mods llegan a necesitar mas de 2 MB\n  const MAX_TOTAL = 2e6, MAX_LADO = 1024;\n  const RUTAS = /^(Datos\\.(Bestiario|Dialogos|Escenarios|Mejoras|MejorasPermanentes|Musica|Paginas)|ConfigGame\\.(AudioCamara|Combate|Generador|UI))\\./;\n  const ENEMIGOS = \"ConfigGame.Combate.Enemigos.DB\", NIVELES = \"Datos.Escenarios.DB.\", APARTADOS = [\"Nombre\", \"Autor\", \"Descripcion\", \"Notas\", \"Editor\", \"Objetos\", \"Dibujos\", \"Copiar\", \"Datos\", \"Anadir\", \"Textos\", \"Imagenes\"];\n  const RANURAS = { Enemigo_Plantilla: [\"Enemigo_Plantilla\", \"Enemigo_Plantilla2\", \"Enemigo_Plantilla3\"] };\n  const S = { mods: [], activos: [], originales: null, decodificadas: true, tiempo: 0, cambios: false, caja: null };\n\n  // ---------- Comprobaciones y datos ----------\n  const fallo = (clase, detalle) => { throw Object.assign(new Error(clase + \": \" + detalle), { clase, detalle: String(detalle).slice(0, 120) }); };\n  const pide = (ok, clase, detalle) => ok || fallo(clase, detalle);\n  const esObjeto = (x) => x !== null && typeof x === \"object\" && !Array.isArray(x);\n  const nombreValido = (k) => /^[A-Za-z]\\w{0,60}$/.test(k) && !(k in {}); // fuera __proto__, constructor...\n  const copia = (x) => JSON.parse(JSON.stringify(x));\n  const hijo = (v, k) => (v.children || []).find((c) => c.name === k);\n\n  function variable(x, nombre) {\n    const v = nombre === undefined ? {} : { name: nombre };\n    if (Array.isArray(x)) return Object.assign(v, { type: \"array\", children: x.map((y) => variable(y)) });\n    if (esObjeto(x)) return Object.assign(v, { type: \"structure\", children: Object.keys(x).map((k) => { pide(nombreValido(k), \"Nombre\", k); return variable(x[k], k); }) });\n    if (typeof x === \"boolean\") return Object.assign(v, { type: \"number\", value: x ? 1 : 0 });\n    if (typeof x === \"string\") return Object.assign(v, { type: \"string\", value: x });\n    pide(typeof x === \"number\" && isFinite(x), \"Tipo\", nombre);\n    return Object.assign(v, { type: \"number\", value: x });\n  }\n  function buscar(raices, ruta) {\n    let v = { type: \"structure\", children: raices };\n    for (const k of ruta.split(\".\")) { v = v.type === \"array\" && /^\\d+$/.test(k) ? v.children[+k] : hijo(v, k); pide(v, \"Ruta\", ruta); }\n    return v;\n  }\n  // Un campo nuevo tiene que ser del mismo tipo que el que ya usan sus hermanos: un texto donde va un numero se leeria como 0.\n  function comparar(nueva, modelo, ruta) {\n    pide(nueva.type === modelo.type, \"Tipo\", ruta);\n    if (nueva.type === \"structure\") for (const c of nueva.children) { const m = hijo(modelo, c.name); if (m) comparar(c, m, ruta + \".\" + c.name); }\n  }\n  function fundir(v, x, ruta) {\n    if (!(esObjeto(x) && v.type === \"structure\")) {\n      const n = variable(x), tipo = v.type;\n      pide(n.type === tipo || (tipo === \"boolean\" && n.type === \"number\"), \"Tipo\", ruta);\n      if (tipo === \"boolean\") n.value = !!n.value;\n      delete v.value; delete v.children; Object.assign(v, n, { type: tipo });\n      return;\n    }\n    for (const k of Object.keys(x)) {\n      const h = hijo(v, k);\n      if (h) { fundir(h, x[k], ruta + \".\" + k); continue; }\n      const nueva = variable({ [k]: x[k] }).children[0], modelo = nueva.type === \"structure\" && v.children.find((c) => c.type === \"structure\");\n      if (modelo) comparar(nueva, modelo, ruta + \".\" + k);\n      v.children.push(nueva);\n    }\n  }\n  function renombrar(x, nombres) {\n    if (typeof x === \"string\") return nombres.get(x) || x;\n    if (Array.isArray(x)) return x.map((y) => renombrar(y, nombres));\n    if (!esObjeto(x)) return x;\n    return Object.fromEntries(Object.keys(x).map((k) => [nombres.get(k) || k, renombrar(x[k], nombres)]));\n  }\n\n  // ---------- Aplicar un mod sobre una copia de los datos ----------\n  // Los eventos solo conocen los objetos que existian al exportar: un enemigo o jefe del mod \"viste\" a su objeto Base mientras dura su nivel.\n  function preparar(mod, datos, juego) {\n    pide(esObjeto(mod), \"Archivo\", \"JSON\"); pide(nombreValido(mod.Nombre), \"Nombre\", mod.Nombre);\n    for (const k of Object.keys(mod)) {\n      pide(APARTADOS.includes(k), \"Archivo\", k);\n      if (![\"Nombre\", \"Autor\", \"Descripcion\", \"Notas\", \"Editor\"].includes(k)) pide(esObjeto(mod[k]), \"Archivo\", k);\n    }\n    for (const [n, uri] of Object.entries(mod.Imagenes || {})) pide(/^[\\w.-]{1,80}$/.test(n) && typeof uri === \"string\" && /^data:image\\/png;base64,[A-Za-z0-9+/=]+$/.test(uri), \"Imagen\", n);\n    const escena = juego.getSceneData(\"Game\"), objetos = new Map(escena.objects.map((o) => [o.name, o])), nombres = new Map(), usados = new Set();\n    const imagenes = (e, donde) => { for (const [a, d] of Object.entries(e || {})) {\n      pide(nombreValido(a) && esObjeto(d) && (typeof d.Igual === \"string\" || (Array.isArray(d.Archivos) && d.Archivos.length)), \"Imagen\", donde + \" \" + a);\n      for (const f of d.Archivos || []) pide(mod.Imagenes && Object.prototype.hasOwnProperty.call(mod.Imagenes, f), \"Imagen\", f);\n      pide(d.Tiempo === undefined || (d.Tiempo >= 0.01 && d.Tiempo <= 10), \"Tipo\", donde + \" \" + a + \" Tiempo\");\n    } };\n    for (const [id, e] of Object.entries(mod.Objetos || {})) {\n      pide(nombreValido(id) && esObjeto(e) && !objetos.has(id), \"Objeto\", id);\n      const grupo = (g) => escena.objectsGroups.find((x) => x.name === g).objects.some((o) => o.name === e.Base);\n      pide(typeof e.Base === \"string\" && (grupo(\"Grp_Enemigos\") || grupo(\"Grp_Bosses\")), \"Objeto\", id + \" Base\");\n      const libre = (RANURAS[e.Base] || [e.Base]).find((r) => !usados.has(r));\n      pide(libre, \"Objeto\", id + \" Base \" + e.Base); usados.add(libre); nombres.set(id, libre);\n      pide(e.Preescala === undefined || (e.Preescala >= 0.05 && e.Preescala <= 50), \"Tipo\", id + \" Preescala\");\n      imagenes(e.Animaciones, id);\n    }\n    for (const [n, e] of Object.entries(mod.Dibujos || {})) { pide(esObjeto(e), \"Imagen\", n); imagenes(e, n); }\n\n    const libre = (r) => pide(typeof r === \"string\" && RUTAS.test(r + \".\"), \"Ruta\", r), rotulos = {};\n    const res = { mod, niveles: [], objetos: [] }, nuevos = Object.entries(mod.Copiar || {});\n    for (const [r, origen] of nuevos) {\n      libre(r); libre(origen); const corte = r.lastIndexOf(\".\"), k = r.slice(corte + 1), d = buscar(datos, r.slice(0, corte));\n      pide(nombreValido(k) && d.type === \"structure\" && !hijo(d, k), \"Nombre\", r);\n      const n = Object.assign(copia(buscar(datos, origen)), { name: k }); d.children.push(n);\n      if (r !== NIVELES + k) continue;\n      // Nivel del mod: visible, abierto, sin abrir niveles del juego y en un hueco del mapa, salvo que el mod diga otra cosa en Datos.\n      const i = d.children.filter((c) => c.deMod).length; n.deMod = true;\n      fundir(n, { DesbloqueadoInicial: 1, Oculto: 0, OcultoBase: 0, Prueba: 0, DialogoInicio: \"\", SiguienteDesbloqueo: [], CostoFragmentos: 0, Pagina: \"Mundo1\", Mapa: { X: 560 + (i % 3) * 160, Y: 2130 + Math.floor(i / 3) * 170 } }, r);\n      for (const b of hijo(n, \"Bosses\").children) { const c = hijo(b, \"IdBoss\"); c.value = c.value.replace(origen.split(\".\").pop() + \"_\", k + \"_\"); }\n      res.niveles.push([k, origen.split(\".\").pop()]);\n    }\n    const db = {}; // entradas de Enemigos.DB de los objetos del mod: solo valen en sus niveles\n    for (const [r, x] of Object.entries(mod.Datos || {})) {\n      libre(r);\n      if (r !== ENEMIGOS) { fundir(buscar(datos, r), renombrar(x, nombres), r); continue; }\n      pide(esObjeto(x), \"Tipo\", r); const resto = { ...x };\n      for (const id of nombres.keys()) if (id in resto) { db[id] = resto[id]; delete resto[id]; }\n      for (const k of Object.keys(resto)) pide(hijo(buscar(datos, ENEMIGOS), k), \"Objeto\", k);\n      fundir(buscar(datos, r), resto, r);\n    }\n    for (const [r, x] of Object.entries(mod.Anadir || {})) {\n      libre(r); const v = buscar(datos, r); pide(v.type === \"array\" && Array.isArray(x), \"Tipo\", r);\n      // El Codice muestra lo que existe de verdad: un enemigo de mod no tiene ficha propia.\n      for (const y of x) if (!(r === \"Datos.Bestiario.Lista\" && nombres.has(y && y.Clave))) { const n = variable(renombrar(y, nombres)); if (v.children[0]) comparar(n, v.children[0], r); v.children.push(n); }\n    }\n    const textos = mod.Textos || {}, primero = textos.es || textos.en || Object.values(textos)[0] || {};\n    for (const l of Object.keys(textos)) pide([\"es\", \"en\", \"pt\"].includes(l) && esObjeto(textos[l]), \"Archivo\", \"Textos.\" + l);\n    for (const d of buscar(datos, \"Textos\").children) {\n      if (d.name === \"Activo\") continue;\n      const t = { ...primero, ...(textos[d.name] || {}) };\n      for (const [id, o] of nombres) { const k = \"Bestiario_\" + id + \"_Nombre\"; (rotulos[o] = rotulos[o] || {})[d.name] = String(t[k] || id); }\n      for (const k of Object.keys(t)) { pide(typeof t[k] === \"string\", \"Tipo\", k); if (![...nombres.keys()].some((id) => k.startsWith(\"Bestiario_\" + id + \"_\"))) fundir(d, { [k]: t[k] }, \"Textos.\" + d.name); }\n      for (const [n] of res.niveles) for (const c of [\"Nombre\", \"Descripcion\"]) { const k = \"Escenario_\" + n + \"_\" + c; if (!hijo(d, k)) d.children.push(variable({ [k]: c === \"Nombre\" ? n : \"\" }).children[0]); }\n    }\n    for (const [id, o] of nombres) {\n      const e = mod.Objetos[id], base = hijo(buscar(datos, ENEMIGOS), e.Base), entrada = base && Object.assign(copia(base), { name: o });\n      if (db[id] !== undefined) { pide(entrada && esObjeto(db[id]), \"Tipo\", id); fundir(entrada, renombrar(db[id], nombres), id); }\n      const variables = { type: \"structure\", children: copia(objetos.get(e.Base).variables) };\n      for (const [r, x] of Object.entries(e.Variables || {})) fundir(buscar(variables.children, r), renombrar(x, nombres), id + \".\" + r);\n      res.objetos.push({ objeto: o, base: e.Base, entrada, variables: variables.children, rotulos: rotulos[o], animaciones: e.Animaciones || {}, preescala: e.Preescala });\n    }\n    // Un nivel con un enemigo, jefe o patron que no existe se quedaria vacio o parado.\n    const grupo = (g) => escena.objectsGroups.find((x) => x.name === g).objects.map((o) => o.name), enemigos = grupo(\"Grp_Enemigos\"), jefes = grupo(\"Grp_Bosses\");\n    for (const n of hijo(hijo(buscar(datos, \"Datos\"), \"Escenarios\"), \"DB\").children) {\n      for (const x of hijo(n, \"Enemigos\").children) pide(enemigos.includes(hijo(x, \"NombreObjeto\").value), \"Objeto\", hijo(x, \"NombreObjeto\").value);\n      for (const x of hijo(n, \"Bosses\").children) pide(jefes.includes(hijo(x, \"NombreBoss\").value), \"Objeto\", hijo(x, \"NombreBoss\").value);\n    }\n    return res;\n  }\n  const raices = (juego) => [...juego.getGameData().variables.filter((v) => [\"Datos\", \"Textos\"].includes(v.name)), juego.getSceneData(\"Game\").variables.find((v) => v.name === \"ConfigGame\")];\n\n  // ---------- Imagenes ----------\n  const recurso = (mod, f) => \"mod:\" + mod.Nombre + \":\" + f;\n  const medidas = {};\n  async function decodificar(juego, mod) {\n    const cargador = juego.getResourceLoader();\n    for (const [f, uri] of Object.entries(mod.Imagenes || {})) {\n      const img = new Image(); img.src = uri; await img.decode().catch(() => fallo(\"Imagen\", f));\n      const w = img.naturalWidth, h = img.naturalHeight; pide(w <= MAX_LADO && h <= MAX_LADO, \"Imagen\", f + \" \" + w + \"x\" + h);\n      const c = document.createElement(\"canvas\"); c.width = w; c.height = h; const x = c.getContext(\"2d\", { willReadFrequently: true }); x.drawImage(img, 0, 0);\n      const px = x.getImageData(0, 0, w, h).data; let x0 = w, y0 = h, x1 = 0, y1 = 0;\n      for (let i = 3; i < px.length; i += 4) if (px[i]) { const q = (i >> 2) % w, r = Math.floor((i >> 2) / w); x0 = Math.min(x0, q); x1 = Math.max(x1, q + 1); y0 = Math.min(y0, r); y1 = Math.max(y1, r + 1); }\n      const n = recurso(mod, f), r = { name: n, file: n, kind: \"image\", metadata: \"\", smoothed: false, userAdded: true };\n      medidas[n] = x1 ? { w, h, x0, y0, x1, y1 } : { w, h, x0: 0, y0: 0, x1: w, y1: h };\n      const t = PIXI.Texture.from(img); t.baseTexture.scaleMode = PIXI.SCALE_MODES.NEAREST;\n      cargador.privateResourceManager._resources.set(n, r); juego.getImageManager()._loadedTextures.set(r, t);\n    }\n  }\n  function animar(lista, animaciones, mod) {\n    const q = lista[0] && lista[0].directions[0].sprites[0], esquina = q && q.originPoint.x === 0 && q.originPoint.y === 0;\n    for (const [a, d] of Object.entries(animaciones)) {\n      let n;\n      if (d.Igual) { const o = lista.find((y) => y.name === d.Igual); if (!o) continue; n = copia(o.directions); }\n      else n = [{ looping: d.Bucle === undefined ? a !== \"Dead\" : !!d.Bucle, timeBetweenFrames: d.Tiempo || 0.1, sprites: d.Archivos.map((f) => {\n        const i = recurso(mod, f), m = medidas[i];\n        return { hasCustomCollisionMask: true, image: i, points: [], originPoint: { name: \"origine\", x: esquina ? 0 : m.w / 2, y: esquina ? 0 : m.h / 2 }, centerPoint: { automatic: true, name: \"centre\", x: 0, y: 0 },\n          customCollisionMask: [[{ x: m.x0, y: m.y0 }, { x: m.x1, y: m.y0 }, { x: m.x1, y: m.y1 }, { x: m.x0, y: m.y1 }]] };\n      }) }];\n      const v = lista.find((y) => y.name === a);\n      if (v) v.directions = n; else lista.push({ name: a, useMultipleDirections: false, directions: n });\n    }\n  }\n\n  // ---------- Ciclo del juego ----------\n  const leer = () => { try { const l = JSON.parse(localStorage.getItem(CLAVE) || \"[]\"); return Array.isArray(l) ? l.filter((x) => esObjeto(x) && esObjeto(x.mod)) : []; } catch (x) { return []; } };\n  const guardar = (l) => { const t = JSON.stringify(l); pide(t.length <= MAX_TOTAL, \"Tamano\", Math.ceil(t.length / 1000) + \" / \" + MAX_TOTAL / 1000 + \" KB\"); localStorage.setItem(CLAVE, t); };\n  const avisar = (m, x) => { m.error = { clase: x.clase || \"Archivo\", detalle: x.detalle || x.message }; console.warn(\"[Mods] \" + m.mod.Nombre + \": \" + x.message); };\n\n  // Una sola vez, antes que cualquier otro sistema. Cambiar los mods reinicia el juego: asi nunca queda nada a medio quitar.\n  function arrancar(juego) {\n    S.juego = juego; S.mods = leer(); S.originales = new Map();\n    let encendidos = S.mods.filter((m) => m.on);\n    if (!encendidos.length) return;\n    try {\n      if (localStorage.getItem(ARRANQUE)) { // el arranque anterior no termino: entra sin mods\n        for (const m of encendidos) { m.on = false; } guardar(S.mods); localStorage.removeItem(ARRANQUE); S.seguro = true; return;\n      }\n      localStorage.setItem(ARRANQUE, \"1\"); S.tiempo = Date.now();\n    } catch (x) { return; }\n    let datos = raices(juego);\n    for (const m of encendidos) {\n      const prueba = copia(datos);\n      try { S.activos.push(preparar(m.mod, prueba, juego)); datos = prueba; } catch (x) { avisar(m, x); }\n    }\n    if (!S.activos.length) return;\n    for (const v of raices(juego)) Object.assign(v, datos.find((d) => d.name === v.name));\n    for (const n of [\"Datos\", \"Textos\"]) juego.getVariables().get(n).reinitialize(datos.find((d) => d.name === n));\n    S.decodificadas = false;\n    (async () => {\n      for (const a of [...S.activos]) {\n        const proyecto = juego.getGameData(), m = S.mods.find((y) => y.mod === a.mod);\n        try {\n          await decodificar(juego, a.mod);\n          const dibujos = { ...(a.mod.Dibujos || {}) };\n          dibujos.VistaPreviaNivel = { ...Object.fromEntries(a.niveles.map(([n, origen]) => [n, { Igual: origen }])), ...(dibujos.VistaPreviaNivel || {}) };\n          for (const [n, e] of Object.entries(dibujos)) for (const l of [proyecto, ...proyecto.layouts]) for (const o of l.objects) if (o.name === n && o.animations) animar(o.animations, e, a.mod);\n        } catch (x) { avisar(m, x); S.activos.splice(S.activos.indexOf(a), 1); }\n      }\n      S.decodificadas = true;\n    })();\n  }\n  // Al entrar en un nivel: devuelve los objetos a su estado original y viste los del mod de ese nivel (o de un mod sin niveles). false = las imagenes aun no estan.\n  function entrar(juego, nivel) {\n    if (!S.activos.length && !S.originales.size) return S.decodificadas;\n    if (!S.decodificadas) return false;\n    const escena = juego.getSceneData(\"Game\"), db = buscar(raices(juego), ENEMIGOS), textos = juego.getVariables().get(\"Textos\");\n    const claves = (o) => [\"Bestiario_\" + o + \"_Nombre\", \"Boss_\" + o + \"_Nombre\"], rotulo = (t, o) => { const k = claves(o).find((y) => t.hasChild(y)); return k ? t.getChild(k).getAsString() : \"\"; };\n    const poner = (o, x) => {\n      const d = escena.objects.find((y) => y.name === o), i = db.children.findIndex((c) => c.name === o);\n      if (!S.originales.has(o)) S.originales.set(o, { animations: d.animations, preScale: d.preScale, variables: d.variables, entrada: db.children[i], rotulos: Object.fromEntries(Object.entries(textos.getAllChildren()).filter(([l]) => l !== \"Activo\").map(([l, t]) => [l, rotulo(t, o)])) });\n      Object.assign(d, { animations: x.animations, preScale: x.preScale, variables: x.variables });\n      if (x.entrada) { if (i < 0) db.children.push(x.entrada); else db.children[i] = x.entrada; } else if (i >= 0) db.children.splice(i, 1);\n      const activo = juego.getVariables().get(\"Idioma\").getChild(\"Actual\").getAsString();\n      for (const [l, t] of Object.entries(textos.getAllChildren())) { const r = x.rotulos[l === \"Activo\" ? activo : l]; if (r) for (const k of claves(o)) t.getChild(k).setString(r); }\n    };\n    for (const [o, x] of S.originales) poner(o, x);\n    for (const a of S.activos) if (!a.niveles.length || a.niveles.some(([n]) => n === nivel)) for (const x of a.objetos) {\n      const base = escena.objects.find((o) => o.name === x.base), b = S.originales.get(x.base) || base, animations = copia(b.animations);\n      animar(animations, x.animaciones, a.mod);\n      poner(x.objeto, { animations, preScale: x.preescala || b.preScale, variables: x.variables, entrada: x.entrada, rotulos: x.rotulos });\n    }\n    return true;\n  }\n  // En cooperativo los dos telefonos tienen que llevar los mismos mods.\n  const huella = () => { let h = 0; for (const c of S.activos.map((a) => JSON.stringify(a.mod)).join()) h = (h * 31 + c.charCodeAt(0)) | 0; return S.activos.length ? \"|mods\" + h : \"\"; };\n\n  // ---------- Pantalla ----------\n  function instalar(texto) {\n    pide(texto.length <= MAX_TOTAL, \"Tamano\", Math.ceil(texto.length / 1000) + \" / \" + MAX_TOTAL / 1000 + \" KB\");\n    let mod; try { mod = JSON.parse(texto); } catch (x) { fallo(\"Archivo\", \"JSON\"); }\n    const limpio = S.limpio || raices(S.juego); preparar(mod, copia(limpio), S.juego);\n    return decodificar(S.juego, mod).then(() => {\n      delete mod.Editor; const l = S.mods.filter((m) => m.mod.Nombre !== mod.Nombre), m = { on: true, mod };\n      guardar([...l, m]); S.mods = [...l, m]; S.cambios = true;\n    });\n  }\n  function abrir(juego) {\n    if (S.caja) return;\n    const tx = (k) => juego.getVariables().get(\"Textos\").getChild(\"Activo\").getChild(\"Mods_\" + k).getAsString();\n    const crear = (tipo, estilo, texto, padre) => { const e = document.createElement(tipo); e.style.cssText = estilo; if (texto) e.textContent = texto; if (padre) padre.append(e); return e; };\n    const letra = juego.getFontManager().getFontFamily(\"KiwiSoda.ttf\");\n    const BOTON = \"font:inherit;color:#fff;background:#1b1838;border:2px solid #fff;border-radius:4px;padding:10px 14px;min-height:48px;margin:4px;cursor:pointer\";\n    const caja = S.caja = crear(\"div\", \"position:fixed;inset:0;z-index:9000;overflow:auto;background:rgba(14,11,34,.96);color:#fff;font:20px '\" + letra + \"',sans-serif;padding:max(20px,env(safe-area-inset-top)) 16px 24px;box-sizing:border-box;touch-action:pan-y;user-select:none\");\n    caja.setAttribute(\"role\", \"dialog\"); caja.setAttribute(\"aria-label\", \"Mods\");\n    for (const t of [\"pointerdown\", \"mousedown\", \"touchstart\", \"touchmove\", \"touchend\", \"mouseup\", \"wheel\", \"keydown\"]) caja.addEventListener(t, (ev) => { if (t === \"keydown\" && ev.key === \"Escape\") cerrar(); ev.stopPropagation(); }, { passive: true });\n    const cerrar = () => { caja.remove(); S.caja = null; };\n    const pintar = (aviso, mal) => {\n      caja.textContent = \"\"; const c = crear(\"div\", \"max-width:560px;margin:auto\", \"\", caja);\n      crear(\"h1\", \"font:inherit;font-size:36px;text-align:center;margin:8px 0\", \"Mods\", c);\n      crear(\"p\", \"margin:8px 4px;line-height:1.35;opacity:.85\", tx(\"Ayuda\"), c);\n      const m = crear(\"p\", \"margin:8px 4px;line-height:1.35;color:\" + (mal ? \"#ff9a9a\" : \"#a6f5b0\"), aviso || (S.seguro ? tx(\"Seguro\") : \"\"), c); m.setAttribute(\"role\", \"status\");\n      for (const x of S.mods) {\n        const f = crear(\"div\", \"border:2px solid #6a63a8;border-radius:6px;padding:10px;margin:10px 0;background:#15122e\", \"\", c);\n        crear(\"div\", \"font-size:24px;overflow-wrap:anywhere\", x.mod.Nombre.replace(/_/g, \" \"), f);\n        if (x.mod.Autor) crear(\"div\", \"opacity:.75;overflow-wrap:anywhere\", tx(\"Autor\") + \" \" + String(x.mod.Autor).slice(0, 60), f);\n        if (x.mod.Descripcion) crear(\"div\", \"margin:6px 0;line-height:1.35;overflow-wrap:anywhere\", String(x.mod.Descripcion).slice(0, 300), f);\n        if (x.error) crear(\"div\", \"color:#ff9a9a;margin:6px 0;overflow-wrap:anywhere\", error(x.error), f);\n        const b = crear(\"button\", BOTON + (x.on ? \";background:#1f6b3a\" : \"\"), tx(x.on ? \"Activo\" : \"Apagado\"), f); b.setAttribute(\"aria-pressed\", x.on);\n        b.onclick = () => cambiar(() => { x.on = !x.on; });\n        const q = crear(\"button\", BOTON, tx(\"Borrar\"), f);\n        q.onclick = () => { if (!q.dataset.ya) { q.dataset.ya = 1; q.textContent = tx(\"BorrarSeguro\"); q.style.background = \"#8a1f2d\"; return; } cambiar(() => { S.mods = S.mods.filter((y) => y !== x); }); };\n      }\n      if (!S.mods.length) crear(\"p\", \"text-align:center;opacity:.7;margin:28px 0\", tx(\"Vacio\"), c);\n      const pie = crear(\"div\", \"text-align:center;margin-top:14px\", \"\", c), archivo = crear(\"input\", \"display:none\", \"\", pie); archivo.type = \"file\"; // sin filtro: Android no siempre reconoce .json\n      crear(\"button\", BOTON, tx(\"Instalar\"), pie).onclick = () => archivo.click();\n      archivo.onchange = async () => { const a = archivo.files[0]; if (!a) return; try { pide(a.size <= MAX_TOTAL, \"Tamano\", Math.ceil(a.size / 1000) + \" / \" + MAX_TOTAL / 1000 + \" KB\"); await instalar(await a.text()); pintar(tx(\"Instalado\")); } catch (x) { pintar(error(x), true); } };\n      crear(\"button\", BOTON + (S.cambios ? \";background:#1f6b3a\" : \"\"), tx(S.cambios ? \"Reiniciar\" : \"Volver\"), pie).onclick = () => S.cambios ? location.reload() : cerrar();\n    };\n    const error = (x) => tx(\"Err\" + (x.clase || \"Archivo\")) + \" (\" + (x.detalle || x.message) + \")\";\n    const cambiar = (f) => { f(); S.cambios = true; try { guardar(S.mods.map(({ on, mod }) => ({ on, mod }))); pintar(tx(\"Cambiado\")); } catch (x) { pintar(error(x), true); } };\n    pintar(); document.body.append(caja); caja.querySelector(\"button\").focus({ preventScroll: true });\n  }\n  function paso(escena) {\n    const juego = escena.getGame();\n    if (!S.juego) { S.limpio = leer().some((m) => m.on) ? copia(raices(juego)) : null; arrancar(juego); }\n    if (S.tiempo && S.decodificadas && Date.now() - S.tiempo > 2000) { S.tiempo = 0; localStorage.removeItem(ARRANQUE); }\n  }\n  return { paso, abrir, entrar, huella, instalar, estado: S };\n})();\ngdjs.projectFireMods.paso(runtimeScene);",
+          "parameterObjects": "",
+          "useStrict": true,
+          "eventsSheetExpanded": false
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -465646,6 +468176,9 @@
               },
               {
                 "itemName": "Bosses_MiniBarras"
+              },
+              {
+                "itemName": "Sistema_Mods"
               }
             ]
           },

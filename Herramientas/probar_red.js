@@ -62,6 +62,7 @@ function Banco(gdjs, proyecto) {
   const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
   // Los modulos comunes del juego (dano, objetivos): los usa la red para saber a que apuntan las esferas.
   (function modulos(es) { for (const e of es) { if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.find((e) => e.name === "Sistema_ReferenciasJs").events);
+  gdjs.projectFireMods = { huella: () => "" }; // sin mods: Sistema_Mods se prueba en probar_mods.js
   const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
   const CLASES = [["Enemigo", G("Grp_Enemigos")], ["Jefe", G("Grp_Bosses")], ["Pieza", ["PiezaBoss"]], ["Proyectil", G("Grp_ProyectilesEnemigos")], ["Colectable", G("Grp_Colectables")], ["Decorado", G("Grp_RedDecorado")]], ECOS = [...G("Grp_RedEco"), ...G("Grp_HabilidadesEntidades")];

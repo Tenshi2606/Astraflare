@@ -12,7 +12,7 @@ Solo guarda si pasan todos los validadores. **Quitar:** volver al commit anterio
 | Apartado | Qué hace |
 |---|---|
 | `Nombre` | Letras, números y `_`. Las imágenes van a `assets/contenido/<Nombre>/` |
-| `Objetos` | `{Nuevo: {Base, Animaciones, Preescala, Grupos}}`. Copia el objeto `Base` con sus variables, efectos y grupos; `Grupos` añade otros |
+| `Objetos` | `{Nuevo: {Base, Animaciones, Preescala, Grupos, Variables}}`. `Variables` cambia datos propios del objeto, como los ataques de un jefe: `{"Stats.Ataques.TormentaAlas": {"Cantidad": 3}}`. Copia el objeto `Base` con sus variables, efectos y grupos; `Grupos` añade otros |
 | `Dibujos` | Animaciones nuevas en objetos que ya existen: `BestiarioPrevia` (Códice), `VistaPreviaNivel` (mapa), `CartaMejora` e `IconoMejora` |
 | `Copiar` | `{ruta nueva: ruta existente}`. Lo normal para un nivel: partir de otro y cambiar lo necesario en `Datos` |
 | `Datos` | `{ruta: {campos}}`. Mezcla: crea lo que falta y cambia lo que existe. Una lista se sustituye entera |
@@ -42,4 +42,4 @@ Solo guarda si pasan todos los validadores. **Quitar:** volver al commit anterio
 | `TipoProyectil` | Una entrada de `ConfigGame.Combate.Proyectiles.DB` |
 
 ## Lo que un paquete no puede hacer
-Un comportamiento, ataque de jefe o efecto de mejora nuevo necesita eventos en GDevelop. Un paquete usa los que ya existen. Los jugadores no pueden instalar paquetes: se instalan en el proyecto, antes de exportar.
+Un comportamiento, ataque de jefe o efecto de mejora nuevo necesita eventos en GDevelop. Un paquete usa los que ya existen. Se instala en el proyecto, antes de exportar. Para que lo instale un jugador dentro del juego, conviértelo en mod (`Mods.md`).

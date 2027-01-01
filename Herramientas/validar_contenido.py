@@ -92,6 +92,11 @@ archivos = [r['file'] for r in p['resources']['resources']]
 for x in sorted({a for a in archivos if archivos.count(a) > 1}): pide(False, 'Dos recursos usan el mismo archivo (al descargar uno se pierde el otro):', x)
 con_ia = {o for g, l in grupos.items() if g.startswith('IA_') or g in ('Grp_Abrojos', 'Grp_OjoDelBosque', 'Grp_Caida') for o in l}
 for x in sorted(set(grupos['Grp_Enemigos']) - con_ia - fijos): pide(False, 'Enemigo', x, 'sin comportamiento: metelo en un grupo IA_*')
+# Lo que tienen todos los demas enemigos lo leen los eventos comunes; si falta, se lee "0" (un enemigo sin SufijoMuerte busca la animacion "Dead0" y no termina de morir).
+def rutas_de(vs, antes=''): return {r for v in vs for r in {antes + v['name']} | (rutas_de(v.get('children', []), antes + v['name'] + '.') if v['type'] == 'structure' else set())}
+con_rutas = {x: rutas_de(objetos[x]['variables']) for x in grupos['Grp_Enemigos']}
+for x in con_rutas:
+    for r in sorted(set.intersection(*(c for y, c in con_rutas.items() if y != x and not y.startswith('Enemigo_Plantilla'))) - con_rutas[x]): pide(False, 'Enemigo', x, 'sin la variable', r, 'que tienen todos los demas')
 for x, e in cfg['Combate']['Enemigos']['DB'].items(): pide(not e['TipoProyectil'] or e['TipoProyectil'] in cfg['Combate']['Proyectiles']['DB'], 'Enemigo', x, 'proyectil que no existe:', e['TipoProyectil'])
 raiz = os.path.dirname(os.path.abspath(ruta)); recursos = {r['name'] for r in p['resources']['resources']}
 for r in p['resources']['resources']: pide(os.path.exists(os.path.join(raiz, r['file'])), 'Recurso', r['name'], 'sin archivo:', r['file'])

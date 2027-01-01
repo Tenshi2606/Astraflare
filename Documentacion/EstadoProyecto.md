@@ -919,3 +919,11 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Decisiones:** el paquete de ejemplo no está instalado en el juego. `Protocolo` sigue en 12 (los mensajes no cambian).
 - **Límites:** un comportamiento o ataque nuevo aún necesita eventos. Mods instalados por jugadores: después de publicar.
 - **Falta:** teléfono real (memoria, tiempo de entrada a un nivel), vista previa desde GDevelop y cooperativo con dos teléfonos.
+
+## 2027-01-01 (r88) — Jefes por primitivas, calidad automática y mods de jugadores (prueba en teléfono pendiente)
+- **Hecho:** ningún jefe tiene ataques con eventos propios; calidad automática; mods que el jugador crea e instala. Recetas en Arquitectura "(r88)" y `Mods.md`.
+- **Bug confirmado y corregido:** un enemigo basado en `Enemigo_Plantilla` (r87) no terminaba de morir y bloqueaba la entrada del jefe. Causa: le faltaba `Comportamientos.Animaciones.SufijoMuerte`, que se leía como "0" y `Combate_Enemigos` 1.4.6 pedía la animación "Dead0". Le faltaban otras tres variables comunes. No afectaba al juego normal: ningún nivel lo usaba. El validador ya lo detecta.
+- **Comprobado en el juego exportado:** los 5 jefes, misma secuencia y posiciones antes y después de agrupar primitivas (unos 2.400 fotogramas cada uno); calidad automática a 30 y 60 FPS simulados; 14 archivos de mod malos rechazados; mod hecho con el creador (enemigo a medida, enemigo reforzado, jefe y nivel) jugado hasta la victoria; niveles normales intactos después. Validadores, guardado, partida en curso, guiones, red, textos e imágenes: OK.
+- **Medido (PC, sin dibujar):** la lógica se reparte entre muchos sistemas, sin un culpable único. En el teléfono el límite probable es el dibujo: unas 36 luces aditivas, desenfoque del fondo y filtro CRT. Sin medir en un teléfono.
+- **Límites:** ver `Mods.md`. Compartir mods desde dentro del juego exigiría servidor y moderación.
+- **Falta:** teléfono real (elegir archivo, reinicio desde la app, FPS) y cooperativo con mods en dos teléfonos.

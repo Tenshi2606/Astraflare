@@ -173,7 +173,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
    - `Orbita` (2026-12-28): `Ondas` de `Cantidad` proyectiles que giran alrededor del jefe con radio `Radio` + `RadioAmplitud` (respira cada `RadioPeriodo` s) y tras `OrbitaDuracion` salen por la tangente. Con `RadioB` y `TipoB`, segunda corona. Ejemplo: `BailePrimavera` de `Matriarca_Naturaleza`.
    - Todas terminan con `FinPrimitiva` y `Recuperacion`; `Circulos` y `Abanico` se cortan si se destruye la pieza de su `Slot`. Ejemplo de datos: `TroncoAeronautico`.
    - Opcionales de cualquier jefe, por datos: disparo pasivo (`Stats.Danos.Disparo.Pasivo` 1 + `Slot`; `PausaPasivo` 1 en el ataque que lo calla), reposición lateral (`Stats.Movimiento.LateralPaso` > 0), agotamiento (`Stats.Ataques.Agotamiento`; `FaseMin` 99 = nunca) y pesos contextuales (`DistanciaCercania`/`BonusCercania`, `FaseCombo`/`PesoFase3`).
-5. **Solo lo único:** un ataque sin `Primitiva` va en un grupo `<Jefe> IA Completa` dentro de "1) Maquinas de Estados de IA", y termina volviendo a Descanso como los demás. Hoy solo queda uno: `BarridoBrazos` del `BroteGuardian`. `TroncoAeronautico` no tiene eventos propios de ataque.
+5. **Ataque realmente nuevo:** una primitiva más en `Bosses_Ataques`, con sus números en `Stats.Ataques[id]`, para que sirva a cualquier jefe. Desde r88 ningún jefe tiene eventos de ataque propios.
 - **Clave antigua:** el jefe se llamaba `Nave` hasta 2026-12-22. `Sistema_Guardado` traduce esa clave al cargar (Bosses, Dialogos, Bestiario, BestiarioVisto): no borrar esas acciones ni crear otra clave que contenga "Nave".
 
 ## Habilidades nuevas y receta (2026-12-11, prueba en juego pendiente)
@@ -257,7 +257,7 @@ Todo lo específico de un jefe vive en `Combate_Bosses`; generador, HUD, cinemá
 - Universos (2026-12-18): `Datos.Paginas` es la DB de universos (ver EstadoProyecto "Selector de escenarios: universos"). Añadir uno: entrada en `Datos.Paginas.DB.<Id>` + id en `Paginas.Orden` + animación `<Id>` en `TarjetaUniverso` y `FondoPagina` + textos `Universo_<Id>_Nombre/_Descripcion`; niveles con `Pagina = <Id>`. Sin eventos nuevos.
 - Patrones (2026-12-18): `ConfigGame.Generador.Patrones.DB.<Familia>.<Patron>` + índice `Temporal.Generador.Patron.Familias` (Combate_Generador, inicio). Leer siempre `DB[Temporal.Generador.Patron.Familia][Temporal.Generador.Patron.PatronElegido]`.
 
-- (2026-12-18) `Combate_PatronPreparar`: helper vía Link que carga familia y datos del patrón elegido (`PatronesDB.*`) antes de `Combate_SpawnPatron`; lo usan `Combate_Generador` y `Combate_Bosses`. Ataques del Brote: solo `BarridoBrazos` es propio; `CanonRoca` usa la primitiva `Disparo`.
+- (2026-12-18) `Combate_PatronPreparar`: helper vía Link que carga familia y datos del patrón elegido (`PatronesDB.*`) antes de `Combate_SpawnPatron`; lo usan `Combate_Generador` y `Combate_Bosses`. Ataques del Brote: `BarridoBrazos` usa la primitiva `Brazos` (r88) y `CanonRoca`, `Disparo`.
 - (2026-12-18) Ambiente: emisores por datos en `Efectos_Parallax` 1.7 (`Ambiente.Emisores` → `Grp_AmbienteParticulas`, objetos `Amb_*` con variable `Amb`). Objeto nuevo de ambiente = añadir al grupo y declarar la estructura `Amb`. `Rafagas` acepta `Aviso`, `Cantidad`, `Cono`, `DesvioPorRafaga`.
 - (2026-12-18) `Combate_Generador` 4.2.6.2: grupos 2.2.1-2.2.4 (reintento por `Patrones.Reintento`). Mapa de niveles: zoom por pellizco (`Zoom`, `Escenario.Mapa.Zoom.Min/ZoomMax`). Emisores ambientales: `Patrones`/`PatronEscala` para manadas.
 - (2026-12-19) Fusiones: `Mejoras.Fusiones[Id].NivelBase/NivelCatalizador` = umbral exacto (usar el `MaxNivel`). Hojas de Hades: `Config.DistBusquedaJefe`. Onda de Fuego Voraz: `Niveles[].OndaPuntaRel`.
@@ -484,7 +484,7 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 | Qué | Eventos externos | Objetos (`Game`) | Imágenes (`assets/sprites/`) |
 |---|---|---|---|
 | Enemigo | `Combate/Enemigos/Constelacion1/<nivel>/Enemigo_<Nombre>` | `03_Enemigos/Constelacion1/<nivel>` | `Enemigos/Constelacion1/<nivel>/<Objeto>` |
-| Jefe | `Combate/Bosses`: `Combate_Bosses` (núcleo, decisión, estados), `Bosses_Ataques` (primitivas), `Bosses_Piezas`; `Boss_<Nombre>` solo si tiene un ataque único (hoy, el Brote) | `03_Enemigos/Constelacion1/<nivel>/Bosses` | `Jefes/Constelacion1/<nivel>/<Objeto>`; compartido en `Jefes/Comunes` |
+| Jefe | `Combate/Bosses`: `Combate_Bosses` (núcleo, decisión, estados), `Bosses_Ataques` (primitivas), `Bosses_Piezas`; ningún jefe necesita hoja propia desde r88 | `03_Enemigos/Constelacion1/<nivel>/Bosses` | `Jefes/Constelacion1/<nivel>/<Objeto>`; compartido en `Jefes/Comunes` |
 | Ambiente | `Efectos_Parallax` | `04_.../Parallax/Constelacion1/<nivel>` | `Ambiente/Constelacion1/<nivel>` |
 | Portales y formaciones | `Combate/Spawn` | `05_.../VFX Bosses/Comunes` | `Jefes/Comunes/PortalInvocacion` |
 | Mejora / habilidad | `Jugador/Mejoras`, `Jugador/Habilidades` | `02_Armas_y_Proyectiles` | `<Objeto>` |
@@ -583,7 +583,7 @@ Los apuntes anteriores a esta fecha pueden citar la ruta vieja.
 
 ## Cooperativo P2P (2026-12-29, r73, prueba en juego pendiente)
 Dos jugadores con la extensión P2P de GDevelop. Cada teléfono juega su propia nave (movimiento, disparos, mejoras, golpes que recibe); el **anfitrión** manda en enemigos, vida, jefes, oleadas, botín, XP, rescates y final. Las cartas las sortea y elige cada uno en su teléfono.
-- **Externos:** `Red_Conexion` (primero en las dos escenas; contiene el módulo `gdjs.astraRed` y la acción real de P2P), `Red_Juego` (antes de `Interfaz_DerrotaVictoria`), `Menu_Cooperativo` (junto a `Sistema_DebugMenu`).
+- **Externos:** `Red_Conexion` (primero en las dos escenas, tras `Sistema_Mods`; contiene el módulo `gdjs.astraRed` y la acción real de P2P), `Red_Juego` (antes de `Interfaz_DerrotaVictoria`), `Menu_Cooperativo` (junto a `Sistema_DebugMenu`).
 - **Estado para los eventos:** `Temporal.Red` (`Rol` Solo/Anfitrion/Invitado, `Esperar`, `Caido`, `Orden`, `MultDano`, `Objetivo`, `Companero`). Con `Rol` = Solo todas las guardas dejan pasar y `MultDano` vale 1.
 - **Más estado (r72):** `Caido` 0 en pie / 1 esperando rescate / 2 espectador, `Plazo`, `Cuenta` (segundos para reconectar), `Boton`, `Pagina`, `SinGuardar`.
 - **Ajustes:** `Datos.Red` (daño `MultDano` 0.5, `Hz`, `Tiempos`, `Limites.DanoPorSegundo`, `Revivir`, aspecto del compañero). Si cambia el formato de los mensajes, subir `Protocolo`.
@@ -776,3 +776,19 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 ## Comportamientos de enemigo por grupo (r87)
 - Cada hoja `Enemigo_*` mueve a todos los objetos de su grupo `IA_*` cuyo `TipoIA` sea el suyo; los números salen de `Enemigos.DB[objeto]`. Abrojos, Ojos y Meteoro usan `Grp_Abrojos`, `Grp_OjoDelBosque` y `Grp_Caida`. `EnemigoDorado` sigue aparte.
 - `Enemigo_Plantilla` (`IA_Compuesto`) es un enemigo completo hecho con datos: movimiento, parada, aviso y disparo. Campos en `Paquetes.md`.
+
+## Jefes: todo por primitivas (r88, 2027-01-01, prueba en teléfono pendiente)
+- **Primitiva `Brazos`** (`Bosses_Ataques`, tras `Barrido`): mueve los brazos, golpea y dispara la pieza pesada. Datos: `PiezaPesada`, `TipoPesado`, `RetardoPesado`. La hoja `Boss_BroteGuardian` ya no existe.
+- `Stats.Movimiento.BrazosReposo` 1 = los brazos vuelven a su sitio entre ataques. Sustituye a la comparación con el nombre del Brote.
+- Cada primitiva comprueba `Primitiva` una sola vez, en su evento padre. Una primitiva nueva debe seguir esa forma.
+
+## Calidad automática (r88)
+- `Sistema_Rendimiento` 3: con menos de 45 FPS durante dos ventanas de 3 s baja un escalón de `Datos.Graficos.Calidades`. Si no gana un 10 %, lo devuelve y se apaga. `Perfil.Opciones.CalidadAuto`; tocar una opción gráfica a mano también la apaga.
+
+## Mods de jugadores (r88)
+- **Módulo:** `Sistema_Mods`, `gdjs.projectFireMods` {paso, abrir, entrar, huella, instalar}. Va el primero en las dos escenas. Formato, límites y creador en `Mods.md`.
+- **Al arrancar:** cambia los datos del proyecto (`Datos`, `Textos`, `ConfigGame`) sobre una copia y solo los sustituye si el mod es válido. Cambiar mods reinicia el juego, así que no hay nada que deshacer.
+- **Al entrar en un nivel** (`Sistema_Transiciones` 5.1b, pantalla cubierta): `entrar` devuelve los objetos a su estado original y viste los del mod. Un mod no puede crear objetos: los eventos exportados tienen la lista fija. Por eso cada enemigo usa su objeto `Base`, o una de las tres ranuras `Enemigo_Plantilla`, `2` y `3`.
+- **Todo enemigo de `Grp_Enemigos`** debe tener las variables que tienen los demás; lo comprueba `validar_contenido.py`.
+- **Usa partes internas del motor** (`ResourceLoader.privateResourceManager._resources`, `ImageManager._loadedTextures`): repetir `probar_mods.js` al actualizar GDevelop.
+- **Al añadir enemigos, jefes, niveles o proyectiles:** ejecutar `Herramientas/generar_creador_mods.py`.

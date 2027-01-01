@@ -77,6 +77,7 @@ def objeto(game, imagenes, nombre, e):
     o = json.loads(re.sub(r'("persistentUuid": )"[^"]*"', lambda m: f'{m[1]}"{uuid.uuid4()}"', json.dumps(base)))
     o.update(name=nombre, resourcesPreloading='manually', preScale=e.get('Preescala', base.get('preScale', 1)))
     for a, d in e.get('Animaciones', {}).items(): animar(o, a, d, imagenes)
+    for r, x in e.get('Variables', {}).items(): fundir(buscar(o['variables'], r), x, nombre + '.' + r)  # datos propios del objeto: ataques de un jefe
     game['objects'].append(o)
     grupos = {g['name']: g for g in game['objectsGroups']}
     for g in e.get('Grupos', []): pide(g in grupos, nombre + ': no existe el grupo', g)
