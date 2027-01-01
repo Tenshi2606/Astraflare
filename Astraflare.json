@@ -122727,6 +122727,14 @@
               "name": "Cangrejo_Cuarzo"
             }
           ]
+        },
+        {
+          "name": "IA_Compuesto",
+          "objects": [
+            {
+              "name": "Enemigo_Plantilla"
+            }
+          ]
         }
       ],
       "variables": [
@@ -155447,73 +155455,122 @@
                             },
                             {
                               "name": "EstadoInicial",
-                              "persistentUuid": "7fb8547d-febe-4f02-a0aa-013fc7e1cd49",
                               "type": "string",
-                              "value": "Entrando"
+                              "value": "Bajando"
                             },
                             {
-                              "folded": true,
                               "name": "Stats",
-                              "persistentUuid": "e902e46d-ed40-4891-9a85-5e1308223ac4",
                               "type": "structure",
                               "children": [
                                 {
-                                  "folded": true,
                                   "name": "Combate",
-                                  "persistentUuid": "39ed94c3-29f7-4e02-8b93-75eefa537593",
                                   "type": "structure",
                                   "children": [
                                     {
                                       "name": "Dano",
-                                      "persistentUuid": "a17af51f-adc9-4dd8-8efb-874d91d6a53f",
                                       "type": "number",
                                       "value": 100
                                     }
                                   ]
                                 },
                                 {
-                                  "folded": true,
                                   "name": "Disparo",
-                                  "persistentUuid": "12a75bfa-d970-48de-93e3-74e1084a34e1",
                                   "type": "structure",
                                   "children": [
                                     {
+                                      "name": "AnguloCono",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Angulo",
+                                      "type": "number",
+                                      "value": 90
+                                    },
+                                    {
+                                      "name": "Apuntar",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
                                       "name": "Cadencia",
-                                      "persistentUuid": "7ad465d2-a776-4606-85ee-51128e71e230",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Giro",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ProyectilesPorRafaga",
+                                      "type": "number",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "TiempoAviso",
+                                      "type": "number",
+                                      "value": 0.4
+                                    }
+                                  ]
+                                },
+                                {
+                                  "name": "Movimiento",
+                                  "type": "structure",
+                                  "children": [
+                                    {
+                                      "name": "Amplitud",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMax",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "ParadaYMin",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "Periodo",
                                       "type": "number",
                                       "value": 2
                                     },
                                     {
-                                      "name": "ProyectilesPorRafaga",
-                                      "persistentUuid": "ce41312b-699a-4028-b2ed-67b93cd93757",
+                                      "name": "Seguir",
                                       "type": "number",
-                                      "value": 1
-                                    }
-                                  ]
-                                },
-                                {
-                                  "folded": true,
-                                  "name": "Movimiento",
-                                  "persistentUuid": "ef5e2148-9a03-431a-8f8f-4452201f5930",
-                                  "type": "structure",
-                                  "children": [
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "TiempoParado",
+                                      "type": "number",
+                                      "value": 0
+                                    },
                                     {
                                       "name": "VelocidadBase",
-                                      "persistentUuid": "6d1f420f-de77-490f-a517-495262faa472",
                                       "type": "number",
                                       "value": 100
+                                    },
+                                    {
+                                      "name": "VelocidadLateral",
+                                      "type": "number",
+                                      "value": 0
+                                    },
+                                    {
+                                      "name": "VelocidadX",
+                                      "type": "number",
+                                      "value": 0
                                     }
                                   ]
                                 },
                                 {
-                                  "folded": true,
                                   "name": "Salud",
-                                  "persistentUuid": "11f5b671-d6f8-44c2-b6b9-de526c8e5ead",
                                   "type": "structure",
                                   "children": [
                                     {
                                       "name": "VidaBase",
-                                      "persistentUuid": "5edc1170-9a05-4a01-976d-618c966957c2",
                                       "type": "number",
                                       "value": 100
                                     }
@@ -155523,15 +155580,13 @@
                             },
                             {
                               "name": "TipoIA",
-                              "persistentUuid": "842ac67c-196e-46df-b8af-778539a6b34f",
                               "type": "string",
-                              "value": "Plantilla"
+                              "value": "Compuesto"
                             },
                             {
                               "name": "TipoProyectil",
-                              "persistentUuid": "d594ee72-53ff-4910-a6d4-543013295ce7",
                               "type": "string",
-                              "value": ""
+                              "value": "Espina"
                             }
                           ]
                         },
@@ -234353,6 +234408,26 @@
                       "persistentUuid": "6ba24c63-298a-4733-8fbb-b31b34e0fd31",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "TiempoAviso",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Apuntar",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Angulo",
+                      "type": "number",
+                      "value": 90
+                    },
+                    {
+                      "name": "Giro",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -234495,6 +234570,16 @@
                       "persistentUuid": "3a25ef28-228f-44e9-b42b-8f47edacbc75",
                       "type": "number",
                       "value": 0
+                    },
+                    {
+                      "name": "Reloj",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Salvas",
+                      "type": "number",
+                      "value": 0
                     }
                   ]
                 },
@@ -234519,6 +234604,51 @@
                     {
                       "name": "VelocidadY",
                       "persistentUuid": "78c5179e-ad33-429e-9d00-98e94010d351",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Amplitud",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Periodo",
+                      "type": "number",
+                      "value": 2
+                    },
+                    {
+                      "name": "VelocidadLateral",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Seguir",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VelocidadMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMin",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "ParadaYMax",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "TiempoParado",
                       "type": "number",
                       "value": 0
                     }
@@ -282751,7 +282881,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "comment": "Un evento externo por comportamiento, en este orden. Cada uno mueve a todos los objetos de su grupo IA_*. Enemigo nuevo: copia un objeto parecido, metelo en sus mismos grupos y dale entrada en Enemigos.DB (sin eventos); Enemigo_Plantilla es el comportamiento que solo usa datos. Con Herramientas/instalar_contenido.py se hace solo."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -439116,37 +439247,33 @@
       "name": "Enemigo_Plantilla",
       "events": [
         {
-          "colorB": 110,
-          "colorG": 190,
-          "colorR": 120,
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
           "creationTime": 0,
-          "disabled": true,
-          "folded": true,
-          "name": "Enemigo_Plantilla IA (plantilla, deshabilitado)",
+          "name": "Enemigo por datos (IA_Compuesto)",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "folded": true,
               "type": "BuiltinCommonInstructions::ForEach",
-              "object": "Enemigo_Plantilla",
+              "object": "IA_Compuesto",
               "conditions": [
                 {
                   "type": {
                     "value": "StringObjectVariable"
                   },
                   "parameters": [
-                    "Enemigo_Plantilla",
+                    "IA_Compuesto",
                     "Comportamientos.TipoIA",
                     "=",
-                    "\"Plantilla\""
+                    "\"Compuesto\""
                   ]
                 }
               ],
               "actions": [],
               "events": [
                 {
-                  "aiGeneratedEventId": "01M9C2W9ZGJM1YAAY486954SY8",
                   "type": "BuiltinCommonInstructions::Comment",
                   "color": {
                     "b": 109,
@@ -439156,32 +439283,126 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Plantilla: Entrando > Activo; los sistemas comunes corren sobre Grp_Enemigos al convertirlo en enemigo real."
+                  "comment": "Enemigo sin eventos propios: combina movimiento y ataque con los numeros de Enemigos.DB.<Objeto>.Stats. Sirve para cualquier objeto de IA_Compuesto. Campos en Arquitectura \"Enemigo por datos (r87)\"."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Movimiento: Amplitud y Periodo = onda; Seguir 1 = busca la columna del jugador a VelocidadLateral; TiempoParado > 0 = se para entre ParadaYMin y ParadaYMax, patrulla a VelocidadLateral y despues se va."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
                     {
                       "type": {
-                        "value": "StringObjectVariable"
+                        "value": "NumberObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
-                        "Comportamientos.Estado",
+                        "IA_Compuesto",
+                        "Comportamientos.ObjetivoY",
                         "=",
-                        "\"Entrando\""
+                        "0"
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "SetY"
+                        "value": "SetNumberObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
+                        "IA_Compuesto",
+                        "Comportamientos.ObjetivoY",
+                        "=",
+                        "max(1, RandomInRange(IA_Compuesto.Stats.Movimiento.ParadaYMin, IA_Compuesto.Stats.Movimiento.ParadaYMax))"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Stats.IA.Lado",
+                        "=",
+                        "2 * RandomInRange(0, 1) - 1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Comportamientos.Animaciones.Anim",
+                        "=",
+                        "\"Idle\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetStringObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Comportamientos.Animaciones.AnimSiguiente",
+                        "=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.Movimiento.VelocidadBase",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.Movimiento.VelocidadBase",
+                            "=",
+                            "RandomFloatInRange(IA_Compuesto.Stats.Movimiento.VelocidadMin, IA_Compuesto.Stats.Movimiento.VelocidadMax)"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Stats.IA.Reloj",
                         "+",
-                        "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
+                        "Temporal.Combate.Tiempo.Delta"
                       ]
                     }
                   ]
@@ -439194,20 +439415,91 @@
                         "value": "StringObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
+                        "IA_Compuesto",
+                        "Comportamientos.Estado",
+                        "!=",
+                        "\"Parado\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "+",
+                        "(IA_Compuesto.Stats.Movimiento.VelocidadX + IA_Compuesto.Stats.IA.Lado * IA_Compuesto.Stats.Movimiento.Amplitud * 6.2832 / max(0.1, IA_Compuesto.Stats.Movimiento.Periodo) * cos(6.2832 * IA_Compuesto.Stats.IA.Reloj / max(0.1, IA_Compuesto.Stats.Movimiento.Periodo))) * Temporal.Combate.Tiempo.Delta",
+                        "+",
+                        "IA_Compuesto.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.Movimiento.Seguir",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetX"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "+",
+                            "clamp(Jugador_Hitbox.PointX(\"Center\") - IA_Compuesto.X(), -IA_Compuesto.Stats.Movimiento.VelocidadLateral * Temporal.Combate.Tiempo.Delta, IA_Compuesto.Stats.Movimiento.VelocidadLateral * Temporal.Combate.Tiempo.Delta)"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
                         "Comportamientos.Estado",
                         "=",
-                        "\"Entrando\""
+                        "\"Bajando\""
                       ]
                     },
                     {
                       "type": {
-                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                        "value": "NumberObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla.Y()",
+                        "IA_Compuesto",
+                        "Stats.Movimiento.TiempoParado",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
                         ">=",
-                        "Enemigo_Plantilla.Comportamientos.ObjetivoY"
+                        "IA_Compuesto.Comportamientos.ObjetivoY"
                       ]
                     }
                   ],
@@ -439217,10 +439509,10 @@
                         "value": "SetStringObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
+                        "IA_Compuesto",
                         "Comportamientos.Estado",
                         "=",
-                        "\"Activo\""
+                        "\"Parado\""
                       ]
                     },
                     {
@@ -439228,8 +439520,8 @@
                         "value": "SetNumberObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
-                        "Stats.IA.Timer",
+                        "IA_Compuesto",
+                        "Stats.IA.Reloj",
                         "=",
                         "0"
                       ]
@@ -439244,22 +439536,479 @@
                         "value": "StringObjectVariable"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
+                        "IA_Compuesto",
                         "Comportamientos.Estado",
                         "=",
-                        "\"Activo\""
+                        "\"Parado\""
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "SetY"
+                        "value": "SetX"
                       },
                       "parameters": [
-                        "Enemigo_Plantilla",
+                        "IA_Compuesto",
                         "+",
-                        "Enemigo_Plantilla.Stats.Movimiento.VelocidadBase * Temporal.Combate.Tiempo.Delta"
+                        "IA_Compuesto.Stats.IA.Lado * IA_Compuesto.Stats.Movimiento.VelocidadLateral * Temporal.Combate.Tiempo.Delta"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "(IA_Compuesto.X() - ConfigGame.AudioCamara.Camara.Encuadre.CentroX) * IA_Compuesto.Stats.IA.Lado",
+                            ">",
+                            "ConfigGame.Combate.Zona.Carril.XMax - ConfigGame.AudioCamara.Camara.Encuadre.CentroX"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Lado",
+                            "=",
+                            "0 - IA_Compuesto.Stats.IA.Lado"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Reloj",
+                            ">=",
+                            "IA_Compuesto.Stats.Movimiento.TiempoParado"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.Estado",
+                            "=",
+                            "\"Retirando\""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Ataque (Cadencia > 0): avisa TiempoAviso segundos y suelta ProyectilesPorRafaga en AnguloCono grados. Apuntar 1 = hacia el jugador; 0 = hacia Angulo (90 = abajo), que avanza Giro grados en cada salva."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Stats.Disparo.Cadencia",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Stats.Disparo.TipoProyectil",
+                        "!=",
+                        "\"\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        "Comportamientos.Estado",
+                        "!=",
+                        "\"Retirando\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PosY"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.ContadorAccion",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Timer",
+                            ">=",
+                            "IA_Compuesto.Stats.Disparo.Cadencia"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.ContadorAccion",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Timer",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.Animaciones.Anim",
+                            "=",
+                            "\"Aviso\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.Animaciones.AnimSiguiente",
+                            "=",
+                            "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "Flash::FlashEffect::Flash"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "FlashEffect",
+                            "IA_Compuesto.Stats.Disparo.TiempoAviso",
+                            "\"DañoFeel\"",
+                            ""
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.ContadorAccion",
+                            "=",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Timer",
+                            ">=",
+                            "IA_Compuesto.Stats.Disparo.TiempoAviso"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.ColaN",
+                            "<",
+                            "ConfigGame.Combate.Proyectiles.Limites.Cola"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Tipo",
+                            "=",
+                            "IA_Compuesto.Stats.Disparo.TipoProyectil"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].X",
+                            "=",
+                            "IA_Compuesto.CenterX()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Y",
+                            "=",
+                            "IA_Compuesto.CenterY()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Angulo",
+                            "=",
+                            "IA_Compuesto.Stats.Disparo.Apuntar * AngleBetweenPositions(IA_Compuesto.CenterX(), IA_Compuesto.CenterY(), Jugador_Hitbox.PointX(\"Center\"), Jugador_Hitbox.PointY(\"Center\")) + (1 - IA_Compuesto.Stats.Disparo.Apuntar) * IA_Compuesto.Stats.Disparo.Angulo + IA_Compuesto.Stats.IA.Salvas * IA_Compuesto.Stats.Disparo.Giro"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Cantidad",
+                            "=",
+                            "IA_Compuesto.Stats.Disparo.ProyectilesPorRafaga"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Cono",
+                            "=",
+                            "IA_Compuesto.Stats.Disparo.AnguloCono"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Velocidad",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Dano",
+                            "=",
+                            "IA_Compuesto.Stats.Combate.Dano"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.Cola[Temporal.Combate.Proyectiles.ColaN].Fuente",
+                            "=",
+                            "IA_Compuesto.ObjectName()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Proyectiles.ColaN",
+                            "+",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Salvas",
+                            "+",
+                            "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.ContadorAccion",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Stats.IA.Timer",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.Animaciones.Anim",
+                            "=",
+                            "\"Idle\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetStringObjectVariable"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "Comportamientos.Animaciones.AnimSiguiente",
+                            "=",
+                            "\"\""
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Por abajo lo borra Combate_Enemigos; aqui, por los lados."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Or"
+                      },
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "PosX"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            "<",
+                            "-200"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "PosX"
+                          },
+                          "parameters": [
+                            "IA_Compuesto",
+                            ">",
+                            "ConfigGame.AudioCamara.Camara.Encuadre.Ancho + 200"
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "IA_Compuesto",
+                        ""
                       ]
                     }
                   ]

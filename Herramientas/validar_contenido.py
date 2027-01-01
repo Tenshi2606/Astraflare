@@ -83,6 +83,16 @@ for x, e in dia['Personajes'].items(): pide(e['Anim'] in animaciones and e['Voz'
 for x in grupos['Grp_Enemigos']:  # igual que el aviso del juego; un Segmento es parte de otro enemigo
     ia = next(val(v) for v in objetos[x]['variables'] if v['name'] == 'Comportamientos').get('TipoIA')
     pide(ia == 'Segmento' or x in cfg['Combate']['Enemigos']['DB'], 'Enemigo', x, 'sin entrada en ConfigGame.Combate.Enemigos.DB')
+# Imagenes por nivel: lo que crea un nivel por su nombre se carga a mano (Sistema_Transiciones 0); lo que crea un evento con nombre fijo, siempre.
+fijos = set(re.findall(r'"value": "Create"\}, "parameters": \["", "(\w+)"', json.dumps([x['events'] for x in p['layouts'] + p['externalEvents']])))
+for x in sorted({o for g in ('Grp_Enemigos', 'Grp_Bosses', 'Grp_FondoAmbiente') for o in grupos[g]}):
+    manual = objetos[x].get('resourcesPreloading') == 'manually'
+    pide(manual != (x in fijos), 'Objeto', x, 'lo crea un evento por su nombre: debe cargar sus imagenes con la escena' if manual else 'debe cargar sus imagenes con una accion ("Preload with an action"): si no, ocupan memoria en todos los niveles')
+archivos = [r['file'] for r in p['resources']['resources']]
+for x in sorted({a for a in archivos if archivos.count(a) > 1}): pide(False, 'Dos recursos usan el mismo archivo (al descargar uno se pierde el otro):', x)
+con_ia = {o for g, l in grupos.items() if g.startswith('IA_') or g in ('Grp_Abrojos', 'Grp_OjoDelBosque', 'Grp_Caida') for o in l}
+for x in sorted(set(grupos['Grp_Enemigos']) - con_ia - fijos): pide(False, 'Enemigo', x, 'sin comportamiento: metelo en un grupo IA_*')
+for x, e in cfg['Combate']['Enemigos']['DB'].items(): pide(not e['TipoProyectil'] or e['TipoProyectil'] in cfg['Combate']['Proyectiles']['DB'], 'Enemigo', x, 'proyectil que no existe:', e['TipoProyectil'])
 raiz = os.path.dirname(os.path.abspath(ruta)); recursos = {r['name'] for r in p['resources']['resources']}
 for r in p['resources']['resources']: pide(os.path.exists(os.path.join(raiz, r['file'])), 'Recurso', r['name'], 'sin archivo:', r['file'])
 for o in objetos.values():
