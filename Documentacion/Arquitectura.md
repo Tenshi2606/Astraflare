@@ -808,6 +808,7 @@ Un enemigo nuevo sin eventos propios: objeto en los grupos `Grp_Enemigos` e `IA_
 - **Disparo:** `Tipo`, `Cant`, `Cono`, `DAng`, `DApu` (1 jugador, 2 rumbo fijado), `Salvas`, `Cada`, `Antes`, `GiroS` (giro por salva), `OX`/`OY`/`OR` (origen), `Alterna`, `DEn` 1 = nace en el destino, `VelB`.
 - **Hijos:** `Crear` (otro `IA_Guion`), `CrearN`, `CrearX`, `Mezcla` 1 = el original cambia de sitio con una copia. Los hijos no cuentan como bajas y desaparecen con el padre; sin hijos el padre pasa a `Est` `Solo`.
 - **Élite:** `Elite: {…}` dentro de un paso cambia solo esos campos.
+- Un hijo lleva `DropsPerfil` vacío (sin botín). `Giro` de un proyectil es persecución al jugador (0 = recto), no rotación del dibujo.
 - Comprobar: `python3 Herramientas/validar_guiones_enemigo.py` (incluido en `validar_contenido.py`).
 
 ## Peligros del nivel (r89, 2027-01-01)

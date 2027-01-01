@@ -155,3 +155,12 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Arconte Primordial: vuelo constante, lanza + anillo, viento + fuego, picados (`Vuelo`), anillos (`Orbita`), descarga (`Abanico`) y juicio (erupciones + muros + anillo, desde fase 2).
 - Arte provisional: `Herramientas/arte_mundos.py` y `generar_mundo_elemental.py`.
 - Diferencia con la ficha: la media luna del Ave acelera en vez de girar, y la Salamandra no escupe al girar.
+### Etapa F: Mundo Psíquico (r89, 2027-01-01)
+- Nivel de prueba `TestPsiquico` (oculto), con el mismo reparto que el Elemental. Peligros: anclas mentales que caen y sueltan una onda, y portales.
+- Seis enemigos por guion. `Polilla_Ilusion` y `Nodo_Sinaptico` son hijos (`Crear`): no salen en oleadas ni en el Códice, no dan botín y desaparecen con su creador. Vida 130-300 y daño 80-100.
+- Los controles del jugador no se tocan en ningún ataque. Las agujas de la Marioneta «cambian de dirección» rompiéndose en otra ya apuntada, así se ve venir el giro.
+- Oráculo de las Mil Mentes: la máscara puesta es la postura del ataque. En `MascaraEngano` salen cuatro máscaras y solo ataca la de ojos verdes.
+- Arquitecto del Vacío: portales laterales, tablero de casillas alternas (siempre queda media pantalla libre), rayos, marco y colapso.
+- Carga de imágenes: `Sistema_Transiciones` sigue también los objetos que un guion crea (`Crear`).
+- Diferencias con la ficha: las anclas caen en vez de estar fijas; los ecos y la distorsión del fondo son solo dibujo.
+- Corrección a las etapas C, D y E: `Giro` en `Proyectiles.DB` es persecución, no rotación del dibujo. Siete proyectiles nuevos perseguían de más (`CuarzoBloque`, `PrismaFlotante`, `PrismaOrbital`, `CopoHielo`, `FragmentoBasalto`, `RocaBasalto`, `RocaBasaltoElite`). Ya van rectos.
