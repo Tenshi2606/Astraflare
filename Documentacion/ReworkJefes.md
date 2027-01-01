@@ -35,3 +35,63 @@ Lectura del archivo, no opinión: cada ataque se clasifica por la primitiva que 
 
 ### Infraestructura que se reutiliza (4)
 Cola de proyectiles y `Ruptura`, `PiezaBoss` con barra y enlace, enemigos por guion (`IA_Guion`), réplica de jefe, piezas y enemigos en red, fases, coraza, agotamiento, transiciones, luces y muerte por etapas.
+
+## 2. Primitivas nuevas
+Cómo se escriben: `Arquitectura.md`, «Coreografías de jefe (r90)» y «Balas con tramos (r90)».
+| Primitiva | Qué aporta | Quién la usa hoy |
+|---|---|---|
+| `Coreografia` | Secuencia de pasos donde el cuerpo, las pinzas, los disparos y los cristales van juntos | los dos jefes |
+| Movimiento por perfil | `Patas` (a zancadas), `Golpe`, `Freno`, `Impulso`, `Lineal`; ruta curva telegrafiada, persecución limitada, órbita | los dos |
+| `Marcha` | Cómo se mueve entre ataques, por fase (`Patas` o `Elipse`) | los dos |
+| Pinza con pose | La pieza viaja a la zona marcada, orbita el cuerpo o sale del borde, con brazo de eslabones | Cangrejo |
+| Apertura elegida | `Abre`, `Libre`, `Salta`: la salida se decide antes y se dibuja en el aviso | los dos |
+| Nodos | Cristales con vida propia que el jefe crea, recoloca, conecta y consume | los dos |
+| `Tramos` | La bala cambia de velocidad, gira, se arma tarde o rebota | cinco balas |
+
+**Reutilizado:** cola de proyectiles y `Ruptura`, `IA_Guion` (los cristales son enemigos por guion), `PiezaBoss`, fases, coraza, agotamiento, transiciones, réplica en red, luces, muerte por etapas.
+
+## 3. Cangrejo de Cuarzo Colosal
+Camina a zancadas, se inclina y frena. Pelea con el cuerpo y cambia de distancia con cada ataque.
+| Ataque | Fase | Cómo se lee y se esquiva |
+|---|---|---|
+| Sentencia de Cuarzo | 1 | La pinza sube, marca la zona y el pasillo seguro; golpea ahí |
+| Guillotina Prismática | 1 | Pinzas en los dos bordes, franja marcada; una fila queda libre |
+| Barrido de las Profundidades | 1 | La pinza recorre un arco y los cristales salen por la tangente |
+| Embestida de Pinza | 1 | Ruta curva dibujada; recula dejando cristales que estallan (desde la 2) |
+| Ruptura de la Coraza | 1 | Se cierra (recibe el 20 %), suelta capas con hueco que gira y queda aturdido (recibe casi el doble) |
+| Mina Geódica | 2 | Cristales que se cargan, apuntan y al final estallan; se pueden romper antes |
+| Prisión de Pinzas | 2 | Dos medios cercos que se cierran con una salida marcada |
+| Giro de Caparazón | 2 | El giro del cuerpo mueve el origen y el ángulo de los disparos |
+| Furia Geódica | 3 | Encadena embestida, barrido y golpe; el núcleo queda expuesto al final |
+
+**Fases:** 1, golpes sueltos. 2, aparecen minas, repliegues y golpes dobles. 3, cadenas de tres acciones con ventanas de núcleo expuesto. Con las pinzas rotas el cuerpo sigue atacando; probado.
+
+## 4. Coloso Geódico
+Flota en elipse y busca un sitio fijo según el ataque. Su amenaza son los cristales, que siguen vivos y orbitando entre un ataque y otro.
+| Ataque | Fase | Cómo se lee y se esquiva |
+|---|---|---|
+| Catedral de Luz | 1 | Coloca cristales, dibuja el hilo de la ruta y después dispara el rayo que se parte en ellos |
+| Satélites Geódicos | 1 | Los cristales orbitan a distinta velocidad y salen por la tangente disparando |
+| Meridiano Prismático | 1 | Aviso con sentido de giro; el rayo barre su arco acelerando |
+| Fractura en Cascada | 1 | Geodas que se parten en destinos marcados |
+| Jardín de Agujas | 2 | Filas que crecen, brillan y salen por turnos |
+| Colapso del Núcleo | 2 | Absorbe los cristales; una onda por cada uno que sobreviva, con hueco que cambia. Romperlos antes la debilita |
+| Núcleo Desatado | 3 | El núcleo salta entre cristales y dispara anillos mientras los rayos unen el triángulo |
+
+**Fases:** 1, ataques sueltos. 2, los cristales quedan en pie y cambian el siguiente ataque. 3, el núcleo se separa, el cuerpo se abre y todo se recoloca sin parar.
+
+## 5. Evaluación (fase 5 del encargo)
+Medido con un piloto automático sencillo que esquiva (40 s por fase, sin contar la invulnerabilidad tras un golpe). Sirve para comparar jefes, no para decir lo difíciles que son para una persona.
+| Jefe | Golpes por minuto, fases 1 / 2 / 3 | Balas a la vez, máximo | Tiempo medio por fotograma (PC, sin dibujar) |
+|---|---|---|---|
+| Tronco Aeronáutico (referencia) | 33 / 30 / 27 | 33 | 3,3 / 2,5 / 2,4 ms |
+| Cangrejo de Cuarzo | 14 / 23 / 29 | 90 | 4,0 / 3,5 / 2,8 ms |
+| Coloso Geódico | 14 / 20 / 18 | 101 | 4,5 / 4,6 / 4,6 ms |
+| Brote Guardián (referencia) | sin medir | 50 | 4,2 / 3,4 / 3,2 ms |
+
+- **Movimiento y ataque unidos:** todos menos Jardín de Agujas y Fractura, donde el jefe se coloca y se queda quieto a propósito.
+- **Más flojos en originalidad:** Ruptura de la Coraza (anillos con hueco; lo nuevo es el castigo posterior) y Fractura en Cascada (bala que se parte; lo nuevo son los destinos marcados).
+- **A vigilar en teléfono:** Coloso, por la suma de cristales, hilos y rayos; y las 90 a 101 balas de Ruptura y Núcleo Desatado en la fase 3.
+
+## 6. Arte provisional
+Lo genera `Herramientas/generar_rework_jefes.py`. Se sustituye con el mismo nombre de archivo. Falta arte definitivo de: pinza abierta de cada lado, eslabón del brazo, cambio de fase del Cangrejo, los tres cristales (reposo, carga, rotura), marcas de zona, pasillo, ruta y franja, hilo y meridiano, geodas y agujas.

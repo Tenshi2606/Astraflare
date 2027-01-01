@@ -813,3 +813,26 @@ Un enemigo nuevo sin eventos propios: objeto en los grupos `Grp_Enemigos` e `IA_
 
 ## Peligros del nivel (r89, 2027-01-01)
 Lista opcional `Datos.Escenarios.DB.<nivel>.Peligros`, hoja `Nivel_Peligros` (solo anfitrión). Se lanzan por orden; cada uno espera `Cada` segundos y no salen con un jefe en escena. Campos: `Tipo` (proyectil inofensivo que se rompe en el real), `Donde` (`Azar`, `Jugador`, `Fijo`), `X`, `Y`, `Angulo`, `Cantidad`, `Cono`, `Fila`, `Separacion`, `Dano`, `DesdeTramo`. Derrota por ellos: «El entorno».
+
+## Coreografías de jefe (r90, 2027-01-01, prueba en teléfono pendiente)
+Para un ataque en el que el cuerpo, las piezas, las balas y los cristales actúan juntos. Diseño y evaluación: `ReworkJefes.md`.
+- **Dónde:** `gdjs.projectFireCoreo` (`Sistema_ReferenciasJs`), llamado desde `Bosses_Ataques`, grupo «Coreografia». Datos en `ConfigGame.Combate.Bosses.Coreografias`: `DB.<nombre>` = lista de pasos; `Pools.<nombre>.F1/F2/F3` = cuáles usa cada fase. Está en JsCode porque interpola poses de varias piezas por fotograma y recorre listas de datos anidadas.
+- **Ataque nuevo sin eventos:** entrada en `DB` y `Pools`, y en el jefe `Stats.Ataques.<X>` con `Primitiva` "Coreografia" y `Coreo` = nombre del pool.
+- **Paso, movimiento:** `Dur`, `Mov` ('' quieto, `Ir`, `Ruta`, `Perseguir`, `Orbita`), `Ref` ('' pantalla, `Jugador`, `Propio`, `Zona`), `X` `Y`, `Arco`, `Perfil` (`Lineal`, `Golpe`, `Freno`, `Impulso`, `Patas`), `Lateral`, `Ang` y `Vueltas` (giro del cuerpo), `Espejo`.
+- **Paso, avisos y salida:** `Fija`/`ZonaEn` fijan la zona; `Abre` = ángulos posibles de la salida; `Libre` = fila libre; `Traza` dibuja la ruta curva antes de recorrerla.
+- **Paso, cuerpo:** `Anim` (usa `_F2`/`_F3` si existe), `G1`/`G2` = pose de cada pinza (`X Y A E`, `Ref` Zona, Jugador o Borde, `Orb` [radio, desde, hasta], `Abre`, `Tiembla`), `Garra` y `Golpe` = contacto activo, `Coraza` = multiplicador del daño que recibe, `Vibra`, `Flash`, `Temblor`, `Son`.
+- **Disparos `D`:** `De` (`Nucleo`, `G1`, `G2`, `Zona`, `ZonaY`, `Pantalla`, `Jugador`, `Nodos`), `Apunta` (1 jugador, 2 nodo, 3 tangente, 4 nodo al siguiente), `Cant` `Cono` `Hueco` `Corona`, `N` `Cada` `T`, `Mas` = anillos por cristal vivo, `Giros` = elige el tipo acabado en D o I.
+- **Cristales `Nodos`:** `Crear` (un `IA_Guion`), `N`, `Tope`, `Puntos`, `Ordenes` = pasos de guion que reciben. El jefe es su Padre y mueren con él. Sin entrada en oleadas.
+- **`Marcha`** en las fases del jefe: movimiento entre ataques, `Patas` o `Elipse`.
+- **Límites:** 5 nodos, cola de 32 (una corona grande espera sitio), 250 balas. El validador es `Herramientas/validar_coreografias.py`.
+- **Cooperativo:** corre solo en el anfitrión y apunta a quien diga `Temporal.Red.Objetivo`. Balas, piezas y cristales viajan por los canales que ya existían; `Protocolo` sigue en 12.
+- **Ojo:** `Enemigos.DB.<X>.Categoria` solo puede ser Basico, Defensivo, Elite u Ofensivo. Con otra, la vida se multiplica por 0 y nace muerto.
+
+## Balas con tramos (r90)
+`Proyectiles.DB.<tipo>.Tramos` (opcional), lista ordenada por `T` (segundos de vida). Cada tramo: `Vel` + `En` (segundos en llegar a esa velocidad), `Giro` + `GiroFin` (grados por segundo, curva la trayectoria), `Gira`, `Apunta` 1, `Arma` 0/1 (daña o no), `Rebota`. Lo aplica `gdjs.projectFireTrayecto` desde `Combate_ProyectilesEnemigos` en los dos teléfonos.
+
+## Elementos contra el protagonista (r90)
+- `Proyectiles.DB.<tipo>.Elemento` (opcional) y `Fisico` (0 a 1, parte del golpe que no es de ese elemento). `ConfigGame.Combate.Jugador.Elementos.<Elemento>` = parte que le llega (0 inmune, 1 entera).
+- Se aplica una sola vez, en `recibir()` y solo a proyectiles. El contacto con enemigos, las rocas y todo lo que no tenga `Elemento` no cambian. Si no llega nada sale el texto «Invulnerable».
+- Fuego puro (0): `BolaFuego`, `ZonaFuego`, `ZonaFuegoGrande`. Con impacto: `BolaFuegoGrande` 0,5; `GotaMagma` y `ErupcionMagma` 0,7. Las zonas de fuego revientan en `FragmentoBasalto` al apagarse, así que siguen siendo peligrosas.
+- Elemento nuevo = campo en la bala + entrada en `Elementos`.

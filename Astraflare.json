@@ -88796,7 +88796,7 @@
             {
               "name": "Bestiario_Salamandra_Ignea_Descripcion",
               "type": "string",
-              "value": "It snakes through the air and spits fire at your position. Its fireballs leave a burning area for a moment."
+              "value": "It snakes through the air and spits fire at your position. Flames cannot burn you, but when they die out the ground bursts into chunks of rock."
             },
             {
               "name": "Bestiario_Escarabajo_Glacial_Nombre",
@@ -92387,7 +92387,7 @@
             {
               "name": "Bestiario_Salamandra_Ignea_Descripcion",
               "type": "string",
-              "value": "Serpentea por el aire y escupe fuego hacia donde estás. Sus bolas dejan el suelo ardiendo un momento."
+              "value": "Serpentea por el aire y escupe fuego hacia donde estás. A ti las llamas no te queman, pero al apagarse el suelo revienta en trozos de roca."
             },
             {
               "name": "Bestiario_Escarabajo_Glacial_Nombre",
@@ -95978,7 +95978,7 @@
             {
               "name": "Bestiario_Salamandra_Ignea_Descripcion",
               "type": "string",
-              "value": "Serpenteia pelo ar e cospe fogo em sua direção. Suas bolas deixam uma área em chamas por um momento."
+              "value": "Serpenteia pelo ar e cospe fogo em sua direção. As chamas não queimam você, mas ao se apagarem o chão estoura em pedaços de rocha."
             },
             {
               "name": "Bestiario_Escarabajo_Glacial_Nombre",
@@ -265903,6 +265903,17 @@
                           "value": 0.5
                         }
                       ]
+                    },
+                    {
+                      "name": "Elementos",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Fuego",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
                     }
                   ]
                 },
@@ -278411,7 +278422,7 @@
                             {
                               "name": "MultDano",
                               "type": "number",
-                              "value": 0.5
+                              "value": 0.9
                             },
                             {
                               "name": "Ruptura",
@@ -278425,22 +278436,22 @@
                                 {
                                   "name": "Cantidad",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 4
                                 },
                                 {
                                   "name": "Cono",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 360
                                 },
                                 {
                                   "name": "Edad",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 1.45
                                 },
                                 {
                                   "name": "TipoHijo",
                                   "type": "string",
-                                  "value": ""
+                                  "value": "FragmentoBasalto"
                                 }
                               ]
                             },
@@ -278453,6 +278464,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 1.7
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -278581,6 +278602,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 0.55
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -278707,6 +278738,16 @@
                             },
                             {
                               "name": "VidaUtil",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
                               "type": "number",
                               "value": 0
                             }
@@ -280117,6 +280158,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0.7
                             }
                           ]
                         },
@@ -280243,6 +280294,16 @@
                             },
                             {
                               "name": "VidaUtil",
+                              "type": "number",
+                              "value": 0.7
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
                               "type": "number",
                               "value": 0.7
                             }
@@ -281141,6 +281202,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 0
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0.5
                             }
                           ]
                         },
@@ -281227,7 +281298,7 @@
                             {
                               "name": "MultDano",
                               "type": "number",
-                              "value": 0.5
+                              "value": 0.9
                             },
                             {
                               "name": "Ruptura",
@@ -281241,22 +281312,22 @@
                                 {
                                   "name": "Cantidad",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 6
                                 },
                                 {
                                   "name": "Cono",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 360
                                 },
                                 {
                                   "name": "Edad",
                                   "type": "number",
-                                  "value": 0
+                                  "value": 1.95
                                 },
                                 {
                                   "name": "TipoHijo",
                                   "type": "string",
-                                  "value": ""
+                                  "value": "FragmentoBasalto"
                                 }
                               ]
                             },
@@ -281269,6 +281340,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 2.2
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -281397,6 +281478,16 @@
                               "name": "VidaUtil",
                               "type": "number",
                               "value": 0.6
+                            },
+                            {
+                              "name": "Elemento",
+                              "type": "string",
+                              "value": "Fuego"
+                            },
+                            {
+                              "name": "Fisico",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         },
@@ -300287,6 +300378,11 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "name": "IdElemento",
+                      "type": "number",
+                      "value": 1000002
                     }
                   ]
                 },
@@ -412792,7 +412888,7 @@
           "variables": [
             {
               "name": "Stats",
-              "persistentUuid": "b37abfbb-08e6-58f5-9d75-be8434c5df6b",
+              "persistentUuid": "6344b5bb-e49c-557e-98bb-257da3f6a984",
               "type": "structure",
               "children": [
                 {
@@ -413254,7 +413350,7 @@
                 {
                   "folded": true,
                   "name": "Danos",
-                  "persistentUuid": "395f28d0-810f-572f-acbf-8d2e8999eb94",
+                  "persistentUuid": "fc3632f7-dbd6-560c-bedb-4670e8da405c",
                   "type": "structure",
                   "children": [
                     {
@@ -413276,48 +413372,48 @@
                     {
                       "folded": true,
                       "name": "Disparo",
-                      "persistentUuid": "fc3632f7-dbd6-560c-bedb-4670e8da405c",
+                      "persistentUuid": "e60f158f-bfe8-5064-80e0-1ff05b467dce",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Aviso",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Cadencia",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 1.2
                         },
                         {
                           "name": "Cono",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Pasivo",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "ProyectilesPorRafaga",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "Slot",
                           "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "TipoProyectil",
+                          "name": "Pasivo",
                           "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ProyectilesPorRafaga",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "Slot",
+                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "TipoProyectil",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "string",
                           "value": "EsferaEnergia"
                         }
@@ -413327,12 +413423,12 @@
                 },
                 {
                   "name": "Estados",
-                  "persistentUuid": "8cc7641b-c14d-514d-a00f-35b1201040cc",
+                  "persistentUuid": "6f3a8a50-6c85-5203-bd84-7bdffeb817a0",
                   "type": "structure",
                   "children": [
                     {
                       "name": "DoT",
-                      "persistentUuid": "16db6b4f-4990-561b-b2e5-7d29e92e8f8e",
+                      "persistentUuid": "217c4fc3-4245-5a37-95ee-36bed37733d1",
                       "type": "structure",
                       "children": []
                     },
@@ -413342,13 +413438,13 @@
                       "children": [
                         {
                           "name": "Onda",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Zona",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                           "type": "number",
                           "value": -999
                         }
@@ -413365,13 +413461,13 @@
                       "children": [
                         {
                           "name": "Activa",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         }
@@ -413379,7 +413475,7 @@
                     },
                     {
                       "name": "Red",
-                      "persistentUuid": "5440308f-636c-5d52-8b69-9b59da4cb1e3",
+                      "persistentUuid": "b37abfbb-08e6-58f5-9d75-be8434c5df6b",
                       "type": "structure",
                       "children": []
                     },
@@ -413399,7 +413495,7 @@
                 {
                   "folded": true,
                   "name": "General",
-                  "persistentUuid": "82b57757-6a7b-56a7-a966-0c6f84060fbc",
+                  "persistentUuid": "395f28d0-810f-572f-acbf-8d2e8999eb94",
                   "type": "structure",
                   "children": [
                     {
@@ -413412,78 +413508,78 @@
                 {
                   "folded": true,
                   "name": "IA",
-                  "persistentUuid": "5caf3aee-f7d7-5bff-8f0f-fe2c7c780f8f",
+                  "persistentUuid": "a7e9e7c1-08f7-5e69-9a79-76c1b302f91d",
                   "type": "structure",
                   "children": [
                     {
                       "folded": true,
                       "name": "Control",
-                      "persistentUuid": "e6e950cf-c723-570d-9ae5-f38cb38e7f0f",
+                      "persistentUuid": "82b57757-6a7b-56a7-a966-0c6f84060fbc",
                       "type": "structure",
                       "children": [
                         {
                           "name": "AnguloCirculo",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "AnguloFijo",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Contador",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "ContadorB",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "FaseVista",
-                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "ObjetivoElegido",
                           "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "ObjetivoX",
+                          "name": "ContadorB",
                           "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "FaseVista",
+                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "ObjetivoElegido",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ObjetivoX",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 360
                         },
                         {
                           "name": "Racha",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Subfase",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "UltimaClase",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "UltimoAtaque",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                           "type": "string",
                           "value": ""
                         },
@@ -413497,42 +413593,42 @@
                     {
                       "folded": true,
                       "name": "Flags",
-                      "persistentUuid": "fc3632f7-dbd6-560c-bedb-4670e8da405c",
+                      "persistentUuid": "e60f158f-bfe8-5064-80e0-1ff05b467dce",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Agotada",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Alternar",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "AvisoCanon",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Muriendo",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "NucleoCerrado",
                           "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "SinContacto",
+                          "name": "Alternar",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "AvisoCanon",
                           "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Muriendo",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "NucleoCerrado",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "SinContacto",
+                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                           "type": "number",
                           "value": 1
                         }
@@ -413541,18 +413637,18 @@
                     {
                       "folded": true,
                       "name": "Movimiento",
-                      "persistentUuid": "5caf3aee-f7d7-5bff-8f0f-fe2c7c780f8f",
+                      "persistentUuid": "a7e9e7c1-08f7-5e69-9a79-76c1b302f91d",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Direccion",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "PosXBase",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         }
@@ -413561,30 +413657,30 @@
                     {
                       "folded": true,
                       "name": "Timers",
-                      "persistentUuid": "e60f158f-bfe8-5064-80e0-1ff05b467dce",
+                      "persistentUuid": "5caf3aee-f7d7-5bff-8f0f-fe2c7c780f8f",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Timer",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "TimerDisparo",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "TimerEco",
-                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "TimerPasivo",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "number",
                           "value": 0
                         },
@@ -413597,108 +413693,108 @@
                     },
                     {
                       "name": "Vuelo",
-                      "persistentUuid": "8cc7641b-c14d-514d-a00f-35b1201040cc",
+                      "persistentUuid": "6f3a8a50-6c85-5203-bd84-7bdffeb817a0",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Angulo",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Aviso",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "DestX",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "DestY",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Espejo",
-                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                           "type": "number",
                           "value": 1
                         },
                         {
                           "name": "Golpe",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Inclina",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Limite",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Paso",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Preparacion",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Rapidez",
                           "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Reloj",
+                          "name": "Inclina",
                           "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Ruta",
+                          "name": "Limite",
                           "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
-                          "type": "string",
-                          "value": ""
+                          "type": "number",
+                          "value": 0
                         },
                         {
-                          "name": "TimerEstela",
+                          "name": "Paso",
                           "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Tipo",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
-                          "type": "string",
-                          "value": ""
+                          "name": "Preparacion",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "type": "number",
+                          "value": 0
                         },
                         {
-                          "name": "VelX",
+                          "name": "Rapidez",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Reloj",
                           "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "VelY",
+                          "name": "Ruta",
                           "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "TimerEstela",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Tipo",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "VelX",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "VelY",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         }
@@ -413930,7 +414026,7 @@
                 {
                   "folded": true,
                   "name": "Salud",
-                  "persistentUuid": "82b57757-6a7b-56a7-a966-0c6f84060fbc",
+                  "persistentUuid": "395f28d0-810f-572f-acbf-8d2e8999eb94",
                   "type": "structure",
                   "children": [
                     {
@@ -413939,31 +414035,31 @@
                       "children": [
                         {
                           "name": "Critico",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Estado",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "EstadoTipo",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "Explosion",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Pendiente",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         }
@@ -413971,13 +414067,13 @@
                     },
                     {
                       "name": "DuracionInvulnerable",
-                      "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                      "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                       "type": "number",
                       "value": 0.15
                     },
                     {
                       "name": "FaseActual",
-                      "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                      "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                       "type": "number",
                       "value": 1
                     },
@@ -413992,19 +414088,19 @@
                         },
                         {
                           "name": "Id",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoA",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoB",
-                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                           "type": "number",
                           "value": 0
                         }
@@ -414012,31 +414108,31 @@
                     },
                     {
                       "name": "Intangible",
-                      "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                      "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                       "type": "number",
                       "value": 1
                     },
                     {
                       "name": "IntangiblePorEscudo",
-                      "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                      "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Invulnerable",
-                      "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                      "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VidaBase",
-                      "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                      "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                       "type": "number",
                       "value": 2500
                     },
                     {
                       "name": "VidaMax",
-                      "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                      "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                       "type": "number",
                       "value": 2500
                     }
@@ -414047,30 +414143,30 @@
             {
               "folded": true,
               "name": "Comportamiento",
-              "persistentUuid": "5caf3aee-f7d7-5bff-8f0f-fe2c7c780f8f",
+              "persistentUuid": "a7e9e7c1-08f7-5e69-9a79-76c1b302f91d",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Animaciones",
-                  "persistentUuid": "82b57757-6a7b-56a7-a966-0c6f84060fbc",
+                  "persistentUuid": "395f28d0-810f-572f-acbf-8d2e8999eb94",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Anim",
-                      "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                      "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "AnimSiguiente",
-                      "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                      "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "SufijoFase",
-                      "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                      "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                       "type": "string",
                       "value": ""
                     }
@@ -414078,7 +414174,7 @@
                 },
                 {
                   "name": "Estado",
-                  "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                  "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                   "type": "string",
                   "value": "Entrando"
                 },
@@ -414092,47 +414188,47 @@
             {
               "folded": true,
               "name": "Recompensas",
-              "persistentUuid": "a7e9e7c1-08f7-5e69-9a79-76c1b302f91d",
+              "persistentUuid": "e6e950cf-c723-570d-9ae5-f38cb38e7f0f",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "TablaDrops",
-                  "persistentUuid": "82b57757-6a7b-56a7-a966-0c6f84060fbc",
+                  "persistentUuid": "395f28d0-810f-572f-acbf-8d2e8999eb94",
                   "type": "array",
                   "children": [
                     {
                       "folded": true,
-                      "persistentUuid": "cc3f004b-b498-5055-8698-43bc7b8fd9b6",
+                      "persistentUuid": "3ecaf488-165a-5f7e-ab3e-a656cae04649",
                       "type": "structure",
                       "children": [
                         {
                           "name": "CantidadMax",
-                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                           "type": "number",
                           "value": 25
                         },
                         {
                           "name": "CantidadMin",
-                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                          "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                           "type": "number",
                           "value": 10
                         },
                         {
                           "name": "Chance",
-                          "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
+                          "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
                           "type": "number",
                           "value": 100
                         },
                         {
                           "name": "Dispersion",
-                          "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                          "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                           "type": "string",
                           "value": "Explosion"
                         },
                         {
                           "name": "Item",
-                          "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                          "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                           "type": "string",
                           "value": "Moneda"
                         }
@@ -414145,7 +414241,7 @@
             {
               "folded": true,
               "name": "Visual",
-              "persistentUuid": "fc3632f7-dbd6-560c-bedb-4670e8da405c",
+              "persistentUuid": "e60f158f-bfe8-5064-80e0-1ff05b467dce",
               "type": "structure",
               "children": [
                 {
@@ -414155,7 +414251,7 @@
                 },
                 {
                   "name": "IdFlotante",
-                  "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                  "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
                   "type": "number",
                   "value": 0
                 }
@@ -414163,60 +414259,60 @@
             },
             {
               "name": "Luz",
-              "persistentUuid": "16db6b4f-4990-561b-b2e5-7d29e92e8f8e",
+              "persistentUuid": "217c4fc3-4245-5a37-95ee-36bed37733d1",
               "type": "structure",
               "children": [
                 {
                   "name": "Activa",
-                  "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
+                  "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
                   "type": "boolean",
                   "value": false
                 },
                 {
                   "name": "Color",
-                  "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
+                  "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
                   "type": "string",
                   "value": "FF9D32"
                 },
                 {
                   "name": "Configurada",
-                  "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "FaseAleatoria",
-                  "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Limitable",
-                  "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Parpadea",
                   "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "ParpadeoAmplitud",
+                  "name": "FaseAleatoria",
                   "persistentUuid": "1a857f54-bcae-52ed-a308-1914a5f15bb4",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "ParpadeoVelocidad",
+                  "name": "Limitable",
                   "persistentUuid": "885492ab-1b95-5573-b73a-e25acba8534c",
                   "type": "number",
                   "value": 0
                 },
                 {
+                  "name": "Parpadea",
+                  "persistentUuid": "f85d28f8-d329-5850-ba43-253c6e137a9a",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoAmplitud",
+                  "persistentUuid": "de6de98b-6d17-5390-a5a7-99d9b5477122",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoVelocidad",
+                  "persistentUuid": "dfdd6be3-741f-5625-a748-d06eb78b8d78",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Radio",
-                  "persistentUuid": "c69e0077-4cab-5ece-8c2f-1b83ce4c0874",
+                  "persistentUuid": "f75267a1-c478-513c-91e9-eec0c03d9344",
                   "type": "number",
                   "value": 0
                 }
@@ -417683,7 +417779,7 @@
           "variables": [
             {
               "name": "Stats",
-              "persistentUuid": "29a9980c-b57f-5ded-8ed0-f0f217d80fed",
+              "persistentUuid": "1f7543cf-1675-5b15-8251-cad28c889e22",
               "type": "structure",
               "children": [
                 {
@@ -418053,7 +418149,7 @@
                 {
                   "folded": true,
                   "name": "Danos",
-                  "persistentUuid": "6a464695-ab70-554f-84c8-89d3a6d4ed29",
+                  "persistentUuid": "98a3409e-c67f-55d4-bf32-e7041a3fafea",
                   "type": "structure",
                   "children": [
                     {
@@ -418075,48 +418171,48 @@
                     {
                       "folded": true,
                       "name": "Disparo",
-                      "persistentUuid": "cb3cde7e-7c45-58a4-bf96-ed337b562ae0",
+                      "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Aviso",
-                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Cadencia",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                           "type": "number",
                           "value": 1.2
                         },
                         {
                           "name": "Cono",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Pasivo",
                           "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "ProyectilesPorRafaga",
+                          "name": "Pasivo",
                           "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ProyectilesPorRafaga",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 1
                         },
                         {
                           "name": "Slot",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "TipoProyectil",
-                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "string",
                           "value": "EsferaEnergia"
                         }
@@ -418126,12 +418222,12 @@
                 },
                 {
                   "name": "Estados",
-                  "persistentUuid": "29a9980c-b57f-5ded-8ed0-f0f217d80fed",
+                  "persistentUuid": "1f7543cf-1675-5b15-8251-cad28c889e22",
                   "type": "structure",
                   "children": [
                     {
                       "name": "DoT",
-                      "persistentUuid": "1f7543cf-1675-5b15-8251-cad28c889e22",
+                      "persistentUuid": "6933900c-7030-5735-a99f-c119069f8de2",
                       "type": "structure",
                       "children": []
                     },
@@ -418141,13 +418237,13 @@
                       "children": [
                         {
                           "name": "Onda",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Zona",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": -999
                         }
@@ -418164,13 +418260,13 @@
                       "children": [
                         {
                           "name": "Activa",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         }
@@ -418178,7 +418274,7 @@
                     },
                     {
                       "name": "Red",
-                      "persistentUuid": "6933900c-7030-5735-a99f-c119069f8de2",
+                      "persistentUuid": "c9adf058-a657-5eac-80e9-53323d509086",
                       "type": "structure",
                       "children": []
                     },
@@ -418198,7 +418294,7 @@
                 {
                   "folded": true,
                   "name": "General",
-                  "persistentUuid": "e23afdba-7acc-5257-82ce-d8fcd8478d1c",
+                  "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
                   "type": "structure",
                   "children": [
                     {
@@ -418211,78 +418307,78 @@
                 {
                   "folded": true,
                   "name": "IA",
-                  "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
+                  "persistentUuid": "98a3409e-c67f-55d4-bf32-e7041a3fafea",
                   "type": "structure",
                   "children": [
                     {
                       "folded": true,
                       "name": "Control",
-                      "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
+                      "persistentUuid": "3ffcdcf1-9c00-5126-978c-f9c2f46ea1c2",
                       "type": "structure",
                       "children": [
                         {
                           "name": "AnguloCirculo",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "AnguloFijo",
-                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Contador",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ContadorB",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "FaseVista",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
-                          "type": "number",
-                          "value": 1
-                        },
-                        {
-                          "name": "ObjetivoElegido",
                           "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "ObjetivoX",
+                          "name": "FaseVista",
                           "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                           "type": "number",
-                          "value": 360
+                          "value": 1
                         },
                         {
-                          "name": "Racha",
-                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Subfase",
+                          "name": "ObjetivoElegido",
                           "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "UltimaClase",
+                          "name": "ObjetivoX",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "type": "number",
+                          "value": 360
+                        },
+                        {
+                          "name": "Racha",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Subfase",
                           "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "UltimaClase",
+                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "UltimoAtaque",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "string",
                           "value": ""
                         },
@@ -418296,42 +418392,42 @@
                     {
                       "folded": true,
                       "name": "Flags",
-                      "persistentUuid": "cb3cde7e-7c45-58a4-bf96-ed337b562ae0",
+                      "persistentUuid": "6a464695-ab70-554f-84c8-89d3a6d4ed29",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Agotada",
-                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Alternar",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "AvisoCanon",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Muriendo",
                           "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "NucleoCerrado",
+                          "name": "Alternar",
                           "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                           "type": "number",
                           "value": 0
                         },
                         {
+                          "name": "AvisoCanon",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Muriendo",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "NucleoCerrado",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "SinContacto",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                           "type": "number",
                           "value": 1
                         }
@@ -418340,18 +418436,18 @@
                     {
                       "folded": true,
                       "name": "Movimiento",
-                      "persistentUuid": "6a464695-ab70-554f-84c8-89d3a6d4ed29",
+                      "persistentUuid": "98a3409e-c67f-55d4-bf32-e7041a3fafea",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Direccion",
-                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "PosXBase",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 0
                         }
@@ -418360,30 +418456,30 @@
                     {
                       "folded": true,
                       "name": "Timers",
-                      "persistentUuid": "e23afdba-7acc-5257-82ce-d8fcd8478d1c",
+                      "persistentUuid": "cb3cde7e-7c45-58a4-bf96-ed337b562ae0",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Timer",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "TimerDisparo",
                           "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "TimerEco",
+                          "name": "TimerDisparo",
                           "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "TimerPasivo",
+                          "name": "TimerEco",
                           "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "TimerPasivo",
+                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         },
@@ -418396,108 +418492,108 @@
                     },
                     {
                       "name": "Vuelo",
-                      "persistentUuid": "6933900c-7030-5735-a99f-c119069f8de2",
+                      "persistentUuid": "78d4fb33-026c-5741-8ba7-d289ba8ee09d",
                       "type": "structure",
                       "children": [
                         {
                           "name": "Angulo",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Aviso",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "DestX",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "DestY",
-                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Espejo",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                           "type": "number",
                           "value": 1
                         },
                         {
                           "name": "Golpe",
-                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Inclina",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Limite",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Paso",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Preparacion",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Rapidez",
                           "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Reloj",
-                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Ruta",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
-                          "type": "string",
-                          "value": ""
-                        },
-                        {
-                          "name": "TimerEstela",
+                          "name": "Preparacion",
                           "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Tipo",
+                          "name": "Rapidez",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Reloj",
+                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Ruta",
+                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "TimerEstela",
                           "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Tipo",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "VelX",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "VelY",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         }
@@ -418699,7 +418795,7 @@
                 {
                   "folded": true,
                   "name": "Salud",
-                  "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
+                  "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
                   "type": "structure",
                   "children": [
                     {
@@ -418708,31 +418804,31 @@
                       "children": [
                         {
                           "name": "Critico",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Estado",
                           "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "EstadoTipo",
+                          "name": "Estado",
                           "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "EstadoTipo",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "Explosion",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Pendiente",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "number",
                           "value": 0
                         }
@@ -418740,13 +418836,13 @@
                     },
                     {
                       "name": "DuracionInvulnerable",
-                      "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                      "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                       "type": "number",
                       "value": 0.15
                     },
                     {
                       "name": "FaseActual",
-                      "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                      "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                       "type": "number",
                       "value": 1
                     },
@@ -418761,19 +418857,19 @@
                         },
                         {
                           "name": "Id",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "ImpactoA",
                           "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "ImpactoB",
+                          "name": "ImpactoA",
                           "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "ImpactoB",
+                          "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                           "type": "number",
                           "value": 0
                         }
@@ -418781,31 +418877,31 @@
                     },
                     {
                       "name": "Intangible",
-                      "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
+                      "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                       "type": "number",
                       "value": 1
                     },
                     {
                       "name": "IntangiblePorEscudo",
-                      "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
-                      "type": "number",
-                      "value": 0
-                    },
-                    {
-                      "name": "Invulnerable",
                       "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                       "type": "number",
                       "value": 0
                     },
                     {
-                      "name": "VidaBase",
+                      "name": "Invulnerable",
                       "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "VidaBase",
+                      "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                       "type": "number",
                       "value": 2500
                     },
                     {
                       "name": "VidaMax",
-                      "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                      "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                       "type": "number",
                       "value": 2500
                     }
@@ -418816,30 +418912,30 @@
             {
               "folded": true,
               "name": "Comportamiento",
-              "persistentUuid": "6a464695-ab70-554f-84c8-89d3a6d4ed29",
+              "persistentUuid": "98a3409e-c67f-55d4-bf32-e7041a3fafea",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Animaciones",
-                  "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
+                  "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Anim",
-                      "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
-                      "type": "string",
-                      "value": ""
-                    },
-                    {
-                      "name": "AnimSiguiente",
                       "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                       "type": "string",
                       "value": ""
                     },
                     {
-                      "name": "SufijoFase",
+                      "name": "AnimSiguiente",
                       "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "SufijoFase",
+                      "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                       "type": "string",
                       "value": ""
                     }
@@ -418847,7 +418943,7 @@
                 },
                 {
                   "name": "Estado",
-                  "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                  "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                   "type": "string",
                   "value": "Entrando"
                 },
@@ -418861,47 +418957,47 @@
             {
               "folded": true,
               "name": "Recompensas",
-              "persistentUuid": "cb3cde7e-7c45-58a4-bf96-ed337b562ae0",
+              "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "TablaDrops",
-                  "persistentUuid": "50535f3d-0da7-5c09-a294-b20346fcf531",
+                  "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
                   "type": "array",
                   "children": [
                     {
                       "folded": true,
-                      "persistentUuid": "13f4568e-925b-57a0-b5f7-b744b994d503",
+                      "persistentUuid": "5646f2fc-0596-5f74-8885-9e9a5bfa9232",
                       "type": "structure",
                       "children": [
                         {
                           "name": "CantidadMax",
-                          "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
+                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                           "type": "number",
                           "value": 25
                         },
                         {
                           "name": "CantidadMin",
-                          "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                           "type": "number",
                           "value": 10
                         },
                         {
                           "name": "Chance",
-                          "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                           "type": "number",
                           "value": 100
                         },
                         {
                           "name": "Dispersion",
-                          "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                           "type": "string",
                           "value": "Explosion"
                         },
                         {
                           "name": "Item",
-                          "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                          "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                           "type": "string",
                           "value": "Moneda"
                         }
@@ -418914,7 +419010,7 @@
             {
               "folded": true,
               "name": "Visual",
-              "persistentUuid": "e12c9f3a-93d9-502b-8450-8f5bb565ff67",
+              "persistentUuid": "6a464695-ab70-554f-84c8-89d3a6d4ed29",
               "type": "structure",
               "children": [
                 {
@@ -418924,7 +419020,7 @@
                 },
                 {
                   "name": "IdFlotante",
-                  "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
+                  "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
                   "type": "number",
                   "value": 0
                 }
@@ -418932,60 +419028,60 @@
             },
             {
               "name": "Luz",
-              "persistentUuid": "78d4fb33-026c-5741-8ba7-d289ba8ee09d",
+              "persistentUuid": "9757f25f-3898-5bee-a97a-b24cee2aba91",
               "type": "structure",
               "children": [
                 {
                   "name": "Activa",
-                  "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
+                  "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                   "type": "boolean",
                   "value": false
                 },
                 {
                   "name": "Color",
-                  "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
+                  "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
                   "type": "string",
                   "value": "FF9D32"
                 },
                 {
                   "name": "Configurada",
-                  "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "FaseAleatoria",
                   "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "Limitable",
+                  "name": "FaseAleatoria",
                   "persistentUuid": "8a7af796-1523-50c9-8756-ea2c7430686f",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "Parpadea",
-                  "persistentUuid": "c2bca59d-3dd3-5706-84f8-14d726789ac5",
+                  "name": "Limitable",
+                  "persistentUuid": "a2daf5c8-72d4-5869-a8e2-fb3a9be760a6",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "ParpadeoAmplitud",
+                  "name": "Parpadea",
                   "persistentUuid": "7e6601ab-e9df-5563-8930-8471967297d0",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "ParpadeoVelocidad",
+                  "name": "ParpadeoAmplitud",
                   "persistentUuid": "20d19025-722f-542c-ad4c-9e4a738e4f4e",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "Radio",
+                  "name": "ParpadeoVelocidad",
                   "persistentUuid": "705167f3-365c-5dd0-9660-1398f0c4e497",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "Radio",
+                  "persistentUuid": "95927308-b693-5439-b620-6c53ac810191",
                   "type": "number",
                   "value": 0
                 }
@@ -499899,18 +499995,18 @@
             {
               "folded": true,
               "name": "Stats",
-              "persistentUuid": "28da2df3-2549-58f7-8125-8a37ced98f0b",
+              "persistentUuid": "570156fd-78d0-51b5-8b2a-4a49e13843e1",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Combate",
-                  "persistentUuid": "b215a0da-caeb-50e0-8c3e-ef3297bca4b8",
+                  "persistentUuid": "b77fb197-5008-5c67-ab74-74b1db001177",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Dano",
-                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                       "type": "number",
                       "value": 0
                     }
@@ -499918,7 +500014,7 @@
                 },
                 {
                   "name": "ComportamientoEspecial",
-                  "persistentUuid": "99f1b3d9-a26e-56f6-b48d-8d6acbfd7a59",
+                  "persistentUuid": "4494e564-1d09-5ef1-8812-3c31f12d9610",
                   "type": "structure",
                   "children": [
                     {
@@ -499970,7 +500066,7 @@
                 },
                 {
                   "name": "Disparo",
-                  "persistentUuid": "7b41b3d9-77d7-5696-919c-ccec35e3ff38",
+                  "persistentUuid": "4494e564-1d09-5ef1-8812-3c31f12d9610",
                   "type": "structure",
                   "children": [
                     {
@@ -499980,7 +500076,7 @@
                     },
                     {
                       "name": "Cadencia",
-                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                       "type": "number",
                       "value": 0
                     },
@@ -499996,7 +500092,7 @@
                     },
                     {
                       "name": "TipoProyectil",
-                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
+                      "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                       "type": "string",
                       "value": ""
                     }
@@ -500005,7 +500101,7 @@
                 {
                   "folded": true,
                   "name": "Estados",
-                  "persistentUuid": "b77fb197-5008-5c67-ab74-74b1db001177",
+                  "persistentUuid": "72a50b6b-f137-5384-96ea-8716187a8809",
                   "type": "structure",
                   "children": [
                     {
@@ -500014,13 +500110,13 @@
                       "children": [
                         {
                           "name": "Mult",
-                          "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                          "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                           "type": "number",
                           "value": 0
                         }
@@ -500028,7 +500124,7 @@
                     },
                     {
                       "name": "DoT",
-                      "persistentUuid": "7b41b3d9-77d7-5696-919c-ccec35e3ff38",
+                      "persistentUuid": "4494e564-1d09-5ef1-8812-3c31f12d9610",
                       "type": "structure",
                       "children": []
                     },
@@ -500038,25 +500134,25 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                          "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Esfera",
-                          "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                          "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Onda",
-                          "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                          "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Zona",
-                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                          "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                           "type": "number",
                           "value": -999
                         }
@@ -500073,7 +500169,7 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                          "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                           "type": "number",
                           "value": 0
                         },
@@ -500097,7 +500193,7 @@
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                          "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                           "type": "number",
                           "value": 0
                         }
@@ -500105,7 +500201,7 @@
                     },
                     {
                       "name": "Red",
-                      "persistentUuid": "99f1b3d9-a26e-56f6-b48d-8d6acbfd7a59",
+                      "persistentUuid": "eecb121d-1c86-551f-addf-e09299f96dfa",
                       "type": "structure",
                       "children": []
                     }
@@ -500113,7 +500209,7 @@
                 },
                 {
                   "name": "IA",
-                  "persistentUuid": "7b41b3d9-77d7-5696-919c-ccec35e3ff38",
+                  "persistentUuid": "4494e564-1d09-5ef1-8812-3c31f12d9610",
                   "type": "structure",
                   "children": [
                     {
@@ -500123,7 +500219,7 @@
                     },
                     {
                       "name": "AnguloBase",
-                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                       "type": "number",
                       "value": 0
                     },
@@ -500134,13 +500230,13 @@
                     },
                     {
                       "name": "Factor",
-                      "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Fase",
-                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                       "type": "number",
                       "value": 0
                     },
@@ -500156,19 +500252,19 @@
                     },
                     {
                       "name": "Lado",
-                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Largo",
-                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
+                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Muriendo",
-                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                       "type": "number",
                       "value": 0
                     },
@@ -500185,19 +500281,19 @@
                     },
                     {
                       "name": "TargetX",
-                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "TargetY",
-                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Timer",
-                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                       "type": "number",
                       "value": 0
                     }
@@ -500205,7 +500301,7 @@
                 },
                 {
                   "name": "Movimiento",
-                  "persistentUuid": "eecb121d-1c86-551f-addf-e09299f96dfa",
+                  "persistentUuid": "b9f6270b-d672-5e7d-8ad7-ddcf0c8fb8ca",
                   "type": "structure",
                   "children": [
                     {
@@ -500216,7 +500312,7 @@
                     },
                     {
                       "name": "VelocidadX",
-                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                       "type": "number",
                       "value": 0
                     },
@@ -500230,7 +500326,7 @@
                 {
                   "folded": true,
                   "name": "Salud",
-                  "persistentUuid": "72a50b6b-f137-5384-96ea-8716187a8809",
+                  "persistentUuid": "28da2df3-2549-58f7-8125-8a37ced98f0b",
                   "type": "structure",
                   "children": [
                     {
@@ -500239,7 +500335,7 @@
                       "children": [
                         {
                           "name": "Critico",
-                          "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                          "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                           "type": "number",
                           "value": 0
                         },
@@ -500251,19 +500347,19 @@
                         },
                         {
                           "name": "EstadoTipo",
-                          "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                          "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "Explosion",
-                          "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Pendiente",
-                          "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
+                          "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                           "type": "number",
                           "value": 0
                         }
@@ -500271,7 +500367,7 @@
                     },
                     {
                       "name": "DuracionInvulnerable",
-                      "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                       "type": "number",
                       "value": 0.15
                     },
@@ -500292,19 +500388,19 @@
                         },
                         {
                           "name": "Id",
-                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                          "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoA",
-                          "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                          "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoB",
-                          "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                          "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                           "type": "number",
                           "value": 0
                         }
@@ -500312,13 +500408,13 @@
                     },
                     {
                       "name": "Intangible",
-                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Invulnerable",
-                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
+                      "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                       "type": "number",
                       "value": 0
                     },
@@ -500334,7 +500430,7 @@
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
+                          "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                           "type": "number",
                           "value": 0
                         }
@@ -500342,13 +500438,13 @@
                     },
                     {
                       "name": "VidaBase",
-                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VidaMax",
-                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                       "type": "number",
                       "value": 0
                     }
@@ -500631,13 +500727,13 @@
             {
               "folded": true,
               "name": "Comportamientos",
-              "persistentUuid": "28da2df3-2549-58f7-8125-8a37ced98f0b",
+              "persistentUuid": "b215a0da-caeb-50e0-8c3e-ef3297bca4b8",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Animaciones",
-                  "persistentUuid": "b77fb197-5008-5c67-ab74-74b1db001177",
+                  "persistentUuid": "72a50b6b-f137-5384-96ea-8716187a8809",
                   "type": "structure",
                   "children": [
                     {
@@ -500648,13 +500744,13 @@
                     },
                     {
                       "name": "AnimSiguiente",
-                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                      "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "SufijoMuerte",
-                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                      "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                       "type": "string",
                       "value": ""
                     }
@@ -500662,37 +500758,37 @@
                 },
                 {
                   "name": "ContadorAccion",
-                  "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "DBAplicada",
-                  "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "EsElite",
-                  "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "Estado",
-                  "persistentUuid": "e62c95c0-fc7a-5beb-99a5-5a703d91d60d",
-                  "type": "string",
-                  "value": ""
-                },
-                {
-                  "name": "GeneradoPorPatron",
                   "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                   "type": "number",
                   "value": 0
                 },
                 {
+                  "name": "Estado",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                  "type": "string",
+                  "value": ""
+                },
+                {
+                  "name": "GeneradoPorPatron",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Invocado",
-                  "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                   "type": "number",
                   "value": 0
                 },
@@ -500709,12 +500805,12 @@
                 },
                 {
                   "name": "Peligro",
-                  "persistentUuid": "7b41b3d9-77d7-5696-919c-ccec35e3ff38",
+                  "persistentUuid": "2f487d20-1af1-56a5-afec-de9bea7f98fd",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                       "type": "number",
                       "value": 0
                     }
@@ -500722,13 +500818,13 @@
                 },
                 {
                   "name": "TierAplicado",
-                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                  "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "TipoIA",
-                  "persistentUuid": "92849333-4272-50dc-860e-c40deb387ac6",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                   "type": "string",
                   "value": ""
                 }
@@ -500737,20 +500833,20 @@
             {
               "folded": true,
               "name": "Recompensas",
-              "persistentUuid": "570156fd-78d0-51b5-8b2a-4a49e13843e1",
+              "persistentUuid": "b215a0da-caeb-50e0-8c3e-ef3297bca4b8",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "TablaDrops",
-                  "persistentUuid": "570156fd-78d0-51b5-8b2a-4a49e13843e1",
+                  "persistentUuid": "28da2df3-2549-58f7-8125-8a37ced98f0b",
                   "type": "array",
                   "children": []
                 },
                 {
                   "folded": true,
                   "name": "TablaDropsElite",
-                  "persistentUuid": "72a50b6b-f137-5384-96ea-8716187a8809",
+                  "persistentUuid": "9d4972e4-bd92-5f1f-aa43-4af6152e7a8a",
                   "type": "array",
                   "children": []
                 }
@@ -500759,36 +500855,36 @@
             {
               "folded": true,
               "name": "Visual",
-              "persistentUuid": "b215a0da-caeb-50e0-8c3e-ef3297bca4b8",
+              "persistentUuid": "b77fb197-5008-5c67-ab74-74b1db001177",
               "type": "structure",
               "children": [
                 {
                   "name": "IdFlotante",
-                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "folded": true,
                   "name": "Squash",
-                  "persistentUuid": "72a50b6b-f137-5384-96ea-8716187a8809",
+                  "persistentUuid": "28da2df3-2549-58f7-8125-8a37ced98f0b",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
+                      "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "BaseX",
-                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                      "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                       "type": "number",
                       "value": 1
                     },
                     {
                       "name": "BaseY",
-                      "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                      "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
                       "type": "number",
                       "value": 1
                     },
@@ -500804,30 +500900,30 @@
             },
             {
               "name": "Luz",
-              "persistentUuid": "4494e564-1d09-5ef1-8812-3c31f12d9610",
+              "persistentUuid": "eecb121d-1c86-551f-addf-e09299f96dfa",
               "type": "structure",
               "children": [
                 {
                   "name": "Activa",
-                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                  "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                   "type": "boolean",
                   "value": false
                 },
                 {
                   "name": "Color",
-                  "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                   "type": "string",
                   "value": "FF9D32"
                 },
                 {
                   "name": "Configurada",
-                  "persistentUuid": "3d11c378-de02-54d5-8688-036cde5fbf93",
+                  "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "FaseAleatoria",
-                  "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                   "type": "number",
                   "value": 0
                 },
@@ -500839,13 +500935,13 @@
                 },
                 {
                   "name": "Parpadea",
-                  "persistentUuid": "393244a3-8b8b-5248-b37c-7c73c292b172",
+                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "ParpadeoAmplitud",
-                  "persistentUuid": "9e37597f-132a-565e-a0cf-0e1b3fb41358",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                   "type": "number",
                   "value": 0
                 },
@@ -500857,7 +500953,7 @@
                 },
                 {
                   "name": "Radio",
-                  "persistentUuid": "a5aa63f4-b653-5fcb-8a83-258d95455394",
+                  "persistentUuid": "6e5d7c1b-3bcb-5051-8910-a17281e8da33",
                   "type": "number",
                   "value": 0
                 }
@@ -501403,18 +501499,18 @@
             {
               "folded": true,
               "name": "Stats",
-              "persistentUuid": "609fcfee-45c7-58ae-a01f-120332407439",
+              "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Combate",
-                  "persistentUuid": "c02fc1d3-ad31-5801-b65b-526685046110",
+                  "persistentUuid": "5397f6d1-a36f-5dde-9705-dc78a6f7a2e6",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Dano",
-                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                      "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                       "type": "number",
                       "value": 0
                     }
@@ -501422,7 +501518,7 @@
                 },
                 {
                   "name": "ComportamientoEspecial",
-                  "persistentUuid": "a950b7ed-ed2f-5acb-b049-84e4944295df",
+                  "persistentUuid": "7f52f167-20f9-5fe9-8d14-f2fbd95b7cb7",
                   "type": "structure",
                   "children": [
                     {
@@ -501474,7 +501570,7 @@
                 },
                 {
                   "name": "Disparo",
-                  "persistentUuid": "a950b7ed-ed2f-5acb-b049-84e4944295df",
+                  "persistentUuid": "8f640be0-3261-522a-809a-27ba42385461",
                   "type": "structure",
                   "children": [
                     {
@@ -501484,7 +501580,7 @@
                     },
                     {
                       "name": "Cadencia",
-                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                       "type": "number",
                       "value": 0
                     },
@@ -501500,7 +501596,7 @@
                     },
                     {
                       "name": "TipoProyectil",
-                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                       "type": "string",
                       "value": ""
                     }
@@ -501509,7 +501605,7 @@
                 {
                   "folded": true,
                   "name": "Estados",
-                  "persistentUuid": "5397f6d1-a36f-5dde-9705-dc78a6f7a2e6",
+                  "persistentUuid": "609fcfee-45c7-58ae-a01f-120332407439",
                   "type": "structure",
                   "children": [
                     {
@@ -501518,13 +501614,13 @@
                       "children": [
                         {
                           "name": "Mult",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": 0
                         }
@@ -501532,7 +501628,7 @@
                     },
                     {
                       "name": "DoT",
-                      "persistentUuid": "a950b7ed-ed2f-5acb-b049-84e4944295df",
+                      "persistentUuid": "fb2770c5-3cac-5fe7-8954-18f1b72faf13",
                       "type": "structure",
                       "children": []
                     },
@@ -501542,25 +501638,25 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Esfera",
-                          "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "Onda",
                           "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
                           "type": "number",
                           "value": 0
                         },
                         {
+                          "name": "Onda",
+                          "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
                           "name": "Zona",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": -999
                         }
@@ -501577,13 +501673,13 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Fuente",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "string",
                           "value": ""
                         }
@@ -501601,7 +501697,7 @@
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                          "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                           "type": "number",
                           "value": 0
                         }
@@ -501609,7 +501705,7 @@
                     },
                     {
                       "name": "Red",
-                      "persistentUuid": "7f52f167-20f9-5fe9-8d14-f2fbd95b7cb7",
+                      "persistentUuid": "a11de896-7a61-5cfd-8d8b-e81d76f7d308",
                       "type": "structure",
                       "children": []
                     }
@@ -501638,13 +501734,13 @@
                     },
                     {
                       "name": "Factor",
-                      "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Fase",
-                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
                       "type": "number",
                       "value": 0
                     },
@@ -501660,13 +501756,13 @@
                     },
                     {
                       "name": "Lado",
-                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Largo",
-                      "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                       "type": "number",
                       "value": 0
                     },
@@ -501678,7 +501774,7 @@
                     },
                     {
                       "name": "Paso",
-                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                       "type": "number",
                       "value": 0
                     },
@@ -501689,19 +501785,19 @@
                     },
                     {
                       "name": "TargetX",
-                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "TargetY",
-                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                      "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Timer",
-                      "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                      "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
                       "type": "number",
                       "value": 0
                     }
@@ -501709,18 +501805,18 @@
                 },
                 {
                   "name": "Movimiento",
-                  "persistentUuid": "a950b7ed-ed2f-5acb-b049-84e4944295df",
+                  "persistentUuid": "fb2770c5-3cac-5fe7-8954-18f1b72faf13",
                   "type": "structure",
                   "children": [
                     {
                       "name": "VelocidadBase",
-                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VelocidadX",
-                      "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                       "type": "number",
                       "value": 0
                     },
@@ -501734,7 +501830,7 @@
                 {
                   "folded": true,
                   "name": "Salud",
-                  "persistentUuid": "609fcfee-45c7-58ae-a01f-120332407439",
+                  "persistentUuid": "5397f6d1-a36f-5dde-9705-dc78a6f7a2e6",
                   "type": "structure",
                   "children": [
                     {
@@ -501743,31 +501839,31 @@
                       "children": [
                         {
                           "name": "Critico",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Estado",
-                          "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                          "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "EstadoTipo",
-                          "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                          "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                           "type": "string",
                           "value": ""
                         },
                         {
                           "name": "Explosion",
-                          "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                          "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Pendiente",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": 0
                         }
@@ -501775,7 +501871,7 @@
                     },
                     {
                       "name": "DuracionInvulnerable",
-                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
                       "type": "number",
                       "value": 0.15
                     },
@@ -501785,7 +501881,7 @@
                       "children": [
                         {
                           "name": "Fuente",
-                          "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                          "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                           "type": "string",
                           "value": ""
                         },
@@ -501802,13 +501898,13 @@
                         },
                         {
                           "name": "ImpactoA",
-                          "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoB",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                           "type": "number",
                           "value": 0
                         }
@@ -501816,13 +501912,13 @@
                     },
                     {
                       "name": "Intangible",
-                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Invulnerable",
-                      "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
                       "type": "number",
                       "value": 0
                     },
@@ -501832,13 +501928,13 @@
                       "children": [
                         {
                           "name": "Golpes",
-                          "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                          "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                          "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                           "type": "number",
                           "value": 0
                         }
@@ -501846,13 +501942,13 @@
                     },
                     {
                       "name": "VidaBase",
-                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VidaMax",
-                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                      "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
                       "type": "number",
                       "value": 0
                     }
@@ -502135,13 +502231,13 @@
             {
               "folded": true,
               "name": "Comportamientos",
-              "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
+              "persistentUuid": "faf07f39-11a6-50de-a8fc-32158f40031b",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Animaciones",
-                  "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
+                  "persistentUuid": "6c95000c-ac02-590b-ac5c-a0cd72b242e0",
                   "type": "structure",
                   "children": [
                     {
@@ -502152,13 +502248,13 @@
                     },
                     {
                       "name": "AnimSiguiente",
-                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "SufijoMuerte",
-                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                       "type": "string",
                       "value": ""
                     }
@@ -502172,25 +502268,25 @@
                 },
                 {
                   "name": "DBAplicada",
-                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                  "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "EsElite",
-                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                  "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "Estado",
-                  "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                   "type": "string",
                   "value": ""
                 },
                 {
                   "name": "GeneradoPorPatron",
-                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                  "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                   "type": "number",
                   "value": 0
                 },
@@ -502202,7 +502298,7 @@
                 },
                 {
                   "name": "MarcaPedir",
-                  "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                   "type": "string",
                   "value": ""
                 },
@@ -502218,7 +502314,7 @@
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                       "type": "number",
                       "value": 0
                     }
@@ -502241,20 +502337,20 @@
             {
               "folded": true,
               "name": "Recompensas",
-              "persistentUuid": "c02fc1d3-ad31-5801-b65b-526685046110",
+              "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "TablaDrops",
-                  "persistentUuid": "5397f6d1-a36f-5dde-9705-dc78a6f7a2e6",
+                  "persistentUuid": "da33804a-2f87-5cc7-946a-c352a9c3c9fb",
                   "type": "array",
                   "children": []
                 },
                 {
                   "folded": true,
                   "name": "TablaDropsElite",
-                  "persistentUuid": "c02fc1d3-ad31-5801-b65b-526685046110",
+                  "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
                   "type": "array",
                   "children": []
                 }
@@ -502263,30 +502359,30 @@
             {
               "folded": true,
               "name": "Visual",
-              "persistentUuid": "609fcfee-45c7-58ae-a01f-120332407439",
+              "persistentUuid": "6c95000c-ac02-590b-ac5c-a0cd72b242e0",
               "type": "structure",
               "children": [
                 {
                   "name": "IdFlotante",
-                  "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
+                  "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "folded": true,
                   "name": "Squash",
-                  "persistentUuid": "fb870099-0e4e-5c7d-aa84-ab5f3c98dd96",
+                  "persistentUuid": "6c95000c-ac02-590b-ac5c-a0cd72b242e0",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                      "persistentUuid": "093f51a4-cc1f-57ac-86d8-8d11d5d295d1",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "BaseX",
-                      "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
                       "type": "number",
                       "value": 1
                     },
@@ -502298,7 +502394,7 @@
                     },
                     {
                       "name": "Tiempo",
-                      "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                      "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
                       "type": "number",
                       "value": 0
                     }
@@ -502308,60 +502404,60 @@
             },
             {
               "name": "Luz",
-              "persistentUuid": "fb2770c5-3cac-5fe7-8954-18f1b72faf13",
+              "persistentUuid": "3ab1343b-1fde-589a-b93d-d3ba67280a83",
               "type": "structure",
               "children": [
                 {
                   "name": "Activa",
-                  "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
+                  "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                   "type": "boolean",
                   "value": false
                 },
                 {
                   "name": "Color",
-                  "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
+                  "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
                   "type": "string",
                   "value": "FF9D32"
                 },
                 {
                   "name": "Configurada",
-                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                  "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "FaseAleatoria",
-                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "Limitable",
-                  "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
+                  "persistentUuid": "04b08ea3-a831-5819-947c-6f781b1285ef",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "Parpadea",
-                  "persistentUuid": "eda5c31c-baec-5283-9fed-284c47a6d3cb",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "ParpadeoAmplitud",
-                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "ParpadeoVelocidad",
                   "persistentUuid": "5cd09a1a-e44e-5b50-8e0e-0fc7d56f87b8",
                   "type": "number",
                   "value": 0
                 },
                 {
+                  "name": "ParpadeoAmplitud",
+                  "persistentUuid": "fe84cc77-0886-5def-bb2c-8d36157e7376",
+                  "type": "number",
+                  "value": 0
+                },
+                {
+                  "name": "ParpadeoVelocidad",
+                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "Radio",
-                  "persistentUuid": "084cc43d-4617-5356-a981-af73f0320c18",
+                  "persistentUuid": "4c9e865f-049b-5ec3-8d65-4f2b67ce301a",
                   "type": "number",
                   "value": 0
                 }
@@ -502907,18 +503003,18 @@
             {
               "folded": true,
               "name": "Stats",
-              "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
+              "persistentUuid": "30f2dc4d-ae6b-5cdf-a3a4-57561a9b7cb8",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Combate",
-                  "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
+                  "persistentUuid": "f12bca5a-b940-5a13-9ea9-2180daadd3be",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Dano",
-                      "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
+                      "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
                       "type": "number",
                       "value": 0
                     }
@@ -502926,7 +503022,7 @@
                 },
                 {
                   "name": "ComportamientoEspecial",
-                  "persistentUuid": "2136911d-60ed-5530-ba7c-e0f29f30afb6",
+                  "persistentUuid": "2b92706a-3910-5d15-8f95-a9f37576f9f3",
                   "type": "structure",
                   "children": [
                     {
@@ -502978,7 +503074,7 @@
                 },
                 {
                   "name": "Disparo",
-                  "persistentUuid": "07ab9893-dd7e-5a50-af1f-2b117ded12f2",
+                  "persistentUuid": "736d97df-0dc0-57fe-a31d-62b857286244",
                   "type": "structure",
                   "children": [
                     {
@@ -502988,7 +503084,7 @@
                     },
                     {
                       "name": "Cadencia",
-                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0
                     },
@@ -503004,7 +503100,7 @@
                     },
                     {
                       "name": "TipoProyectil",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "string",
                       "value": ""
                     }
@@ -503013,7 +503109,7 @@
                 {
                   "folded": true,
                   "name": "Estados",
-                  "persistentUuid": "61ee558f-3165-5f34-83e9-8133680711ce",
+                  "persistentUuid": "f12bca5a-b940-5a13-9ea9-2180daadd3be",
                   "type": "structure",
                   "children": [
                     {
@@ -503022,13 +503118,13 @@
                       "children": [
                         {
                           "name": "Mult",
-                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
+                          "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                          "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                           "type": "number",
                           "value": 0
                         }
@@ -503036,7 +503132,7 @@
                     },
                     {
                       "name": "DoT",
-                      "persistentUuid": "234ba936-e764-5ce7-925b-febae8debadb",
+                      "persistentUuid": "73797dd6-2847-51bd-9940-0a05cb29ab33",
                       "type": "structure",
                       "children": []
                     },
@@ -503046,25 +503142,25 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Esfera",
-                          "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                          "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Onda",
-                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Zona",
-                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
+                          "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                           "type": "number",
                           "value": -999
                         }
@@ -503081,13 +503177,13 @@
                       "children": [
                         {
                           "name": "Cadena",
-                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Fuente",
-                          "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                           "type": "string",
                           "value": ""
                         }
@@ -503099,13 +503195,13 @@
                       "children": [
                         {
                           "name": "Activa",
-                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                           "type": "number",
                           "value": 0
                         }
@@ -503113,7 +503209,7 @@
                     },
                     {
                       "name": "Red",
-                      "persistentUuid": "736d97df-0dc0-57fe-a31d-62b857286244",
+                      "persistentUuid": "2136911d-60ed-5530-ba7c-e0f29f30afb6",
                       "type": "structure",
                       "children": []
                     }
@@ -503121,7 +503217,7 @@
                 },
                 {
                   "name": "IA",
-                  "persistentUuid": "07ab9893-dd7e-5a50-af1f-2b117ded12f2",
+                  "persistentUuid": "c409ea29-6d71-5134-9b3b-3209f5019d65",
                   "type": "structure",
                   "children": [
                     {
@@ -503131,7 +503227,7 @@
                     },
                     {
                       "name": "AnguloBase",
-                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                       "type": "number",
                       "value": 0
                     },
@@ -503142,13 +503238,13 @@
                     },
                     {
                       "name": "Factor",
-                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                      "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Fase",
-                      "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                      "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                       "type": "number",
                       "value": 0
                     },
@@ -503164,25 +503260,25 @@
                     },
                     {
                       "name": "Lado",
-                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                      "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Largo",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Muriendo",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Paso",
-                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                       "type": "number",
                       "value": 0
                     },
@@ -503193,19 +503289,19 @@
                     },
                     {
                       "name": "TargetX",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "TargetY",
-                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "Timer",
-                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                      "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
                       "type": "number",
                       "value": 0
                     }
@@ -503213,18 +503309,18 @@
                 },
                 {
                   "name": "Movimiento",
-                  "persistentUuid": "c409ea29-6d71-5134-9b3b-3209f5019d65",
+                  "persistentUuid": "234ba936-e764-5ce7-925b-febae8debadb",
                   "type": "structure",
                   "children": [
                     {
                       "name": "VelocidadBase",
-                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VelocidadX",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0
                     },
@@ -503238,7 +503334,7 @@
                 {
                   "folded": true,
                   "name": "Salud",
-                  "persistentUuid": "f12bca5a-b940-5a13-9ea9-2180daadd3be",
+                  "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
                   "type": "structure",
                   "children": [
                     {
@@ -503247,31 +503343,31 @@
                       "children": [
                         {
                           "name": "Critico",
-                          "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "Estado",
-                          "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "EstadoTipo",
-                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
-                          "type": "string",
-                          "value": ""
-                        },
-                        {
-                          "name": "Explosion",
                           "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                           "type": "number",
                           "value": 0
                         },
                         {
-                          "name": "Pendiente",
+                          "name": "EstadoTipo",
                           "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Explosion",
+                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                          "type": "number",
+                          "value": 0
+                        },
+                        {
+                          "name": "Pendiente",
+                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                           "type": "number",
                           "value": 0
                         }
@@ -503279,7 +503375,7 @@
                     },
                     {
                       "name": "DuracionInvulnerable",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                       "type": "number",
                       "value": 0.15
                     },
@@ -503289,7 +503385,7 @@
                       "children": [
                         {
                           "name": "Fuente",
-                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                          "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                           "type": "string",
                           "value": ""
                         },
@@ -503300,19 +503396,19 @@
                         },
                         {
                           "name": "Id",
-                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoA",
-                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                          "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                           "type": "number",
                           "value": 0
                         },
                         {
                           "name": "ImpactoB",
-                          "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                          "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                           "type": "number",
                           "value": 0
                         }
@@ -503320,7 +503416,7 @@
                     },
                     {
                       "name": "Intangible",
-                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                       "type": "number",
                       "value": 0
                     },
@@ -503342,7 +503438,7 @@
                         },
                         {
                           "name": "T",
-                          "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                          "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                           "type": "number",
                           "value": 0
                         }
@@ -503350,13 +503446,13 @@
                     },
                     {
                       "name": "VidaBase",
-                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "VidaMax",
-                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                       "type": "number",
                       "value": 0
                     }
@@ -503639,30 +503735,30 @@
             {
               "folded": true,
               "name": "Comportamientos",
-              "persistentUuid": "f12bca5a-b940-5a13-9ea9-2180daadd3be",
+              "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "Animaciones",
-                  "persistentUuid": "0833998d-bc9e-522a-8b3a-3989a1369805",
+                  "persistentUuid": "61ee558f-3165-5f34-83e9-8133680711ce",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Anim",
-                      "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                      "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "AnimSiguiente",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                       "type": "string",
                       "value": ""
                     },
                     {
                       "name": "SufijoMuerte",
-                      "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                      "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
                       "type": "string",
                       "value": ""
                     }
@@ -503670,43 +503766,43 @@
                 },
                 {
                   "name": "ContadorAccion",
-                  "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                  "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "DBAplicada",
-                  "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                  "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "EsElite",
-                  "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "Estado",
-                  "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                  "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "string",
                   "value": ""
                 },
                 {
                   "name": "GeneradoPorPatron",
-                  "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                  "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "Invocado",
-                  "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "MarcaPedir",
-                  "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                  "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                   "type": "string",
                   "value": ""
                 },
@@ -503717,12 +503813,12 @@
                 },
                 {
                   "name": "Peligro",
-                  "persistentUuid": "2b92706a-3910-5d15-8f95-a9f37576f9f3",
+                  "persistentUuid": "2136911d-60ed-5530-ba7c-e0f29f30afb6",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                      "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                       "type": "number",
                       "value": 0
                     }
@@ -503730,13 +503826,13 @@
                 },
                 {
                   "name": "TierAplicado",
-                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                  "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "TipoIA",
-                  "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                  "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                   "type": "string",
                   "value": ""
                 }
@@ -503745,20 +503841,20 @@
             {
               "folded": true,
               "name": "Recompensas",
-              "persistentUuid": "0fdc51d4-bdad-5bac-a600-e8ae063cdd7e",
+              "persistentUuid": "61ee558f-3165-5f34-83e9-8133680711ce",
               "type": "structure",
               "children": [
                 {
                   "folded": true,
                   "name": "TablaDrops",
-                  "persistentUuid": "f12bca5a-b940-5a13-9ea9-2180daadd3be",
+                  "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
                   "type": "array",
                   "children": []
                 },
                 {
                   "folded": true,
                   "name": "TablaDropsElite",
-                  "persistentUuid": "30f2dc4d-ae6b-5cdf-a3a4-57561a9b7cb8",
+                  "persistentUuid": "0fdc51d4-bdad-5bac-a600-e8ae063cdd7e",
                   "type": "array",
                   "children": []
                 }
@@ -503767,7 +503863,7 @@
             {
               "folded": true,
               "name": "Visual",
-              "persistentUuid": "862a009d-d22c-5327-b97b-dc63283a4216",
+              "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
               "type": "structure",
               "children": [
                 {
@@ -503779,30 +503875,30 @@
                 {
                   "folded": true,
                   "name": "Squash",
-                  "persistentUuid": "5438a50a-4fd7-5f0e-a5b9-d8faedc8d5b4",
+                  "persistentUuid": "0fdc51d4-bdad-5bac-a600-e8ae063cdd7e",
                   "type": "structure",
                   "children": [
                     {
                       "name": "Activo",
-                      "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
+                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
                       "type": "number",
                       "value": 0
                     },
                     {
                       "name": "BaseX",
-                      "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
-                      "type": "number",
-                      "value": 1
-                    },
-                    {
-                      "name": "BaseY",
                       "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
                       "type": "number",
                       "value": 1
                     },
                     {
-                      "name": "Tiempo",
+                      "name": "BaseY",
                       "persistentUuid": "0161fae0-5bd8-5aad-8627-0647abe8c31e",
+                      "type": "number",
+                      "value": 1
+                    },
+                    {
+                      "name": "Tiempo",
+                      "persistentUuid": "67db807b-aab5-5e0d-8c9b-e2675174637d",
                       "type": "number",
                       "value": 0
                     }
@@ -503812,54 +503908,54 @@
             },
             {
               "name": "Luz",
-              "persistentUuid": "736d97df-0dc0-57fe-a31d-62b857286244",
+              "persistentUuid": "07ab9893-dd7e-5a50-af1f-2b117ded12f2",
               "type": "structure",
               "children": [
                 {
                   "name": "Activa",
-                  "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                   "type": "boolean",
                   "value": false
                 },
                 {
                   "name": "Color",
-                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
+                  "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "string",
                   "value": "FF9D32"
                 },
                 {
                   "name": "Configurada",
-                  "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
-                  "type": "number",
-                  "value": 0
-                },
-                {
-                  "name": "FaseAleatoria",
                   "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "Limitable",
+                  "name": "FaseAleatoria",
                   "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
                   "type": "number",
                   "value": 0
                 },
                 {
-                  "name": "Parpadea",
+                  "name": "Limitable",
                   "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "number",
                   "value": 0
                 },
                 {
+                  "name": "Parpadea",
+                  "persistentUuid": "c64d16b7-ca33-5deb-a4e3-2eb3d6738a3a",
+                  "type": "number",
+                  "value": 0
+                },
+                {
                   "name": "ParpadeoAmplitud",
-                  "persistentUuid": "ac6e0f1c-306e-5a8a-a3ac-a7f44d5bd9a1",
+                  "persistentUuid": "84c919d0-7a63-54dc-b5d1-2cec54876b01",
                   "type": "number",
                   "value": 0
                 },
                 {
                   "name": "ParpadeoVelocidad",
-                  "persistentUuid": "a643bcd5-358d-5ffb-a720-43b549fbe16f",
+                  "persistentUuid": "7f892490-6cd5-5fa2-bae7-45f85f7b5448",
                   "type": "number",
                   "value": 0
                 },
@@ -598094,10 +598190,12 @@
                     "  // Dano que hace cada clase de atacante al tocar (ruta en el objeto). Lo lee recibir().",
                     "  const ataques = { Enemigo: \"Stats.Combate.Dano\", Jefe: \"Stats.Danos.Combate.Dano\", Pieza: \"Pieza.Combate.Ataque.Contacto\", Proyectil: \"Stats.Dano\" };",
                     "  // Quien recibe dano enemigo (rutas de la escena). Golpe = {Pendiente, Fuente}. Opcionales: Defensa = {Estado, Mods.<fuente>}, Resistencia.<Estado>",
+                    "  // Elementos.<elemento> = parte que le llega (0 inmune, 1 entera) de los proyectiles con ese Elemento",
                     "  // y Escudo = {Escudo, Absorbido, UltimoGolpe}. Una torreta o un aliado nuevo = una entrada + sus colisiones con recibir().",
                     "  const defensas = {",
                     "    Jugador: { Golpe: [\"Temporal\", \"Combate\", \"Danio\"], Defensa: [\"Temporal\", \"Jugador\", \"Defensa\"],",
-                    "      Resistencia: [\"ConfigGame\", \"Combate\", \"Jugador\", \"Resistencia\"], Escudo: [\"Temporal\", \"Jugador\", \"Pasivas\", \"Adaptacion\"] },",
+                    "      Resistencia: [\"ConfigGame\", \"Combate\", \"Jugador\", \"Resistencia\"], Escudo: [\"Temporal\", \"Jugador\", \"Pasivas\", \"Adaptacion\"],",
+                    "      Elementos: [\"ConfigGame\", \"Combate\", \"Jugador\", \"Elementos\"] },",
                     "    Quiste: { Golpe: [\"Temporal\", \"Combate\", \"QuisteMagma\", \"Golpe\"] }",
                     "  };",
                     "  // Combate_EnemigosInit: carpeta de Enemigos.DB[<enemigo>].Stats -> carpeta del enemigo. Una carpeta que falta se omite.",
@@ -598241,10 +598339,18 @@
                     "    return dano - a;",
                     "  }",
                     "  // Un golpe enemigo sobre \"quien\" (defensas): se queda el mas fuerte del fotograma y quien lo dio (Fuente = objeto del enemigo o del jefe).",
+                    "  // Proyectiles.DB.<tipo>: Elemento (opcional) y Fisico (0..1, parte del golpe que no es de ese elemento y siempre llega).",
+                    "  function porElemento(runtimeScene, quien, o) {",
+                    "    const vs = runtimeScene.getVariables(), r = defensas[quien].Elementos, t = r && hijo(resolver(vs, [\"ConfigGame\", \"Combate\", \"Proyectiles\", \"DB\"]), resolver(o.getVariables(), [\"Extra\", \"Control\", \"Tipo\"]).getAsString()), e = t && hijo(t, \"Elemento\"), f = e && hijo(resolver(vs, r), e.getAsString());",
+                    "    if (!f) return 1;",
+                    "    const fisico = t.hasChild(\"Fisico\") ? t.getChild(\"Fisico\").getAsNumber() : 0, parte = fisico + (1 - fisico) * f.getAsNumber();",
+                    "    if (parte === 0) textoInmune(vs, runtimeScene.getObjects(quien)[0] || o, resolver(vs, [\"ConfigGame\", \"UI\", \"NumerosFlotantes\", \"IdElemento\"]).getAsNumber());",
+                    "    return parte;",
+                    "  }",
                     "  function recibir(runtimeScene, quien, clase, atacantes) {",
                     "    const vs = runtimeScene.getVariables(), g = resolver(vs, defensas[quien].Golpe), p = g.getChild(\"Pendiente\");",
                     "    for (const o of atacantes) {",
-                    "      const dano = resolver(o.getVariables(), ataques[clase].split(\".\")).getAsNumber();",
+                    "      const dano = resolver(o.getVariables(), ataques[clase].split(\".\")).getAsNumber() * (clase === \"Proyectil\" ? porElemento(runtimeScene, quien, o) : 1);",
                     "      if (dano <= p.getAsNumber()) continue;",
                     "      p.setNumber(dano);",
                     "      g.getChild(\"Fuente\").setString(clase === \"Proyectil\" ? resolver(o.getVariables(), [\"Extra\", \"Control\", \"Fuente\"]).getAsString()",
@@ -598266,12 +598372,16 @@
                     "    const n = (ruta) => resolver(vars, ruta.split(\".\")).getAsNumber();",
                     "    if (n(\"Stats.Salud.Intangible\") !== 1) return;",
                     "    if (vars.get(\"Stats\").getChild(\"Salud\").hasChild(\"IntangiblePorEscudo\") && n(\"Stats.Salud.IntangiblePorEscudo\") * (1 - n(\"Stats.IA.Flags.NucleoCerrado\")) !== 0) return;",
-                    "    const f = resolver(sceneVars, escena.Flotantes), cola = f.getChild(\"N\"), id = resolver(vars, [\"Visual\", \"IdFlotante\"]);",
+                    "    const id = resolver(vars, [\"Visual\", \"IdFlotante\"]), sig = resolver(sceneVars, escena.Flotantes).getChild(\"IdSig\");",
+                    "    if (id.getAsNumber() === 0) { sig.add(1); id.setNumber(sig.getAsNumber()); }",
+                    "    textoInmune(sceneVars, o, id.getAsNumber());",
+                    "  }",
+                    "  function textoInmune(sceneVars, o, id) {",
+                    "    const f = resolver(sceneVars, escena.Flotantes), cola = f.getChild(\"N\");",
                     "    if (cola.getAsNumber() >= resolver(sceneVars, escena.FlotantesMaxCola).getAsNumber()) return;",
-                    "    if (id.getAsNumber() === 0) { f.getChild(\"IdSig\").add(1); id.setNumber(f.getChild(\"IdSig\").getAsNumber()); }",
                     "    const t = f.getChild(\"Pool\").getChild(String(cola.getAsNumber()));",
                     "    t.getChild(\"X\").setNumber(o.getCenterXInScene()); t.getChild(\"Y\").setNumber(o.getCenterYInScene());",
-                    "    t.getChild(\"Valor\").setNumber(0); t.getChild(\"Tipo\").setString(\"Invulnerable\"); t.getChild(\"Id\").setNumber(id.getAsNumber());",
+                    "    t.getChild(\"Valor\").setNumber(0); t.getChild(\"Tipo\").setString(\"Invulnerable\"); t.getChild(\"Id\").setNumber(id);",
                     "    cola.add(1);",
                     "  }",
                     "",
@@ -690707,37 +690817,49 @@
             "    if (S.caja) return;",
             "    const tx = (k) => juego.getVariables().get(\"Textos\").getChild(\"Activo\").getChild(\"Mods_\" + k).getAsString();",
             "    const crear = (tipo, estilo, texto, padre) => { const e = document.createElement(tipo); e.style.cssText = estilo; if (texto) e.textContent = texto; if (padre) padre.append(e); return e; };",
-            "    const letra = juego.getFontManager().getFontFamily(\"KiwiSoda.ttf\");",
-            "    const BOTON = \"font:inherit;color:#fff;background:#1b1838;border:2px solid #fff;border-radius:4px;padding:10px 14px;min-height:48px;margin:4px;cursor:pointer\";",
-            "    const caja = S.caja = crear(\"div\", \"position:fixed;inset:0;z-index:9000;overflow:auto;background:rgba(14,11,34,.96);color:#fff;font:20px '\" + letra + \"',sans-serif;padding:max(20px,env(safe-area-inset-top)) 16px 24px;box-sizing:border-box;touch-action:pan-y;user-select:none\");",
+            "    const letra = juego.getFontManager().getFontFamily(\"KiwiSoda.ttf\"), ROTO = \"overflow-wrap:anywhere;white-space:normal;\";",
+            "    const BOTON = ROTO + \"box-sizing:border-box;max-width:100%;font:inherit;line-height:1.15;color:#fff;background:#2a2557;border:2px solid #8d85d6;border-radius:.3em;padding:.45em .8em;min-height:48px;margin:0;cursor:pointer;touch-action:manipulation\";",
+            "    const caja = S.caja = crear(\"div\", \"position:fixed;inset:0;z-index:9000;background:rgba(14,11,34,.97);user-select:none;overflow:hidden\");",
             "    caja.setAttribute(\"role\", \"dialog\"); caja.setAttribute(\"aria-label\", \"Mods\");",
             "    for (const t of [\"pointerdown\", \"mousedown\", \"touchstart\", \"touchmove\", \"touchend\", \"mouseup\", \"wheel\", \"keydown\"]) caja.addEventListener(t, (ev) => { if (t === \"keydown\" && ev.key === \"Escape\") cerrar(); ev.stopPropagation(); }, { passive: true });",
-            "    const cerrar = () => { caja.remove(); S.caja = null; };",
-            "    const pintar = (aviso, mal) => {",
-            "      caja.textContent = \"\"; const c = crear(\"div\", \"max-width:560px;margin:auto\", \"\", caja);",
-            "      crear(\"h1\", \"font:inherit;font-size:36px;text-align:center;margin:8px 0\", \"Mods\", c);",
-            "      crear(\"p\", \"margin:8px 4px;line-height:1.35;opacity:.85\", tx(\"Ayuda\"), c);",
-            "      const m = crear(\"p\", \"margin:8px 4px;line-height:1.35;color:\" + (mal ? \"#ff9a9a\" : \"#a6f5b0\"), aviso || (S.seguro ? tx(\"Seguro\") : \"\"), c); m.setAttribute(\"role\", \"status\");",
+            "    // Ocupa el mismo rectangulo que el juego y la letra crece con el: se ve igual en un telefono estrecho, en una tableta y en la ventana del PC.",
+            "    const marco = crear(\"div\", \"position:absolute;box-sizing:border-box;display:flex;flex-direction:column;color:#fff;letter-spacing:0;text-align:left;\" + ROTO, \"\", caja);",
+            "    const medir = () => {",
+            "      const q = juego.getRenderer().getCanvas().getBoundingClientRect(), x0 = Math.max(0, q.left), y0 = Math.max(0, q.top), w = Math.min(innerWidth, q.right) - x0, h = Math.min(innerHeight, q.bottom) - y0, ok = w >= 240 && h >= 240;",
+            "      Object.assign(marco.style, { left: (ok ? x0 : 0) + \"px\", top: (ok ? y0 : 0) + \"px\", width: (ok ? w : innerWidth) + \"px\", height: (ok ? h : innerHeight) + \"px\" });",
+            "      marco.style.font = Math.max(15, Math.min(34, (ok ? w : innerWidth) / 19)) + \"px/1.3 '\" + letra + \"',sans-serif\";",
+            "    };",
+            "    const cerrar = () => { removeEventListener(\"resize\", medir); caja.remove(); S.caja = null; };",
+            "    const cabeza = crear(\"div\", \"flex:none;padding:max(.7em,env(safe-area-inset-top)) .9em .5em;border-bottom:2px solid #3b3573\", \"\", marco);",
+            "    crear(\"div\", \"font-size:1.7em;line-height:1.1;text-align:center\", \"Mods\", cabeza).setAttribute(\"role\", \"heading\");",
+            "    const aviso = crear(\"div\", \"display:none;margin-top:.4em;text-align:center\", \"\", cabeza); aviso.setAttribute(\"role\", \"status\");",
+            "    const c = crear(\"div\", \"flex:1;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:.6em .9em\", \"\", marco);",
+            "    const pie = crear(\"div\", \"flex:none;display:flex;flex-wrap:wrap;gap:.5em;padding:.6em .9em max(.7em,env(safe-area-inset-bottom));border-top:2px solid #3b3573\", \"\", marco);",
+            "    const pintar = (texto, mal) => {",
+            "      const t = texto || (S.seguro ? tx(\"Seguro\") : \"\"); aviso.textContent = t; aviso.style.display = t ? \"block\" : \"none\"; aviso.style.color = mal ? \"#ff9a9a\" : \"#a6f5b0\";",
+            "      c.textContent = \"\"; pie.textContent = \"\";",
+            "      crear(\"div\", \"opacity:.8;font-size:.9em;margin-bottom:.7em\", tx(\"Ayuda\"), c);",
             "      for (const x of S.mods) {",
-            "        const f = crear(\"div\", \"border:2px solid #6a63a8;border-radius:6px;padding:10px;margin:10px 0;background:#15122e\", \"\", c);",
-            "        crear(\"div\", \"font-size:24px;overflow-wrap:anywhere\", x.mod.Nombre.replace(/_/g, \" \"), f);",
-            "        if (x.mod.Autor) crear(\"div\", \"opacity:.75;overflow-wrap:anywhere\", tx(\"Autor\") + \" \" + String(x.mod.Autor).slice(0, 60), f);",
-            "        if (x.mod.Descripcion) crear(\"div\", \"margin:6px 0;line-height:1.35;overflow-wrap:anywhere\", String(x.mod.Descripcion).slice(0, 300), f);",
-            "        if (x.error) crear(\"div\", \"color:#ff9a9a;margin:6px 0;overflow-wrap:anywhere\", error(x.error), f);",
-            "        const b = crear(\"button\", BOTON + (x.on ? \";background:#1f6b3a\" : \"\"), tx(x.on ? \"Activo\" : \"Apagado\"), f); b.setAttribute(\"aria-pressed\", x.on);",
+            "        const f = crear(\"div\", \"box-sizing:border-box;border:2px solid \" + (x.error ? \"#a8485a\" : x.on ? \"#3f9a5c\" : \"#4d4787\") + \";border-radius:.4em;padding:.6em .7em;margin-bottom:.7em;background:#17133a\", \"\", c);",
+            "        crear(\"div\", \"font-size:1.2em;line-height:1.15\", x.mod.Nombre.replace(/_/g, \" \"), f);",
+            "        if (x.mod.Autor) crear(\"div\", \"opacity:.7;font-size:.85em\", tx(\"Autor\") + \" \" + String(x.mod.Autor).slice(0, 60), f);",
+            "        if (x.mod.Descripcion) crear(\"div\", \"margin-top:.35em;font-size:.9em\", String(x.mod.Descripcion).slice(0, 300), f);",
+            "        if (x.error) { const e = crear(\"div\", \"color:#ff9a9a;margin-top:.35em;font-size:.9em\", tx(\"Err\" + x.error.clase), f); crear(\"div\", \"opacity:.75;font-size:.8em\", x.error.detalle, e); }",
+            "        const filas = crear(\"div\", \"display:flex;flex-wrap:wrap;gap:.5em;margin-top:.6em\", \"\", f);",
+            "        const b = crear(\"button\", BOTON + \";flex:1 1 7em\" + (x.on ? \";background:#1f6b3a;border-color:#7be39a\" : \"\"), tx(x.on ? \"Activo\" : \"Apagado\"), filas); b.setAttribute(\"aria-pressed\", x.on);",
             "        b.onclick = () => cambiar(() => { x.on = !x.on; });",
-            "        const q = crear(\"button\", BOTON, tx(\"Borrar\"), f);",
+            "        const q = crear(\"button\", BOTON + \";flex:1 1 7em\", tx(\"Borrar\"), filas);",
             "        q.onclick = () => { if (!q.dataset.ya) { q.dataset.ya = 1; q.textContent = tx(\"BorrarSeguro\"); q.style.background = \"#8a1f2d\"; return; } cambiar(() => { S.mods = S.mods.filter((y) => y !== x); }); };",
             "      }",
-            "      if (!S.mods.length) crear(\"p\", \"text-align:center;opacity:.7;margin:28px 0\", tx(\"Vacio\"), c);",
-            "      const pie = crear(\"div\", \"text-align:center;margin-top:14px\", \"\", c), archivo = crear(\"input\", \"display:none\", \"\", pie); archivo.type = \"file\"; // sin filtro: Android no siempre reconoce .json",
-            "      crear(\"button\", BOTON, tx(\"Instalar\"), pie).onclick = () => archivo.click();",
+            "      if (!S.mods.length) crear(\"div\", \"text-align:center;opacity:.7;margin:2em 0\", tx(\"Vacio\"), c);",
+            "      const archivo = crear(\"input\", \"display:none\", \"\", pie); archivo.type = \"file\"; // sin filtro: Android no siempre reconoce .json",
+            "      crear(\"button\", BOTON + \";flex:1 1 9em\", tx(\"Instalar\"), pie).onclick = () => archivo.click();",
             "      archivo.onchange = async () => { const a = archivo.files[0]; if (!a) return; try { pide(a.size <= MAX_TOTAL, \"Tamano\", Math.ceil(a.size / 1000) + \" / \" + MAX_TOTAL / 1000 + \" KB\"); await instalar(await a.text()); pintar(tx(\"Instalado\")); } catch (x) { pintar(error(x), true); } };",
-            "      crear(\"button\", BOTON + (S.cambios ? \";background:#1f6b3a\" : \"\"), tx(S.cambios ? \"Reiniciar\" : \"Volver\"), pie).onclick = () => S.cambios ? location.reload() : cerrar();",
+            "      crear(\"button\", BOTON + \";flex:1 1 7em\" + (S.cambios ? \";background:#1f6b3a;border-color:#7be39a\" : \"\"), tx(S.cambios ? \"Reiniciar\" : \"Volver\"), pie).onclick = () => S.cambios ? location.reload() : cerrar();",
             "    };",
             "    const error = (x) => tx(\"Err\" + (x.clase || \"Archivo\")) + \" (\" + (x.detalle || x.message) + \")\";",
             "    const cambiar = (f) => { f(); S.cambios = true; try { guardar(S.mods.map(({ on, mod }) => ({ on, mod }))); pintar(tx(\"Cambiado\")); } catch (x) { pintar(error(x), true); } };",
-            "    pintar(); document.body.append(caja); caja.querySelector(\"button\").focus({ preventScroll: true });",
+            "    document.body.append(caja); medir(); addEventListener(\"resize\", medir); pintar(); caja.querySelector(\"button\").focus({ preventScroll: true });",
             "  }",
             "  function paso(escena) {",
             "    const juego = escena.getGame();",
