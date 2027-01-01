@@ -132,7 +132,7 @@ def instalar(carpeta, ruta='Astraflare.json', probar=False):
     try:
         if archivos: os.makedirs(nuevos)
         for f in archivos: shutil.copyfile(os.path.join(carpeta, f), os.path.join(nuevos, f))
-        with open(temporal, 'w', encoding='utf-8') as f: f.write(json.dumps(p, indent=2, ensure_ascii=False) + '\n')
+        with open(temporal, 'w', encoding='utf-8', newline='\n') as f: f.write(json.dumps(p, indent=2, ensure_ascii=False) + '\n')
         mal = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'validar_contenido.py'), temporal]).returncode
         if not mal and not probar: os.replace(temporal, ruta); guardado = True
     finally:
