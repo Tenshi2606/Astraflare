@@ -488,7 +488,7 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 | Ambiente | `Efectos_Parallax` | `04_.../Parallax/Constelacion1/<nivel>` | `Ambiente/Constelacion1/<nivel>` |
 | Portales y formaciones | `Combate/Spawn` | `05_.../VFX Bosses/Comunes` | `Jefes/Comunes/PortalInvocacion` |
 | Mejora / habilidad | `Jugador/Mejoras`, `Jugador/Habilidades` | `02_Armas_y_Proyectiles` | `<Objeto>` |
-- **Enemigo nuevo:** entrada en `Enemigos.DB`, copia de `Enemigo_Plantilla`, enlace en `Combate_Enemigos` 2 y carpeta del nivel.
+- **Enemigo nuevo (r87):** sin eventos. Copia de un enemigo parecido en sus mismos grupos, o paquete (`Paquetes.md`). Solo un comportamiento nuevo necesita hoja `Enemigo_<Nombre>`, grupo `IA_<Nombre>` y enlace en `Combate_Enemigos` 2.
 - **Las DB (`Enemigos.DB`, `Escenarios.DB`, `Mejoras.DB`...) siguen planas:** los eventos las leen por clave (`DB[Nombre]`); meter subcarpetas rompería esas lecturas.
 - **Índice de "Repetir":** declararlo como variable local del propio evento. Sin declarar, la expresión entera vale 0 (así caían las esporas del Hongo en el borde). Lo comprueba `validar_campos_opcionales.py`.
 
@@ -643,7 +643,7 @@ Sirve para comprobar un cambio en el juego real antes de probarlo a mano.
 - No sustituye la prueba en un teléfono: no mide FPS reales ni juzga cómo se ve.
 
 ## Coste de añadir contenido (medido el 2026-12-29, r76)
-- **Memoria de texturas (cifras de r76; actuales en "Memoria de imágenes"):** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
+- **Memoria de texturas (cifras de r76; desde r87 cada nivel carga solo lo suyo, ver "Imágenes por nivel"):** `Game` carga todos los niveles y jefes juntos: unos 145 MB (893 imágenes); `Menu Principal`, unos 89 MB. `Hexaptero_Primigenio` 26,2 MB, `Corazon_Bosque` 16,6, `CartaMejora` 16,9, `BroteGuardian` 7,7, `TroncoAeronautico` 7,6. Son cálculos por tamaño de imagen, no medidas en un teléfono.
 - **Regla para un jefe nuevo:** dibujarlo pequeño y ampliarlo en el juego, como la Matriarca (96×96).
 - **Enlaces:** cada Link copia sus eventos en el código. Lo que se enlaza en muchos sitios va como función en `Sistema_ReferenciasJs` y el evento externo queda en una línea (r77: daño e inicio de enemigos; el código de `Game` bajó de 18,4 a 11,6 MB).
 
@@ -764,3 +764,15 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - **Qué no se guarda:** enemigos, balas, objetos en el suelo y efectos temporales. Se vuelve al mismo tramo con sus bajas y élites ya contados (`Combate_Generador` 2.1.4). Un jefe a medias empieza de nuevo.
 - **Entrada:** `MenuData.Principal.Botones`, botón con `SiPartida` = 1 (solo visible si hay partida). Comparte hueco con `MenuMonedas`, hoy desactivado: recolocar uno si vuelven los anuncios.
 - **Probar:** exportar y `node Herramientas/jugar.js <build> Herramientas/probar_partida.js`.
+
+## Imágenes por nivel (r87, 2027-01-01, prueba en teléfono pendiente)
+- **Qué hace:** los objetos de `Grp_Enemigos`, `Grp_Bosses` y `Grp_FondoAmbiente` no cargan sus imágenes con la escena (propiedad "Preload with an action" del objeto). `Sistema_Transiciones` 0, `gdjs.projectFireCarga`, pide las del nivel elegido con la pantalla tapada y suelta las demás. `Escenario.Transiciones.Imagenes` 0 = esperando.
+- **Sin lista que mantener:** lo necesario se deduce de los nombres de `Datos.Escenarios.DB[nivel]`, de sus patrones y de las variables `Objeto` y `Pool` de cada jefe.
+- **Regla:** un objeto de esos grupos que un evento cree por su nombre fijo (`EnemigoDorado`, `Ciempies_Segmento`) carga con la escena. Dos recursos no pueden usar el mismo archivo. Lo comprueba `validar_contenido.py`.
+- **Memoria de texturas medida en navegador:** menú 189 → 108 MB (130 durante el logo); partida 111 → 62 a 81 MB según el nivel (`Test`, que junta casi todo: 96). Un nivel nuevo ya no ocupa memoria en los demás. Entrar tarda unos 1,7 s en el navegador de pruebas, transición incluida.
+- **Riesgo:** GDevelop marca esa función como experimental. Repetir `probar_imagenes.js` al actualizar GDevelop.
+- **Prueba:** `NIVEL=<nivel> node Herramientas/jugar.js <build> Herramientas/probar_imagenes.js` recorre tramos y jefes y falla si aparece algo sin imagen.
+
+## Comportamientos de enemigo por grupo (r87)
+- Cada hoja `Enemigo_*` mueve a todos los objetos de su grupo `IA_*` cuyo `TipoIA` sea el suyo; los números salen de `Enemigos.DB[objeto]`. Abrojos, Ojos y Meteoro usan `Grp_Abrojos`, `Grp_OjoDelBosque` y `Grp_Caida`. `EnemigoDorado` sigue aparte.
+- `Enemigo_Plantilla` (`IA_Compuesto`) es un enemigo completo hecho con datos: movimiento, parada, aviso y disparo. Campos en `Paquetes.md`.

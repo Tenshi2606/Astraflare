@@ -912,3 +912,10 @@ Vistos en el código que genera GDevelop; falta reproducirlos en el juego.
 - **Límites aceptados:** una sola partida guardada (pausar otra la sustituye); «Salir al menú» desde la pausa también la conserva; cerrar el juego justo antes de morir permite volver a la última pausa.
 - **Análisis de contenido (sin cambios):** no pasar sistemas a extensiones; enemigos por comportamientos de datos; paquetes de contenido instalados con script; cargar solo el nivel elegido antes de llenar los `Proximamente`. Imágenes de `Game`, calculadas: 111 MB, unos 60 de niveles y jefes concretos.
 - **Falta en el teléfono:** cerrar desde recientes y minimizar, tacto del botón, memoria real.
+
+## 2027-01-01 (r87) — Imágenes por nivel, enemigos por datos y paquetes (prueba en teléfono pendiente)
+- **Hecho:** cada nivel carga solo sus imágenes; los comportamientos de enemigo actúan sobre grupos; enemigo sin eventos (`IA_Compuesto`); instalador de paquetes con ejemplo. Recetas en Arquitectura "(r87)" y `Paquetes.md`.
+- **Comprobado en el juego exportado:** todos los niveles con tramos y jefes, sin objetos sin imagen; reintentar, volver al menú y continuar partida. Con la misma semilla, posiciones, estados, vida y proyectiles de los enemigos son idénticos antes y después del cambio a grupos (9 casos). Paquete de ejemplo instalado en una copia y jugado; cuatro enemigos copiados de otros se comportan como su base. Validadores, guardado, guiones, red y textos: OK.
+- **Decisiones:** el paquete de ejemplo no está instalado en el juego. `Protocolo` sigue en 12 (los mensajes no cambian).
+- **Límites:** un comportamiento o ataque nuevo aún necesita eventos. Mods instalados por jugadores: después de publicar.
+- **Falta:** teléfono real (memoria, tiempo de entrada a un nivel), vista previa desde GDevelop y cooperativo con dos teléfonos.
