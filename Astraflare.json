@@ -65052,6 +65052,11 @@
                   "value": ""
                 }
               ]
+            },
+            {
+              "name": "Imagenes",
+              "type": "number",
+              "value": 1
             }
           ]
         }
@@ -90837,7 +90842,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -117894,7 +117900,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "1) Inicio: crea el fondo y el logo, centra el logo y marca la cinematica como mostrada (no se repite al volver al menu)"
+                  "comment": "1) Inicio: crea el fondo y pide las imagenes del logo, que solo se cargan para la intro. Marca la cinematica como mostrada (no se repite al volver al menu)"
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -117953,6 +117959,99 @@
                         "9000"
                       ]
                     },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Intro.Fase",
+                        "=",
+                        "0.5"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "runtimeScene.getGame().loadObjectOrGroupAssets(\"LogoEstudio\", runtimeScene.getName());",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "1b) Cuando estan cargadas crea el logo, lo centra y arranca el sonido."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Intro\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Intro.Fase",
+                        "=",
+                        "0.5"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "if (runtimeScene.getGame().areObjectOrGroupAssetsLoaded(\"LogoEstudio\", runtimeScene.getName())) runtimeScene.getVariables().get(\"Temporal\").getChild(\"UI\").getChild(\"Intro\").getChild(\"Fase\").setNumber(0.75);",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "=",
+                        "\"Intro\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Intro.Fase",
+                        "=",
+                        "0.75"
+                      ]
+                    }
+                  ],
+                  "actions": [
                     {
                       "type": {
                         "value": "Create"
@@ -118064,8 +118163,8 @@
                       },
                       "parameters": [
                         "Temporal.UI.Intro.Fase",
-                        ">=",
-                        "1"
+                        ">",
+                        "0"
                       ]
                     }
                   ],
@@ -118344,6 +118443,53 @@
                         "=",
                         "0"
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "6) El logo ya no vuelve a salir: suelta sus imagenes (unos 22 MB)."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Flujo.MenuEstado",
+                        "!=",
+                        "\"Intro\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Intro.Fase",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "const juego = runtimeScene.getGame();\nif (juego.getResourceLoader().areObjectAssetsReady(runtimeScene.getName(), \"LogoEstudio\") && !runtimeScene.getObjects(\"LogoEstudio\").length) juego.unloadObjectOrGroupAssets(\"LogoEstudio\", runtimeScene.getName());",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 }
@@ -209851,7 +209997,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -211045,7 +211192,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -212700,7 +212848,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -214152,7 +214301,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -215244,7 +215394,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -219789,7 +219940,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -224344,7 +224496,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -226479,7 +226632,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -227582,7 +227736,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -228645,7 +228800,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "additive": false,
@@ -230743,7 +230899,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -231641,7 +231798,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -232813,7 +232971,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -233985,7 +234144,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -236009,7 +236169,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236054,7 +236215,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236099,7 +236261,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236144,7 +236307,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236189,7 +236353,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236234,7 +236399,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236279,7 +236445,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "assetStoreId": "",
@@ -236324,7 +236491,8 @@
             }
           ],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -247326,7 +247494,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -248551,7 +248720,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -249878,7 +250048,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -251134,7 +251305,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -257417,7 +257589,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -262183,7 +262356,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -267098,7 +267272,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": true,
@@ -269723,7 +269898,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -271028,7 +271204,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -272422,7 +272599,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -273773,7 +273951,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -274937,7 +275116,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -277501,7 +277681,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "resourcesPreloading": "manually"
         },
         {
           "adaptCollisionMaskAutomatically": false,
@@ -359308,6 +359489,89 @@
       "name": "Sistema_Transiciones",
       "events": [
         {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "0) Imagenes del nivel",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Solo se cargan las imagenes que usa el nivel elegido. Se piden al empezar la transicion y 5.2 no cambia de escena hasta que esten (Transiciones.Imagenes = 1)."
+            },
+            {
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": "// Imagenes por nivel: los objetos de estos grupos llevan \"Preload with an action\" y solo se cargan los que el nivel puede usar.\n// Cuales son sale de los datos: se siguen los nombres que aparecen en Datos.Escenarios.DB[nivel] (objetos, patrones y pools)\n// y en las variables de esos objetos (Objeto o Pool de un ataque). Contenido nuevo = ninguna lista que mantener.\ngdjs.projectFireCarga = gdjs.projectFireCarga || (() => {\n  const GRUPOS = [\"Grp_Enemigos\", \"Grp_Bosses\", \"Grp_FondoAmbiente\"], conjuntos = {};\n  let objetos = null, indice = null;\n  const hijo = (v, k) => (v.children || []).find((c) => c.name === k);\n  const preparar = (juego) => {\n    const escena = juego.getSceneData(\"Game\"), datos = new Map(escena.objects.map((o) => [o.name, o]));\n    objetos = new Set(); indice = new Map();\n    for (const g of escena.objectsGroups) if (GRUPOS.includes(g.name)) for (const o of g.objects) { objetos.add(o.name); indice.set(o.name, datos.get(o.name).variables); }\n    const patrones = hijo(hijo(escena.variables.find((v) => v.name === \"ConfigGame\"), \"Generador\"), \"Patrones\");\n    for (const p of hijo(patrones, \"Pools\").children) indice.set(p.name, [p]);\n    for (const familia of hijo(patrones, \"DB\").children) for (const p of familia.children) indice.set(p.name, [p]);\n  };\n  const necesarios = (juego, nivel) => {\n    if (!indice) preparar(juego);\n    if (conjuntos[nivel]) return conjuntos[nivel];\n    const db = hijo(hijo(juego.getGameData().variables.find((v) => v.name === \"Datos\"), \"Escenarios\"), \"DB\"), vistos = new Set();\n    const seguir = (lista) => { for (const v of lista) {\n      if (v.children) seguir(v.children);\n      else if (indice.has(v.value) && !vistos.has(v.value)) { vistos.add(v.value); seguir(indice.get(v.value)); }\n    } };\n    seguir([hijo(db, nivel) || hijo(db, \"Bosque\")]);\n    return conjuntos[nivel] = [...vistos].filter((n) => objetos.has(n));\n  };\n  const listo = (juego, nivel) => necesarios(juego, nivel).every((n) => juego.areObjectOrGroupAssetsLoaded(n, \"Game\"));\n  // Suelta lo del nivel anterior antes de pedir lo nuevo (nivel null = no hace falta ninguno). Lo que tenga instancias vivas no se suelta.\n  const pedir = (juego, nivel) => {\n    if (!objetos) preparar(juego);\n    const pide = nivel === null ? [] : necesarios(juego, nivel);\n    const cargador = juego.getResourceLoader();\n    for (const n of objetos) if (!pide.includes(n) && cargador.areObjectAssetsReady(\"Game\", n) && !juego.getSceneStack().getAllScenes().some((e) => e.getObjects(n).length)) juego.unloadObjectOrGroupAssets(n, \"Game\");\n    for (const n of pide) if (!cargador.areObjectAssetsReady(\"Game\", n)) juego.loadObjectOrGroupAssets(n, \"Game\");\n  };\n  return { necesarios, listo, pedir };\n})();\n",
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "En el menu no hace falta ningun nivel: se sueltan todas."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "if (runtimeScene.getName() !== \"Game\") gdjs.projectFireCarga.pedir(runtimeScene.getGame(), null);",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Partida abierta sin pasar por el menu (vista previa de la escena Game): las pide y vuelve a entrar."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "if (runtimeScene.getName() !== \"Game\") return;\nconst juego = runtimeScene.getGame(), e = juego.getVariables().get(\"Escenario\"), nivel = e.getChild(\"EscenarioSeleccionado\").getAsString();\nif (gdjs.projectFireCarga.listo(juego, nivel)) return;\nconst s = e.getChild(\"Transiciones\").getChild(\"Solicitud\");\ne.getChild(\"Transiciones\").getChild(\"Estado\").setString(\"Reposo\"); s.getChild(\"Modo\").setString(\"Escena\"); s.getChild(\"Destino\").setString(\"Game\");",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
           "colorB": 224,
           "colorG": 16,
           "colorR": 189,
@@ -359573,6 +359837,16 @@
                     "Perfil.Audio.SFX * 0.5",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Imagenes",
+                    "=",
+                    "1"
+                  ]
                 }
               ],
               "events": [
@@ -359777,6 +360051,54 @@
                       "name": "K",
                       "type": "string",
                       "value": ""
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Entrar en la partida: pide ya las imagenes del nivel, mientras la pantalla se cubre."
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Activa.Destino",
+                        "=",
+                        "\"Game\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Escenario.Transiciones.Imagenes",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::JsCode",
+                      "inlineCode": "gdjs.projectFireCarga.pedir(runtimeScene.getGame(), runtimeScene.getGame().getVariables().get(\"Escenario\").getChild(\"EscenarioSeleccionado\").getAsString());",
+                      "parameterObjects": "",
+                      "useStrict": true,
+                      "eventsSheetExpanded": false
                     }
                   ]
                 }
@@ -360285,6 +360607,63 @@
                 "textG": 0,
                 "textR": 0
               },
+              "comment": "5.1b Esperar las imagenes con la pantalla cubierta. El seguro de 8 s no cuenta mientras cargan: el motor siempre termina, aunque falte un archivo."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Estado",
+                    "=",
+                    "\"Cubierto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Imagenes",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"TransicionSeguro\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::JsCode",
+                  "inlineCode": "const juego = runtimeScene.getGame(), e = juego.getVariables().get(\"Escenario\");\nif (gdjs.projectFireCarga.listo(juego, e.getChild(\"EscenarioSeleccionado\").getAsString())) e.getChild(\"Transiciones\").getChild(\"Imagenes\").setNumber(1);",
+                  "parameterObjects": "",
+                  "useStrict": true,
+                  "eventsSheetExpanded": false
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
               "comment": "5.2 Aplicar cambio:"
             },
             {
@@ -360299,6 +360678,16 @@
                     "Escenario.Transiciones.Estado",
                     "=",
                     "\"Cubierto\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Escenario.Transiciones.Imagenes",
+                    "=",
+                    "1"
                   ]
                 },
                 {
