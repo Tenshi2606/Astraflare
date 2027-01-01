@@ -184,7 +184,7 @@ def proyectiles():
             l.gema([(x, y - z), (x + z * .6, y), (x, y + z), (x - z * .6, y)], r.choice([CIAN, MAGENTA, (225, 210, 255)]), 230, borde=(255, 255, 255), grosor=.2)
         l.aro(0, 0, 53, (235, 215, 255), 1.6, 190); polvo.append(l)
     g('PolvoGeoda', polvo)
-    for n, w, a in (('RayoLumenAviso', 1.4, 150), ('RayoLumen', 7, 255)):  # rayo: origen arriba, 700 px hacia abajo
+    for n, w, a in (('RayoLumenAviso', 3, 240), ('RayoLumen', 7, 255)):  # rayo: origen arriba, 700 px hacia abajo
         fr = []
         for k in range(2):
             l = Lienzo(32, 700)

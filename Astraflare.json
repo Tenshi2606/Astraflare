@@ -68336,6 +68336,21 @@
               "persistentUuid": "29d08ce1-3331-406c-a014-094013ddf988",
               "type": "string",
               "value": "Unknown Universe"
+            },
+            {
+              "name": "Btn_DebugTodas",
+              "type": "string",
+              "value": "Creature: all"
+            },
+            {
+              "name": "Btn_DebugElite_0",
+              "type": "string",
+              "value": "Elite: OFF"
+            },
+            {
+              "name": "Btn_DebugElite_1",
+              "type": "string",
+              "value": "Elite: ON"
             }
           ]
         },
@@ -71512,6 +71527,21 @@
               "persistentUuid": "ebdba96a-d58e-40c4-9975-a7c0c4d9d9c1",
               "type": "string",
               "value": "Universo Desconocido"
+            },
+            {
+              "name": "Btn_DebugTodas",
+              "type": "string",
+              "value": "Criatura: todas"
+            },
+            {
+              "name": "Btn_DebugElite_0",
+              "type": "string",
+              "value": "Élite: NO"
+            },
+            {
+              "name": "Btn_DebugElite_1",
+              "type": "string",
+              "value": "Élite: SÍ"
             }
           ]
         },
@@ -74688,6 +74718,21 @@
               "persistentUuid": "4c38be6a-4077-492d-9723-f26de146c396",
               "type": "string",
               "value": "Universo Desconhecido"
+            },
+            {
+              "name": "Btn_DebugTodas",
+              "type": "string",
+              "value": "Criatura: todas"
+            },
+            {
+              "name": "Btn_DebugElite_0",
+              "type": "string",
+              "value": "Elite: NÃO"
+            },
+            {
+              "name": "Btn_DebugElite_1",
+              "type": "string",
+              "value": "Elite: SIM"
             }
           ]
         }
@@ -155596,6 +155641,11 @@
                               "persistentUuid": "0188963e-6a2c-4e45-865c-36529cb0e550",
                               "type": "string",
                               "value": "CuarzoPinza"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 3
                             }
                           ]
                         },
@@ -155759,6 +155809,11 @@
                               "persistentUuid": "4e0960d2-a46b-4e25-8eee-18683cf27c5c",
                               "type": "string",
                               "value": "EspinaCeleste"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         },
@@ -158736,6 +158791,11 @@
                               "persistentUuid": "74628f53-108f-40ed-8b1a-2f2e7ce2a845",
                               "type": "string",
                               "value": "PerlaGeoda"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         },
@@ -159215,6 +159275,11 @@
                               "persistentUuid": "018b2d0d-7e79-457b-9514-2eddbd32aeb8",
                               "type": "string",
                               "value": "RayoLumen"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         }
@@ -168280,9 +168345,8 @@
                           "children": [
                             {
                               "name": "Aceleracion",
-                              "persistentUuid": "f2b5fbc8-aedb-4f4d-b263-fa688f7cbb11",
                               "type": "number",
-                              "value": -170
+                              "value": -45
                             },
                             {
                               "name": "Animacion",
@@ -168414,9 +168478,8 @@
                             },
                             {
                               "name": "Velocidad",
-                              "persistentUuid": "b35e3fb9-8901-4ddc-bc99-8e886ab93620",
                               "type": "number",
-                              "value": 300
+                              "value": 230
                             },
                             {
                               "name": "VidaUtil",
@@ -192500,6 +192563,94 @@
                       "persistentUuid": "d4d7577d-7668-43e5-83fe-7a2435c16898",
                       "type": "string",
                       "value": ""
+                    },
+                    {
+                      "name": "Lista",
+                      "type": "array",
+                      "children": []
+                    },
+                    {
+                      "name": "Criatura",
+                      "type": "string",
+                      "value": ""
+                    },
+                    {
+                      "name": "Indice",
+                      "type": "number",
+                      "value": -1
+                    },
+                    {
+                      "name": "Repetida",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Aplicar",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Elite",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Distancia",
+                      "type": "number",
+                      "value": 0
+                    },
+                    {
+                      "name": "Enemigo",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "NombreObjeto",
+                          "type": "string",
+                          "value": ""
+                        }
+                      ]
+                    },
+                    {
+                      "name": "JefeCriatura",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "IdBoss",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "NombreBoss",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "PuntuacionUmbral",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Ficha",
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Nombre",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "IdBoss",
+                          "type": "string",
+                          "value": ""
+                        },
+                        {
+                          "name": "Umbral",
+                          "type": "number",
+                          "value": 0
+                        }
+                      ]
                     }
                   ]
                 },
@@ -195859,6 +196010,86 @@
                         {
                           "name": "SiDebug",
                           "persistentUuid": "23cc9b69-95b5-49e8-b003-e11c0a4f6f46",
+                          "type": "number",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "DebugCriatura"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_DebugTodas"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 0.6
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 250
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 1165
+                        },
+                        {
+                          "name": "SiDebug",
+                          "type": "number",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "structure",
+                      "children": [
+                        {
+                          "name": "Accion",
+                          "type": "string",
+                          "value": "DebugElite"
+                        },
+                        {
+                          "name": "Clave",
+                          "type": "string",
+                          "value": "Btn_DebugElite_0"
+                        },
+                        {
+                          "name": "Escala",
+                          "type": "number",
+                          "value": 0.6
+                        },
+                        {
+                          "name": "PosManual",
+                          "type": "number",
+                          "value": 1
+                        },
+                        {
+                          "name": "PosX",
+                          "type": "number",
+                          "value": 590
+                        },
+                        {
+                          "name": "PosY",
+                          "type": "number",
+                          "value": 1165
+                        },
+                        {
+                          "name": "SiDebug",
                           "type": "number",
                           "value": 1
                         }
@@ -425378,6 +425609,956 @@
                         "Temporal.UI.Debug.Destino"
                       ]
                     }
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "3) Probar una criatura concreta",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Boton Criatura de la Pausa: recorre Todas > cada enemigo > cada jefe del nivel. Con un enemigo elegido, solo aparece ese, uno tras otro, y el recorrido se para; con un jefe, entra ese jefe. Elite 1 = aparece como elite. Vuelve a Todas al salir."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Pausa\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"DebugCriatura\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Menu.Boton.PulsoKey",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Aplicar",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "VariableChildCount(Temporal.UI.Debug.Lista)",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual].Enemigos",
+                      "valueIteratorVariableName": "Temporal.UI.Debug.Enemigo",
+                      "keyIteratorVariableName": "",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Repetida",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                          "iterableVariableName": "Temporal.UI.Debug.Lista",
+                          "valueIteratorVariableName": "Temporal.UI.Debug.Ficha",
+                          "keyIteratorVariableName": "",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "StringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Ficha.Nombre",
+                                "=",
+                                "Temporal.UI.Debug.Enemigo.NombreObjeto"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Repetida",
+                                "=",
+                                "1"
+                              ]
+                            }
+                          ],
+                          "events": []
+                        },
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Repetida",
+                                "=",
+                                "0"
+                              ]
+                            }
+                          ],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Lista[VariableChildCount(Temporal.UI.Debug.Lista)].Nombre",
+                                "=",
+                                "Temporal.UI.Debug.Enemigo.NombreObjeto"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Debug.Lista[VariableChildCount(Temporal.UI.Debug.Lista) - 1].IdBoss",
+                                    "=",
+                                    "\"\""
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual].Bosses",
+                      "valueIteratorVariableName": "Temporal.UI.Debug.JefeCriatura",
+                      "keyIteratorVariableName": "",
+                      "conditions": [],
+                      "actions": [],
+                      "events": [
+                        {
+                          "type": "BuiltinCommonInstructions::Standard",
+                          "conditions": [],
+                          "actions": [
+                            {
+                              "type": {
+                                "value": "SetStringVariable"
+                              },
+                              "parameters": [
+                                "Temporal.UI.Debug.Lista[VariableChildCount(Temporal.UI.Debug.Lista)].Nombre",
+                                "=",
+                                "Temporal.UI.Debug.JefeCriatura.NombreBoss"
+                              ]
+                            }
+                          ],
+                          "events": [
+                            {
+                              "type": "BuiltinCommonInstructions::Standard",
+                              "conditions": [],
+                              "actions": [
+                                {
+                                  "type": {
+                                    "value": "SetStringVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Debug.Lista[VariableChildCount(Temporal.UI.Debug.Lista) - 1].IdBoss",
+                                    "=",
+                                    "Temporal.UI.Debug.JefeCriatura.IdBoss"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "SetNumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.UI.Debug.Lista[VariableChildCount(Temporal.UI.Debug.Lista) - 1].Umbral",
+                                    "=",
+                                    "Temporal.UI.Debug.JefeCriatura.PuntuacionUmbral"
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Indice",
+                        "+",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Indice",
+                        ">=",
+                        "VariableChildCount(Temporal.UI.Debug.Lista)"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Indice",
+                        "=",
+                        "-1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Pausa\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"DebugElite\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.Solicitud",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Menu.Boton.PulsoKey",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Elite",
+                    "=",
+                    "1 - Temporal.UI.Debug.Elite"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "BotonFondo",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Pausa\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Destino",
+                    "=",
+                    "\"DebugCriatura\""
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoBoton",
+                        "Estados.BotonKey",
+                        "=",
+                        "BotonFondo.Estados.BotonKey"
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Debug.Indice",
+                            "<",
+                            "0"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "TextoBoton",
+                            "Text",
+                            "=",
+                            "Textos.Activo.Btn_DebugTodas"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Debug.Indice",
+                            ">=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].IdBoss",
+                            "=",
+                            "\"\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "TextoBoton",
+                            "Text",
+                            "=",
+                            "Textos.Activo[\"Bestiario_\" + VariableString(Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].Nombre) + \"_Nombre\"]"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Debug.Indice",
+                            ">=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "StringVariable"
+                          },
+                          "parameters": [
+                            "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].IdBoss",
+                            "!=",
+                            "\"\""
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                          },
+                          "parameters": [
+                            "TextoBoton",
+                            "Text",
+                            "=",
+                            "Textos.Activo[\"Boss_\" + VariableString(Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].Nombre) + \"_Nombre\"]"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "BotonFondo",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Pausa\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringObjectVariable"
+                  },
+                  "parameters": [
+                    "BotonFondo",
+                    "Interaccion.Destino",
+                    "=",
+                    "\"DebugElite\""
+                  ]
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "StringObjectVariable"
+                      },
+                      "parameters": [
+                        "TextoBoton",
+                        "Estados.BotonKey",
+                        "=",
+                        "BotonFondo.Estados.BotonKey"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "TextoBoton",
+                        "Text",
+                        "=",
+                        "Textos.Activo[\"Btn_DebugElite_\" + ToString(Temporal.UI.Debug.Elite)]"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Al volver a Jugando: limpia la pantalla y aplica la eleccion. TierActual = -1 hace que el generador vuelva a cargar el tramo."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Aplicar",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Estado.EstadoFase",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Aplicar",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Distancia",
+                    "=",
+                    "Temporal.Partida.Progreso.Distancia"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Estado.TierActual",
+                    "=",
+                    "-1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "MarcasEnemigo",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Grp_Enemigos",
+                    ""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Indice",
+                        ">=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "StringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].IdBoss",
+                        "!=",
+                        "\"\""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetStringVariable"
+                      },
+                      "parameters": [
+                        "Temporal.UI.Debug.Criatura",
+                        "=",
+                        "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].IdBoss"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Progreso.Distancia",
+                        "=",
+                        "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].Umbral"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Generador.Tier.KillsRequeridas",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::ForEachChildVariable",
+                      "iterableVariableName": "Datos.Escenarios.DB[Temporal.Partida.Escenario.Actual].Bosses",
+                      "valueIteratorVariableName": "Temporal.UI.Debug.JefeCriatura",
+                      "keyIteratorVariableName": "",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Bosses[Temporal.UI.Debug.JefeCriatura.IdBoss].Derrotado",
+                            "=",
+                            "1"
+                          ]
+                        }
+                      ],
+                      "events": []
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Bosses[Temporal.UI.Debug.Criatura].Derrotado",
+                            "=",
+                            "0"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Indice",
+                    ">=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Aplicar",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Flujo.MenuEstado",
+                    "=",
+                    "\"Jugando\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Estado.EstadoFase",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].IdBoss",
+                    "=",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Estado.TierActual",
+                    ">=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Partida.Progreso.Distancia",
+                    "=",
+                    "Temporal.UI.Debug.Distancia"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosActual[0]",
+                    "=",
+                    "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].Nombre"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosActualLimite[0]",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosActualSize",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetStringVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosEliteActual[0]",
+                    "=",
+                    "Temporal.UI.Debug.Lista[Temporal.UI.Debug.Indice].Nombre"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosEliteActualLimite[0]",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Pools.PoolEnemigosEliteActualSize",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Enemigos.Normales.ProbabilidadEnemigo",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Enemigos.Normales.TimerSpawn",
+                    "=",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Enemigos.Normales.TimerSpawnPatron",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Enemigos.Elites.ProbabilidadElite",
+                    "=",
+                    "100 * Temporal.UI.Debug.Elite"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Temporal.Generador.Enemigos.Elites.IntervaloEliteGarantizado",
+                    "=",
+                    "0"
                   ]
                 }
               ]
