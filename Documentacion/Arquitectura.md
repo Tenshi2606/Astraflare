@@ -753,3 +753,14 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - **`Stats.Ataques.Agotamiento.Antes`** (todos los jefes; "" = ninguno): al llegar a `Racha`, el jefe hace ese ataque y solo después se agota. El Primigenio usa `Frenesi` (Peso 0, no sale en el sorteo): primitiva `Vuelo` con el pool `Rutas.Pools.Frenesi`, 4, 5 y 6 embestidas según la fase. Añadir una embestida = dos pasos en la ruta (`Salto` fuera de pantalla y `Jugador` o `Lateral`). Mientras está agotado su vaivén va al 30 %.
 - **`Marcas.DB[Tipo].Capa`**: capa en la que se crea la marca. `Embestida` usa `Efectos_VFX` porque en la capa base la noche casi la borraba.
 - **Quiste de Magma:** gira el dibujo entero (`Config.Giro`) y la bala nace en el punto `Boca`; `Boca2` alterna en la Torreta. El arte nuevo debe tener el cañón hacia arriba y los dos puntos en cada fotograma (80 x 80, centro 40,40).
+
+## Botón de habilidad sin carga (r86, 2027-01-01)
+- Datos en `ConfigGame.UI.BotonHabilidad.Negado` {Activo, Duracion, Escala, Amplitud, Frecuencia, Volumen}; estado en `Temporal.UI.HUD.BotonHab.Negado`. Lo arranca `Jugador_Control` 7.1 y lo dibuja `Interfaz_HUD` 2. Suena `sfx_denegado.wav`. Los toques repetidos no lo reinician.
+
+## Partida en curso: pausar, cerrar y continuar (r86)
+- **Dónde:** `Sistema_Guardado` 3, módulo `gdjs.projectFirePartida` {paso, guardar, leer, borrar}. Archivo propio `PartidaEnCurso`: `PartidaGuardada` y `VersionActual` no cambian.
+- **Cuándo se escribe:** al entrar en Pausa y al ocultar o cerrar la app. Se borra al ganar o perder. No se guarda en cooperativo, tutorial, muerto o con el jefe final vencido.
+- **Qué se guarda:** las rutas de `Guardado.Config.Partida.Escena` y `.Jugador`. **Un dato nuevo de la partida que deba sobrevivir = añadir su ruta ahí.** Una mejora que solo use `NivelPorMejora` y `MejorasRun.Bonos` ya está cubierta. Si cambia el significado de un dato, subir `Formato`: los guardados anteriores se ignoran.
+- **Qué no se guarda:** enemigos, balas, objetos en el suelo y efectos temporales. Se vuelve al mismo tramo con sus bajas y élites ya contados (`Combate_Generador` 2.1.4). Un jefe a medias empieza de nuevo.
+- **Entrada:** `MenuData.Principal.Botones`, botón con `SiPartida` = 1 (solo visible si hay partida). Comparte hueco con `MenuMonedas`, hoy desactivado: recolocar uno si vuelven los anuncios.
+- **Probar:** exportar y `node Herramientas/jugar.js <build> Herramientas/probar_partida.js`.

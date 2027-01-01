@@ -1,12 +1,12 @@
 // Juega el proyecto exportado (GDevelop > Exportar > HTML5) sin abrir el editor. Uso: NODE_PATH=$(npm root -g) node Herramientas/jugar.js <carpeta build> <guion.js>
-// El guion exporta async ({ nuevo, hilo, foto, entrar }) => {}; ejemplo: probar_proyeccion.js. Necesita Playwright.
+// El guion exporta async ({ nuevo, hilo, foto, entrar }) => {}; ejemplos: probar_proyeccion.js, probar_partida.js. nuevo({ page }) recarga la misma pagina (conserva el guardado). Necesita Playwright.
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const dir = path.resolve(process.argv[2]), guion = require(path.resolve(process.argv[3]));
 const srv = http.createServer((q, r) => { const f = path.join(dir, decodeURIComponent(q.url.split('?')[0]).replace(/^\/$/, '/index.html')); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'Content-Type': { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.ogg':'audio/ogg','.wav':'audio/wav' }[path.extname(f)] || 'application/octet-stream' }); r.end(d); } }); });
 srv.listen(0, async () => {
   const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required', '--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist'] });
   const nuevo = async (o = {}) => {
-    const page = await (await b.newContext({ locale: 'es-ES', viewport: { width: 360, height: 640 }, deviceScaleFactor: o.escala || 1 })).newPage();
+    const page = o.page || await (await b.newContext({ locale: 'es-ES', viewport: { width: 360, height: 640 }, deviceScaleFactor: o.escala || 1 })).newPage();
     page.errores = [];
     page.on('console', (m) => { if (['error', 'warning'].includes(m.type()) && !/GL Driver|WebGL|swiftshader|404|AudioContext/i.test(m.text())) page.errores.push(m.text().slice(0, 400)); });
     page.on('pageerror', (e) => page.errores.push('EXC ' + (e.stack || e.message).slice(0, 700)));
