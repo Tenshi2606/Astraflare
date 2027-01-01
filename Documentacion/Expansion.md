@@ -164,3 +164,10 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Carga de imágenes: `Sistema_Transiciones` sigue también los objetos que un guion crea (`Crear`).
 - Diferencias con la ficha: las anclas caen en vez de estar fijas; los ecos y la distorsión del fondo son solo dibujo.
 - Corrección a las etapas C, D y E: `Giro` en `Proyectiles.DB` es persecución, no rotación del dibujo. Siete proyectiles nuevos perseguían de más (`CuarzoBloque`, `PrismaFlotante`, `PrismaOrbital`, `CopoHielo`, `FragmentoBasalto`, `RocaBasalto`, `RocaBasaltoElite`). Ya van rectos.
+### Etapa G: Cielo I y Cielo II (r89, 2027-01-01)
+- Niveles de prueba `TestCielo1` y `TestCielo2` (ocultos), con el mismo reparto que los anteriores. Peligros: ráfagas y rayo marcado en Cielo I; anomalías, auroras y rayo celeste en Cielo II.
+- Doce enemigos por guion. Vida 100-330. `Dragon_Segmento` es hijo (`Crear`) y sigue al eslabón anterior con `Mov: "Cadena"`; el cuerpo dispara por turnos (`Turno`). Cinco segmentos, seis en élite, para contener el coste.
+- Grifo de las Alturas y Leviatán de las Nubes; Dragón del Firmamento y Astrarca. Seis ataques cada uno, uno de ellos desde la fase 2.
+- Arte provisional: `Herramientas/generar_cielos.py`.
+- Visibilidad: en Cielo I las balas llevan borde cálido porque el fondo es azul claro; en Cielo II la luz ambiente es más alta que en el bosque de noche para que no se apaguen.
+- Diferencias con la ficha: los segmentos del Dragón de las Corrientes se pueden destruir; las plumas del Planeador caen rectas y aceleran; la Avispa embiste dos veces.

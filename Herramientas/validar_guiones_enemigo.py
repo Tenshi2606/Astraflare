@@ -24,7 +24,7 @@ for n in sorted(set(guiones) & set(obj)):
                 if k == 'Elite': continue
                 if k not in campos: err.append(f'{d}: campo desconocido {k}')
                 elif isinstance(x, str) != isinstance(campos[k], str): err.append(f'{d}: {k} tiene el tipo equivocado')
-            if q.get('Mov', '') not in ('', 'Ir', 'Recto', 'Seguir', 'Salto', 'Orbita'): err.append(f'{d}: Mov {q["Mov"]}')
+            if q.get('Mov', '') not in ('', 'Ir', 'Recto', 'Seguir', 'Salto', 'Orbita', 'Cadena'): err.append(f'{d}: Mov {q["Mov"]}')
             if q.get('Ref', '') not in ('', 'Jugador', 'Propio', 'Previo'): err.append(f'{d}: Ref {q["Ref"]}')
             if q.get('Anim', 'Idle') not in an: err.append(f'{d}: animacion {q["Anim"]} no existe')
             if q.get('Tipo'): bala(d, q['Tipo'])
