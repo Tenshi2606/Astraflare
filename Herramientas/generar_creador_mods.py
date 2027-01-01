@@ -21,8 +21,9 @@ datos, textos = (valor(next(v for v in p['variables'] if v['name'] == n)) for n 
 archivo = {r['name']: r['file'] for r in p['resources']['resources']}; t = textos['es']; objetos = {o['name']: o for o in game['objects']}
 grupo = lambda n: [o['name'] for g in game['objectsGroups'] if g['name'] == n for o in g['objects']]
 niveles = {k: n for k, n in datos['Escenarios']['DB'].items() if not (n['OcultoBase'] or n['Prueba'] or n['SoloAviso'])}
-# Lo que solo sale en la prueba de la Caverna aun no se ha publicado.
-sin_publicar = {e['NombreObjeto'] for e in datos['Escenarios']['DB']['TestCueva']['Enemigos']} - {e['NombreObjeto'] for n in niveles.values() for e in n['Enemigos']}
+# Lo que solo sale en niveles de prueba u ocultos aun no se ha publicado.
+de = lambda L: {e['NombreObjeto'] for n in L for e in n['Enemigos']} | {b['NombreBoss'] for n in L for b in n['Bosses']}
+sin_publicar = de(datos['Escenarios']['DB'][k] for k in datos['Escenarios']['DB'] if k not in niveles and k.startswith('Test') and k not in ('Test', 'TestNoche')) - de(niveles.values())
 
 def ficha(n):
     o = objetos[n]; f = o['animations'][0]['directions'][0]['sprites'][0]['image']
@@ -31,7 +32,7 @@ def ficha(n):
 
 db = cfg['Combate']['Enemigos']['DB']
 enemigos = {n: {'n': 'Enemigo a medida' if n == 'Enemigo_Plantilla' else t.get(f'Bestiario_{n}_Nombre', n), 's': plano(db[n]['Stats']), **ficha(n)} for n in sorted(grupo('Grp_Enemigos'), key=lambda n: n != 'Enemigo_Plantilla') if n in db and n not in FUERA | sin_publicar}
-jefes = {n: {'n': t[f'Boss_{n}_Nombre'], 's': plano(valor(next(v for v in objetos[n]['variables'] if v['name'] == 'Stats'))['Ataques']), 'b': next(b for e in datos['Escenarios']['DB'].values() for b in e['Bosses'] if b['NombreBoss'] == n), **ficha(n)} for n in grupo('Grp_Bosses')}
+jefes = {n: {'n': t[f'Boss_{n}_Nombre'], 's': plano(valor(next(v for v in objetos[n]['variables'] if v['name'] == 'Stats'))['Ataques']), 'b': next(b for e in datos['Escenarios']['DB'].values() for b in e['Bosses'] if b['NombreBoss'] == n), **ficha(n)} for n in grupo('Grp_Bosses') if n not in sin_publicar}
 d = {'enemigos': enemigos, 'jefes': jefes, 'niveles': {k: {'n': t[f'Escenario_{k}_Nombre'], 't': n['Tiers'], 'e': n['Enemigos'], 'b': n['Bosses']} for k, n in niveles.items()},
      'proyectiles': [k for k in cfg['Combate']['Proyectiles']['DB'] if not re.search('Marca|Aviso|Adorno|Entra$|Carga$', k)], 'iconos': [a['name'] for a in objetos['IconoMejora']['animations']]}
 s = open(HTML, encoding='utf-8').read(); texto = json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')

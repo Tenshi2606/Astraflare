@@ -148,3 +148,10 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Caparazón: cerrado recibe 50/65/80 % según la fase; al atacar se abre y recibe hasta el 160-176 %. Cada cambio de fase abre el caparazón y suelta un ataque propio.
 - Los dos jefes salen en los niveles ocultos `TestCueva` (1000 y 1100) y `Cueva`. Vida provisional: 9000/11000 y 14000/19000; decidir al publicar.
 - Arte provisional: `Herramientas/generar_caverna_jefes.py`.
+### Etapa E: Mundo Elemental (r89, 2027-01-01)
+- Nivel de prueba `TestElemental` (oculto): un enemigo por tramo, tramo de élites y los dos jefes a 1000 y 1100. Erupciones y corrientes con `Peligros`; la luz cambia por tramo (convergencia).
+- Seis enemigos por guion (`IA_Guion`), sin eventos propios. Vida 95-300 y daño 90-110, dentro de lo que usa la Caverna (130-340 y 80-110), salvo el Ave, más frágil a propósito.
+- Titán de los Elementos: cuatro afinidades (`Guion`) que se encadenan en las fases 2 y 3, pisotón (`Marcas`) y convergencia (`Circulos`, desde fase 2). El color del núcleo es la postura del ataque.
+- Arconte Primordial: vuelo constante, lanza + anillo, viento + fuego, picados (`Vuelo`), anillos (`Orbita`), descarga (`Abanico`) y juicio (erupciones + muros + anillo, desde fase 2).
+- Arte provisional: `Herramientas/arte_mundos.py` y `generar_mundo_elemental.py`.
+- Diferencia con la ficha: la media luna del Ave acelera en vez de girar, y la Salamandra no escupe al girar.

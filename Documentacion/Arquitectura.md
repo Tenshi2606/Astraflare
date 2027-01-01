@@ -797,3 +797,18 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - Pausa (modo de prueba): `DebugCriatura` recorre `Temporal.UI.Debug.Lista` (todas, cada enemigo de los tramos del nivel, cada jefe) y `DebugElite` la hace élite. Con un enemigo elegido la distancia se congela. Eventos: `Sistema_DebugJuego`, grupo 3.
 - **Jefes, campos nuevos (r89):** `Bosses.Fases.<Jefe>.Coraza` {F1, F2, F3, Ataques{<ataque>: mult}} multiplica el daño recibido (escribe `Stats.Estados.Defensa.Coraza`). `Stats.Ataques.<id>.Deriva` = 1: el jefe volador sigue su vaivén durante ese ataque. `Stats.Movimiento.Vuelo.SinEstela` = 1: sin `EstelaJefe`.
 - **Rayos y zonas:** aviso = proyectil `Inofensivo` con `Velocidad` 0, `VidaUtil` y `Ruptura` {Cantidad 1, Cono 0, Edad} hacia el proyectil que daña. Ejemplos: `PrismaRayoAviso`, `LanzaGeodaAviso`, `GeodaMarca`.
+
+## Enemigo por guion (r89, 2027-01-01)
+Un enemigo nuevo sin eventos propios: objeto en los grupos `Grp_Enemigos` e `IA_Guion`, `TipoIA: "Guion"` en `Enemigos.DB` y una lista de pasos en `ConfigGame.Combate.Enemigos.Guiones.<Objeto>`. El módulo `projectFireGuion` (`Sistema_ReferenciasJs`) carga el paso en `Stats.Guion.P`; la hoja `Enemigo_Guion` mueve, mira y dispara por la cola de proyectiles de siempre. Solo lo ejecuta el anfitrión.
+- **Guion:** `Pasos`, `Ciclos` (vueltas antes de irse), `Bucle` (paso al que vuelve), `Espejo` 1 = cambia de lado en cada vuelta, `Salida` (ángulo con el que se va).
+- **Tiempo:** `Dur` segundos; 0 = termina al llegar (solo con `Mov: "Ir"`, 8 s como mucho).
+- **Movimiento:** `Mov` vacío (quieto), `Ir` (a X, Y), `Recto` (por `Ang`, con `Acel` y `Curva` en grados/s), `Seguir` (columna del jugador), `Salto` (aparece allí), `Orbita` (hijo alrededor del padre: radio `X`, `Vel` en grados/s). `Ref`: vacío = centro de la pantalla, `Jugador`, `Propio`, `Previo` (mantiene el destino anterior). `X` se invierte con el lado; `YR` 1 = `Y` relativa. `OndaA`/`OndaP`: vaivén y su periodo.
+- **Aspecto y defensa:** `Anim`, `Mirar` (0 recto, 1 jugador, 2 rumbo, 3 rumbo fijado), `Opa`, `Flash`, `Est` (clave de `Enemigos.DB.<X>.Resistencia`), `Intg` 2 = no se le puede tocar.
+- **Apuntado:** `Apunta` 1 fija el rumbo al jugador; 2 usa el ya fijado. Embestida justa = paso con `Apunta` 1 y aviso (`DApu` 2), después `Recto` con `Apunta` 2.
+- **Disparo:** `Tipo`, `Cant`, `Cono`, `DAng`, `DApu` (1 jugador, 2 rumbo fijado), `Salvas`, `Cada`, `Antes`, `GiroS` (giro por salva), `OX`/`OY`/`OR` (origen), `Alterna`, `DEn` 1 = nace en el destino, `VelB`.
+- **Hijos:** `Crear` (otro `IA_Guion`), `CrearN`, `CrearX`, `Mezcla` 1 = el original cambia de sitio con una copia. Los hijos no cuentan como bajas y desaparecen con el padre; sin hijos el padre pasa a `Est` `Solo`.
+- **Élite:** `Elite: {…}` dentro de un paso cambia solo esos campos.
+- Comprobar: `python3 Herramientas/validar_guiones_enemigo.py` (incluido en `validar_contenido.py`).
+
+## Peligros del nivel (r89, 2027-01-01)
+Lista opcional `Datos.Escenarios.DB.<nivel>.Peligros`, hoja `Nivel_Peligros` (solo anfitrión). Se lanzan por orden; cada uno espera `Cada` segundos y no salen con un jefe en escena. Campos: `Tipo` (proyectil inofensivo que se rompe en el real), `Donde` (`Azar`, `Jugador`, `Fijo`), `X`, `Y`, `Angulo`, `Cantidad`, `Cono`, `Fila`, `Separacion`, `Dano`, `DesdeTramo`. Derrota por ellos: «El entorno».

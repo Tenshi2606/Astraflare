@@ -106,6 +106,6 @@ for o in objetos.values():
 
 print('\n'.join(errores) or 'OK contenido')
 fallos = bool(errores)
-for v in ('validar_fusiones.py', 'validar_niveles.py', 'validar_campos_opcionales.py'):
+for v in ('validar_fusiones.py', 'validar_niveles.py', 'validar_campos_opcionales.py', 'validar_guiones_enemigo.py'):
     print('--', v, flush=True); fallos |= subprocess.run([sys.executable, os.path.join(aqui, v), ruta]).returncode != 0
 sys.exit(fallos)
