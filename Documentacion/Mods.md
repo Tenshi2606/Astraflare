@@ -1,5 +1,5 @@
 # Mods de jugadores (r88, 2027-01-01, prueba en teléfono pendiente)
-Un mod es un archivo `.json` con datos e imágenes, nunca código. Se crea con `Herramientas/creador_mods.html`, que es una página suelta: funciona sin conexión en PC y en el navegador del teléfono, y se puede dar a los jugadores.
+Un mod es un archivo `.json` con datos e imágenes, nunca código. Se crea con `Herramientas/mods/creador_mods.html`, que es una página suelta: funciona sin conexión en PC y en el navegador del teléfono, y se puede dar a los jugadores.
 
 **Crear:** abre el creador, añade enemigos, jefes, niveles o mejoras y pulsa «Descargar mod». «Abrir un mod» permite seguir editando uno tuyo.
 **Instalar:** en el juego, Opciones, Mods, Instalar un mod, elige el archivo y reinicia. Ahí mismo se apagan y se borran.
@@ -30,6 +30,6 @@ El de `Paquetes.md` en un solo archivo, sin `Grupos` y con `Autor`, `Descripcion
 
 **Rutas permitidas:** `Datos.` Bestiario, Dialogos, Escenarios, Mejoras, MejorasPermanentes, Musica y Paginas; `ConfigGame.` AudioCamara, Combate, Generador y UI. Perfil, guardado, red y anuncios quedan fuera.
 
-**El juego rechaza el archivo** si tiene apartados desconocidos, rutas no permitidas, valores de otro tipo, enemigos que no existen o imágenes que no sean PNG. Un número válido pero absurdo sí entra: puede hacer un nivel injugable o regalar monedas y fragmentos, que sí se guardan. `Herramientas/mod_ejemplo.json` es un mod listo para probar.
+**El juego rechaza el archivo** si tiene apartados desconocidos, rutas no permitidas, valores de otro tipo, enemigos que no existen o imágenes que no sean PNG. Un número válido pero absurdo sí entra: puede hacer un nivel injugable o regalar monedas y fragmentos, que sí se guardan. `Herramientas/mods/mod_ejemplo.json` es un mod listo para probar.
 
-**Prueba:** `node Herramientas/jugar.js <build> Herramientas/probar_mods.js`.
+**Prueba:** `node Herramientas/probar/jugar.js <build> Herramientas/probar/probar_mods.js`.

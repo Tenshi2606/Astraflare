@@ -66,19 +66,28 @@ Escarabajo que flota lejos y llena el espacio de luz. El núcleo solo recibe tod
 Fases: **Guardián Geódico** > **Núcleo Despertado** (caparazón abierto más tiempo) > **Sobrecarga Prismática** (dos rayos cruzados, órbita doble).
 
 ## Mundo Elemental
-Roca oscura con seis energías. Cada enemigo usa color, forma y movimiento propios.
-| Enemigo | Función | Silueta | Movimiento | Ataque principal | Secundario | Aviso | Daño | Élite | Oleadas y saturación |
-|---|---|---|---|---|---|---|---|---|---|
-| Salamandra Ígnea | Niega suelo | Lagarto con cresta de llamas y cola larga | Reptil aéreo: serpentea en S de lado a lado | Bolas de fuego a donde estabas, que estallan en zona de combustión | Escupe 1 bola al girar | Garganta brillante + círculo | Media | Deja 2 zonas | Ofensivo, Amenaza 2; máximo 3 zonas vivas |
-| Escarabajo Glacial | Muro con ráfagas | Cuerno doble y élitros de hielo angulosos | Baja lento, se planta y patrulla | Ráfaga de 3 tandas de astillas rectas | Al abrirse, 6 astillas lentas alrededor | Escarcha en el cuerno | 35 % cerrado | Una tanda más | Defensivo; 3 balas/s |
-| Mantarraya Tormentosa | Corta la pantalla | Rombo ancho con cola | Cruza de lado a lado en arco | Línea eléctrica marcada bajo ella | Dos chispas lentas a los lados | Línea fina 0,8 s | Media | Línea doble | Ofensivo, Amenaza 2; una línea por unidad |
-| Gólem de Basalto | Esponja que avanza | Bloques flotantes unidos por magma | Avance recto y muy lento | Roca grande que se parte en 4 | Puñetazo: 3 rocas en abanico | Brazo arriba 0,8 s | Más vida del mundo; recibe 50 % salvo al lanzar | Parte en 6 | Defensivo; máximo 1 o 2 |
-| Ave del Vendaval | Velocidad | Alas finas en hoz, cola bífida | Pasadas curvas de borde a borde | Ráfaga de aire en media luna que gira | Estela corta | Chillido y marca de entrada 0,5 s | Muy frágil | Dos pasadas más | Básico; grupos de 2 o 3 |
-| Medusa Magmática | Ritmo radial | Campana de roca con tentáculos de lava | Sube y baja a impulsos | Anillo de 10 gotas con hueco | Gotas que caen de los tentáculos | Campana hinchada 0,6 s | Media | Dos anillos desfasados | Ofensivo, Amenaza 3; máximo 2 |
+Rediseñado en r91 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
 
-- **Ambiente:** corrientes (vetas de color), erupciones (columna marcada cada cierto tiempo) y convergencia (las vetas cambian de elemento por tramo). Las erupciones son el único peligro.
-- **Titán de los Elementos:** torso enorme con núcleo que cambia de color. Cada fase y cada varios ataques cambia de afinidad: fuego (zonas), hielo (muros con pasillo), rayo (líneas), roca (bloques que se parten). Movimiento pesado de lado. Fases: un elemento, dos alternos, los cuatro seguidos.
-- **Arconte Primordial:** figura alada con anillos; `Vuelo` constante. Combina dos elementos a la vez: lanza + anillo, línea + lluvia. Ataques largos desde fuera y paradas breves como ventana.
+**Ayudas de fuego** (no atacan, entran como hadas): la Salamandra Ígnea da un manto que quita la mitad del daño durante 9 s; la Medusa Magmática cura un 15 % y regenera 7 s.
+
+| Enemigo | Papel | Cómo se le gana |
+|---|---|---|
+| Medusa Abisal (agua) | Suelta burbujas que se agrupan y estallan en ondas | Romper burbujas antes de que se junten |
+| Mantarraya Tormentosa (rayo) | Cruza de lado, carga y encadena descargas | La línea de aviso marca dónde cae |
+| Gólem de Basalto (tierra) | Resistente; rocas con curva por ambos lados | Pegarle cuando se abre |
+| Ave del Vendaval (viento) | Muy móvil; deja corrientes que tuercen balas y arrastran enemigos | Leer las flechas de la corriente |
+| Escarabajo Glacial (hielo) | Coraza; agujas que aceleran | Atacar con la coraza abierta |
+| Tortuga de Mareas (agua y tierra) | Caparazón, corriente de marea y oleada | Esperar a que asome |
+
+| Sinergia | Resultado | Desde el tramo |
+|---|---|---|
+| Agua + rayo | La burbuja se electrifica y pasa la descarga a las cercanas | 1 |
+| Tierra + viento | La roca se levanta y acelera | 2 |
+| Agua + hielo | La burbuja se congela, baja como obstáculo y se parte | 3 |
+| Viento + rayo | La chispa sigue en zigzag | 4 |
+| Tierra + hielo | Roca helada que se fragmenta | 5 |
+
+Cada regla tiene tope de reacciones por segundos. El tramo 7 mezcla a los seis en versión élite. Los jefes las usan aunque el tramo no haya llegado. Jefes: `ReworkJefes.md`, punto 7.
 
 ## Mundo Psíquico
 Violeta, geometría imposible, formas que no parecen animales. Nunca toca los controles.
@@ -147,13 +156,14 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Seis ataques: Rayo Prismático, Lanzas (carriles horizontales alternos), Refracción (prismas que se parten hacia el jugador) y Cañón del Núcleo (barridos) con `Guion`; Erupción con `Marcas`; Órbita con `Orbita`. Ningún evento nuevo.
 - Caparazón: cerrado recibe 50/65/80 % según la fase; al atacar se abre y recibe hasta el 160-176 %. Cada cambio de fase abre el caparazón y suelta un ataque propio.
 - Los dos jefes salen en los niveles ocultos `TestCueva` (1000 y 1100) y `Cueva`. Vida provisional: 9000/11000 y 14000/19000; decidir al publicar.
-- Arte provisional: `Herramientas/generar_caverna_jefes.py`.
+- Arte provisional: `Herramientas/arte/generar_caverna_jefes.py`.
 ### Etapa E: Mundo Elemental (r89, 2027-01-01)
+- **Sustituida en r91** (ver «Mundo Elemental»). Lo que sigue es el registro de r89.
 - Nivel de prueba `TestElemental` (oculto): un enemigo por tramo, tramo de élites y los dos jefes a 1000 y 1100. Erupciones y corrientes con `Peligros`; la luz cambia por tramo (convergencia).
 - Seis enemigos por guion (`IA_Guion`), sin eventos propios. Vida 95-300 y daño 90-110, dentro de lo que usa la Caverna (130-340 y 80-110), salvo el Ave, más frágil a propósito.
 - Titán de los Elementos: cuatro afinidades (`Guion`) que se encadenan en las fases 2 y 3, pisotón (`Marcas`) y convergencia (`Circulos`, desde fase 2). El color del núcleo es la postura del ataque.
 - Arconte Primordial: vuelo constante, lanza + anillo, viento + fuego, picados (`Vuelo`), anillos (`Orbita`), descarga (`Abanico`) y juicio (erupciones + muros + anillo, desde fase 2).
-- Arte provisional: `Herramientas/arte_mundos.py` y `generar_mundo_elemental.py`.
+- Arte provisional: `Herramientas/arte/arte_mundos.py` y `generar_mundo_elemental.py`.
 - Diferencia con la ficha: la media luna del Ave acelera en vez de girar, y la Salamandra no escupe al girar.
 ### Etapa F: Mundo Psíquico (r89, 2027-01-01)
 - Nivel de prueba `TestPsiquico` (oculto), con el mismo reparto que el Elemental. Peligros: anclas mentales que caen y sueltan una onda, y portales.
@@ -168,6 +178,6 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Niveles de prueba `TestCielo1` y `TestCielo2` (ocultos), con el mismo reparto que los anteriores. Peligros: ráfagas y rayo marcado en Cielo I; anomalías, auroras y rayo celeste en Cielo II.
 - Doce enemigos por guion. Vida 100-330. `Dragon_Segmento` es hijo (`Crear`) y sigue al eslabón anterior con `Mov: "Cadena"`; el cuerpo dispara por turnos (`Turno`). Cinco segmentos, seis en élite, para contener el coste.
 - Grifo de las Alturas y Leviatán de las Nubes; Dragón del Firmamento y Astrarca. Seis ataques cada uno, uno de ellos desde la fase 2.
-- Arte provisional: `Herramientas/generar_cielos.py`.
+- Arte provisional: `Herramientas/arte/generar_cielos.py`.
 - Visibilidad: en Cielo I las balas llevan borde cálido porque el fondo es azul claro; en Cielo II la luz ambiente es más alta que en el bosque de noche para que no se apaguen.
 - Diferencias con la ficha: los segmentos del Dragón de las Corrientes se pueden destruir; las plumas del Planeador caen rectas y aceleran; la Avispa embiste dos veces.

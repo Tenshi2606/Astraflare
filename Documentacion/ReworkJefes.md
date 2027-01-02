@@ -94,4 +94,24 @@ Medido con un piloto automático sencillo que esquiva (40 s por fase, sin contar
 - **A vigilar en teléfono:** Coloso, por la suma de cristales, hilos y rayos; y las 90 a 101 balas de Ruptura y Núcleo Desatado en la fase 3.
 
 ## 6. Arte provisional
-Lo genera `Herramientas/generar_rework_jefes.py`. Se sustituye con el mismo nombre de archivo. Falta arte definitivo de: pinza abierta de cada lado, eslabón del brazo, cambio de fase del Cangrejo, los tres cristales (reposo, carga, rotura), marcas de zona, pasillo, ruta y franja, hilo y meridiano, geodas y agujas.
+Lo genera `Herramientas/arte/generar_rework_jefes.py`. Se sustituye con el mismo nombre de archivo. Falta arte definitivo de: pinza abierta de cada lado, eslabón del brazo, cambio de fase del Cangrejo, los tres cristales (reposo, carga, rotura), marcas de zona, pasillo, ruta y franja, hilo y meridiano, geodas y agujas.
+
+## 7. Mundo Elemental (r91, 2027-01-02)
+**Titán de los Elementos.** El mismo nombre de ataque es otra coreografía en cada cuerpo:
+
+| | Roca (fase 1) | Hielo (fase 2) | Losas y rayo (fase 3) |
+|---|---|---|---|
+| Movimiento | Pasos pesados | Se desliza en elipse | Zancadas cortas y rápidas |
+| Daño que recibe | 60 % | 85 % | 110 % |
+| Desarme (el núcleo queda abierto) | Las piezas vuelven por parejas soltando escombro | Las piezas disparan agujas por turnos y vuelven | Dos cruces de rayo entre piezas y núcleo |
+| Avance | Tres pisotones con rocas que rebotan | Surca una curva dibujada y siembra placas que caen en orden | Saltos en zigzag; un rayo cae donde estuvo |
+| Cantera | Rocas curvas por los dos lados | Lanza agujas a sus propias rocas y las congela | Rocas heladas y chispas en zigzag |
+| Solo en fase 3 | | | Campo magnético: chispas que dan la vuelta y pasan otra vez por el núcleo |
+
+Entre fases, los fragmentos orbitan, cambian de elemento y se recolocan; en ese momento casi no recibe daño.
+
+**Arconte Primordial.** Vuela en ocho. Cada ataque es una cadena, un elemento prepara y otro dispara: Marea eléctrica (burbujas y chispa que salta entre ellas), Cometa de escombros (rocas suspendidas que su pasada de viento lanza), Picado del trueno (deja chispas y una ráfaga las tuerce), Ventisca cruzada (nieve que dobla entre dos corrientes opuestas), Fosa primordial (anillo de agua que gira alrededor con un hueco, y una roca en el centro), Juicio primordial (burbujas, hielo, rocas y rayos seguidos; después, su ventana más larga).
+
+**Contrajuego:** romper las burbujas corta la cadena, las rutas y líneas se dibujan antes, y cada ataque acaba con el núcleo expuesto.
+
+**Arte provisional de r91:** los seis enemigos y la burbuja, los tres cuerpos del Titán y sus fragmentos, el Arconte, y las balas y marcas nuevas. Se sustituyen con el mismo nombre de archivo. Generador: `Herramientas/arte/generar_mundo_elemental.py`. Los jefes usan música de jefes del bosque.

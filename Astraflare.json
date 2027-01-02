@@ -545928,7 +545928,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Anillo de fuego (FuegoBoton, animacion Ardiendo, 8 cuadros de assets/vfx; generador Herramientas/generar_fuego_boton.py) alrededor del boton cuando la habilidad esta lista (misma condicion que el temblor 2.5). Aparece rapido y, al usar la habilidad o perder la carga, se apaga suavemente (~0.45 s) y se borra. Velocidades: 700 y 560 de opacidad por segundo."
+              "comment": "Anillo de fuego (FuegoBoton, animacion Ardiendo, 8 cuadros de assets/vfx; generador Herramientas/arte/generar_fuego_boton.py) alrededor del boton cuando la habilidad esta lista (misma condicion que el temblor 2.5). Aparece rapido y, al usar la habilidad o perder la carga, se apaga suavemente (~0.45 s) y se borra. Velocidades: 700 y 560 de opacidad por segundo."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -547195,7 +547195,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Escudo de Adaptacion Biologica: tramo azul a continuacion de la vida, dentro de la misma barra, que se alarga lo que mide el escudo (la vida ocupa lo de siempre). Solo se ve con la barra. Los 7 px son el borde transparente de las texturas (Herramientas/generar_barra_vida.py)."
+              "comment": "Escudo de Adaptacion Biologica: tramo azul a continuacion de la vida, dentro de la misma barra, que se alarga lo que mide el escudo (la vida ocupa lo de siempre). Solo se ve con la barra. Los 7 px son el borde transparente de las texturas (Herramientas/arte/generar_barra_vida.py)."
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -550495,7 +550495,7 @@
                     "textG": 0,
                     "textR": 0
                   },
-                  "comment": "Titulo segun el resultado y cada texto centrado en su caja del fondo (ConfigGame.UI.Resultados = centros; arte en Herramientas/generar_paneles.py)."
+                  "comment": "Titulo segun el resultado y cada texto centrado en su caja del fondo (ConfigGame.UI.Resultados = centros; arte en Herramientas/arte/generar_paneles.py)."
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -651492,7 +651492,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Codice (MenuEstado \"Bestiario\"): pestanas Datos.Bestiario.Secciones (Criaturas, Mejoras, Fusiones). Entrada nueva: 1) una linea en Datos.Bestiario.Lista (Clave = objeto, jefe o Id de la mejora; Seccion; Descripcion y Detalle = claves de texto; Base y Catalizador solo en fusiones; Oculto = 1 la esconde), 2) su animacion en BestiarioPrevia con el nombre de la Clave, 3) sus textos. Comprobar con Herramientas/validar_fusiones.py."
+              "comment": "Codice (MenuEstado \"Bestiario\"): pestanas Datos.Bestiario.Secciones (Criaturas, Mejoras, Fusiones). Entrada nueva: 1) una linea en Datos.Bestiario.Lista (Clave = objeto, jefe o Id de la mejora; Seccion; Descripcion y Detalle = claves de texto; Base y Catalizador solo en fusiones; Oculto = 1 la esconde), 2) su animacion en BestiarioPrevia con el nombre de la Clave, 3) sus textos. Comprobar con Herramientas/validar/validar_fusiones.py."
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -651504,7 +651504,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "El progreso va en Perfil.Progreso.Bestiario.<Clave>: bajas (Combate_Enemigos 1.2.14, Combate_Generador 5.10.7) o veces elegida (Jugador_HabilidadesMejoras, ApplyMejora). Pestana nueva = una entrada en Secciones + un boton en MenuData.Bestiario con Accion = su clave. Las pestanas son iconos (objeto CodicePestana: animaciones <Seccion> y <Seccion>Sel, arte de Herramientas/generar_codice_pestanas.py) colocados con Datos.Bestiario.Pestanas y Secciones.<Id>.Orden."
+              "comment": "El progreso va en Perfil.Progreso.Bestiario.<Clave>: bajas (Combate_Enemigos 1.2.14, Combate_Generador 5.10.7) o veces elegida (Jugador_HabilidadesMejoras, ApplyMejora). Pestana nueva = una entrada en Secciones + un boton en MenuData.Bestiario con Accion = su clave. Las pestanas son iconos (objeto CodicePestana: animaciones <Seccion> y <Seccion>Sel, arte de Herramientas/arte/generar_codice_pestanas.py) colocados con Datos.Bestiario.Pestanas y Secciones.<Id>.Orden."
             }
           ],
           "parameters": []
@@ -661768,7 +661768,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Fondo por capas de los menus. Todo sale de ConfigGame.UI.FondosVivos.Estados.<AnimacionFondo del menu>.<Id>; objeto nuevo = una entrada + animaciones <Anim>, <Anim>_Gesto (al azar) y <Anim>_Toque. Capas generadas con Herramientas/generar_fondos_vivos.py."
+              "comment": "Fondo por capas de los menus. Todo sale de ConfigGame.UI.FondosVivos.Estados.<AnimacionFondo del menu>.<Id>; objeto nuevo = una entrada + animaciones <Anim>, <Anim>_Gesto (al azar) y <Anim>_Toque. Capas generadas con Herramientas/arte/generar_fondos_vivos.py."
             },
             {
               "colorB": 228,
@@ -705285,7 +705285,7 @@
                 "textG": 0,
                 "textR": 0
               },
-              "comment": "Al abrir la vista previa revisa mejoras, fusiones, enemigos, jefes, habilidades, niveles y textos, y muestra en pantalla lo que falta. En el juego exportado no hace nada. Lo de eventos y archivos lo revisa Herramientas/validar_contenido.py."
+              "comment": "Al abrir la vista previa revisa mejoras, fusiones, enemigos, jefes, habilidades, niveles y textos, y muestra en pantalla lo que falta. En el juego exportado no hace nada. Lo de eventos y archivos lo revisa Herramientas/validar/validar_contenido.py."
             },
             {
               "type": "BuiltinCommonInstructions::JsCode",
@@ -705385,7 +705385,7 @@
         {
           "type": "BuiltinCommonInstructions::JsCode",
           "inlineCode": [
-            "// Mods de jugadores: solo datos e imagenes, nunca codigo. Formato y limites en Documentacion/Mods.md; se crean con Herramientas/creador_mods.html.",
+            "// Mods de jugadores: solo datos e imagenes, nunca codigo. Formato y limites en Documentacion/Mods.md; se crean con Herramientas/mods/creador_mods.html.",
             "gdjs.projectFireMods = gdjs.projectFireMods || (() => {",
             "  const CLAVE = \"AstraflareMods\", ARRANQUE = \"AstraflareModsArranque\";",
             "  // shortcut: localStorage admite unos 5 MB y las partidas van ahi; pasar a IndexedDB si los mods llegan a necesitar mas de 2 MB",

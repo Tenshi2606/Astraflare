@@ -55,12 +55,12 @@ Además debe estar reproducido en el juego. Sin todo eso, se clasifica como **bu
   - No supongas que una acción dentro de un bucle se ejecuta una sola vez.
   - No inventes índices de iteración (por ejemplo, LoopIndex sin verificar).
   - Ten presente la diferencia entre eventos hermanos y subeventos.
-- Un campo que falta se lee como `0`/`"0"`, no vacío: protégelo con `VariableChildExists2` y ejecuta `Herramientas/validar_campos_opcionales.py` tras editar.
+- Un campo que falta se lee como `0`/`"0"`, no vacío: protégelo con `VariableChildExists2` y ejecuta `Herramientas/validar/validar_campos_opcionales.py` tras editar.
 - El "valor" de un ForEachChildVariable sobre una coleccion de estructuras es una REFERENCIA: no escribas en el (cambia los datos originales); copia a otra variable. Lo comprueba el mismo validador.
 - "Elegir objetos enlazados a X" sin ningún X en escena no filtra: un Borrar detrás borra todas las instancias. Elige X antes (el mismo validador lo comprueba).
 - `Variable()` y `VariableString()` solo leen variables de escena: con una global devuelven 0. Usa la ruta directa o `GlobalVariable()`/`GlobalVariableString()`.
 - En un "O", si se cumple una rama que no elige el objeto, las acciones sobre ese objeto no hacen nada. Pon el objeto en todas las ramas o separa los eventos.
-- Tras añadir contenido o editar, ejecuta `python3 Herramientas/validar_contenido.py`: incluye los demás validadores y estas reglas.
+- Tras añadir contenido o editar, ejecuta `python3 Herramientas/validar/validar_contenido.py`: incluye los demás validadores y estas reglas.
 - Respeta los contratos existentes: helpers vía Link (como `Combate_DanoEnemigo`, `Combate_DanoJefe` y `Combate_DanoPieza`), las DB en `ConfigGame`/`Datos` y la "Ley de interfaces" del HUD. Ver `Documentacion/Arquitectura.md`.
 
 ## 6. Diseño y arquitectura

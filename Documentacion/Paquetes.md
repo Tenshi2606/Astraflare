@@ -1,10 +1,10 @@
 # Paquetes de contenido (r87, 2027-01-01)
-Un paquete es una carpeta con `contenido.json` y sus imágenes y sonidos. Añade contenido al proyecto sin crear eventos. Ejemplo completo: `Herramientas/paquete_ejemplo` (un enemigo, un nivel y una mejora).
+Un paquete es una carpeta con `contenido.json` y sus imágenes y sonidos. Añade contenido al proyecto sin crear eventos. Ejemplo completo: `Herramientas/mods/paquete_ejemplo` (un enemigo, un nivel y una mejora).
 
 **Instalar:** cierra GDevelop, guarda en git y ejecuta desde la raíz (necesita Python con Pillow: `pip install pillow`):
 ```
-python Herramientas/instalar_contenido.py Herramientas/paquete_ejemplo --probar   (comprueba, no guarda)
-python Herramientas/instalar_contenido.py Herramientas/paquete_ejemplo
+python Herramientas/mods/instalar_contenido.py Herramientas/mods/paquete_ejemplo --probar   (comprueba, no guarda)
+python Herramientas/mods/instalar_contenido.py Herramientas/mods/paquete_ejemplo
 ```
 Solo guarda si pasan todos los validadores. **Quitar:** volver al commit anterior. Con GDevelop abierto, guardar desde el editor borraría lo instalado.
 
