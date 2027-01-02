@@ -6,25 +6,25 @@ g = next(l for l in p['layouts'] if l['name'] == 'Game'); C = next(val(v) for v 
 obj = {o['name']: o for o in g['objects']}; balas, db, K = C['Proyectiles']['DB'], C['Enemigos']['DB'], C['Bosses']['Coreografias']; err = []
 pide = lambda ok, *que: ok or err.append(' '.join(map(str, que)))
 anim = lambda o: {a['name'] for a in obj[o].get('animations', [])}
-CAMPOS = {
-    'paso': 'Dur Mov X Y Ref Arco Perfil Ang Mira Vueltas Lateral Orbita Vel Gira Frena Anim Golpe Garra Coraza Vibra Flash Temblor Son Fija ZonaEn Abre Libre Espejo Traza G1 G2 D Nodos Cuenta',
-    'disparo': 'T De X Y VX VY Tipo Ang Apunta Rel Giro Cant Cono Hueco HAng N Cada Vel VelN Corona Arco Fuera Salta Hasta HastaRef En Alza I Dano Mas Giros',
-    'garra': 'X Y A E Ref Orb Perfil Dur Curva Tiembla Abre', 'tramo': 'T Vel En Giro GiroFin Gira Apunta Arma Rebota'}
-def campos(donde, x, clase): pide(not (z := set(x) - set(CAMPOS[clase].split())), donde, 'campo desconocido', *sorted(z))
+from esquema import campos, revisar
+E, guion = campos(p), set(C['Enemigos']['Guiones'])
 def coreo(d, n, o, ataque):
-    for i, q in enumerate(K['DB'][n]):
-        e = f'{d} {n} paso {i}'
-        campos(e, q, 'paso'); pide(q.get('Dur', 0) > 0, e, 'sin Dur'); pide(not q.get('Anim') or anim(o) & {q['Anim'], q['Anim'] + '_F2', q['Anim'] + '_F3'}, e, 'animacion', q.get('Anim'), 'no existe en', o)
-        pide(q.get('Mov', '') in ('', 'Ir', 'Ruta', 'Perseguir', 'Orbita'), e, 'Mov', q.get('Mov')); pide(q.get('Ref', '') in ('', 'Jugador', 'Propio', 'Zona'), e, 'Ref', q.get('Ref'))
-        for k in ('G1', 'G2'): campos(f'{e} {k}', q.get(k, {}), 'garra'); pide(q.get(k, {}).get('Ref', '') in ('', 'Zona', 'Jugador', 'Borde'), e, k, 'Ref')
-        for s in q.get('D', []):
-            campos(e, s, 'disparo'); pide(s.get('De', 'Nucleo') in ('Nucleo', 'G1', 'G2', 'Zona', 'ZonaY', 'Pantalla', 'Jugador', 'Nodos'), e, 'De', s.get('De'))
-            for t in ([s['Tipo'] + 'D', s['Tipo'] + 'I'] if s.get('Giros') else [s['Tipo']]): pide(t in balas, e, 'proyectil', t, 'no existe')
-        c = q.get('Nodos', {}).get('Crear')
-        if c: pide(c in obj and c in db, e, 'nodo', c, 'sin objeto o sin Enemigos.DB')
+    L = K['DB'][n]; ids = {q.get('Id') for q in L}
+    for i, q in enumerate(L):
+        e = f'{d} {n} paso {i}'; revisar(E, 'paso', q, e, balas, guion, err)
+        pide(q.get('Dur', 0) > 0, e, 'sin Dur'); pide(not q.get('Anim') or anim(o) & {q['Anim'], q['Anim'] + '_F2', q['Anim'] + '_F3'}, e, 'animacion', q.get('Anim'), 'no existe en', o)
+        pide(not q.get('Si') or i == 0, e, 'Si solo vale en el primer paso')
+        for a in [q.get('A')] + [c.get('A') for c in ([q['Corta']] if isinstance(q.get('Corta'), dict) else q.get('Corta', []))]: pide(not a or a in ids, e, 'salta a', a, 'y ningun paso lo lleva en Id')
+        pide(q.get('Mov') not in ('Orbita', 'Pendulo', 'Martillo') or q.get(q['Mov']), e, 'falta la ficha', q.get('Mov')); pide(q.get('Mov') not in ('Rastro', 'Perseguir') or q.get('Vel'), e, 'falta Vel')
+        n_ = sum(s.get('Cant', 1) * s.get('N', 1) for s in q.get('D', []) if balas.get(s['Tipo'], balas.get(s['Tipo'] + 'D', {})).get('Inofensivo') != 1); pide(n_ <= E['limites']['balasPaso'], e, 'suelta', n_, 'balas')
 usadas = set()
+def marcha(o, M): # Marcha Coreo: un pool que se repite entre ataques
+    return [(f, m['Coreo']) for f, m in M.items() if isinstance(m, dict) and m.get('Tipo') == 'Coreo']
 for o in obj:
-    A = next((val(v) for v in obj[o].get('variables', []) if v['name'] == 'Stats'), {}).get('Ataques', {})
+    Z = next((val(v) for v in obj[o].get('variables', []) if v['name'] == 'Stats'), {}); A = Z.get('Ataques', {}) if isinstance(Z, dict) else {}
+    for f, c in marcha(o, (Z.get('Movimiento') or {}).get('Marcha') or {} if isinstance(A, dict) and isinstance(Z.get('Movimiento'), dict) else {}):
+        pide(K['Pools'].get(c, {}).get(f), o, 'Marcha', f, 'Coreo', c, 'no existe')
+        for n in K['Pools'].get(c, {}).get(f, []): usadas.add(n); coreo(f'{o} Marcha', n, o, {})
     for a, q in A.items() if isinstance(A, dict) else ():
         if not isinstance(q, dict) or q.get('Primitiva') != 'Coreografia': continue
         pool = K['Pools'].get(q.get('Coreo')); pide(pool, o, a, 'Coreo', q.get('Coreo'), 'no existe')
@@ -37,7 +37,7 @@ for o in obj:
 pide(not (z := set(K['DB']) - usadas), 'coreografias sin usar', *sorted(z))
 for t, b in balas.items():
     T = b.get('Tramos', []); pide([x.get('T', 0) for x in T] == sorted(x.get('T', 0) for x in T), t, 'Tramos sin ordenar por T')
-    for x in T: campos(f'{t} Tramos', x, 'tramo')
+    for x in T: revisar(E, 'tramo', x, f'{t} Tramos', balas, guion, err)
     pide('Elemento' not in b or b['Elemento'] in C['Jugador']['Elementos'], t, 'Elemento sin entrada en Jugador.Elementos'); pide(0 <= b.get('Fisico', 0) <= 1, t, 'Fisico fuera de 0..1')
 for n, e in db.items(): pide(e.get('Categoria') in ('Basico', 'Defensivo', 'Elite', 'Ofensivo'), n, 'Categoria', e.get('Categoria'), ': con otra nace sin vida')
 print('\n'.join('ERROR ' + x for x in dict.fromkeys(err)) or f'OK ({len(K["DB"])} coreografias, {sum("Tramos" in b for b in balas.values())} balas con tramos)'); sys.exit(bool(err))
