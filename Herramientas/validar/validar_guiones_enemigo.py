@@ -5,6 +5,7 @@ def val(v): return {c['name']: val(c) for c in v.get('children', [])} if v['type
 g = next(l for l in p['layouts'] if l['name'] == 'Game'); S = {v['name']: val(v) for v in g['variables'] if v['name'] == 'ConfigGame'}; D = next(val(v) for v in p['variables'] if v['name'] == 'Datos')
 obj = {o['name']: o for o in g['objects']}; C = S['ConfigGame']['Combate']; balas, db, guiones = C['Proyectiles']['DB'], C['Enemigos']['DB'], C['Enemigos']['Guiones']
 grupo = {x['name'] for q in g['objectsGroups'] if q['name'] == 'IA_Guion' for x in q['objects']}; err = []
+grupo = {n for n in grupo if n in guiones or db.get(n, {}).get('TipoIA', 'Compuesto') == 'Guion'} # los enemigos a medida (Enemigo_Plantilla) solo van por pasos dentro de un mod
 if set(guiones) != grupo: err.append(f'IA_Guion y Guiones no coinciden: {sorted(set(guiones) ^ grupo)}')
 def bala(donde, t, visto=()):
     if t not in balas: return err.append(f'{donde}: proyectil {t} no existe')

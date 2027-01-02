@@ -1,0 +1,1438 @@
+{
+ "Nombre": "EjemploJefe",
+ "Autor": "Astraflare",
+ "Descripcion": "un jefe completo: dos manos, piezas sueltas y tres fases",
+ "Editor": {
+  "nombre": "EjemploJefe",
+  "autor": "Astraflare",
+  "descripcion": "un jefe completo: dos manos, piezas sueltas y tres fases",
+  "enemigos": [
+   {
+    "uid": "~epiedra",
+    "nombre": "Satélite",
+    "base": "Enemigo_Plantilla#pasos",
+    "pieza": true,
+    "proyectil": "",
+    "ancho": 90,
+    "tiempo": 0.3,
+    "num": {
+     "Salud.VidaBase": 160,
+     "Combate.Dano": 120
+    },
+    "anim": {},
+    "guion": {
+     "Pasos": [
+      {
+       "Dur": 3,
+       "Mirar": 4
+      }
+     ],
+     "Ciclos": 3,
+     "Rompe": 1
+    }
+   },
+   {
+    "uid": "~jguardian",
+    "nombre": "Guardián de prueba",
+    "base": "Jefe_Plantilla",
+    "proyectil": "",
+    "ancho": 330,
+    "tiempo": 0.2,
+    "num": {},
+    "anim": {},
+    "jefe": {
+     "ataques": [
+      {
+       "nombre": "Palmada",
+       "f": {
+        "F1": [
+         "~cpalma"
+        ],
+        "F2": [
+         "~cdoble"
+        ],
+        "F3": [
+         "~cdoble"
+        ],
+        "Peso": 3,
+        "Clase": "Dirigido"
+       }
+      },
+      {
+       "nombre": "Satélites",
+       "f": {
+        "F1": [
+         "~canillo"
+        ],
+        "F2": [
+         "~csatelites"
+        ],
+        "F3": [
+         "~csatelites"
+        ],
+        "Peso": 3,
+        "Clase": "Area"
+       }
+      },
+      {
+       "nombre": "Derrape",
+       "f": {
+        "FaseMin": 2,
+        "F1": [
+         "~cderrape"
+        ],
+        "Peso": 3,
+        "Clase": "Dirigido"
+       }
+      },
+      {
+       "nombre": "Rugido",
+       "f": {
+        "F1": [
+         "~crugido"
+        ],
+        "Peso": 0
+       }
+      }
+     ],
+     "f": {
+      "Manos": 1,
+      "Reposo": [
+       -40,
+       130
+      ],
+      "Marcha": {
+       "F1": [
+        "~cpaseo"
+       ],
+       "F2": [
+        "~cpaseo"
+       ],
+       "F3": [
+        "~cronda"
+       ]
+      },
+      "Cambio": {
+       "F2": "Rugido",
+       "F3": "Rugido"
+      }
+     }
+    }
+   }
+  ],
+  "niveles": [
+   {
+    "descripcion": "Un jefe hecho con el creador",
+    "copia": "Bosque",
+    "vida": 100,
+    "dano": 100,
+    "jefe": "#1",
+    "vidaJefe": 7000,
+    "usa": {},
+    "base": true,
+    "previos": false,
+    "nombre": "Ejemplo jefe"
+   }
+  ],
+  "mejoras": [],
+  "balas": [
+   {
+    "uid": "~bvuelve",
+    "nombre": "Orbe que vuelve",
+    "f": {
+     "Base": "EsferaEnergia",
+     "Velocidad": 340,
+     "Tramos": [
+      {
+       "T": 0.5,
+       "Vel": 30,
+       "En": 0.5
+      },
+      {
+       "T": 1.2,
+       "Apunta": 1,
+       "Vel": 480,
+       "En": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "coreos": [
+   {
+    "uid": "~cpaseo",
+    "nombre": "Paseo",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 1.1,
+      "Mov": "Ir",
+      "X": -130,
+      "Y": 280,
+      "Perfil": "Patas",
+      "Espejo": 1
+     },
+     {
+      "Dur": 0.5
+     }
+    ]
+   },
+   {
+    "uid": "~cronda",
+    "nombre": "Ronda",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 3,
+      "Mov": "Orbita",
+      "Orbita": [
+       360,
+       310,
+       190,
+       70,
+       80,
+       130
+      ]
+     }
+    ]
+   },
+   {
+    "uid": "~cpalma",
+    "nombre": "Palmada",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 0.95,
+      "Fija": [
+       0,
+       0
+      ],
+      "Anim": "Preparar",
+      "Flash": 0.6,
+      "D": [
+       {
+        "Tipo": "ZonaImpacto",
+        "De": "Zona"
+       }
+      ],
+      "G1": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -240,
+       "Perfil": "Freno",
+       "Abre": 1
+      }
+     },
+     {
+      "Dur": 0.22,
+      "Anim": "Ataque",
+      "Garra": 1,
+      "G1": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -10,
+       "Perfil": "Golpe"
+      }
+     },
+     {
+      "Dur": 0.9,
+      "Temblor": 1,
+      "Coraza": 1.3,
+      "G1": {
+       "Ref": "Quieta"
+      },
+      "D": [
+       {
+        "Tipo": "EsferaEnergia",
+        "De": "G1",
+        "Cant": 8,
+        "Cono": 360,
+        "Vel": 250
+       }
+      ]
+     },
+     {
+      "Dur": 1.2,
+      "Anim": "Golpe",
+      "Coraza": 1.7
+     }
+    ]
+   },
+   {
+    "uid": "~cdoble",
+    "nombre": "Doble palmada",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 0.85,
+      "Fija": [
+       0,
+       0
+      ],
+      "Anim": "Preparar",
+      "Flash": 0.6,
+      "D": [
+       {
+        "Tipo": "ZonaImpacto",
+        "De": "Zona"
+       }
+      ],
+      "G1": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -240,
+       "Perfil": "Freno",
+       "Abre": 1
+      }
+     },
+     {
+      "Dur": 0.22,
+      "Anim": "Ataque",
+      "Garra": 1,
+      "G1": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -10,
+       "Perfil": "Golpe"
+      }
+     },
+     {
+      "Dur": 0.7,
+      "Fija": [
+       0,
+       0
+      ],
+      "Temblor": 1,
+      "Flash": 0.5,
+      "G1": {
+       "Ref": "Quieta"
+      },
+      "G2": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -240,
+       "Perfil": "Freno",
+       "Abre": 1
+      },
+      "D": [
+       {
+        "Tipo": "ZonaImpacto",
+        "De": "Zona"
+       }
+      ]
+     },
+     {
+      "Dur": 0.22,
+      "Anim": "Ataque",
+      "Garra": 1,
+      "G2": {
+       "Ref": "Zona",
+       "X": 0,
+       "Y": -10,
+       "Perfil": "Golpe"
+      }
+     },
+     {
+      "Dur": 0.6,
+      "Temblor": 1,
+      "G2": {
+       "Ref": "Quieta"
+      },
+      "D": [
+       {
+        "Tipo": "~bvuelve",
+        "De": "G2",
+        "Cant": 6,
+        "Cono": 360
+       }
+      ]
+     },
+     {
+      "Dur": 1.8,
+      "Anim": "Abierto",
+      "Coraza": 1.8
+     }
+    ]
+   },
+   {
+    "uid": "~canillo",
+    "nombre": "Anillo con salida",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 0.9,
+      "Mov": "Ir",
+      "X": 0,
+      "Y": 330,
+      "Anim": "Preparar",
+      "Flash": 0.7,
+      "Vibra": 5
+     },
+     {
+      "Dur": 1.2,
+      "Anim": "Ataque",
+      "Abre": [
+       60,
+       90,
+       120
+      ],
+      "D": [
+       {
+        "Tipo": "EsferaEnergia",
+        "Cant": 18,
+        "Hueco": 70,
+        "Vel": 230,
+        "N": 2,
+        "Cada": 0.7
+       }
+      ]
+     },
+     {
+      "Dur": 1.5,
+      "Anim": "Golpe",
+      "Coraza": 1.7
+     }
+    ]
+   },
+   {
+    "uid": "~csatelites",
+    "nombre": "Satélites",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 1.2,
+      "Mov": "Ir",
+      "X": 0,
+      "Y": 330,
+      "Anim": "Preparar",
+      "Flash": 0.6,
+      "Nodos": {
+       "Crear": "~epiedra",
+       "N": 4,
+       "Tope": 4,
+       "Nuevos": 1,
+       "Desde": [
+        0,
+        20
+       ],
+       "Ordenes": [
+        {
+         "Mov": "Orbita",
+         "X": 230,
+         "Vel": 90,
+         "Reparte": 4,
+         "Dur": 4.2,
+         "Mirar": 4
+        },
+        {
+         "Mov": "Recto",
+         "Apunta": 3,
+         "Vel": 320,
+         "Acel": 250,
+         "Dur": 3,
+         "Mirar": 4
+        },
+        {
+         "Muere": 1
+        }
+       ]
+      }
+     },
+     {
+      "Dur": 3,
+      "Anim": "Ataque",
+      "D": [
+       {
+        "Tipo": "EsferaEnergia",
+        "Apunta": 1,
+        "Cant": 1,
+        "N": 3,
+        "Cada": 0.9
+       }
+      ]
+     },
+     {
+      "Dur": 2,
+      "Id": "expuesto",
+      "Anim": "Abierto",
+      "Coraza": 1.8
+     }
+    ]
+   },
+   {
+    "uid": "~cderrape",
+    "nombre": "Derrape",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 0.95,
+      "Anim": "Preparar",
+      "Vibra": 7,
+      "Flash": 0.7,
+      "Marca": {
+       "De": "Resbala",
+       "Hacia": "Jugador",
+       "Vel": 900,
+       "Roce": 0.2,
+       "Dur": 1.6,
+       "N": 14,
+       "Cada": 100,
+       "Tipo": "RutaElemental"
+      }
+     },
+     {
+      "Dur": 2.6,
+      "Mov": "Resbala",
+      "Vel": 900,
+      "Hacia": "Marca",
+      "Roce": 0.2,
+      "Gira": 300,
+      "Golpe": 1,
+      "Anim": "Ataque",
+      "Corta": [
+       {
+        "Por": "Choques",
+        "N": 3,
+        "A": "choca"
+       }
+      ]
+     },
+     {
+      "Dur": 0.8,
+      "Id": "choca",
+      "Ang": 0,
+      "Temblor": 1,
+      "Anim": "Golpe",
+      "Mov": "Ir",
+      "X": 0,
+      "Y": 400
+     },
+     {
+      "Dur": 1.9,
+      "Anim": "Abierto",
+      "Coraza": 1.9
+     }
+    ]
+   },
+   {
+    "uid": "~crugido",
+    "nombre": "Rugido",
+    "jefe": "1",
+    "pasos": [
+     {
+      "Dur": 1,
+      "Mov": "Ir",
+      "X": 0,
+      "Y": 320,
+      "E": 1.15,
+      "Anim": "Cambio",
+      "Vibra": 9,
+      "Flash": 1,
+      "Temblor": 1
+     },
+     {
+      "Dur": 0.8,
+      "E": 1,
+      "Anim": "Ataque",
+      "D": [
+       {
+        "Tipo": "EsferaEnergia",
+        "Cant": 14,
+        "Cono": 360,
+        "Hueco": 80,
+        "HAng": 90,
+        "Vel": 260
+       }
+      ]
+     },
+     {
+      "Dur": 1.4,
+      "Anim": "Golpe",
+      "Coraza": 1.6
+     }
+    ]
+   }
+  ],
+  "maniobras": [],
+  "extra": ""
+ },
+ "Objetos": {
+  "EjemploJefe_Satelite": {
+   "Base": "Enemigo_Plantilla",
+   "Guion": {
+    "Pasos": [
+     {
+      "Dur": 3,
+      "Mirar": 4
+     }
+    ],
+    "Ciclos": 3,
+    "Rompe": 1
+   }
+  },
+  "EjemploJefe_Guardian_de_prueba": {
+   "Base": "Jefe_Plantilla",
+   "Jefe": {
+    "Manos": 1,
+    "Reposo": [
+     -40,
+     130
+    ],
+    "Marcha": {
+     "F1": [
+      "EjemploJefe_Paseo"
+     ],
+     "F2": [
+      "EjemploJefe_Paseo"
+     ],
+     "F3": [
+      "EjemploJefe_Ronda"
+     ]
+    },
+    "Cambio": {
+     "F2": "Rugido",
+     "F3": "Rugido"
+    },
+    "Ataques": {
+     "Palmada": {
+      "F1": [
+       "EjemploJefe_Palmada"
+      ],
+      "F2": [
+       "EjemploJefe_Doble_palmada"
+      ],
+      "F3": [
+       "EjemploJefe_Doble_palmada"
+      ],
+      "Peso": 3,
+      "Clase": "Dirigido"
+     },
+     "Satelites": {
+      "F1": [
+       "EjemploJefe_Anillo_con_salida"
+      ],
+      "F2": [
+       "EjemploJefe_Satelites"
+      ],
+      "F3": [
+       "EjemploJefe_Satelites"
+      ],
+      "Peso": 3,
+      "Clase": "Area"
+     },
+     "Derrape": {
+      "FaseMin": 2,
+      "F1": [
+       "EjemploJefe_Derrape"
+      ],
+      "Peso": 3,
+      "Clase": "Dirigido"
+     },
+     "Rugido": {
+      "F1": [
+       "EjemploJefe_Rugido"
+      ],
+      "Peso": 0
+     }
+    }
+   }
+  }
+ },
+ "Balas": {
+  "EjemploJefe_Orbe_que_vuelve": {
+   "Base": "EsferaEnergia",
+   "Velocidad": 340,
+   "Tramos": [
+    {
+     "T": 0.5,
+     "Vel": 30,
+     "En": 0.5
+    },
+    {
+     "T": 1.2,
+     "Apunta": 1,
+     "Vel": 480,
+     "En": 0.5
+    }
+   ]
+  }
+ },
+ "Coreografias": {
+  "EjemploJefe_Paseo": [
+   {
+    "Dur": 1.1,
+    "Mov": "Ir",
+    "X": -130,
+    "Y": 280,
+    "Perfil": "Patas",
+    "Espejo": 1
+   },
+   {
+    "Dur": 0.5
+   }
+  ],
+  "EjemploJefe_Ronda": [
+   {
+    "Dur": 3,
+    "Mov": "Orbita",
+    "Orbita": [
+     360,
+     310,
+     190,
+     70,
+     80,
+     130
+    ]
+   }
+  ],
+  "EjemploJefe_Palmada": [
+   {
+    "Dur": 0.95,
+    "Fija": [
+     0,
+     0
+    ],
+    "Anim": "Preparar",
+    "Flash": 0.6,
+    "D": [
+     {
+      "Tipo": "ZonaImpacto",
+      "De": "Zona"
+     }
+    ],
+    "G1": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -240,
+     "Perfil": "Freno",
+     "Abre": 1
+    }
+   },
+   {
+    "Dur": 0.22,
+    "Anim": "Ataque",
+    "Garra": 1,
+    "G1": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -10,
+     "Perfil": "Golpe"
+    }
+   },
+   {
+    "Dur": 0.9,
+    "Temblor": 1,
+    "Coraza": 1.3,
+    "G1": {
+     "Ref": "Quieta"
+    },
+    "D": [
+     {
+      "Tipo": "EsferaEnergia",
+      "De": "G1",
+      "Cant": 8,
+      "Cono": 360,
+      "Vel": 250
+     }
+    ]
+   },
+   {
+    "Dur": 1.2,
+    "Anim": "Golpe",
+    "Coraza": 1.7
+   }
+  ],
+  "EjemploJefe_Doble_palmada": [
+   {
+    "Dur": 0.85,
+    "Fija": [
+     0,
+     0
+    ],
+    "Anim": "Preparar",
+    "Flash": 0.6,
+    "D": [
+     {
+      "Tipo": "ZonaImpacto",
+      "De": "Zona"
+     }
+    ],
+    "G1": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -240,
+     "Perfil": "Freno",
+     "Abre": 1
+    }
+   },
+   {
+    "Dur": 0.22,
+    "Anim": "Ataque",
+    "Garra": 1,
+    "G1": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -10,
+     "Perfil": "Golpe"
+    }
+   },
+   {
+    "Dur": 0.7,
+    "Fija": [
+     0,
+     0
+    ],
+    "Temblor": 1,
+    "Flash": 0.5,
+    "G1": {
+     "Ref": "Quieta"
+    },
+    "G2": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -240,
+     "Perfil": "Freno",
+     "Abre": 1
+    },
+    "D": [
+     {
+      "Tipo": "ZonaImpacto",
+      "De": "Zona"
+     }
+    ]
+   },
+   {
+    "Dur": 0.22,
+    "Anim": "Ataque",
+    "Garra": 1,
+    "G2": {
+     "Ref": "Zona",
+     "X": 0,
+     "Y": -10,
+     "Perfil": "Golpe"
+    }
+   },
+   {
+    "Dur": 0.6,
+    "Temblor": 1,
+    "G2": {
+     "Ref": "Quieta"
+    },
+    "D": [
+     {
+      "Tipo": "EjemploJefe_Orbe_que_vuelve",
+      "De": "G2",
+      "Cant": 6,
+      "Cono": 360
+     }
+    ]
+   },
+   {
+    "Dur": 1.8,
+    "Anim": "Abierto",
+    "Coraza": 1.8
+   }
+  ],
+  "EjemploJefe_Anillo_con_salida": [
+   {
+    "Dur": 0.9,
+    "Mov": "Ir",
+    "X": 0,
+    "Y": 330,
+    "Anim": "Preparar",
+    "Flash": 0.7,
+    "Vibra": 5
+   },
+   {
+    "Dur": 1.2,
+    "Anim": "Ataque",
+    "Abre": [
+     60,
+     90,
+     120
+    ],
+    "D": [
+     {
+      "Tipo": "EsferaEnergia",
+      "Cant": 18,
+      "Hueco": 70,
+      "Vel": 230,
+      "N": 2,
+      "Cada": 0.7
+     }
+    ]
+   },
+   {
+    "Dur": 1.5,
+    "Anim": "Golpe",
+    "Coraza": 1.7
+   }
+  ],
+  "EjemploJefe_Satelites": [
+   {
+    "Dur": 1.2,
+    "Mov": "Ir",
+    "X": 0,
+    "Y": 330,
+    "Anim": "Preparar",
+    "Flash": 0.6,
+    "Nodos": {
+     "Crear": "EjemploJefe_Satelite",
+     "N": 4,
+     "Tope": 4,
+     "Nuevos": 1,
+     "Desde": [
+      0,
+      20
+     ],
+     "Ordenes": [
+      {
+       "Mov": "Orbita",
+       "X": 230,
+       "Vel": 90,
+       "Reparte": 4,
+       "Dur": 4.2,
+       "Mirar": 4
+      },
+      {
+       "Mov": "Recto",
+       "Apunta": 3,
+       "Vel": 320,
+       "Acel": 250,
+       "Dur": 3,
+       "Mirar": 4
+      },
+      {
+       "Muere": 1
+      }
+     ]
+    }
+   },
+   {
+    "Dur": 3,
+    "Anim": "Ataque",
+    "D": [
+     {
+      "Tipo": "EsferaEnergia",
+      "Apunta": 1,
+      "Cant": 1,
+      "N": 3,
+      "Cada": 0.9
+     }
+    ]
+   },
+   {
+    "Dur": 2,
+    "Id": "expuesto",
+    "Anim": "Abierto",
+    "Coraza": 1.8
+   }
+  ],
+  "EjemploJefe_Derrape": [
+   {
+    "Dur": 0.95,
+    "Anim": "Preparar",
+    "Vibra": 7,
+    "Flash": 0.7,
+    "Marca": {
+     "De": "Resbala",
+     "Hacia": "Jugador",
+     "Vel": 900,
+     "Roce": 0.2,
+     "Dur": 1.6,
+     "N": 14,
+     "Cada": 100,
+     "Tipo": "RutaElemental"
+    }
+   },
+   {
+    "Dur": 2.6,
+    "Mov": "Resbala",
+    "Vel": 900,
+    "Hacia": "Marca",
+    "Roce": 0.2,
+    "Gira": 300,
+    "Golpe": 1,
+    "Anim": "Ataque",
+    "Corta": [
+     {
+      "Por": "Choques",
+      "N": 3,
+      "A": "choca"
+     }
+    ]
+   },
+   {
+    "Dur": 0.8,
+    "Id": "choca",
+    "Ang": 0,
+    "Temblor": 1,
+    "Anim": "Golpe",
+    "Mov": "Ir",
+    "X": 0,
+    "Y": 400
+   },
+   {
+    "Dur": 1.9,
+    "Anim": "Abierto",
+    "Coraza": 1.9
+   }
+  ],
+  "EjemploJefe_Rugido": [
+   {
+    "Dur": 1,
+    "Mov": "Ir",
+    "X": 0,
+    "Y": 320,
+    "E": 1.15,
+    "Anim": "Cambio",
+    "Vibra": 9,
+    "Flash": 1,
+    "Temblor": 1
+   },
+   {
+    "Dur": 0.8,
+    "E": 1,
+    "Anim": "Ataque",
+    "D": [
+     {
+      "Tipo": "EsferaEnergia",
+      "Cant": 14,
+      "Cono": 360,
+      "Hueco": 80,
+      "HAng": 90,
+      "Vel": 260
+     }
+    ]
+   },
+   {
+    "Dur": 1.4,
+    "Anim": "Golpe",
+    "Coraza": 1.6
+   }
+  ]
+ },
+ "Copiar": {
+  "Datos.Escenarios.DB.EjemploJefe_Ejemplo_jefe": "Datos.Escenarios.DB.Bosque"
+ },
+ "Datos": {
+  "ConfigGame.Combate.Enemigos.DB": {
+   "EjemploJefe_Satelite": {
+    "Stats": {
+     "Salud": {
+      "VidaBase": 160
+     },
+     "Combate": {
+      "Dano": 120
+     }
+    }
+   }
+  },
+  "Datos.Escenarios.DB.EjemploJefe_Ejemplo_jefe": {
+   "Enemigos": [
+    {
+     "LimitePantalla": 10,
+     "NombreObjeto": "Hexaptero_Esmeralda",
+     "Peso": 3,
+     "PuedeSerElite": 1,
+     "TierMaximo": 2,
+     "TierMinimo": 0
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Abrojo_Alfa",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 3,
+     "TierMinimo": 1
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "OjoDelBosque",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 2,
+     "TierMinimo": 2
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "RaizDragon",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 3,
+     "TierMinimo": 3
+    },
+    {
+     "LimitePantalla": 3,
+     "NombreObjeto": "OjoDelBosque",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 7,
+     "TierMinimo": 3
+    },
+    {
+     "LimitePantalla": 12,
+     "NombreObjeto": "Hexaptero_Esmeralda",
+     "Peso": 3,
+     "PuedeSerElite": 1,
+     "TierMaximo": 8,
+     "TierMinimo": 3
+    },
+    {
+     "LimitePantalla": 3,
+     "NombreObjeto": "Abrojo_Alfa",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 4,
+     "TierMinimo": 4
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "RaizDragon",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 4,
+     "TierMinimo": 4
+    },
+    {
+     "LimitePantalla": 1,
+     "NombreObjeto": "Abrojo_Beta",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 5,
+     "TierMinimo": 5
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "RaizDragon",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 5,
+     "TierMinimo": 5
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Abrojo_Alfa",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 6,
+     "TierMinimo": 5
+    },
+    {
+     "LimitePantalla": 1,
+     "NombreObjeto": "Flor_Explosiva",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 6,
+     "TierMinimo": 6
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Abrojo_Beta",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 9,
+     "TierMinimo": 6
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "RaizDragon",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 11,
+     "TierMinimo": 6
+    },
+    {
+     "LimitePantalla": 1,
+     "NombreObjeto": "OjoDelBosqueEspiral",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 7,
+     "TierMinimo": 7
+    },
+    {
+     "LimitePantalla": 1,
+     "NombreObjeto": "Flor_Explosiva",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 8,
+     "TierMinimo": 7
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Abrojo_Alfa",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 8,
+     "TierMinimo": 8
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "OjoDelBosque",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 9,
+     "TierMinimo": 8
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "OjoDelBosqueEspiral",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 10,
+     "TierMinimo": 8
+    },
+    {
+     "LimitePantalla": 14,
+     "NombreObjeto": "Hexaptero_Esmeralda",
+     "Peso": 3,
+     "PuedeSerElite": 1,
+     "TierMaximo": 11,
+     "TierMinimo": 9
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Flor_Explosiva",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 11,
+     "TierMinimo": 9
+    },
+    {
+     "LimitePantalla": 2,
+     "NombreObjeto": "Abrojo_Alfa",
+     "Peso": 1,
+     "PuedeSerElite": 0,
+     "TierMaximo": 11,
+     "TierMinimo": 10
+    },
+    {
+     "LimitePantalla": 3,
+     "NombreObjeto": "Abrojo_Beta",
+     "Peso": 2,
+     "PuedeSerElite": 0,
+     "TierMaximo": 11,
+     "TierMinimo": 10
+    },
+    {
+     "LimitePantalla": 3,
+     "NombreObjeto": "OjoDelBosqueEspiral",
+     "Peso": 3,
+     "PuedeSerElite": 0,
+     "TierMaximo": 11,
+     "TierMinimo": 11
+    }
+   ],
+   "Tiers": [
+    {
+     "DistanciaUmbral": 0,
+     "IntervaloEliteGarantizado": 0,
+     "KillsRequeridas": 8,
+     "MaxEnemigosPantalla": 9,
+     "MaxPatronesPantalla": 8,
+     "MultiplicadorDano": 1,
+     "MultiplicadorVida": 1,
+     "ProbabilidadElite": 0,
+     "ProbabilidadEnemigo": 25,
+     "ProbabilidadPatron": 90,
+     "TimerSpawn": 3,
+     "TimerSpawnPatron": 3.5,
+     "VelocidadMaxActual": 380
+    },
+    {
+     "DistanciaUmbral": 175,
+     "IntervaloEliteGarantizado": 0,
+     "KillsRequeridas": 10,
+     "MaxEnemigosPantalla": 11,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.1,
+     "MultiplicadorVida": 1.62,
+     "ProbabilidadElite": 0,
+     "ProbabilidadEnemigo": 50,
+     "ProbabilidadPatron": 85,
+     "TimerSpawn": 2.4,
+     "TimerSpawnPatron": 3.6,
+     "VelocidadMaxActual": 395
+    },
+    {
+     "DistanciaUmbral": 325,
+     "IntervaloEliteGarantizado": 25,
+     "KillsRequeridas": 12,
+     "MaxEnemigosPantalla": 12,
+     "MaxPatronesPantalla": 8,
+     "MultiplicadorDano": 1.2,
+     "MultiplicadorVida": 2.21,
+     "ProbabilidadElite": 5,
+     "ProbabilidadEnemigo": 55,
+     "ProbabilidadPatron": 70,
+     "TimerSpawn": 2.2,
+     "TimerSpawnPatron": 4.2,
+     "VelocidadMaxActual": 410
+    },
+    {
+     "DistanciaUmbral": 475,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 14,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 1.35,
+     "MultiplicadorVida": 2.88,
+     "ProbabilidadElite": 10,
+     "ProbabilidadEnemigo": 60,
+     "ProbabilidadPatron": 85,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 440
+    },
+    {
+     "DistanciaUmbral": 575,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 16,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 11,
+     "MultiplicadorDano": 1.5,
+     "MultiplicadorVida": 3.48,
+     "ProbabilidadElite": 8,
+     "ProbabilidadEnemigo": 60,
+     "ProbabilidadPatron": 80,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 425
+    },
+    {
+     "DistanciaUmbral": 655,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 18,
+     "MaxEnemigosPantalla": 12,
+     "MaxPatronesPantalla": 10,
+     "MultiplicadorDano": 1.4,
+     "MultiplicadorVida": 2.76,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 52,
+     "ProbabilidadPatron": 80,
+     "TimerSpawn": 2.1,
+     "TimerSpawnPatron": 3.4,
+     "VelocidadMaxActual": 430
+    },
+    {
+     "DistanciaUmbral": 775,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 20,
+     "MaxEnemigosPantalla": 14,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.5,
+     "MultiplicadorVida": 3.3,
+     "ProbabilidadElite": 6,
+     "ProbabilidadEnemigo": 58,
+     "ProbabilidadPatron": 70,
+     "TimerSpawn": 2,
+     "TimerSpawnPatron": 4,
+     "VelocidadMaxActual": 455
+    },
+    {
+     "DistanciaUmbral": 925,
+     "IntervaloEliteGarantizado": 22,
+     "KillsRequeridas": 22,
+     "MaxEnemigosPantalla": 16,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 1.8,
+     "MultiplicadorVida": 4.2,
+     "ProbabilidadElite": 12,
+     "ProbabilidadEnemigo": 62,
+     "ProbabilidadPatron": 80,
+     "TimerSpawn": 1.6,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 490
+    },
+    {
+     "DistanciaUmbral": 1050,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 24,
+     "MaxEnemigosPantalla": 13,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.6,
+     "MultiplicadorVida": 3.6,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 50,
+     "ProbabilidadPatron": 75,
+     "TimerSpawn": 2,
+     "TimerSpawnPatron": 3.4,
+     "VelocidadMaxActual": 465
+    },
+    {
+     "DistanciaUmbral": 1125,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 26,
+     "MaxEnemigosPantalla": 17,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 2,
+     "MultiplicadorVida": 5,
+     "ProbabilidadElite": 12,
+     "ProbabilidadEnemigo": 62,
+     "ProbabilidadPatron": 78,
+     "TimerSpawn": 1.5,
+     "TimerSpawnPatron": 2.7,
+     "VelocidadMaxActual": 500
+    },
+    {
+     "DistanciaUmbral": 1300,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 28,
+     "MaxEnemigosPantalla": 14,
+     "MaxPatronesPantalla": 10,
+     "MultiplicadorDano": 1.8,
+     "MultiplicadorVida": 4.4,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 52,
+     "ProbabilidadPatron": 75,
+     "TimerSpawn": 1.9,
+     "TimerSpawnPatron": 3.2,
+     "VelocidadMaxActual": 480
+    },
+    {
+     "DistanciaUmbral": 1375,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 0,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 11,
+     "MultiplicadorDano": 1.9,
+     "MultiplicadorVida": 5.2,
+     "ProbabilidadElite": 8,
+     "ProbabilidadEnemigo": 58,
+     "ProbabilidadPatron": 75,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.9,
+     "VelocidadMaxActual": 455
+    }
+   ],
+   "Bosses": [
+    {
+     "BarraVida": "",
+     "DialogoAntes": "",
+     "DialogoDespues": "",
+     "EsFinal": 1,
+     "FragmentoTipo": "Habilidad",
+     "FragmentosCantidad": 2,
+     "FragmentosObtenidosInicial": 0,
+     "FragmentosReclamadosInicial": 0,
+     "IdBoss": "EjemploJefe_Ejemplo_jefe_Jefe_Plantilla",
+     "Musica": "Boss_BroteGuardian",
+     "NombreBoss": "EjemploJefe_Guardian_de_prueba",
+     "PuntuacionUmbral": 1450,
+     "UmbralFase2": 66,
+     "UmbralFase3": 33,
+     "Vida": 7000
+    }
+   ]
+  }
+ },
+ "Textos": {
+  "es": {
+   "Bestiario_EjemploJefe_Satelite_Nombre": "Satélite",
+   "Bestiario_EjemploJefe_Guardian_de_prueba_Nombre": "Guardián de prueba",
+   "Escenario_EjemploJefe_Ejemplo_jefe_Nombre": "Ejemplo jefe",
+   "Escenario_EjemploJefe_Ejemplo_jefe_Descripcion": "Un jefe hecho con el creador"
+  }
+ },
+ "Imagenes": {}
+}

@@ -1,0 +1,655 @@
+{
+ "Nombre": "EjemploManiobra",
+ "Autor": "Astraflare",
+ "Descripcion": "dos enemigos que se ayudan: uno cubre y el otro carga",
+ "Editor": {
+  "nombre": "EjemploManiobra",
+  "autor": "Astraflare",
+  "descripcion": "dos enemigos que se ayudan: uno cubre y el otro carga",
+  "enemigos": [
+   {
+    "uid": "~eescudero",
+    "nombre": "Escudero",
+    "base": "Enemigo_Plantilla#pasos",
+    "pieza": false,
+    "proyectil": "",
+    "ancho": 120,
+    "tiempo": 0.3,
+    "num": {
+     "Salud.VidaBase": 420,
+     "Combate.Dano": 120
+    },
+    "anim": {},
+    "guion": {
+     "Ciclos": 4,
+     "Bucle": 1,
+     "Espejo": 1,
+     "Pasos": [
+      {
+       "Mov": "Ir",
+       "X": 170,
+       "Y": 330,
+       "Vel": 260,
+       "Dur": 0
+      },
+      {
+       "Mov": "Seguir",
+       "Vel": 90,
+       "Dur": 3
+      },
+      {
+       "Dur": 0.6,
+       "Flash": 0.6
+      },
+      {
+       "Dur": 1.2,
+       "Tipo": "Espina",
+       "Cant": 4,
+       "Cono": 70
+      }
+     ]
+    }
+   },
+   {
+    "uid": "~elancero",
+    "nombre": "Lancero",
+    "base": "Enemigo_Plantilla#pasos",
+    "pieza": false,
+    "proyectil": "",
+    "ancho": 120,
+    "tiempo": 0.3,
+    "num": {
+     "Salud.VidaBase": 180,
+     "Combate.Dano": 140
+    },
+    "anim": {},
+    "guion": {
+     "Ciclos": 4,
+     "Bucle": 1,
+     "Espejo": 1,
+     "Pasos": [
+      {
+       "Mov": "Ir",
+       "X": -170,
+       "Y": 200,
+       "Vel": 360,
+       "Dur": 0
+      },
+      {
+       "Mov": "Ir",
+       "X": 170,
+       "Y": 180,
+       "Vel": 260,
+       "Dur": 1.6
+      },
+      {
+       "Dur": 0.6,
+       "Flash": 0.6,
+       "Mirar": 1,
+       "Apunta": 1
+      },
+      {
+       "Dur": 0.9,
+       "Tipo": "Espina",
+       "DApu": 1,
+       "Salvas": 3,
+       "Cada": 0.15
+      }
+     ]
+    }
+   }
+  ],
+  "niveles": [
+   {
+    "descripcion": "Dispara al lancero antes de que cargue",
+    "copia": "Bosque",
+    "vida": 100,
+    "dano": 100,
+    "jefe": "",
+    "vidaJefe": 0,
+    "usa": {
+     "0": true,
+     "1": true
+    },
+    "base": false,
+    "previos": false,
+    "nombre": "Ejemplo maniobra"
+   }
+  ],
+  "mejoras": [],
+  "balas": [],
+  "coreos": [],
+  "maniobras": [
+   {
+    "uid": "~mcarga",
+    "nombre": "Carga cubierta",
+    "desde": 0,
+    "f": {
+     "A": "~elancero",
+     "B": "~eescudero",
+     "Dura": 7,
+     "YMax": 640,
+     "CortaDano": 0.4,
+     "CortaHasta": 2.8,
+     "PasosA": [
+      {
+       "Dur": 0.9,
+       "Flash": 0.9,
+       "Mirar": 4
+      },
+      {
+       "Mov": "Ir",
+       "Ref": "Socio",
+       "X": 0,
+       "Y": -90,
+       "Vel": 700,
+       "Dur": 1
+      },
+      {
+       "Mov": "Llevado",
+       "X": 0,
+       "Y": -90,
+       "Dur": 1.1,
+       "Mirar": 1,
+       "Apunta": 1,
+       "Flash": 0.5
+      },
+      {
+       "Mov": "Recto",
+       "Apunta": 2,
+       "Mirar": 3,
+       "Vel": 300,
+       "Acel": 1400,
+       "Dur": 0.8
+      },
+      {
+       "Dur": 1.4,
+       "Est": "Cansado"
+      },
+      {
+       "Mov": "Ir",
+       "X": 0,
+       "Y": 190,
+       "Vel": 420,
+       "Dur": 1.2
+      }
+     ],
+     "PasosB": [
+      {
+       "Dur": 1.9,
+       "Flash": 0.9,
+       "Mirar": 4,
+       "Esc": 1.25,
+       "EscD": 0.8
+      },
+      {
+       "Mov": "Seguir",
+       "Vel": 140,
+       "Dur": 1.1,
+       "Esc": 1.25
+      },
+      {
+       "Mov": "Ir",
+       "Ref": "Propio",
+       "X": 130,
+       "YR": 1,
+       "Y": 0,
+       "Vel": 600,
+       "Dur": 0.6,
+       "Esc": 1,
+       "EscD": 0.4
+      },
+      {
+       "Dur": 1.2,
+       "Est": "Cansado"
+      }
+     ],
+     "CorteA": [
+      {
+       "Mov": "Recto",
+       "Ang": 270,
+       "Vel": 200,
+       "Dur": 0.8
+      }
+     ],
+     "CorteB": [
+      {
+       "Dur": 1.6,
+       "Est": "Cansado"
+      }
+     ]
+    }
+   }
+  ],
+  "extra": ""
+ },
+ "Objetos": {
+  "EjemploManiobra_Escudero": {
+   "Base": "Enemigo_Plantilla",
+   "Guion": {
+    "Ciclos": 4,
+    "Bucle": 1,
+    "Espejo": 1,
+    "Pasos": [
+     {
+      "Mov": "Ir",
+      "X": 170,
+      "Y": 330,
+      "Vel": 260,
+      "Dur": 0
+     },
+     {
+      "Mov": "Seguir",
+      "Vel": 90,
+      "Dur": 3
+     },
+     {
+      "Dur": 0.6,
+      "Flash": 0.6
+     },
+     {
+      "Dur": 1.2,
+      "Tipo": "Espina",
+      "Cant": 4,
+      "Cono": 70
+     }
+    ]
+   }
+  },
+  "EjemploManiobra_Lancero": {
+   "Base": "Enemigo_Plantilla",
+   "Guion": {
+    "Ciclos": 4,
+    "Bucle": 1,
+    "Espejo": 1,
+    "Pasos": [
+     {
+      "Mov": "Ir",
+      "X": -170,
+      "Y": 200,
+      "Vel": 360,
+      "Dur": 0
+     },
+     {
+      "Mov": "Ir",
+      "X": 170,
+      "Y": 180,
+      "Vel": 260,
+      "Dur": 1.6
+     },
+     {
+      "Dur": 0.6,
+      "Flash": 0.6,
+      "Mirar": 1,
+      "Apunta": 1
+     },
+     {
+      "Dur": 0.9,
+      "Tipo": "Espina",
+      "DApu": 1,
+      "Salvas": 3,
+      "Cada": 0.15
+     }
+    ]
+   }
+  }
+ },
+ "Maniobras": {
+  "EjemploManiobra_Carga_cubierta": {
+   "A": "EjemploManiobra_Lancero",
+   "B": "EjemploManiobra_Escudero",
+   "Dura": 7,
+   "YMax": 640,
+   "CortaDano": 0.4,
+   "CortaHasta": 2.8,
+   "PasosA": [
+    {
+     "Dur": 0.9,
+     "Flash": 0.9,
+     "Mirar": 4
+    },
+    {
+     "Mov": "Ir",
+     "Ref": "Socio",
+     "X": 0,
+     "Y": -90,
+     "Vel": 700,
+     "Dur": 1
+    },
+    {
+     "Mov": "Llevado",
+     "X": 0,
+     "Y": -90,
+     "Dur": 1.1,
+     "Mirar": 1,
+     "Apunta": 1,
+     "Flash": 0.5
+    },
+    {
+     "Mov": "Recto",
+     "Apunta": 2,
+     "Mirar": 3,
+     "Vel": 300,
+     "Acel": 1400,
+     "Dur": 0.8
+    },
+    {
+     "Dur": 1.4,
+     "Est": "Cansado"
+    },
+    {
+     "Mov": "Ir",
+     "X": 0,
+     "Y": 190,
+     "Vel": 420,
+     "Dur": 1.2
+    }
+   ],
+   "PasosB": [
+    {
+     "Dur": 1.9,
+     "Flash": 0.9,
+     "Mirar": 4,
+     "Esc": 1.25,
+     "EscD": 0.8
+    },
+    {
+     "Mov": "Seguir",
+     "Vel": 140,
+     "Dur": 1.1,
+     "Esc": 1.25
+    },
+    {
+     "Mov": "Ir",
+     "Ref": "Propio",
+     "X": 130,
+     "YR": 1,
+     "Y": 0,
+     "Vel": 600,
+     "Dur": 0.6,
+     "Esc": 1,
+     "EscD": 0.4
+    },
+    {
+     "Dur": 1.2,
+     "Est": "Cansado"
+    }
+   ],
+   "CorteA": [
+    {
+     "Mov": "Recto",
+     "Ang": 270,
+     "Vel": 200,
+     "Dur": 0.8
+    }
+   ],
+   "CorteB": [
+    {
+     "Dur": 1.6,
+     "Est": "Cansado"
+    }
+   ]
+  }
+ },
+ "Copiar": {
+  "Datos.Escenarios.DB.EjemploManiobra_Ejemplo_maniobra": "Datos.Escenarios.DB.Bosque"
+ },
+ "Datos": {
+  "ConfigGame.Combate.Enemigos.DB": {
+   "EjemploManiobra_Escudero": {
+    "Stats": {
+     "Salud": {
+      "VidaBase": 420
+     },
+     "Combate": {
+      "Dano": 120
+     }
+    }
+   },
+   "EjemploManiobra_Lancero": {
+    "Stats": {
+     "Salud": {
+      "VidaBase": 180
+     },
+     "Combate": {
+      "Dano": 140
+     }
+    }
+   }
+  },
+  "Datos.Escenarios.DB.EjemploManiobra_Ejemplo_maniobra": {
+   "Enemigos": [
+    {
+     "LimitePantalla": 6,
+     "NombreObjeto": "EjemploManiobra_Escudero",
+     "Peso": 1,
+     "PuedeSerElite": 1,
+     "TierMaximo": 99,
+     "TierMinimo": 0
+    },
+    {
+     "LimitePantalla": 6,
+     "NombreObjeto": "EjemploManiobra_Lancero",
+     "Peso": 1,
+     "PuedeSerElite": 1,
+     "TierMaximo": 99,
+     "TierMinimo": 0
+    }
+   ],
+   "Tiers": [
+    {
+     "DistanciaUmbral": 0,
+     "IntervaloEliteGarantizado": 0,
+     "KillsRequeridas": 8,
+     "MaxEnemigosPantalla": 9,
+     "MaxPatronesPantalla": 8,
+     "MultiplicadorDano": 1,
+     "MultiplicadorVida": 1,
+     "ProbabilidadElite": 0,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 3,
+     "TimerSpawnPatron": 3.5,
+     "VelocidadMaxActual": 380
+    },
+    {
+     "DistanciaUmbral": 175,
+     "IntervaloEliteGarantizado": 0,
+     "KillsRequeridas": 10,
+     "MaxEnemigosPantalla": 11,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.1,
+     "MultiplicadorVida": 1.62,
+     "ProbabilidadElite": 0,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 2.4,
+     "TimerSpawnPatron": 3.6,
+     "VelocidadMaxActual": 395
+    },
+    {
+     "DistanciaUmbral": 325,
+     "IntervaloEliteGarantizado": 25,
+     "KillsRequeridas": 12,
+     "MaxEnemigosPantalla": 12,
+     "MaxPatronesPantalla": 8,
+     "MultiplicadorDano": 1.2,
+     "MultiplicadorVida": 2.21,
+     "ProbabilidadElite": 5,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 2.2,
+     "TimerSpawnPatron": 4.2,
+     "VelocidadMaxActual": 410
+    },
+    {
+     "DistanciaUmbral": 475,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 14,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 1.35,
+     "MultiplicadorVida": 2.88,
+     "ProbabilidadElite": 10,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 440
+    },
+    {
+     "DistanciaUmbral": 575,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 16,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 11,
+     "MultiplicadorDano": 1.5,
+     "MultiplicadorVida": 3.48,
+     "ProbabilidadElite": 8,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 425
+    },
+    {
+     "DistanciaUmbral": 655,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 18,
+     "MaxEnemigosPantalla": 12,
+     "MaxPatronesPantalla": 10,
+     "MultiplicadorDano": 1.4,
+     "MultiplicadorVida": 2.76,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 2.1,
+     "TimerSpawnPatron": 3.4,
+     "VelocidadMaxActual": 430
+    },
+    {
+     "DistanciaUmbral": 775,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 20,
+     "MaxEnemigosPantalla": 14,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.5,
+     "MultiplicadorVida": 3.3,
+     "ProbabilidadElite": 6,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 2,
+     "TimerSpawnPatron": 4,
+     "VelocidadMaxActual": 455
+    },
+    {
+     "DistanciaUmbral": 925,
+     "IntervaloEliteGarantizado": 22,
+     "KillsRequeridas": 22,
+     "MaxEnemigosPantalla": 16,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 1.8,
+     "MultiplicadorVida": 4.2,
+     "ProbabilidadElite": 12,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.6,
+     "TimerSpawnPatron": 2.8,
+     "VelocidadMaxActual": 490
+    },
+    {
+     "DistanciaUmbral": 1050,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 24,
+     "MaxEnemigosPantalla": 13,
+     "MaxPatronesPantalla": 9,
+     "MultiplicadorDano": 1.6,
+     "MultiplicadorVida": 3.6,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 2,
+     "TimerSpawnPatron": 3.4,
+     "VelocidadMaxActual": 465
+    },
+    {
+     "DistanciaUmbral": 1125,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 26,
+     "MaxEnemigosPantalla": 17,
+     "MaxPatronesPantalla": 12,
+     "MultiplicadorDano": 2,
+     "MultiplicadorVida": 5,
+     "ProbabilidadElite": 12,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.5,
+     "TimerSpawnPatron": 2.7,
+     "VelocidadMaxActual": 500
+    },
+    {
+     "DistanciaUmbral": 1300,
+     "IntervaloEliteGarantizado": 24,
+     "KillsRequeridas": 28,
+     "MaxEnemigosPantalla": 14,
+     "MaxPatronesPantalla": 10,
+     "MultiplicadorDano": 1.8,
+     "MultiplicadorVida": 4.4,
+     "ProbabilidadElite": 4,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.9,
+     "TimerSpawnPatron": 3.2,
+     "VelocidadMaxActual": 480
+    },
+    {
+     "DistanciaUmbral": 1375,
+     "IntervaloEliteGarantizado": 20,
+     "KillsRequeridas": 0,
+     "MaxEnemigosPantalla": 15,
+     "MaxPatronesPantalla": 11,
+     "MultiplicadorDano": 1.9,
+     "MultiplicadorVida": 5.2,
+     "ProbabilidadElite": 8,
+     "ProbabilidadEnemigo": 100,
+     "ProbabilidadPatron": 0,
+     "TimerSpawn": 1.7,
+     "TimerSpawnPatron": 2.9,
+     "VelocidadMaxActual": 455
+    }
+   ],
+   "Patrones": [],
+   "Maniobras": {
+    "EjemploManiobra_Carga_cubierta": 0
+   },
+   "Bosses": [
+    {
+     "BarraVida": "",
+     "DialogoAntes": "",
+     "DialogoDespues": "",
+     "EsFinal": 1,
+     "FragmentoTipo": "Habilidad",
+     "FragmentosCantidad": 2,
+     "FragmentosObtenidosInicial": 0,
+     "FragmentosReclamadosInicial": 0,
+     "IdBoss": "EjemploManiobra_Ejemplo_maniobra_BroteGuardian",
+     "Musica": "Boss_BroteGuardian",
+     "NombreBoss": "BroteGuardian",
+     "PuntuacionUmbral": 1450,
+     "UmbralFase2": 60,
+     "UmbralFase3": 25,
+     "Vida": 20000
+    }
+   ]
+  }
+ },
+ "Textos": {
+  "es": {
+   "Bestiario_EjemploManiobra_Escudero_Nombre": "Escudero",
+   "Bestiario_EjemploManiobra_Lancero_Nombre": "Lancero",
+   "Escenario_EjemploManiobra_Ejemplo_maniobra_Nombre": "Ejemplo maniobra",
+   "Escenario_EjemploManiobra_Ejemplo_maniobra_Descripcion": "Dispara al lancero antes de que cargue"
+  }
+ },
+ "Imagenes": {}
+}
