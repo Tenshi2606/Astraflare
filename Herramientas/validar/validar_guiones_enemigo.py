@@ -44,14 +44,14 @@ for k, r in SIN.items():
     for a, L in r.get('Ordenes', {}).items():
         if a not in grupo: err.append(f'{d}: {a} no es IA_Guion')
         if not L[-1].get('Muere'): err.append(f'{d}: las ordenes de {a} no acaban en Muere')
-hadas = C['Colectables']['DB']['Hada']['Variantes']; efectos = next(val(v) for v in g['variables'] if v['name'] == 'Temporal')['Jugador']['Efectos']
+hadas = C['Colectables']['DB']['Espiritu']['Variantes']; efectos = next(val(v) for v in g['variables'] if v['name'] == 'Temporal')['Jugador']['Efectos']
 for k, h in hadas.items():
-    if h['Efecto'] not in efectos or h['Anim'] not in {a['name'] for a in obj['Hada']['animations']}: err.append(f'hada {k}: Efecto o Anim no existe')
-    if set(h) != set(hadas['Cadencia']): err.append(f'hada {k}: le faltan o sobran campos')
+    if h['Efecto'] not in efectos or h['Anim'] not in {a['name'] for a in obj['Espiritu']['animations']}: err.append(f'hada {k}: Efecto o Anim no existe')
+    if set(h) != set(next(iter(hadas.values()))): err.append(f'hada {k}: le faltan o sobran campos')
 for n, e in D['Escenarios']['DB'].items():
     for k in e.get('Sinergias', {}):
         if k not in SIN: err.append(f'{n}: sinergia {k} no existe')
-    for k in e.get('Hadas', {}):
+    for k in e.get('Espiritus', {}):
         if k not in hadas: err.append(f'{n}: hada {k} no existe')
     for i, q in enumerate(e.get('Peligros', [])):
         bala(f'{n} peligro {i}', q['Tipo'])

@@ -61,7 +61,7 @@ function Banco(gdjs, proyecto) {
   const codigo = (function busca(es) { for (const e of es) { if (e.type.endsWith("JsCode")) return e.inlineCode; const r = busca(e.events || []); if (r) return r; } })(proyecto.externalEvents.find((e) => e.name === "Red_Conexion").events);
   const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
   // Los modulos comunes del juego (dano, objetivos): los usa la red para saber a que apuntan las esferas.
-  (function modulos(es) { for (const e of es) { if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.find((e) => e.name === "Sistema_ReferenciasJs").events);
+  (function modulos(es) { for (const e of es) { if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.filter((e) => e.name === "Sistema_ReferenciasJs" || e.name.startsWith("Modulo_")).flatMap((e) => e.events));
   gdjs.projectFireMods = { huella: () => "" }; // sin mods: Sistema_Mods se prueba en probar_mods.js
   const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);
@@ -80,7 +80,7 @@ function Banco(gdjs, proyecto) {
         const p = b.v("Stats.Salud.Dano.Pendiente", o);
         if (p.getAsNumber() > 0) { b.v("Stats.Salud.VidaBase", o).sub(p.getAsNumber()); b.v("Temporal.Partida.Resultados.Combate.DanoCausado").add(p.getAsNumber()); p.setNumber(0); }
       }
-      for (const o of b.sc.getObjects("Hada")) if (b.n("Hada.Estado", o) === 0 && o.tocada) { b.v("Hada.Estado", o).setNumber(1); b.hadas = (b.hadas || 0) + 1; }
+      for (const o of b.sc.getObjects("Espiritu")) if (b.n("Espiritu.Estado", o) === 0 && o.tocada) { b.v("Espiritu.Estado", o).setNumber(1); b.hadas = (b.hadas || 0) + 1; }
       for (const o of b.sc.objs.filter((o) => CLASES[4][1].includes(o.d.name))) {
         const ya = b.v("Colectable.YaRecogida", o);
         if (o.fin) { if (--o.fin === 0) o.deleteFromScene(); } else if (b.n("Colectable.Red", o) === 1 && !ya.getAsBoolean()) { ya.setBoolean(true); o.fin = 8; b.botin = (b.botin || 0) + 1; }
@@ -92,8 +92,8 @@ function Banco(gdjs, proyecto) {
       if (b.n("Temporal.Red.Sala.PedirServidor") === 1) gdjs.evtTools.p2p.useDefaultBrokerServer();
       if (logica) logica(b);
       if (b.sc.getName() === "Game") { b.juego(); gdjs.astraRed.emisiones(b.sc); b.v("Temporal.Combate.Proyectiles.ColaN").setNumber(0); for (const [c, l] of CLASES) gdjs.astraRed.capturar(b.sc, c, b.sc.objs.filter((o) => l.includes(o.d.name)));
-        const hada = (e) => b.sc.getObjects("Hada").filter((o) => b.n("Hada.Estado", o) === e);
-        gdjs.astraRed.capturar(b.sc, "Hada", hada(0)); gdjs.astraRed.ecos(b.sc, b.sc.objs.filter((o) => ECOS.includes(o.d.name))); gdjs.astraRed.ecos(b.sc, hada(1)); }
+        const hada = (e) => b.sc.getObjects("Espiritu").filter((o) => b.n("Espiritu.Estado", o) === e);
+        gdjs.astraRed.capturar(b.sc, "Espiritu", hada(0)); gdjs.astraRed.ecos(b.sc, b.sc.objs.filter((o) => ECOS.includes(o.d.name))); gdjs.astraRed.ecos(b.sc, hada(1)); }
       gdjs.astraRed.envio(b.sc); b.sc.primero = false;
     }
   };
@@ -190,13 +190,13 @@ async function guion(A, B, avanzar, cortar) {
   const tiro = (X) => { const t = X.sc.createObject("ProyectilesJugador"); t.setPosition(300, 600); X.v("Combate.Listo", t).setNumber(1); X.v("Combate.VidaUtil", t).setNumber(3); X.v("Extra.Angulo", t).setNumber(270); X.v("Extra.Velocidad", t).setNumber(600); X.v("Luz.Radio", t).setNumber(60); return t; };
   let balas = 0, chispas = 0; const mira = (X) => () => { balas = Math.max(balas, eco(X, "ProyectilesJugador").length); chispas = Math.max(chispas, X.n("Temporal.Combate.Feedback.Impacto.ColaN")); };
   for (const [X, Y, n] of [[A, B, "anfitrion"], [B, A, "invitado"]]) { balas = chispas = 0; Y.v("Temporal.Combate.Feedback.Impacto.ColaN").setNumber(0); Y.logica = mira(Y); const t = tiro(X); await avanzar(2); t.deleteFromScene(); Y.logica = null; ok(balas === 1 && chispas === 1 && eco(Y, "ProyectilesJugador").length === 0, "disparo del " + n + ": se ve una vez, vuela y choca con el enemigo"); }
-  // Hadas: la misma en los dos; el efecto es solo de quien la toca
+  // Espiritus: la misma en los dos; el efecto es solo de quien la toca
   for (const [X, Y, n] of [[A, B, "anfitrion"], [B, A, "invitado"]]) {
-    A.hadas = B.hadas = 0; const [h, h2] = ["Regen", "Ira"].map((va, k) => { const o = A.sc.createObject("Hada"); o.setPosition(360, 950 - 500 * k); A.v("Hada.Variante", o).setString(va); A.v("Hada.Pareja", o).setNumber(7); return o; }); await avanzar(1);
-    const hb = B.sc.getObjects("Hada"); ok(hb.length === 2 && hb.some((o) => B.s("Hada.Variante", o) === "Regen") && hb.every((o) => B.n("Hada.Pareja", o) === 7), "las mismas dos hadas en los dos telefonos, con su pareja");
-    X.sc.getObjects("Hada").find((o) => X.s("Hada.Variante", o) === "Regen").tocada = true; await avanzar(1.5);
-    ok(X.hadas === 1 && Y.hadas === 0 && X.sc.getObjects("Hada").length === 2 && Y.sc.getObjects("Hada").length === 1 && eco(Y, "Hada").length === 1 && eco(X, "Hada").length === 0, "la toca el " + n + ": el efecto es solo suyo, el otro la ve girar y la segunda sigue libre");
-    for (const Z of [A, B]) Z.sc.getObjects("Hada").forEach((o) => o.deleteFromScene()); await avanzar(1); ok(eco(A, "Hada").length === 0 && eco(B, "Hada").length === 0 && B.sc.getObjects("Hada").length === 0, "se van en los dos");
+    A.hadas = B.hadas = 0; const [h, h2] = ["Regen", "Ira"].map((va, k) => { const o = A.sc.createObject("Espiritu"); o.setPosition(360, 950 - 500 * k); A.v("Espiritu.Variante", o).setString(va); A.v("Espiritu.Pareja", o).setNumber(7); return o; }); await avanzar(1);
+    const hb = B.sc.getObjects("Espiritu"); ok(hb.length === 2 && hb.some((o) => B.s("Espiritu.Variante", o) === "Regen") && hb.every((o) => B.n("Espiritu.Pareja", o) === 7), "las mismas dos hadas en los dos telefonos, con su pareja");
+    X.sc.getObjects("Espiritu").find((o) => X.s("Espiritu.Variante", o) === "Regen").tocada = true; await avanzar(1.5);
+    ok(X.hadas === 1 && Y.hadas === 0 && X.sc.getObjects("Espiritu").length === 2 && Y.sc.getObjects("Espiritu").length === 1 && eco(Y, "Espiritu").length === 1 && eco(X, "Espiritu").length === 0, "la toca el " + n + ": el efecto es solo suyo, el otro la ve girar y la segunda sigue libre");
+    for (const Z of [A, B]) Z.sc.getObjects("Espiritu").forEach((o) => o.deleteFromScene()); await avanzar(1); ok(eco(A, "Espiritu").length === 0 && eco(B, "Espiritu").length === 0 && B.sc.getObjects("Espiritu").length === 0, "se van en los dos");
   }
   // Un golpe recibido en un telefono gasta la misma bala en el otro, y solo esa
   { const b = [[A, 0], [B, 6], [A, 200], [B, 206]].map(([X, dx]) => { const o = X.sc.createObject("ProyectilesEnemigos"); o.setPosition(300 + dx, 400); X.v("Extra.Control.Tipo", o).setString("EsferaEnergia"); X.v("Extra.Control.Estado", o).setString("Activo"); return o; });

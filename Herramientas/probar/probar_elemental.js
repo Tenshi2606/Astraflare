@@ -16,12 +16,12 @@ module.exports = async ({ nuevo, entrar }) => {
       d = 150 * t - 20; robot(200, fijo); if (choca(a, b, sale)) fallos.push(`${k}: reacciona antes de su tramo`); }
     // ayudas: cada variante por turno
     d = 1; const ay = {};
-    for (const v of ['Salamandra', 'Medusa']) { const H = nivel.getChild('Hadas'); for (const k of ['Salamandra', 'Medusa']) H.getChild(k).setNumber(k === v ? 1 : 0); O('Hada').forEach((o) => o.deleteFromScene()); const J = O('Jugador')[0], vida = () => N('Salud.Salud', J), tope = N('StatsFinales.Stats.VidaMax', J);
-      const q = (j) => { fijo(j); V('Salud.Salud', j).setNumber(tope * .4); }; for (let i = 0; i < 400 && !O('Hada').length; i++) robot(10, q);
-      const h = O('Hada')[0]; if (!h) { fallos.push(v + ': no sale'); continue; } if (T('Hada.Variante', h) !== v) fallos.push('sale ' + T('Hada.Variante', h));
-      for (let i = 0; i < 200 && N('Hada.Estado', h) !== 1; i++) robot(1, (j) => { q(j); const c = O('Jugador_Hitbox')[0]; h.setX(h.getX() + c.getCenterXInScene() - h.getCenterXInScene()); V('Hada.BaseY', h).add(c.getCenterYInScene() - h.getCenterYInScene()); });
+    for (const v of ['Salamandra', 'Medusa']) { const H = nivel.getChild('Espiritus'); for (const k of ['Salamandra', 'Medusa']) H.getChild(k).setNumber(k === v ? 1 : 0); O('Espiritu').forEach((o) => o.deleteFromScene()); const J = O('Jugador')[0], vida = () => N('Salud.Salud', J), tope = N('StatsFinales.Stats.VidaMax', J);
+      const q = (j) => { fijo(j); V('Salud.Salud', j).setNumber(tope * .4); }; for (let i = 0; i < 400 && !O('Espiritu').length; i++) robot(10, q);
+      const h = O('Espiritu')[0]; if (!h) { fallos.push(v + ': no sale'); continue; } if (T('Espiritu.Variante', h) !== v) fallos.push('sale ' + T('Espiritu.Variante', h));
+      for (let i = 0; i < 200 && N('Espiritu.Estado', h) !== 1; i++) robot(1, (j) => { q(j); const c = O('Jugador_Hitbox')[0]; h.setX(h.getX() + c.getCenterXInScene() - h.getCenterXInScene()); V('Espiritu.BaseY', h).add(c.getCenterYInScene() - h.getCenterYInScene()); });
       const antes = vida(); let prot = 0, n = 0; robot(150, (j) => { V('Temporal.Partida.Progreso.Distancia').setNumber(1); prot = Math.max(prot, 1 - N('Temporal.Jugador.Defensa.Mods.Ayuda')); balas().forEach((o) => o.deleteFromScene()); }); ay[v] = { escala: +h.getScale().toFixed(2), cura: +((vida() - antes) / tope).toFixed(3), prot };
-      for (n = 0; n < 60 && O('Hada').includes(h); n++) robot(10, (j) => { fijo(j); V('Salud.Salud', j).setNumber(tope); }); if (n >= 60) fallos.push(v + ': no se va'); robot(5, fijo);
+      for (n = 0; n < 60 && O('Espiritu').includes(h); n++) robot(10, (j) => { fijo(j); V('Salud.Salud', j).setNumber(tope); }); if (n >= 60) fallos.push(v + ': no se va'); robot(5, fijo);
       if (1 - N('Temporal.Jugador.Defensa.Mods.Ayuda') > .01) fallos.push(v + ': la proteccion no se acaba'); }
     if (!(ay.Salamandra && ay.Salamandra.prot > .4)) fallos.push('Salamandra no protege'); if (!(ay.Medusa && ay.Medusa.cura > .15)) fallos.push('Medusa no cura');
     return { fallos, ay };
