@@ -73,7 +73,7 @@ def bloqueada(i, n, t=84):
 
 def capas_brillo(n=3):
     """Separa las estrellas del fondo en n capas; el juego sube y baja la opacidad de cada una."""
-    fondo = Image.open(os.path.join(R, 'FondoPagina', 'Fondo.png')).convert('L')
+    fondo = Image.open(os.path.join(R, 'Interfaz/FondoPagina', 'Fondo.png')).convert('L')
     dif = ImageChops.subtract(fondo, fondo.filter(ImageFilter.MedianFilter(7)))
     w, h = fondo.size
     px = dif.load()
@@ -110,11 +110,11 @@ def capas_brillo(n=3):
     return out
 
 if __name__ == '__main__':
-    ne = os.path.join(R, 'SpriteEscenario')
+    ne = os.path.join(R, 'Escenarios/SpriteEscenario')
     for i in range(8):
         estrella(i, 8, False).save(os.path.join(ne, f'Nivel_Estrella_{i}.png'))
         estrella(i, 8, True).save(os.path.join(ne, f'Nivel_Estrella_Sel_{i}.png'))
         bloqueada(i, 8).save(os.path.join(ne, f'Nivel_Bloqueado_{i}.png'))
     for k, img in enumerate(capas_brillo()):
-        img.save(os.path.join(R, 'Universos', f'Deco_Brillo_{k}.png'))
+        img.save(os.path.join(R, 'Escenarios/Universos', f'Deco_Brillo_{k}.png'))
     print('OK')

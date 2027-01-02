@@ -20,4 +20,4 @@ img = Image.new('RGBA', (12, 12))
 for y, fila in enumerate(FILAS):
     for x, c in enumerate(fila):
         img.putpixel((x, y), COLOR[c])
-img.resize((36, 36), Image.NEAREST).save('assets/sprites/Avisos/Marca_Nuevo.png')
+img.resize((36, 36), Image.NEAREST).save('assets/sprites/Interfaz/Avisos/Marca_Nuevo.png')

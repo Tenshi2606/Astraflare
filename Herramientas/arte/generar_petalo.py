@@ -1,8 +1,8 @@
 # Placeholder del proyectil Petalo de la Flor explosiva (paleta tomada de sus sprites).
-# Punta hacia abajo (el motor gira el proyectil con Angulo - 90). Salida: assets/vfx/Petalo_*.png
+# Punta hacia abajo (el motor gira el proyectil con Angulo - 90). Salida: assets/sprites/Proyectiles/ProyectilesEnemigos/Petalo_*.png
 from PIL import Image
 import math, os
-OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'vfx')
+OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets/sprites/Proyectiles/ProyectilesEnemigos')
 ROSA, ROSA2, MORADO, BRILLO, ORO = (249,61,177,255), (254,63,190,255), (154,29,182,255), (255,170,225,255), (250,220,71,255)
 def petalo(escala=1.0, giro=0.0, alfa=255, chispas=0):
     im = Image.new('RGBA', (32, 32), (0,0,0,0)); px = im.load()

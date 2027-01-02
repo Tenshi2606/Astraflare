@@ -6,7 +6,7 @@ import os
 from PIL import Image
 
 N = 256
-RUTA = 'assets/sprites/VFX_LuzUniversal/VFX_LuzUniversal_00.png'
+RUTA = 'assets/sprites/Efectos/VFX_LuzUniversal/VFX_LuzUniversal_00.png'
 
 img = Image.new('RGBA', (N, N))
 c = N / 2

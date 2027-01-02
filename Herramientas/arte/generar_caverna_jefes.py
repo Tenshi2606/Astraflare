@@ -3,7 +3,7 @@ Para poner el arte final basta con sustituir cada PNG por otro del mismo nombre 
 import math, os, random, sys
 from generar_caverna_prismatica import Lienzo, giro, espejo, par, rota, bala, CIAN, VIOLETA, MAGENTA, NOCHE, S
 from PIL import Image
-JEFES, BALAS = 'assets/sprites/Jefes/Constelacion1/CavernaPrismatica', 'assets/sprites/ProyectilesEnemigos'
+JEFES, BALAS = 'assets/sprites/Jefes/Constelacion1/CavernaPrismatica', 'assets/sprites/Proyectiles/ProyectilesEnemigos'
 CUARZO, NACAR, PIZARRA, ORO = (238, 205, 255), (255, 240, 250), (70, 74, 110), (255, 205, 90)
 def grietas(l, n, color, semilla, rx, ry, cy=0):
     """Grietas luminosas: marcan la fase."""

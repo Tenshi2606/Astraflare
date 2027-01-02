@@ -35,6 +35,6 @@ def capa(semilla, celdas, brillo):    # una estrella por celda: llena toda el ar
     return im
 if __name__ == "__main__":
     sal = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent.parent / "assets/sprites"
-    fondo().save(sal / "Fondo/Fondo_Creditos_01.png")
-    capa(3, (12, 20), False).save(sal / "FondoVivo/CreditosEstrellas_0.png")
-    capa(5, (4, 7), True).save(sal / "FondoVivo/CreditosBrillos_0.png")
+    fondo().save(sal / "Interfaz/Fondo/Fondo_Creditos_01.png")
+    capa(3, (12, 20), False).save(sal / "Interfaz/FondoVivo/CreditosEstrellas_0.png")
+    capa(5, (4, 7), True).save(sal / "Interfaz/FondoVivo/CreditosBrillos_0.png")

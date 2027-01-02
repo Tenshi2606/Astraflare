@@ -8,7 +8,7 @@ import wave
 from pathlib import Path
 import numpy as np
 
-SALIDA = Path(__file__).resolve().parent.parent.parent / "assets/sfx"
+SALIDA = Path(__file__).resolve().parent.parent.parent / "assets/sfx/voces"
 FS = 22050
 VOCALES = {"a": (850, 1350), "e": (520, 1950), "i": (330, 2350), "o": (520, 950), "u": (370, 800)}
 TIMBRES = {  # nombre: (tono Hz, duracion s, escala de formantes, caida de tono, onda cuadrada)

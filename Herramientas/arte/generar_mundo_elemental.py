@@ -2,7 +2,7 @@
 from arte_mundos import *
 M = 'MundoElemental'
 FUEGO, AMBAR, HIELO, ESC, RAYO, TORM, BASALTO, MAGMA, VIENTO, HOJA, AGUA, MAR, TIERRA = (255, 105, 40), (255, 215, 90), (150, 225, 255), (70, 130, 220), (255, 235, 90), (70, 90, 200), (88, 80, 92), (255, 90, 30), (150, 255, 205), (40, 150, 130), (90, 190, 255), (30, 90, 190), (232, 168, 72)
-AYU = 'assets/sprites/Ayudas/%s_%02d.png'  # las criaturas de fuego son ayudas: salen como variantes del Hada
+AYU = 'assets/sprites/Colectables/Espiritus/%s_%02d.png'  # las criaturas de fuego son ayudas: salen como variantes del Hada
 
 def salamandra(t=0, carga=0.0, boca=0):
     l = Lienzo(128); c = [(13 * math.sin(i * .75 + t * 1.57), -52 + i * 11) for i in range(8)]  # de la cola a la cabeza

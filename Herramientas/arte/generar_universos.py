@@ -1,7 +1,7 @@
 # Placeholders del selector de universos (fondos, decoraciones, portadas, flecha). Reemplazables: mismo nombre de archivo.
 import math, random
 from PIL import Image, ImageDraw, ImageFilter
-OUT = __import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', 'assets', 'sprites', 'Universos')
+OUT = __import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', 'assets', 'sprites', 'Escenarios/Universos')
 random.seed(7)
 
 def gradiente(w, h, top, bot):

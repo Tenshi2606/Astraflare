@@ -23,16 +23,16 @@ for f, ala in enumerate((1.0, 0.6, 0.25, 0.6)):
     for sx in (-1, 1): d.line([c + sx * 25, 75, c + sx * 55, 30], fill=(120, 70, 10, 255), width=6); d.ellipse([c + sx * 55 - 9, 21, c + sx * 55 + 9, 39], fill=(255, 225, 90, 255))
     for (x, y) in ((c - 40, 290), (c + 45, 200), (c - 60, 190)):  # destellos
         d.polygon([(x, y - 18), (x + 5, y - 5), (x + 18, y), (x + 5, y + 5), (x, y + 18), (x - 5, y + 5), (x - 18, y), (x - 5, y - 5)], fill=(255, 255, 240, 255))
-    im.resize((S, S), Image.LANCZOS).save(f'assets/vfx/EnemigoDorado_{f}.png')
+    im.resize((S, S), Image.LANCZOS).save(f'assets/sprites/Interfaz/BestiarioPrevia/EnemigoDorado_{f}.png')
 sr = 44100
 t = np.arange(int(sr * 0.9)) / sr; y = np.zeros_like(t); rng = np.random.default_rng(5)
 for k in range(7):  # brillos: destellos agudos aleatorios con "shimmer"
     t0 = rng.uniform(0, 0.6); m = t >= t0; tt = t[m] - t0; fr = rng.uniform(2600, 4200)
     y[m] += np.exp(-tt * 14) * np.sin(2 * math.pi * fr * tt) * (0.6 + 0.4 * np.sin(2 * math.pi * 30 * tt))
-save_wav('assets/sfx/sfx_dorado_brillo.wav', y)
+save_wav('assets/sfx/enemigos/sfx_dorado_brillo.wav', y)
 t = np.arange(int(sr * 1.0)) / sr; y = np.zeros_like(t)
 for k, fr in enumerate((1568, 2093, 1760, 2349, 2637)):  # campanitas: jingle de 5 golpes con parciales inarmonicos
     t0 = k * 0.11; m = t >= t0; tt = t[m] - t0
     y[m] += sum(a * np.exp(-tt * dk) * np.sin(2 * math.pi * fr * r * tt) for r, a, dk in ((1, 1, 6), (2.76, 0.4, 10), (5.4, 0.2, 16)))
-save_wav('assets/sfx/sfx_hada_campanitas.wav', y)
+save_wav('assets/sfx/colectables/sfx_hada_campanitas.wav', y)
 print('ok')

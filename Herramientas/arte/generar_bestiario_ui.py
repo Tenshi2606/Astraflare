@@ -2,7 +2,7 @@
 import os
 from PIL import Image, ImageDraw
 
-SAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'sprites', 'Bestiario')
+SAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'sprites', 'Interfaz/Bestiario')
 W, H = 104, 75
 BORDES = {'Enemigo': ((74, 88, 140), (150, 170, 235)), 'Jefe': ((166, 118, 38), (255, 214, 92))}
 

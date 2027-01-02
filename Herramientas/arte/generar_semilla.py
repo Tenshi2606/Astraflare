@@ -1,8 +1,8 @@
 # Placeholder del proyectil Semilla del Ojo del Bosque: semilla con nucleo brillante y halo.
-# Punta hacia abajo (el motor gira el proyectil con Angulo - 90). Salida: assets/vfx/Semilla_*.png
+# Punta hacia abajo (el motor gira el proyectil con Angulo - 90). Salida: assets/sprites/Proyectiles/ProyectilesEnemigos/Semilla_*.png
 from PIL import Image
 import math, os
-OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'vfx')
+OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'assets/sprites/Proyectiles/ProyectilesEnemigos')
 CASCARA, CASCARA2, BORDE = (40, 160, 70), (70, 205, 95), (20, 70, 45)
 NUCLEO, BRILLO = (235, 255, 140), (255, 255, 235)
 def semilla(halo, alfa_halo, chispa):

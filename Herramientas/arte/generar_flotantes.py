@@ -4,7 +4,7 @@ import os
 from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'sprites')
-art = Image.open(os.path.join(RAIZ, 'Fondo', 'Objetos_Flotando.png')).convert('RGBA')
+art = Image.open(os.path.join(RAIZ, '../../Herramientas/arte/fuentes/fondos/Objetos_Flotando.png')).convert('RGBA')
 W, H = art.size
 alfa = art.getchannel('A').load()
 libres = {(x, y) for y in range(H) for x in range(W) if alfa[x, y]}
@@ -29,4 +29,4 @@ for nombre, grupo in (('EsquirlasLejos', piezas[:n // 2]), ('EsquirlasMedio', pi
     for pieza in grupo:
         for q in pieza:
             im.putpixel(q, art.getpixel(q))
-    im.save(os.path.join(RAIZ, 'FondoVivo', nombre + '_0.png'))
+    im.save(os.path.join(RAIZ, 'Interfaz/FondoVivo', nombre + '_0.png'))

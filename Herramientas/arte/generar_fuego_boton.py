@@ -28,5 +28,5 @@ def cuadro(n):
     halo = Image.new("RGBA", (S, S), (255, 130, 30, 0)); halo.putalpha(a)
     return Image.alpha_composite(halo, im)
 if __name__ == "__main__":
-    sal = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent.parent / "assets/vfx"
+    sal = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent.parent / "assets/sprites/Interfaz/FuegoBoton"
     for n in range(N): cuadro(n).save(sal / f"Fuego_Boton_{n}.png")

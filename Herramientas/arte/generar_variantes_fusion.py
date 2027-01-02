@@ -1,5 +1,5 @@
 """Recolorea sprites existentes para las fusiones (placeholder). Uso, desde la raiz:
-python3 Herramientas/arte/generar_variantes_fusion.py  -> assets/sprites/Fusiones/<Animacion>_<n>.png
+python3 Herramientas/arte/generar_variantes_fusion.py  -> assets/sprites/Mejoras/Fusiones/<Animacion>_<n>.png
 VARIANTES[animacion nueva] = (objeto, animacion original, tono 0-360)."""
 import colorsys, json, os
 from PIL import Image
@@ -8,7 +8,7 @@ VARIANTES = {
  'PrismaRosa': ('ProyectilesJugador', 'Prismatico', 325), 'PrismaVerde': ('ProyectilesJugador', 'Prismatico', 130),
  'JauriaAstral': ('ProyectilesJugador', 'Perseguidor', 215), 'FisionCadena': ('ProyectilesJugador', 'Nuclear', 95),
  'SolRadiactivo': ('EsferaIgnea', 'Esfera', 105), 'Singularidad': ('MinaAbisal', 'Mina', 270), 'Festin': ('PlagaZona', 'Zona', 340)}
-DESTINO = 'assets/sprites/Fusiones/'
+DESTINO = 'assets/sprites/Mejoras/Fusiones/'
 
 def frames(p, objeto, animacion):
     objs = p['objects'] + [o for l in p['layouts'] for o in l['objects']]

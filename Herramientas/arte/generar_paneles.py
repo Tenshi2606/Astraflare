@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Marco de ventanas y fondo de la pantalla de resultados, a partir de Pausa2.png (placeholder)."""
 from PIL import Image, ImageDraw
-ORIGEN = "assets/sprites/_UI_Otros/Pausa2.png"
-DESTINO = "assets/sprites/_UI_Otros/"
+ORIGEN = "assets/sprites/Interfaz/Comunes/Pausa2.png"
+DESTINO = "assets/sprites/Interfaz/Comunes/"
 base = Image.open(ORIGEN).convert("RGBA")
 ESQ = 14  # px de la esquina ornamentada en el original
 

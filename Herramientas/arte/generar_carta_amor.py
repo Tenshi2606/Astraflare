@@ -26,7 +26,7 @@ def sobre(claro, medio, borde, rojo, k, brillo=None):
     return img
 
 def colectable():
-    guarda(sobre((255, 232, 238, 255), (244, 170, 190, 255), (150, 40, 78, 255), (232, 28, 60, 255), 3, (255, 150, 165, 255)), "sprites", "CartaAmor", "CartaAmor_0.png")
+    guarda(sobre((255, 232, 238, 255), (244, 170, 190, 255), (150, 40, 78, 255), (232, 28, 60, 255), 3, (255, 150, 165, 255)), "sprites", "Colectables/CartaAmor", "CartaAmor_0.png")
 
 # Rayo: bandas duras de color segun la distancia al eje. Ancho 56; el fotograma se estira hasta el borde de la pantalla.
 BANDAS = ((0.22, (255, 255, 255, 255)), (0.42, (255, 196, 190, 255)), (0.68, (255, 58, 48, 245)), (0.84, (214, 10, 28, 190)), (1.0, (150, 0, 24, 95)))
@@ -44,7 +44,7 @@ def rayo():
             for x in range(ANCHO):
                 c = banda(min(abs(x + 0.5 - ANCHO / 2 - eje), abs(x + 0.5 - ANCHO / 2 + eje)) / w)
                 if c: img.putpixel((x, y), c)
-        guarda(img, "sprites", "Hab_Proyeccion", "Proyeccion_Rayo_%d.png" % f)
+        guarda(img, "sprites", "Habilidades/Hab_Proyeccion", "Proyeccion_Rayo_%d.png" % f)
 def ojos():
     """Origen en (32, 32), el centro entre los dos ojos. Carga: crecen; Ojos: encendidos mientras dura el rayo."""
     for nombre, n in (("Carga", 3), ("Ojos", 2)):
@@ -56,6 +56,6 @@ def ojos():
                     c = banda(0.18 + 0.82 * r / tam)
                     if not c and abs(y - 32) < 1 and abs(x + 0.5 - 32) < OJO + tam * 1.9: c = (255, 58, 48, 190)   # destello
                     if c: img.putpixel((x, y), c)
-            guarda(img, "sprites", "Hab_Proyeccion", "Proyeccion_%s_%d.png" % (nombre, f))
+            guarda(img, "sprites", "Habilidades/Hab_Proyeccion", "Proyeccion_%s_%d.png" % (nombre, f))
 
 colectable(); rayo(); ojos()

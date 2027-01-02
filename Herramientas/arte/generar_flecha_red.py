@@ -12,6 +12,6 @@ def flecha(pts, grosor, color):
 P = [(9, 9), (22, 14), (35, 9), (22, 28)]
 flecha(P, 9, (30, 16, 40, 255))
 flecha(P, 3, (255, 255, 255, 255))
-sal = Path(__file__).resolve().parent.parent.parent / "assets/sprites/FlechaRed/FlechaRed_Flecha_01.png"
+sal = Path(__file__).resolve().parent.parent.parent / "assets/sprites/Jugador/FlechaRed/FlechaRed_Flecha_01.png"
 sal.parent.mkdir(parents=True, exist_ok=True)
 im.resize((44, 36), Image.LANCZOS).save(sal)

@@ -2,7 +2,7 @@
 Uso: python3 Herramientas/arte/generar_carta_revivir.py"""
 import os
 from PIL import Image
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "sprites", "CartaMejora")
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "sprites", "Interfaz/CartaMejora")
 LLAMA = ["......#.....", ".....##.....", ".....###..#.", "..#..###..#.", "..##.####.##", ".###.#######", ".###########", "############",
          "####oooo####", "###oooooo###", "###o#oo#o###", "###oooooo###", ".###oooo###.", "..########.."]
 CRUZ = ["..#..", "..#..", "#####", "..#..", "..#.."]

@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image
 
-DESTINO = Path(__file__).resolve().parent.parent.parent / 'assets/sprites/_UI_Otros'
+DESTINO = Path(__file__).resolve().parent.parent.parent / 'assets/sprites/Interfaz/Comunes'
 ANCHO, ALTO, BORDE = 48, 22, 4  # BORDE: grosor del marco; el relleno empieza ahi
 
 
@@ -37,4 +37,4 @@ if __name__ == '__main__':
     marco().save(DESTINO / 'Barra2.png')
     relleno([(226, 255, 170), (120, 236, 84), (64, 196, 62), (34, 140, 60)]).save(DESTINO / 'Interior.png')
     relleno([(255, 255, 255), (255, 240, 200), (255, 226, 160), (240, 190, 120)]).save(DESTINO / 'Interior_de_la_barra2_png2.png')
-    relleno([(236, 252, 255), (120, 214, 255), (56, 150, 255), (40, 92, 220)]).save(DESTINO / 'Escudo_Jugador.png')
+    relleno([(236, 252, 255), (120, 214, 255), (56, 150, 255), (40, 92, 220)]).save(DESTINO.parent.parent / 'Jugador/Escudo_Jugador.png')

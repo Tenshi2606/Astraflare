@@ -5,13 +5,13 @@ import os
 from PIL import Image, ImageDraw
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets')
-SAL = os.path.join(RAIZ, 'sprites', 'Bestiario')
+SAL = os.path.join(RAIZ, 'sprites', 'Interfaz/Bestiario')
 LADO, MARCO = 64, 76
 BORDES = {'': ((74, 88, 140), 2), 'Sel': ((255, 214, 92), 3)}
 ICONOS = {  # sección: imagen
     'CodiceCriaturas': 'sprites/Enemigos/Constelacion1/Bosque/Hexaptero_Esmeralda/Hexaptero_Esmeralda_Idle_01.png',
-    'CodiceMejoras': 'iconos_mejoras/icono_FuegoVoraz.png',
-    'CodiceFusiones': 'iconos_mejoras/icono_Supernova.png',
+    'CodiceMejoras': 'sprites/Interfaz/IconosMejoras/icono_FuegoVoraz.png',
+    'CodiceFusiones': 'sprites/Interfaz/IconosMejoras/icono_Supernova.png',
 }
 
 for seccion, ruta in ICONOS.items():

@@ -235,7 +235,7 @@ def generar_eclipse():
     guardar('Amb_Niebla', 'Niebla', [niebla(i) for i in range(3)], 3)
     ic = vengativo(1, (0, 0, 0), (1, 1, 1)); ic = ic.crop(ic.getbbox()); ic.thumbnail((33, 33), Image.NEAREST)
     c = Image.new('RGBA', (35, 35), (0, 0, 0, 0)); c.alpha_composite(ic, ((35 - ic.width) // 2, (35 - ic.height) // 2)); guardar('IconoBossMarcador', V, [c])
-    dia = Image.open(os.path.join(RAIZ, 'assets', 'sprites', 'VistaPreviaNivel', 'VistaPreviaNivel_Bosque_01.png')).convert('RGBA')  # misma vista del bosque con la luz de noche
+    dia = Image.open(os.path.join(RAIZ, 'assets', 'sprites', 'Escenarios/VistaPreviaNivel', 'VistaPreviaNivel_Bosque_01.png')).convert('RGBA')  # misma vista del bosque con la luz de noche
     r, v, a, op = dia.split(); guardar('VistaPreviaNivel', 'BosqueNoche', [Image.merge('RGBA', (r.point(lambda x: x * .38), v.point(lambda x: x * .48), a.point(lambda x: x * .74), op))])
 
 # ---------------------------------------------------------------- Matriarca de la Naturaleza (objeto Matriarca_Naturaleza): 96x96 sin ampliar, el tamano lo da Visual.Escala

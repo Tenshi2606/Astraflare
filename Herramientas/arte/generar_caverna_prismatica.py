@@ -168,7 +168,7 @@ def bala(w, h, pts, color, halo, claro=None):
     l.halo(halo, 1.4, 2.5); return l
 def proyectiles():
     def g(n, fr):
-        for i, l in enumerate(fr): l.guarda(f'assets/sprites/ProyectilesEnemigos/ProyectilesEnemigos_{n}_{i:02d}.png')
+        for i, l in enumerate(fr): l.guarda(f'assets/sprites/Proyectiles/ProyectilesEnemigos/ProyectilesEnemigos_{n}_{i:02d}.png')
     B = (240, 250, 255)
     g('EsquirlaGeoda', [bala(28, 44, [(0, 16), (7, 2), (4, -14), (-4, -14), (-7, 2)], CIAN, CIAN, B)])
     g('CuchillaPrisma', [bala(48, 40, [(-18, -8), (0, 14), (18, -8), (9, 0), (0, 3), (-9, 0)], MAGENTA, MAGENTA)])
@@ -215,7 +215,7 @@ def quiste(t=0, modo='Base', tiro=0):
     l.nucleo(0, 0, 6 + tiro * 2, ojo, .9 + tiro * .6); l.disco(0, -1 - tiro, 1.8, (60, 10, 20))
     l.halo(MAGMA, .8 + tiro * .6, 2.5); return l
 def jugador():
-    c = 'assets/sprites/QuisteMagma/'
+    c = 'assets/sprites/Mejoras/QuisteMagma/'
     for m in ('Base', 'Torreta', 'Francotirador'):
         for i in range(4): quiste(i, m).guarda(f'{c}QuisteMagma_{m}_{i:02d}.png')
         for i in range(2): quiste(i, m, 1 - i * .5).guarda(f'{c}QuisteMagma_{m}Tiro_{i:02d}.png')
@@ -243,25 +243,25 @@ def jugador():
         l = Lienzo(96); z = i * 11.25
         for a in range(0, 360, 90): l.aro(0, 0, 34, MAGENTA, 3, 255, a + z + 14, a + z + 76)
         for a in range(0, 360, 90): l.gema(giro([(0, -44), (6, -34), (0, -22 - (i % 2) * 2), (-6, -34)], a + z), (255, 150, 225), borde=(120, 10, 80))
-        l.halo(MAGENTA, 1, 2.5); l.guarda(f'assets/sprites/VFX_MarcaCaceria/VFX_MarcaCaceria_{i:02d}.png')
+        l.halo(MAGENTA, 1, 2.5); l.guarda(f'assets/sprites/Efectos/VFX_MarcaCaceria/VFX_MarcaCaceria_{i:02d}.png')
     iconos()
 
 def iconos():
     """Icono (icono_*) y carta en gris pixelado, como las demas, de las cuatro mejoras nuevas."""
     base = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-    marca = Image.open(os.path.join(RAIZ, 'assets/sprites/VFX_MarcaCaceria/VFX_MarcaCaceria_00.png')).convert('RGBA')
+    marca = Image.open(os.path.join(RAIZ, 'assets/sprites/Efectos/VFX_MarcaCaceria/VFX_MarcaCaceria_00.png')).convert('RGBA')
     dibujo = lambda l: (lambda im: im.crop(im.getbbox()))(l.im)
     for n, im, ref, sal in (('MarcaCaceria', marca.crop(marca.getbbox()), 'CartaMejora_Resonancia_01', 'CartaMejora_MarcaCaceria_01'), ('QuisteMagma', dibujo(quiste(0)), 'CartaMejora_Resonancia_01', 'CartaMejora_QuisteMagma_01'),
             ('QuisteTorreta', dibujo(quiste(0, 'Torreta', .4)), 'Fusion_JauriaAstral', 'Fusion_QuisteTorreta'), ('QuisteFrancotirador', dibujo(quiste(0, 'Francotirador', .4)), 'Fusion_JauriaAstral', 'Fusion_QuisteFrancotirador')):
         k = min(60 / im.width, 60 / im.height); ic = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS); lienzo = Image.new('RGBA', (64, 64), (0, 0, 0, 0))
-        lienzo.alpha_composite(ic, ((64 - ic.width) // 2, (64 - ic.height) // 2)); ruta = os.path.join(RAIZ, f'assets/iconos_mejoras/icono_{n}.png'); os.makedirs(os.path.dirname(ruta), exist_ok=True); lienzo.save(ruta, optimize=True)
-        carta = Image.open(os.path.join(base, f'assets/sprites/CartaMejora/{ref}.png')).convert('RGBA')
+        lienzo.alpha_composite(ic, ((64 - ic.width) // 2, (64 - ic.height) // 2)); ruta = os.path.join(RAIZ, f'assets/sprites/Interfaz/IconosMejoras/icono_{n}.png'); os.makedirs(os.path.dirname(ruta), exist_ok=True); lienzo.save(ruta, optimize=True)
+        carta = Image.open(os.path.join(base, f'assets/sprites/Interfaz/CartaMejora/{ref}.png')).convert('RGBA')
         for y in range(18, 164):  # borra el dibujo: el fondo del marco es liso por fila
             for x in range(16, 184): carta.putpixel((x, y), carta.getpixel((15, y)))
         k = min(34 / im.width, 34 / im.height); peq = im.resize((round(im.width * k), round(im.height * k)), Image.BOX)
         gris = peq.convert('L'); m = max(1, gris.getextrema()[1]); gris = gris.point(lambda v: min(255, 95 + v * 170 // m)); alfa = peq.getchannel('A').point(lambda v: 255 if v > 110 else 0)
         peq = Image.merge('RGBA', (gris, gris, gris, alfa)).resize((peq.width * 4, peq.height * 4), Image.NEAREST); carta.alpha_composite(peq, (100 - peq.width // 2, 90 - peq.height // 2))
-        ruta = os.path.join(RAIZ, f'assets/sprites/CartaMejora/{sal}.png'); os.makedirs(os.path.dirname(ruta), exist_ok=True); carta.save(ruta, optimize=True)
+        ruta = os.path.join(RAIZ, f'assets/sprites/Interfaz/CartaMejora/{sal}.png'); os.makedirs(os.path.dirname(ruta), exist_ok=True); carta.save(ruta, optimize=True)
 
 if __name__ == '__main__':
     enemigos(); proyectiles(); jugador()

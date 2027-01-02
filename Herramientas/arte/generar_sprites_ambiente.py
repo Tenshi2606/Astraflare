@@ -5,9 +5,9 @@ from PIL import Image, ImageFilter
 
 SRC = "assets/sprites/Enemigos/Constelacion1/Bosque/Hexaptero_Esmeralda/"
 FRAMES = ["Dash5.png", "Dash7.png", "Estático1.png"]
-OUT_H = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Hexaptero/"
-OUT_L = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Luciernaga/"
-OUT_R = "assets/sprites/Ambiente/Constelacion1/Bosque/Amb_Raiz/"
+OUT_H = "assets/sprites/Escenarios/Ambiente/Constelacion1/Bosque/Amb_Hexaptero/"
+OUT_L = "assets/sprites/Escenarios/Ambiente/Constelacion1/Bosque/Amb_Luciernaga/"
+OUT_R = "assets/sprites/Escenarios/Ambiente/Constelacion1/Bosque/Amb_Raiz/"
 os.makedirs(OUT_H, exist_ok=True); os.makedirs(OUT_L, exist_ok=True); os.makedirs(OUT_R, exist_ok=True)
 
 for i, f in enumerate(FRAMES):

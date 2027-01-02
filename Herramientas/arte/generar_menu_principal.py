@@ -5,8 +5,8 @@ import json, math, os, random
 from PIL import Image
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'sprites')
-VIVO = os.path.join(RAIZ, 'FondoVivo')
-art = Image.open(os.path.join(RAIZ, 'Fondo', 'Fondo_MenuPrincipal_original.png')).convert('RGB')
+VIVO = os.path.join(RAIZ, 'Interfaz/FondoVivo')
+art = Image.open(os.path.join(RAIZ, '../../Herramientas/arte/fuentes/fondos/Fondo_MenuPrincipal_original.png')).convert('RGB')
 W, H = art.size
 O = art.load()
 ESC = (736 / W, 1312 / H)

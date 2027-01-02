@@ -33,8 +33,8 @@ for i, n in enumerate(PRE + DEAD):
         sal[m, :3] = (sal[m, :3] * 0.28).astype('uint8')
     guardar(sal, 'Jefes/Constelacion1/Bosque/TroncoAeronautico', f'TroncoAeronautico_{"PreDead" if i < 3 else "Dead"}_SinCanon_{i if i < 3 else i - 3}.png')
 
-os.makedirs(os.path.join(SPR, 'Bestiario'), exist_ok=True)
+os.makedirs(os.path.join(SPR, 'Interfaz/Bestiario'), exist_ok=True)
 for i, n in enumerate(IDLE):
     nave = Image.open(os.path.join(SPR, 'Jefes/Constelacion1/Bosque/TroncoAeronautico', P + n + '.png')).convert('RGBA')
     nave.alpha_composite(Image.fromarray(canon))
-    nave.save(os.path.join(SPR, 'Bestiario', f'TroncoAeronautico_Idle_{i}.png'))
+    nave.save(os.path.join(SPR, 'Interfaz/Bestiario', f'TroncoAeronautico_Idle_{i}.png'))

@@ -4,7 +4,7 @@ import math, os, random
 from PIL import Image, ImageDraw, ImageFilter
 import generar_caverna_prismatica as base
 from generar_caverna_prismatica import Lienzo, giro, espejo, par, ala, rota, bala, S
-ENE, JEF, BAL = 'assets/sprites/Enemigos/Constelacion1/%s/%s/%s_%s_%02d.png', 'assets/sprites/Jefes/Constelacion1/%s/%s/%s_%s_%02d.png', 'assets/sprites/ProyectilesEnemigos/ProyectilesEnemigos_%s_%02d.png'
+ENE, JEF, BAL = 'assets/sprites/Enemigos/Constelacion1/%s/%s/%s_%s_%02d.png', 'assets/sprites/Jefes/Constelacion1/%s/%s/%s_%s_%02d.png', 'assets/sprites/Proyectiles/ProyectilesEnemigos/ProyectilesEnemigos_%s_%02d.png'
 ICO = 'assets/sprites/Jefes/Comunes/IconoBossMarcador/IconoBossMarcador_%s_00.png'
 BLANCO = (255, 255, 255)
 seno = lambda t, k=0: math.sin(t * math.pi / 2 + k)
@@ -61,7 +61,7 @@ def fondo(mundo, arriba, abajo, medio):
     """Dos capas de 720 x 1280 que encajan al repetirse en vertical: cielo opaco y siluetas transparentes."""
     W, H = 720, 1280; im = Image.new('RGB', (1, H))
     for y in range(H): k = .5 - .5 * math.cos(2 * math.pi * y / H); im.putpixel((0, y), tuple(int(a + (b - a) * k) for a, b in zip(arriba, abajo)))
-    d = os.path.join(base.RAIZ, 'assets/sprites/Fondos'); os.makedirs(d, exist_ok=True); im = im.resize((W, H)); c = Image.new('RGBA', (W, H)); medio(ImageDraw.Draw(im, 'RGBA'), ImageDraw.Draw(c))
+    d = os.path.join(base.RAIZ, 'assets/sprites/Escenarios/Fondos'); os.makedirs(d, exist_ok=True); im = im.resize((W, H)); c = Image.new('RGBA', (W, H)); medio(ImageDraw.Draw(im, 'RGBA'), ImageDraw.Draw(c))
     v = im.convert('RGBA'); v.alpha_composite(c); v = v.crop((0, 300, 720, 705)).resize((480, 270), Image.LANCZOS); v.convert('RGB').quantize(128).save(f'{d}/Vista_{mundo}.png', optimize=True)  # vista previa del menu
     im.quantize(96).save(f'{d}/Fondo_{mundo}_Cielo.png', optimize=True); c.quantize(64).save(f'{d}/Fondo_{mundo}_Medio.png', optimize=True)
 def repite(f, y, alto=1280):

@@ -38,7 +38,7 @@ def cuadro(nivel, fase=0, vivo=0, esc=1.0, blanco=0.0):
         halo = Image.new("RGBA", (W, H), (255, 130, 30, 0)); halo.putalpha(a); im = Image.alpha_composite(halo, im)
     return im
 if __name__ == "__main__":
-    sal = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent.parent / "assets/vfx"
+    sal = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent.parent / "assets/sprites/Interfaz/FuegoCarga"
     sal.mkdir(parents=True, exist_ok=True)
     for n in range(13): cuadro(n / 12 if n else -1).save(sal / f"FuegoCarga_Carga_{n:02d}.png")
     for n, (e, b) in enumerate([(1.0, .9), (1.2, .6), (1.26, .3), (1.14, .1), (1.04, 0)]): cuadro(1, n / 5, 1, e, b).save(sal / f"FuegoCarga_Encender_{n:02d}.png")
