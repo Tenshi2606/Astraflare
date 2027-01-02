@@ -1,7 +1,8 @@
-"""Arte PROVISIONAL del Mundo Elemental (r89). Uso: python3 Herramientas/generar_mundo_elemental.py [carpeta de prueba]"""
+"""Arte PROVISIONAL del Mundo Elemental (r89, criaturas y jefes rehechos en r91). Uso: python3 Herramientas/generar_mundo_elemental.py [carpeta de prueba]"""
 from arte_mundos import *
 M = 'MundoElemental'
-FUEGO, AMBAR, HIELO, ESC, RAYO, TORM, BASALTO, MAGMA, VIENTO, HOJA = (255, 105, 40), (255, 215, 90), (150, 225, 255), (70, 130, 220), (255, 235, 90), (70, 90, 200), (88, 80, 92), (255, 90, 30), (150, 255, 205), (40, 150, 130)
+FUEGO, AMBAR, HIELO, ESC, RAYO, TORM, BASALTO, MAGMA, VIENTO, HOJA, AGUA, MAR, TIERRA = (255, 105, 40), (255, 215, 90), (150, 225, 255), (70, 130, 220), (255, 235, 90), (70, 90, 200), (88, 80, 92), (255, 90, 30), (150, 255, 205), (40, 150, 130), (90, 190, 255), (30, 90, 190), (232, 168, 72)
+AYU = 'assets/sprites/Ayudas/%s_%02d.png'  # las criaturas de fuego son ayudas: salen como variantes del Hada
 
 def salamandra(t=0, carga=0.0, boca=0):
     l = Lienzo(128); c = [(13 * math.sin(i * .75 + t * 1.57), -52 + i * 11) for i in range(8)]  # de la cola a la cabeza
@@ -34,7 +35,7 @@ def mantarraya(t=0, carga=0):
     for k in range(1 + 3 * carga): rayo(l, 10 - 20 * (k % 2), -4 + 5 * k, 56 - 112 * (k % 2), -10 + b, RAYO, 1.4, 6, 6, t * 7 + k)
     l.halo(RAYO if carga else TORM, .7 + .5 * carga); return l
 def golem(t=0, alza=0.0, lanza=0):
-    l = Lienzo(144); b = 2 * seno(t); brasa = MAGMA
+    l = Lienzo(144); b = 2 * seno(t); brasa = TIERRA
     l.disco(0, 0, 30, brasa, 150, 8)
     for s in (-1, 1):  # punos flotantes
         x, y = s * (46 - 4 * alza), 14 + b * s - 44 * alza + 26 * lanza
@@ -67,31 +68,81 @@ def medusa(t=0, hincha=0.0):
     for s in (-1, 1): l.disco(s * 13, -6, 3.2, AMBAR)
     l.halo(MAGMA, .6 + .6 * hincha); return l
 
+def abisal(t=0, hincha=0.0):
+    """Medusa de agua: campana lisa y translucida con borde de luces; sin nada de la silueta rocosa de la Magmatica."""
+    l = Lienzo(128); k = 1 + .09 * seno(t) + .2 * hincha
+    for i in range(7):
+        x = -30 + i * 10; p = [(x, 4)] + [(x + 7 * math.sin(t * 1.57 + i + j), 4 + j * (11 if i % 2 else 8)) for j in range(1, 6)]
+        l.linea(p, MAR if i % 2 else AGUA, 2.6 if i % 2 else 1.6, 220)
+    cam = [(math.cos(math.radians(a)) * 42 * k, 2 - math.sin(math.radians(a)) * 50 * (2 - k)) for a in range(0, 181, 15)]
+    poli(l, cam, MAR, 190); l.linea(cam + [cam[0]], AGUA, 2.6); poli(l, [(x * .68, y * .74 - 4) for x, y in cam], AGUA, 120)
+    for i in range(6): l.nucleo(-35 * k + i * 14 * k, 2 + 3 * (i % 2), 2.8 + 1.5 * hincha, (190, 245, 255), 1)
+    for s in (-1, 1): l.disco(s * 12, -12, 4.5, BLANCO); l.disco(s * 12, -11, 2.4, (12, 30, 80))
+    l.disco(-16, -32, 5, BLANCO, 170); l.halo(AGUA, .6 + .6 * hincha); return l
+def burbuja(t=0, modo='', aviso=0):
+    """Hija de la Medusa Abisal: normal, electrica o congelada."""
+    l = Lienzo(80); r = 24 + 1.5 * seno(t) + 5 * aviso; c = {'': AGUA, 'E': RAYO, 'H': HIELO}[modo]
+    if modo == 'H':
+        l.gema([(x, y) for x, y in regular(7, r + 3, .2)], ESC, grosor=2); l.gema([(x - 3, y - 4) for x, y in regular(5, r * .6, .6)], HIELO, grosor=1); l.linea([(-12, 14), (-2, 4), (4, 12), (14, 2)], BLANCO, 1.6 + 2 * aviso)
+    else:
+        l.disco(0, 0, r, MAR if not modo else (90, 90, 190), 95); l.aro(0, 0, r, c, 3, 240); l.aro(0, 0, r * .62, AGUA, 1.4, 120); l.disco(-9, -11, 5, BLANCO, 200)
+        if modo: [rayo(l, 0, 0, r * math.cos(i * 1.57 + t), r * math.sin(i * 1.57 + t), RAYO, 2, 4, 6, t * 5 + i) for i in range(4)]
+        if aviso: l.aro(0, 0, r + 6, BLANCO, 2, 200)
+    l.halo(c, .5 + .6 * aviso + .4 * bool(modo)); return l
+def tortuga(t=0, modo='', carga=0.0):
+    """Modo 'C': recogida, el caparazon gira. Modo '': patas y cabeza fuera."""
+    l = Lienzo(152, 144); b = 3 * seno(t); roca, musgo = (96, 104, 112), (60, 150, 140)
+    if modo != 'C':
+        for s in (-1, 1):
+            l.gema([(s * 34, -22), (s * 62, -38 + b), (s * 68, -24 + b), (s * 40, -6)], musgo, grosor=1.6); l.gema([(s * 32, 22), (s * 52, 40 - b), (s * 42, 48 - b), (s * 22, 32)], musgo, grosor=1.4)
+        l.gema([(-13, 36), (13, 36), (15, 54 + b), (0, 66 + b), (-15, 54 + b)], musgo, grosor=1.8); [ojo(l, s * 7, 52 + b, 3.6, AGUA) for s in (-1, 1)]
+    a = t * .26 if modo == 'C' else 0
+    l.gema([(x, y - 2) for x, y in regular(10, 44, a)], roca, grosor=2.6); l.aro(0, -2, 37, AGUA, 3 + 2 * carga, 210)
+    for i in range(6): q = a + i * math.pi / 3; l.gema([(25 * math.cos(q) + x, -2 + 25 * math.sin(q) + y) for x, y in regular(6, 9, q)], (128, 136, 146), grosor=1); 
+    l.gema([(x, y - 2) for x, y in regular(6, 14, a)], MAR, grosor=1.4); l.nucleo(0, -2, 6 + 6 * carga, AGUA, .9 + carga)
+    l.halo(AGUA, .5 + .6 * carga); return l
+
 # ---------- jefes ----------
-AFIN = {'Fuego': (FUEGO, AMBAR), 'Hielo': (HIELO, BLANCO), 'Rayo': (RAYO, BLANCO), 'Roca': ((205, 120, 70), AMBAR)}
-def titan(t=0, af=None, alza=0.0, fase=1, golpe=0):
-    """Torso de roca con cuatro ofrendas elementales; el nucleo y las vetas toman el color de la afinidad. 220 x 190."""
-    l = Lienzo(220, 190); b = 2.5 * seno(t); c, c2 = AFIN.get(af, ((190, 150, 255), BLANCO))
-    for s in (-1, 1):  # hombros y punos
-        x, y = s * (80 - 6 * alza), 22 + b * s - 46 * alza
-        l.linea([(s * 42, -20), (s * 70, -8 - 20 * alza), (x, y)], c, 7, 190); l.gema([(x + a, y + d) for a, d in regular(7, 24, .25 * s)], BASALTO, grosor=2.2)
-        l.gema([(x + a, y + d) for a, d in regular(5, 13, s)], c, grosor=1); l.gema([(s * 34, -48), (s * 62, -44), (s * 72, -22), (s * 54, -8), (s * 34, -18)], (108, 98, 116), grosor=2)
-    l.gema([(-44, -50), (-16, -64), (16, -64), (44, -50), (50, -12), (34, 28), (0, 44), (-34, 28), (-50, -12)], BASALTO, grosor=2.4)
-    for i, (e, v) in enumerate(AFIN.items()):  # gemas de los cuatro elementos
-        x, y = [(-26, -36), (26, -36), (-28, 12), (28, 12)][i]; on = af == e or fase == 3
-        l.gema([(x + a, y + d) for a, d in regular(4, 10 + 3 * on, 0)], v[0] if on else tuple(q // 2 + 30 for q in v[0]), grosor=1)
-    for p in ([(-12, -52), (-6, -30), (-16, -18)], [(14, -50), (8, -30), (18, -16)], [(-20, 24), (-8, 18), (0, 34)], [(18, 26), (10, 16)]): l.linea(p, c, 3); l.linea(p, c2, 1.2)
-    l.disco(0, -6, 23, (30, 22, 40)); l.aro(0, -6, 23, (150, 140, 160), 3); l.nucleo(0, -6, 14 + 4 * alza + fase, c, 1)
-    l.gema([(-20, 46 + b), (20, 46 + b), (26, 62 + b), (12, 82 + b), (-12, 82 + b), (-26, 62 + b)], (108, 98, 116), grosor=2); par(l, [(16, 48 + b), (34, 34 + b), (30, 56 + b), (22, 62 + b)], c)
-    for s in (-1, 1): l.nucleo(s * 10, 62 + b, 4.6, BLANCO if golpe else c, 1)
-    l.halo(c, .6 + .3 * alza + .2 * fase, 4); return l
+def titan(t=0, fase=1, alza=0.0, modo='', golpe=0):
+    """Tres cuerpos: 1 roca cerrada, 2 hielo afilado, 3 losas sueltas unidas por rayos. modo 'A' = abierto, sin brazos y con el nucleo al aire. 220 x 190."""
+    l = Lienzo(220, 190); b = 2.5 * seno(t); ROCA2 = (108, 98, 116); c, c2 = {1: (TIERRA, AMBAR), 2: (HIELO, BLANCO), 3: (RAYO, BLANCO)}[fase]; ab = modo == 'A'
+    if fase == 1:
+        if not ab:
+            for s in (-1, 1):
+                x, y = s * 78, 30 + b * s - 56 * alza; l.linea([(s * 40, -24), (s * 72, -14 - 22 * alza), (x, y)], BASALTO, 13); l.gema([(x + a, y + d) for a, d in regular(6, 27, .3 * s)], BASALTO, grosor=2.6); l.linea([(x - 10, y - 6), (x, y + 3), (x + 9, y - 2)], c, 2.6)
+                l.gema([(s * 28, -58), (s * 66, -58), (s * 80, -30), (s * 58, -8), (s * 30, -16)], ROCA2, grosor=2.4)
+        l.gema([(-46, -52), (-18, -66), (18, -66), (46, -52), (54, -8), (38, 34), (0, 48), (-38, 34), (-54, -8)], BASALTO, grosor=2.8)
+        for p in ([(-26, -50), (-18, -30), (-30, -12)], [(24, -52), (18, -32), (32, -14)], [(-24, 28), (-10, 20), (-6, 38)], [(24, 24), (12, 20)]): l.linea(p, c, 3)
+        if not ab: l.gema([(-22, -28), (22, -28), (28, -4), (0, 20), (-28, -4)], ROCA2, grosor=2.2); l.linea([(-8, -24), (2, -8), (-4, 12)], c, 3 + 3 * alza)
+        l.gema([(-24, 44 + b), (24, 44 + b), (28, 62 + b), (12, 80 + b), (-12, 80 + b), (-28, 62 + b)], ROCA2, grosor=2.2)
+    elif fase == 2:
+        for i, (x, h) in enumerate(((-46, 34), (-24, 48), (0, 60), (24, 48), (46, 34))): l.gema([(x - 10, -36), (x + x * .25, -36 - h * (.8 + .35 * alza)), (x + 10, -36)], HIELO if i % 2 else ESC, grosor=1.6)
+        if not ab:
+            for s in (-1, 1): y = b * s - 40 * alza; l.gema([(s * 48, -30), (s * 84, -20 + y), (s * 100, 22 + y), (s * 88, 78 + y), (s * 74, 24 + y), (s * 50, -4)], HIELO, grosor=2); l.linea([(s * 60, -18), (s * 86, 14 + y), (s * 88, 60 + y)], BLANCO, 2.4)
+        l.gema([(-40, -46), (0, -58), (40, -46), (34, 0), (16, 40), (0, 56), (-16, 40), (-34, 0)], ESC, grosor=2.6); l.gema([(-24, -38), (0, -46), (24, -38), (14, 6), (0, 26), (-14, 6)], HIELO, grosor=1.2)
+        l.gema([(-17, 42 + b), (17, 42 + b), (20, 58 + b), (0, 84 + b), (-20, 58 + b)], HIELO, grosor=2)
+    else:
+        for i, (x, y, r) in enumerate(((-62, -44, 21), (62, -44, 21), (-84, 16, 19), (84, 16, 19), (-44, 48, 17), (44, 48, 17))):
+            if ab and i in (2, 3, 4, 5): continue
+            k = 1 + .12 * alza + .05 * seno(t, i); x, y = x * k, y * k + 3 * seno(t, i * 2); rayo(l, 0, -6, x, y, RAYO, 3, 6, 11, t * 11 + i); l.gema([(x + a, y + d) for a, d in regular(5 + i % 2, r, i)], BASALTO if i % 3 else ESC, grosor=2); l.linea([(x - 8, y - 5), (x + 2, y + 2), (x + 7, y - 4)], RAYO, 2)
+        l.gema([(-30, -44), (0, -58), (30, -44), (26, 8), (0, 30), (-26, 8)], (60, 52, 92), grosor=2.2); l.gema([(-18, 46 + b), (18, 46 + b), (22, 62 + b), (0, 80 + b), (-22, 62 + b)], ROCA2, grosor=2)
+    if ab or fase > 1: l.disco(0, -6, 21, (26, 20, 38)); l.aro(0, -6, 21, c, 3); l.nucleo(0, -6, (18 if ab else 12) + 5 * alza, c, 1.3)
+    for s in (-1, 1): l.nucleo(s * 9, 60 + b, 4.8, BLANCO if golpe else c, 1)
+    l.halo(BLANCO if golpe else c, .5 + .4 * alza + .3 * ab, 4); return l
+def fragmento(el, t=0):
+    """Pieza suelta del Titan."""
+    l = Lienzo(88)
+    if el == 'Roca': l.gema(regular(7, 29, .2 + .05 * t), BASALTO, grosor=2.4); l.linea([(-14, -10), (-2, 2), (6, 16)], TIERRA, 3); l.halo(TIERRA, .6)
+    elif el == 'Hielo': l.gema([(0, -38), (15, -12), (12, 22), (0, 38), (-12, 22), (-15, -12)], ESC, grosor=2); l.gema([(0, -28), (7, -8), (0, 24), (-7, -8)], HIELO, grosor=1); l.gema([(10, 2), (30, -12), (24, 12), (10, 20)], HIELO, grosor=1.4); l.gema([(-10, 2), (-30, -12), (-24, 12), (-10, 20)], HIELO, grosor=1.4); l.halo(HIELO, .8)
+    else: l.gema(regular(6, 24, .1), (60, 52, 92), grosor=2.2); [rayo(l, 0, 0, 34 * math.cos(i * 1.26 + t), 34 * math.sin(i * 1.26 + t), RAYO, 2.2, 4, 8, t * 7 + i) for i in range(5)]; l.nucleo(0, 0, 9, RAYO, 1); l.halo(RAYO, .9)
+    return l
 def arconte(t=0, fase=1, gesto=0.0, giro_=0, golpe=0):
     """Figura alada con tres anillos elementales. 220 x 200."""
-    l = Lienzo(220, 200); f = [0, 8, 14, 7][t % 4] - 22 * gesto; col = [HIELO, RAYO, FUEGO]
+    l = Lienzo(220, 200); f = [0, 8, 14, 7][t % 4] - 22 * gesto; col = [AGUA, VIENTO, RAYO]
     for k, (c, w, h) in enumerate(((VIENTO, 100, 24), (HIELO, 86, 20), (RAYO, 66, 16))):  # tres pares de alas
         for s in (1, -1): l.gema([(s * x, y) for x, y in giro([(8, -18 + k * 12), (w * .55, -34 - h + k * 18), (w, -28 + k * 20), (w * .7, -8 + k * 18), (10, -2 + k * 12)], f * (1 - .25 * k), 8, -10)], c, grosor=1.5)
     for i in range(fase + 1):  # anillos inclinados
-        a = t * 22 + i * 60 + giro_; c = [RAYO, FUEGO, HIELO, VIENTO][i]; p = [(x * math.cos(math.radians(a)) - y * math.sin(math.radians(a)), x * math.sin(math.radians(a)) + y * math.cos(math.radians(a)) - 2) for x, y in regular(40, 62, 0, 17)]
+        a = t * 22 + i * 60 + giro_; c = [AGUA, TIERRA, HIELO, RAYO][i]; p = [(x * math.cos(math.radians(a)) - y * math.sin(math.radians(a)), x * math.sin(math.radians(a)) + y * math.cos(math.radians(a)) - 2) for x, y in regular(40, 62, 0, 17)]
         l.linea(p + [p[0]], c, 3.4, 225); l.linea(p + [p[0]], BLANCO, 1, 200); l.nucleo(p[0][0], p[0][1], 5, c, 1)
     l.gema([(0, -46), (16, -26), (20, 8), (10, 44), (0, 74), (-10, 44), (-20, 8), (-16, -26)], (60, 48, 120), grosor=2); l.gema([(0, -36), (9, -20), (9, 12), (0, 40), (-9, 12), (-9, -20)], (225, 215, 255), grosor=1)
     l.nucleo(0, -4, 11 + 4 * gesto, col[fase - 1], 1); l.gema([(-13, 30), (13, 30), (11, 50), (0, 60), (-11, 50)], (235, 228, 255), grosor=1.6)
@@ -100,12 +151,15 @@ def arconte(t=0, fase=1, gesto=0.0, giro_=0, golpe=0):
 
 def criaturas():
     R = range(4)
-    for n, d in {'Salamandra_Ignea': (lambda t=0: salamandra(t), [salamandra(0, .5, 1), salamandra(1, .9, 1), salamandra(2, 1.2, 2)], [salamandra(1, .2, 3), salamandra(2, 0, 2)], 0),
+    for n, f in (('Salamandra_Ignea', salamandra), ('Medusa_Magmatica', medusa)):
+        for t in R: f(t).guarda(AYU % (n, t))
+    enemigo(M, 'Burbuja_Abisal', {'Idle': [burbuja(t) for t in R], 'Aviso': [burbuja(t, '', .5 + .5 * (t % 2)) for t in range(2)], 'Electrica': [burbuja(t, 'E', t % 2) for t in range(3)], 'Helada': [burbuja(0, 'H')], 'HeladaAviso': [burbuja(0, 'H', .5), burbuja(0, 'H', 1)], 'Dead': muerte(burbuja(0), 4)})
+    enemigo(M, 'Tortuga_Mareas', {'Idle': [tortuga(t) for t in R], 'Cerrado': [tortuga(t, 'C') for t in R], 'Giro': [tortuga(t, 'C', .6) for t in R], 'Aviso': [tortuga(0, '', .5), tortuga(1, '', 1)], 'Ataque': [tortuga(1, '', .8), tortuga(3, '', .4)], 'Dead': muerte(tortuga(0))})
+    for n, d in {'Medusa_Abisal': (abisal, [abisal(0, .4), abisal(1, .8), abisal(2, 1.1)], [abisal(1, -.4), abisal(2, -.1)], 0),
                  'Escarabajo_Glacial': (lambda t=0: glacial(t, .7, .7), [glacial(0, .3, 1), glacial(1, .6, 1.4), glacial(2, .9, 1.8)], [glacial(1, 1, 1.5), glacial(3, 1, 1)], [glacial(t, 0, .2) for t in R]),
                  'Mantarraya_Tormentosa': (mantarraya, [mantarraya(0, 1), mantarraya(1, 1), mantarraya(2, 1)], [mantarraya(1, 1), mantarraya(3, 1)], 0),
                  'Golem_Basalto': (golem, [golem(0, .4), golem(1, .8), golem(2, 1)], [golem(1, 0, 1), golem(2, 0, .6)], 0),
-                 'Ave_Vendaval': (ave, [ave(0, 1), ave(2, 1)], [ave(1, 1), ave(3, 1)], 0),
-                 'Medusa_Magmatica': (medusa, [medusa(0, .4), medusa(1, .8), medusa(2, 1.1)], [medusa(1, -.5), medusa(2, -.2)], 0)}.items():
+                 'Ave_Vendaval': (ave, [ave(0, 1), ave(2, 1)], [ave(1, 1), ave(3, 1)], 0)}.items():
         an = {'Idle': [d[0](t) for t in R], 'Aviso': d[1], 'Ataque': d[2], 'Dead': muerte(d[0](0))}
         if d[3]: an['Cerrado'] = d[3]
         enemigo(M, n, an)
@@ -113,24 +167,53 @@ def jefes():
     C = {}
     for f in (1, 2, 3):
         s = '' if f == 1 else f'_F{f}'
-        C.update({'Idle' + s: [titan(t, None, 0, f) for t in range(4)], 'Preparar' + s: [titan(0, None, .5, f), titan(2, None, .9, f)], 'Ataque' + s: [titan(1, None, .2, f), titan(3, None, .1, f)], 'Golpe' + s: [titan(1, None, 0, f, 1)], 'Cambio' + s: [titan(i, list(AFIN)[i], .3 * i, f) for i in range(4)]})
-        for e in AFIN: C[e + s] = [titan(0, e, .5, f), titan(2, e, .8, f)]
-    C['Dead'] = muerte(titan(0, 'Fuego', 0, 3), 7); jefe(M, 'Titan_Elementos', C); C = {}
+        C.update({'Idle' + s: [titan(t, f) for t in range(4)], 'Preparar' + s: [titan(0, f, .5), titan(2, f, 1)], 'Ataque' + s: [titan(1, f, .3), titan(3, f, .1)], 'Golpe' + s: [titan(1, f, 0, '', 1)], 'Abierto' + s: [titan(t, f, .4 * (t % 2), 'A') for t in range(4)],
+                  'Cambio' + s: [titan(t, [min(3, f + 1), f][t % 2], .6, 'A') for t in range(4)]})
+    C['Dead'] = muerte(titan(0, 3), 7); jefe(M, 'Titan_Elementos', C)
+    enemigo(M, 'Fragmento_Titan', {'Idle': [fragmento('Roca', t) for t in range(2)], **{e: [fragmento(e, t) for t in range(2 + (e == 'Rayo'))] for e in ('Roca', 'Hielo', 'Rayo')}, 'Dead': muerte(fragmento('Roca'), 4)}); C = {}
     for f in (1, 2, 3):
         s = '' if f == 1 else f'_F{f}'
         C.update({'Idle' + s: [arconte(t, f) for t in range(4)], 'Vuelo' + s: [arconte(t, f) for t in range(4)], 'Preparar' + s: [arconte(0, f, .6, 10), arconte(2, f, 1, 30)], 'Ataque' + s: [arconte(1, f, 1, 50), arconte(3, f, .8, 80)], 'Golpe' + s: [arconte(1, f, -.5, 0, 1)], 'Aviso' + s: [arconte(0, f, -1, 20), arconte(2, f, -1.3, 50)], 'Picado' + s: [arconte(1, f, -1.6, 0), arconte(3, f, -1.8, 90)], 'Cambio' + s: [arconte(i, f, .4 * i, i * 45) for i in range(4)]})
     C['Dead'] = muerte(arconte(0, 3), 7); jefe(M, 'Arconte_Primordial', C)
+def corriente(c, claro):
+    """Franja que fluye hacia abajo del dibujo (el juego la gira al angulo de la corriente)."""
+    fr = []
+    for t in range(4):
+        l = Lienzo(140, 260); l.capa(lambda d: d.rounded_rectangle([l.p([(-62, -122)])[0], l.p([(62, 122)])[0]], 30 * S, fill=c + (38,)))
+        for i in range(5):
+            x, y = -48 + i * 24, -125 + (i * 97 + t * 32) % 128
+            for q in (0, 128): l.linea([(x, max(-122, y + q)), (x + 5, max(-122, min(122, y + q + 22))), (x, max(-122, min(122, y + q + 44)))], claro, 2.6, 190); l.linea([(x - 7, min(118, max(-122, y + q + 34))), (x, min(122, max(-122, y + q + 44))), (x + 7, min(118, max(-122, y + q + 34)))], claro, 2.2, 190)
+        fr.append(l)
+    return fr
+def ruta(): # flecha suelta: una fila de ellas dibuja por donde pasara el jefe
+    fr = []
+    for t in range(2): l = Lienzo(40, 46); [l.linea([(-11, y - 9), (0, y + 2), (11, y - 9)], (255, 240, 190), 3.4, 235 - 110 * ((k + t) % 2)) for k, y in enumerate((-6, 8))]; fr.append(l)
+    return fr
+def remolino():
+    fr = []
+    for t in range(3):
+        l = Lienzo(240); l.disco(0, 0, 112, MAR, 50); l.aro(0, 0, 112, AGUA, 2.5, 200)
+        for k in range(3): l.linea([(r * math.cos(r * .035 + k * 2.09 + t * .7), r * math.sin(r * .035 + k * 2.09 + t * .7)) for r in range(14, 110, 8)], AGUA, 3, 170)
+        fr.append(l)
+    return fr
+def gota(r, aro=0):
+    l = Lienzo(2 * r + 14); l.disco(0, 0, r, MAR, 235); l.disco(0, 1, r * .68, AGUA); l.disco(-r * .32, -r * .36, r * .28, BLANCO); l.aro(0, 0, r, (190, 240, 255), 2.4)
+    if aro: l.aro(0, 0, r + 3, AGUA, 1.6, 150)
+    return l
+def agua_y_viento():
+    ola = []
+    for t in range(2):
+        l = Lienzo(170, 64); cr = [(-78 + i * 13, 12 - 16 * math.cos((i - 6) * .22) + 3 * seno(t, i) - 2) for i in range(13)]
+        poli(l, [(x, 18 + y) for x, y in cr] + [(x * .96, y - 12) for x, y in reversed(cr)], MAR, 225); l.linea([(x, y + 16) for x, y in cr], BLANCO, 4); l.linea([(x * .95, y + 6) for x, y in cr], AGUA, 3); ola.append(l)
+    zig = []
+    for t in range(2): l = Lienzo(36, 76); rayo(l, 0, -32, 0, 32, RAYO, 5, 4, 10, 3 + t); zig.append(l)
+    roca = giro([(0, 30), (22, 20), (28, -8), (12, -28), (-14, -26), (-28, -4), (-20, 20)], 0); hel, alz = [], []
+    for t in range(2):
+        l = Lienzo(84); l.gema(roca, ESC, grosor=2.4); l.gema([(x * .55, y * .55) for x, y in roca], BASALTO, grosor=1); [l.gema([(x * 1.02 - 6, y), (x * 1.3, y * 1.3), (x + 5, y * .9)], HIELO, grosor=1) for x, y in roca[::2]]; l.halo(HIELO, .6 + .5 * t); hel.append(l)
+        l = Lienzo(96); l.gema(giro(roca, 20 * t), BASALTO, grosor=2.2); [l.linea([((34 + 5 * k) * math.cos(a), (34 + 5 * k) * math.sin(a) * .5) for a in [q * .25 + t * 1.5 + k * 2 for q in range(12)]], VIENTO, 3, 220) for k in range(2)]; alz.append(l)
+    return dict(GotaAgua=[gota(13)], GotaMarea=[gota(15, 1), gota(16, 1)], OlaMarea=ola, PlacaHielo=[bala(52, 52, regular(6, 19, a, 14), HIELO, ESC, BLANCO) for a in (0, .5)],
+                RocaHelada=hel, RocaAlzada=alz, ChispaZigzag=zig, CorrienteViento=corriente(VIENTO, (220, 255, 240)), CorrienteMarea=corriente(MAR, AGUA))
 def proyectiles():
-    zona = []
-    for t in range(3):
-        l = Lienzo(112); l.disco(0, 0, 46, FUEGO, 90, 5); l.aro(0, 0, 44, AMBAR, 3, 200)
-        for i in range(9): a = i * .698 + t; llama(l, (34 * (i % 3) / 2) * math.cos(a), 12 + (34 * (i % 3) / 2) * math.sin(a), 22 + 5 * seno(t, i), 7, FUEGO, AMBAR, t + i)
-        zona.append(l)
-    bola = []
-    for t in range(3):
-        l = Lienzo(56, 72)
-        for s in (-1, 0, 1): llama(l, s * 8, 10, 34 + 5 * seno(t, s), 8, FUEGO, AMBAR, t + s)
-        l.nucleo(0, 14, 13, FUEGO, 1); l.nucleo(0, 14, 7, AMBAR, 1); bola.append(l)
     chispa = []
     for t in range(3):
         l = Lienzo(48)
@@ -145,9 +228,9 @@ def proyectiles():
     muro = Lienzo(64, 84); muro.gema([(0, 38), (20, 22), (26, -10), (12, -38), (-12, -38), (-26, -10), (-20, 22)], HIELO, grosor=2); muro.gema([(0, 24), (10, 8), (4, -24), (-8, -10)], BLANCO, grosor=.8); muro.halo(HIELO, .8)
     av3 = []
     for k in range(2): l = Lienzo(56, 120); poli(l, [(-22, -58), (22, -58), (22, 58), (-22, 58)], HIELO, 40 + 34 * k); l.linea([(-12, 30), (0, 44), (12, 30)], BLANCO, 3.5); l.linea([(-12, 8), (0, 22), (12, 8)], HIELO, 3, 220); av3.append(l)
-    balas(BolaFuego=bola, ZonaFuego=zona, AstillaHielo=[bala(24, 56, [(0, 24), (6, 4), (4, -20), (-4, -20), (-6, 4)], HIELO, ESC, BLANCO)], CopoHielo=[bala(44, 44, regular(6, 15, a), HIELO, ESC, BLANCO) for a in (0, .52)], ChispaElectrica=chispa, LineaElectricaAviso=av, LineaElectrica=ra,
-          RocaBasalto=[bala(76, 76, giro([(0, 30), (22, 20), (28, -8), (12, -28), (-14, -26), (-28, -4), (-20, 20)], a), BASALTO, MAGMA, MAGMA) for a in (0, 25)], FragmentoBasalto=[bala(36, 36, [(0, 13), (11, 2), (6, -11), (-8, -9), (-11, 4)], (226, 150, 110), MAGMA, BLANCO)],
-          MediaLunaAire=luna, GotaMagma=[bala(32, 40, [(0, 16), (9, 6), (6, -6), (0, -16), (-6, -6), (-9, 6)], AMBAR, MAGMA, BLANCO)], ErupcionAviso=av2, ErupcionMagma=er, CirculoFuegoAviso=circulo_aviso(46, FUEGO), BloqueHielo=[muro], BloqueHieloAviso=av3,
+    balas(**agua_y_viento(), ZonaTierra=circulo_aviso(46, TIERRA), RutaElemental=ruta(), ZonaRemolino=remolino(), AstillaHielo=[bala(24, 56, [(0, 24), (6, 4), (4, -20), (-4, -20), (-6, 4)], HIELO, ESC, BLANCO)], CopoHielo=[bala(44, 44, regular(6, 15, a), HIELO, ESC, BLANCO) for a in (0, .52)], ChispaElectrica=chispa, LineaElectricaAviso=av, LineaElectrica=ra,
+          RocaBasalto=[bala(76, 76, giro([(0, 30), (22, 20), (28, -8), (12, -28), (-14, -26), (-28, -4), (-20, 20)], a), BASALTO, TIERRA, TIERRA) for a in (0, 25)], FragmentoBasalto=[bala(36, 36, [(0, 13), (11, 2), (6, -11), (-8, -9), (-11, 4)], (226, 150, 110), MAGMA, BLANCO)],
+          MediaLunaAire=luna, ErupcionAviso=av2, ErupcionMagma=er, BloqueHielo=[muro], BloqueHieloAviso=av3,
           OrbePrimordial=[bala(52, 52, regular(8, 17, a), c, c, BLANCO) for a, c in ((0, FUEGO), (.2, HIELO), (.4, RAYO), (.6, VIENTO))])
 def paisaje(cielo, medio):
     r = random.Random(4)
