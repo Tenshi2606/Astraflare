@@ -68,7 +68,7 @@ Fases: **Guardián Geódico** > **Núcleo Despertado** (caparazón abierto más 
 ## Mundo Elemental
 Rediseñado en r91 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
 
-**Ayudas de fuego** (no atacan, entran como hadas): la Salamandra Ígnea da un manto que quita la mitad del daño durante 9 s; la Medusa Magmática cura un 15 % y regenera 7 s.
+**Ayudas de fuego** (no atacan, entran como Espíritus, antes «hadas»): la Salamandra Ígnea da un manto que quita la mitad del daño durante 9 s; la Medusa Magmática cura un 15 % y regenera 7 s.
 
 | Enemigo | Papel | Cómo se le gana |
 |---|---|---|

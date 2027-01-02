@@ -1,4 +1,4 @@
-"""Monta la tienda (menu Habilidades) con las capas de Tenshi en assets/sprites/Interfaz/FondoVivo/fuente_tienda.
+"""Monta la tienda (menu Habilidades) con las capas de Tenshi en Herramientas/arte/fuentes/tienda.
 Escribe Tienda_Base.png y un recorte animable por objeto. Imprime en JSON las capas (centro y tamano
 en pantalla) para ConfigGame.UI.FondosVivos.Estados.Tienda y los fotogramas de cada animacion.
 Uso: python3 Herramientas/arte/generar_tienda.py"""
