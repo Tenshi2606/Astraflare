@@ -163,4 +163,4 @@ Notas:
 - Nivel de 12 tramos, mapa recolocado (Cueva a la izquierda, Eclipse a la derecha) y fondos propios. Detalle en Arquitectura y Expansion.
 - Probado con piloto automático en navegador: sin mejoras llega más lejos que en el Bosque y recibe menos golpes; muy mejorado derrota a los dos jefes. El piloto es torpe: sirve para comparar, no para fijar la dificultad.
 - Sin probar: dificultad con una persona, rendimiento en teléfono, cooperativo jugando la Cueva (la prueba de red simulada pasa, pero usa el Bosque).
-- Decisión pendiente: Vespera (no existe). Mientras tanto los jefes son Cangrejo y Coloso.
+- Decidido por Tenshi (2027-01-02): los jefes son Cangrejo y luego Coloso; Vespera no existe en el proyecto.

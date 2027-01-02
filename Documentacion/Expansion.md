@@ -77,7 +77,7 @@ Fases: **Guardián Geódico** > **Núcleo Despertado** (caparazón abierto más 
 | 82–90 (1189–1305) | 11 | Pocos | Bajada de presión |
 | 90–100 (1305–1450) | 12 | Mezcla media, jefe Coloso en 1450 | Final |
 
-Los valores exactos están en los datos del nivel. «Vespera, Matriarca Prismática» no existe en el proyecto; queda pendiente de decisión de Tenshi.
+Los valores exactos están en los datos del nivel. «Vespera, Matriarca Prismática» no existe en el proyecto; Tenshi decidió el 2027-01-02 dejar Cangrejo y luego Coloso.
 
 ## Mundo Elemental
 Rehecho en r93 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
