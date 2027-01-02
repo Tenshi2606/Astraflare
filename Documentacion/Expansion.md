@@ -65,6 +65,20 @@ Escarabajo que flota lejos y llena el espacio de luz. El núcleo solo recibe tod
 
 Fases: **Guardián Geódico** > **Núcleo Despertado** (caparazón abierto más tiempo) > **Sobrecarga Prismática** (dos rayos cruzados, órbita doble).
 
+### Campaña publicada: Cueva Cristalina (r94, 2027-01-02)
+| % (distancia) | Tramos | Enemigos | Papel |
+|---|---|---|---|
+| 0–15 (0–218) | 1–2 | Escarabajo, Polilla | Introducción |
+| 15–30 (218–435) | 3–4 | + Mantis | Agresor lateral |
+| 30–45 (435–653) | 5–6 | + Sifón, primeros élites, jefe Cangrejo en 650 | Hostigador |
+| 45–55 (653–798) | 7 | Escarabajo, Polilla | Respiro |
+| 55–72 (798–1044) | 8–9 | + Ciempiés y después Cangrejo | Presión móvil |
+| 72–82 (1044–1189) | 10 | Todos, con límites | Pico y élites |
+| 82–90 (1189–1305) | 11 | Pocos | Bajada de presión |
+| 90–100 (1305–1450) | 12 | Mezcla media, jefe Coloso en 1450 | Final |
+
+Los valores exactos están en los datos del nivel. «Vespera, Matriarca Prismática» no existe en el proyecto; queda pendiente de decisión de Tenshi.
+
 ## Mundo Elemental
 Rehecho en r93 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
 

@@ -158,3 +158,9 @@ Notas:
 - **Límite conocido:** en cooperativo, el invitado ve los saltos más rápidos del jefe con una fracción de segundo de retraso (visto en la red simulada).
 - **Sin probar:** abrirlo en GDevelop, teléfono, red real y dificultad con una persona. Instalar un mod desde el selector de archivos de Android.
 - **Pendiente:** arte definitivo y música propia de los dos jefes.
+
+## 2027-01-02 (r94) — Nivel Cueva Cristalina publicado (prueba en GDevelop y teléfono pendiente)
+- Nivel de 12 tramos, mapa recolocado (Cueva a la izquierda, Eclipse a la derecha) y fondos propios. Detalle en Arquitectura y Expansion.
+- Probado con piloto automático en navegador: sin mejoras llega más lejos que en el Bosque y recibe menos golpes; muy mejorado derrota a los dos jefes. El piloto es torpe: sirve para comparar, no para fijar la dificultad.
+- Sin probar: dificultad con una persona, rendimiento en teléfono, cooperativo jugando la Cueva (la prueba de red simulada pasa, pero usa el Bosque).
+- Decisión pendiente: Vespera (no existe). Mientras tanto los jefes son Cangrejo y Coloso.

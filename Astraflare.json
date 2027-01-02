@@ -25213,6 +25213,46 @@
         "name": "IconoBossMarcador_Jefe_Plantilla_00.png",
         "smoothed": false,
         "userAdded": true
+      },
+      {
+        "file": "assets/sprites/Escenarios/Fondos/Cueva_Capa_Cielo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cueva_Capa_Cielo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Escenarios/Fondos/Cueva_Capa_Rios.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cueva_Capa_Rios.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Escenarios/Fondos/Cueva_Capa_Medio.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cueva_Capa_Medio.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Escenarios/Fondos/Cueva_Capa_Cerca.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cueva_Capa_Cerca.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites/Escenarios/Fondos/Vista_CuevaCristalina.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Vista_CuevaCristalina.png",
+        "smoothed": false,
+        "userAdded": false
       }
     ]
   },
@@ -42132,21 +42172,13 @@
                     },
                     {
                       "name": "SiguienteDesbloqueo",
-                      "persistentUuid": "8da00898-2f50-427a-8be9-7993157ecc3f",
                       "type": "array",
                       "children": [
                         {
-                          "persistentUuid": "3221da9f-8072-4683-b3dd-611aff923422",
                           "type": "string",
                           "value": "Cueva"
                         },
                         {
-                          "persistentUuid": "cf876f67-b91b-4c18-8553-ac3926be0e8a",
-                          "type": "string",
-                          "value": "Proximamente6"
-                        },
-                        {
-                          "persistentUuid": "4394c111-0fa7-4d74-b050-9487e28af294",
                           "type": "string",
                           "value": "BosqueNoche"
                         }
@@ -49226,20 +49258,16 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "030364df-9f13-4a0f-87a5-f7c98db86416",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "1d4fdb1e-02a9-4dff-ba6d-31b06508a350",
                           "type": "number",
-                          "value": 500
+                          "value": 920
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "8c233ef6-fe37-4835-b2b4-0edd8d0a31fc",
                           "type": "number",
                           "value": 1770
                         }
@@ -53258,7 +53286,7 @@
                             {
                               "name": "PuntuacionUmbral",
                               "type": "number",
-                              "value": 290
+                              "value": 650
                             },
                             {
                               "name": "UmbralFase2",
@@ -53273,7 +53301,7 @@
                             {
                               "name": "Vida",
                               "type": "number",
-                              "value": 14000
+                              "value": 9000
                             }
                           ]
                         },
@@ -53338,7 +53366,7 @@
                             {
                               "name": "PuntuacionUmbral",
                               "type": "number",
-                              "value": 300
+                              "value": 1450
                             },
                             {
                               "name": "UmbralFase2",
@@ -53353,7 +53381,7 @@
                             {
                               "name": "Vida",
                               "type": "number",
-                              "value": 19000
+                              "value": 22000
                             }
                           ]
                         }
@@ -53378,94 +53406,1581 @@
                       "value": ""
                     },
                     {
-                      "folded": true,
                       "name": "Enemigos",
-                      "persistentUuid": "36a9b841-90e1-48da-beee-0eff3c0e1f0d",
                       "type": "array",
                       "children": [
                         {
-                          "folded": true,
-                          "persistentUuid": "ed9c0313-21cf-44e9-adab-d763ae397fa5",
                           "type": "structure",
                           "children": [
                             {
-                              "name": "LimitePantalla",
-                              "persistentUuid": "814aedaf-977f-47b3-b45c-31d27de637df",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
                               "name": "NombreObjeto",
-                              "persistentUuid": "99a992a6-0842-4374-a9f0-32520a301103",
                               "type": "string",
-                              "value": "Abrojo_Beta"
+                              "value": "Escarabajo_Geodico"
                             },
                             {
                               "name": "Peso",
-                              "persistentUuid": "e7e0619d-5484-42fa-a361-e265221f0859",
-                              "type": "number",
-                              "value": 6
-                            },
-                            {
-                              "name": "PuedeSerElite",
-                              "persistentUuid": "576228e0-472d-4aad-a751-be537b7e98b6",
-                              "type": "number",
-                              "value": 1
-                            },
-                            {
-                              "name": "TierMaximo",
-                              "persistentUuid": "aa602ab6-c7f9-4c12-b086-eef4eabf72fd",
                               "type": "number",
                               "value": 3
                             },
                             {
                               "name": "TierMinimo",
-                              "persistentUuid": "cf2f1898-8103-49cd-bce3-25aa04f1ea58",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Escarabajo_Geodico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Polilla_Geoda"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 10
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Mantis_Prismatica"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Sifon_Luminico"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Ciempies_Celeste"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 7
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
                               "type": "number",
                               "value": 0
                             }
                           ]
                         },
                         {
-                          "folded": true,
-                          "persistentUuid": "db75e242-8b50-4b7a-b272-2b2498f8eefa",
                           "type": "structure",
                           "children": [
                             {
-                              "name": "LimitePantalla",
-                              "persistentUuid": "6c70273f-355c-4f74-9ee0-4854f346d37d",
-                              "type": "number",
-                              "value": 3
-                            },
-                            {
                               "name": "NombreObjeto",
-                              "persistentUuid": "bdbb17d8-3431-410b-a0bc-b65b07621a0e",
                               "type": "string",
-                              "value": "OjoDelBosque"
+                              "value": "Ciempies_Celeste"
                             },
                             {
                               "name": "Peso",
-                              "persistentUuid": "f2178e35-9edc-4958-b81c-f35b223add1e",
                               "type": "number",
-                              "value": 2
+                              "value": 1
                             },
                             {
-                              "name": "PuedeSerElite",
-                              "persistentUuid": "d248758e-4b5f-4dfd-a345-7ffecc73bf79",
+                              "name": "TierMinimo",
                               "type": "number",
-                              "value": 0
+                              "value": 8
                             },
                             {
                               "name": "TierMaximo",
-                              "persistentUuid": "7a81f8e9-c6a8-4b7f-808b-0ca86eb54884",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Ciempies_Celeste"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Cangrejo_Cuarzo"
+                            },
+                            {
+                              "name": "Peso",
                               "type": "number",
                               "value": 3
                             },
                             {
                               "name": "TierMinimo",
-                              "persistentUuid": "c4f6e661-c2f9-4580-8732-b844c987b1a9",
                               "type": "number",
-                              "value": 0
+                              "value": 8
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Cangrejo_Cuarzo"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 9
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "NombreObjeto",
+                              "type": "string",
+                              "value": "Cangrejo_Cuarzo"
+                            },
+                            {
+                              "name": "Peso",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TierMinimo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "TierMaximo",
+                              "type": "number",
+                              "value": 11
+                            },
+                            {
+                              "name": "LimitePantalla",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "PuedeSerElite",
+                              "type": "number",
+                              "value": 1
                             }
                           ]
                         }
@@ -53478,22 +54993,18 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "ffbfa159-da3b-449a-bcf7-3246173c958b",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "7a3e0a8a-5aac-45e5-80df-6b50734ab235",
                           "type": "number",
-                          "value": 430
+                          "value": 520
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "3601f213-191f-4453-9e29-69e2a69afe18",
                           "type": "number",
-                          "value": 1515
+                          "value": 1770
                         }
                       ]
                     },
@@ -53505,15 +55016,13 @@
                     },
                     {
                       "name": "Oculto",
-                      "persistentUuid": "bcdb6457-65d8-48d2-895b-15e6220e4bf8",
                       "type": "number",
-                      "value": 1
+                      "value": 0
                     },
                     {
                       "name": "OcultoBase",
-                      "persistentUuid": "3eea125c-c179-4084-ac07-24f120d3763f",
                       "type": "number",
-                      "value": 1
+                      "value": 0
                     },
                     {
                       "name": "Pagina",
@@ -53522,43 +55031,9 @@
                       "value": "Mundo1"
                     },
                     {
-                      "folded": true,
                       "name": "Patrones",
-                      "persistentUuid": "d79991f8-31c6-48f1-920d-8ef1da13b746",
                       "type": "array",
-                      "children": [
-                        {
-                          "folded": true,
-                          "persistentUuid": "d77c8258-27c3-4345-a540-06b7a724e72f",
-                          "type": "structure",
-                          "children": [
-                            {
-                              "name": "NombrePatron",
-                              "persistentUuid": "617d073c-98af-4ef9-8a39-124ce8f320eb",
-                              "type": "string",
-                              "value": ""
-                            },
-                            {
-                              "name": "Peso",
-                              "persistentUuid": "b9790355-a320-475c-944f-4f5ed4c58319",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "TierMaximo",
-                              "persistentUuid": "3a3a78d2-0213-4d88-b651-9d396071b59b",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "TierMinimo",
-                              "persistentUuid": "c0af9ee0-8ba5-48ba-a6d0-98fbd206e9fd",
-                              "type": "number",
-                              "value": 0
-                            }
-                          ]
-                        }
-                      ]
+                      "children": []
                     },
                     {
                       "name": "Prueba",
@@ -53568,9 +55043,13 @@
                     },
                     {
                       "name": "SiguienteDesbloqueo",
-                      "persistentUuid": "aa3d43c8-8195-43ca-8025-4a7c1dbd91a3",
                       "type": "array",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "string",
+                          "value": "Proximamente6"
+                        }
+                      ]
                     },
                     {
                       "name": "SoloAviso",
@@ -53579,178 +55058,1086 @@
                       "value": 0
                     },
                     {
-                      "folded": true,
                       "name": "Tiers",
-                      "persistentUuid": "bfbbfa7b-4b1f-4b83-9372-abe4f4ab7715",
                       "type": "array",
                       "children": [
                         {
-                          "folded": true,
-                          "persistentUuid": "6eacf000-47c6-4b02-abf0-928dbf4c8955",
                           "type": "structure",
                           "children": [
                             {
                               "name": "DistanciaUmbral",
-                              "persistentUuid": "924b9fe1-2cb2-4566-9a8f-1167ddc77e47",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.0
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.0
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 380
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadElite",
                               "type": "number",
                               "value": 0
                             },
                             {
                               "name": "IntervaloEliteGarantizado",
-                              "persistentUuid": "b1a62973-e29a-47b1-ab73-5b29dca8fa37",
                               "type": "number",
                               "value": 0
                             },
                             {
-                              "name": "KillsRequeridas",
-                              "persistentUuid": "0613eec3-bd89-42ca-80ce-8bff1a900779",
+                              "name": "MaxProyectiles",
                               "type": "number",
-                              "value": 10
+                              "value": 18
                             },
                             {
-                              "name": "MaxEnemigosPantalla",
-                              "persistentUuid": "79b585b4-e726-45ac-b582-0fdb5c9ff697",
+                              "name": "MinEnemigos",
                               "type": "number",
-                              "value": 10
+                              "value": 0
                             },
                             {
-                              "name": "MaxPatronesPantalla",
-                              "persistentUuid": "13699369-4573-4a5a-afc9-afb6c6883d66",
+                              "name": "TimerSpawn",
                               "type": "number",
-                              "value": 6
+                              "value": 3.5
                             },
                             {
-                              "name": "MultiplicadorDano",
-                              "persistentUuid": "03cc2601-8cd9-4f65-97f9-6a2b06a9b744",
+                              "name": "TimerSpawnPatron",
                               "type": "number",
-                              "value": 1
-                            },
-                            {
-                              "name": "MultiplicadorVida",
-                              "persistentUuid": "efd4d880-b556-4e16-acb0-9deea80e7e9e",
-                              "type": "number",
-                              "value": 1
-                            },
-                            {
-                              "name": "ProbabilidadElite",
-                              "persistentUuid": "7c97eab3-ec70-48ce-b972-39a8f3bfc36f",
-                              "type": "number",
-                              "value": 25
+                              "value": 0
                             },
                             {
                               "name": "ProbabilidadEnemigo",
-                              "persistentUuid": "152adf44-f1de-4237-a123-aab6ec7a7870",
                               "type": "number",
                               "value": 100
                             },
                             {
                               "name": "ProbabilidadPatron",
-                              "persistentUuid": "4d07f57e-4f2c-4496-bba9-dddbff29371e",
                               "type": "number",
-                              "value": 5
+                              "value": 0
                             },
                             {
-                              "name": "TimerSpawn",
-                              "persistentUuid": "2fc1a256-7961-4127-a9f9-f1f74f152d71",
+                              "name": "MaxEnemigosPantalla",
                               "type": "number",
-                              "value": 2.5
+                              "value": 14
                             },
                             {
-                              "name": "TimerSpawnPatron",
-                              "persistentUuid": "ff897711-feb5-436f-9b60-64a447d6fef3",
+                              "name": "MaxPatronesPantalla",
                               "type": "number",
-                              "value": 3
-                            },
-                            {
-                              "name": "VelocidadMaxActual",
-                              "persistentUuid": "f3ac54cd-8098-4a27-9f37-5379239074ec",
-                              "type": "number",
-                              "value": 400
+                              "value": 0
                             }
                           ]
                         },
                         {
-                          "folded": true,
-                          "persistentUuid": "d6b8663c-017a-4a4f-90c4-15e827325233",
                           "type": "structure",
                           "children": [
                             {
                               "name": "DistanciaUmbral",
-                              "persistentUuid": "e0782769-5a67-49a5-aeeb-d49dcb241349",
                               "type": "number",
-                              "value": 300
-                            },
-                            {
-                              "name": "IntervaloEliteGarantizado",
-                              "persistentUuid": "49b8faf5-aa38-4a63-ac98-01b2bcea724d",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "KillsRequeridas",
-                              "persistentUuid": "340a6e5a-2bb7-4a21-bd05-18722cdfde3b",
-                              "type": "number",
-                              "value": 0
-                            },
-                            {
-                              "name": "MaxEnemigosPantalla",
-                              "persistentUuid": "90a868be-cc09-473e-8133-dade1d6a380b",
-                              "type": "number",
-                              "value": 10
-                            },
-                            {
-                              "name": "MaxPatronesPantalla",
-                              "persistentUuid": "1a0ed3a4-c58e-42f1-ad38-9eb37eee468c",
-                              "type": "number",
-                              "value": 6
-                            },
-                            {
-                              "name": "MultiplicadorDano",
-                              "persistentUuid": "4d78ba0e-87b9-49b1-b4a0-cf101555482d",
-                              "type": "number",
-                              "value": 1
+                              "value": 110
                             },
                             {
                               "name": "MultiplicadorVida",
-                              "persistentUuid": "4753c807-01b5-4284-9ae7-515dd82b3e5d",
+                              "type": "number",
+                              "value": 1.0
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.05
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 390
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 18
+                            },
+                            {
+                              "name": "MinEnemigos",
                               "type": "number",
                               "value": 1
                             },
                             {
-                              "name": "ProbabilidadElite",
-                              "persistentUuid": "5792aa12-ca78-4d6e-a38f-3b476a2af1f6",
+                              "name": "TimerSpawn",
                               "type": "number",
-                              "value": 25
+                              "value": 3.2
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
                             },
                             {
                               "name": "ProbabilidadEnemigo",
-                              "persistentUuid": "18c04f04-2d29-4ced-ac1d-1a613c5adb8c",
                               "type": "number",
                               "value": 100
                             },
                             {
                               "name": "ProbabilidadPatron",
-                              "persistentUuid": "df2dee6f-bde3-4010-8a25-25dc7f446735",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 218
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.1
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.2
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 400
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 20
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 3.0
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 326
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.25
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.3
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 420
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 30
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 22
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 2.7
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 435
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.4
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.4
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 430
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
                               "type": "number",
                               "value": 5
                             },
                             {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 30
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 22
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
                               "name": "TimerSpawn",
-                              "persistentUuid": "007edffa-6b96-4392-8dd8-0d4505e8b1dd",
+                              "type": "number",
+                              "value": 2.8
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 540
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.6
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.5
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 435
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 28
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 24
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
                               "type": "number",
                               "value": 2.5
                             },
                             {
                               "name": "TimerSpawnPatron",
-                              "persistentUuid": "f799ca67-79ea-4408-836a-710b4f287d83",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 653
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.5
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.4
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 420
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "Presupuesto",
                               "type": "number",
                               "value": 3
                             },
                             {
-                              "name": "VelocidadMaxActual",
-                              "persistentUuid": "c3df9c68-c28c-4b84-bab0-c40dcc614d47",
+                              "name": "MaxElites",
                               "type": "number",
-                              "value": 400
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 18
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 3.6
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 798
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 1.8
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.55
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 445
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 28
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 24
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 2.8
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 920
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 2.1
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.7
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 460
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 8
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 26
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 26
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 2.6
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 1044
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 2.4
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.85
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 475
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 5
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 22
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 28
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 2.2
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 1189
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 2.1
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.65
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 450
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 3
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 30
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 20
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 3.2
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
+                            }
+                          ]
+                        },
+                        {
+                          "type": "structure",
+                          "children": [
+                            {
+                              "name": "DistanciaUmbral",
+                              "type": "number",
+                              "value": 1305
+                            },
+                            {
+                              "name": "MultiplicadorVida",
+                              "type": "number",
+                              "value": 2.4
+                            },
+                            {
+                              "name": "MultiplicadorDano",
+                              "type": "number",
+                              "value": 1.8
+                            },
+                            {
+                              "name": "VelocidadMaxActual",
+                              "type": "number",
+                              "value": 455
+                            },
+                            {
+                              "name": "KillsRequeridas",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "Presupuesto",
+                              "type": "number",
+                              "value": 4
+                            },
+                            {
+                              "name": "MaxElites",
+                              "type": "number",
+                              "value": 1
+                            },
+                            {
+                              "name": "ProbabilidadElite",
+                              "type": "number",
+                              "value": 6
+                            },
+                            {
+                              "name": "IntervaloEliteGarantizado",
+                              "type": "number",
+                              "value": 28
+                            },
+                            {
+                              "name": "MaxProyectiles",
+                              "type": "number",
+                              "value": 24
+                            },
+                            {
+                              "name": "MinEnemigos",
+                              "type": "number",
+                              "value": 2
+                            },
+                            {
+                              "name": "TimerSpawn",
+                              "type": "number",
+                              "value": 2.8
+                            },
+                            {
+                              "name": "TimerSpawnPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "ProbabilidadEnemigo",
+                              "type": "number",
+                              "value": 100
+                            },
+                            {
+                              "name": "ProbabilidadPatron",
+                              "type": "number",
+                              "value": 0
+                            },
+                            {
+                              "name": "MaxEnemigosPantalla",
+                              "type": "number",
+                              "value": 14
+                            },
+                            {
+                              "name": "MaxPatronesPantalla",
+                              "type": "number",
+                              "value": 0
                             }
                           ]
                         }
@@ -53803,20 +56190,16 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "5efb30c2-e577-4639-9b64-26049cb1da40",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "eb025770-60f8-488d-a79d-470312e971d2",
                           "type": "number",
-                          "value": 470
+                          "value": 970
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "bfa257a9-8647-48fe-b8fb-9e0787856e5e",
                           "type": "number",
                           "value": 1400
                         }
@@ -53931,20 +56314,16 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "a77d699a-93cf-462a-9d2d-f970fd3748c3",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "907e6a8a-2924-491a-aef2-60e026e9e10d",
                           "type": "number",
-                          "value": 620
+                          "value": 820
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "84617ef1-786a-4475-9e89-147ff0909acb",
                           "type": "number",
                           "value": 1550
                         }
@@ -54059,22 +56438,18 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "f1a8d324-120e-45a9-991e-0030effe9a7c",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "082e8bce-2269-47f6-a354-3394fd5af2b4",
                           "type": "number",
-                          "value": 820
+                          "value": 720
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "06e63c04-bfb9-48d0-8cb0-887eef3e8feb",
                           "type": "number",
-                          "value": 1550
+                          "value": 1400
                         }
                       ]
                     },
@@ -54182,22 +56557,18 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "e6cfe508-f2e0-4912-beb4-518fa839f343",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "f7114401-e205-4dd0-af61-759de76f4a1e",
                           "type": "number",
-                          "value": 970
+                          "value": 620
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "9bf18079-5c0a-4f35-a996-f47b549476c9",
                           "type": "number",
-                          "value": 1400
+                          "value": 1550
                         }
                       ]
                     },
@@ -54310,22 +56681,18 @@
                       "value": "Bosque"
                     },
                     {
-                      "folded": true,
                       "name": "Mapa",
-                      "persistentUuid": "b2fc2c72-d375-46c7-be25-1132a7600fbc",
                       "type": "structure",
                       "children": [
                         {
                           "name": "X",
-                          "persistentUuid": "9261709e-23a5-44af-8f77-8b589dc3d529",
                           "type": "number",
-                          "value": 940
+                          "value": 470
                         },
                         {
                           "name": "Y",
-                          "persistentUuid": "121408b1-c237-46e6-8990-09d23c44f3f1",
                           "type": "number",
-                          "value": 1770
+                          "value": 1400
                         }
                       ]
                     },
@@ -88006,15 +90373,13 @@
             },
             {
               "name": "Escenario_Cueva_Descripcion",
-              "persistentUuid": "7056b73b-a3d1-495b-bf1f-5c0dc176bc19",
               "type": "string",
-              "value": "This is where God ends"
+              "value": "A cavern of geodes and deep rivers. The crystals sing before they strike."
             },
             {
               "name": "Escenario_Cueva_Nombre",
-              "persistentUuid": "516ba68b-a017-4bf7-841a-0a3bca6e5321",
               "type": "string",
-              "value": "Test Cueva"
+              "value": "Crystal Cave"
             },
             {
               "name": "Escenario_Proximamente2_Descripcion",
@@ -91607,15 +93972,13 @@
             },
             {
               "name": "Escenario_Cueva_Descripcion",
-              "persistentUuid": "247e89e3-d543-4c00-a3ba-8eb6c25d6b44",
               "type": "string",
-              "value": "Aquí termina Dios"
+              "value": "Una caverna de geodas y ríos hondos. Los cristales cantan antes de atacar."
             },
             {
               "name": "Escenario_Cueva_Nombre",
-              "persistentUuid": "e8bf607f-2d3e-48bb-91d5-f1a4bc0919ed",
               "type": "string",
-              "value": "Test Cueva"
+              "value": "Cueva Cristalina"
             },
             {
               "name": "Escenario_Proximamente2_Descripcion",
@@ -95208,15 +97571,13 @@
             },
             {
               "name": "Escenario_Cueva_Descripcion",
-              "persistentUuid": "079c43db-d90b-4444-af7c-fe99cbe445e7",
               "type": "string",
-              "value": "Aqui termina Deus"
+              "value": "Uma caverna de geodos e rios profundos. Os cristais cantam antes de atacar."
             },
             {
               "name": "Escenario_Cueva_Nombre",
-              "persistentUuid": "fb6048e1-c74d-4dbf-abe9-9b0ac67df1c8",
               "type": "string",
-              "value": "Test Cueva"
+              "value": "Caverna Cristalina"
             },
             {
               "name": "Escenario_Proximamente2_Descripcion",
@@ -115232,7 +117593,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Vista_Cueva.png",
+                      "image": "Vista_CuevaCristalina.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -267115,6 +269476,11 @@
                               "persistentUuid": "e3752b9a-c417-4f24-9537-c94dc6d0d492",
                               "type": "string",
                               "value": "EsquirlaGeoda"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 1
                             }
                           ]
                         },
@@ -268037,6 +270403,11 @@
                               "persistentUuid": "794443d2-1a45-40a2-8a32-2796b7a3f6d9",
                               "type": "string",
                               "value": "CuchillaPrisma"
+                            },
+                            {
+                              "name": "Amenaza",
+                              "type": "number",
+                              "value": 2
                             }
                           ]
                         },
@@ -389491,7 +391862,7 @@
           "name": "BG_Cueva_Atras1",
           "persistentUuid": "8ad3dd72-432f-491f-aa2e-2f36b44d2e64",
           "resourcesPreloading": "manually",
-          "texture": "Parallax_Atras_1.png",
+          "texture": "Cueva_Capa_Cielo.png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 720,
           "variables": [
@@ -389537,7 +391908,7 @@
           "name": "BG_Cueva_Atras3",
           "persistentUuid": "1aba1c2a-1e91-46aa-b891-aeeedb330b90",
           "resourcesPreloading": "manually",
-          "texture": "Parallax_Atras_3.png",
+          "texture": "Cueva_Capa_Medio.png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 720,
           "variables": [
@@ -389583,7 +391954,7 @@
           "name": "BG_Cueva_Atras2",
           "persistentUuid": "6e905cb4-8da7-4202-a1f8-0bd1e54c90f8",
           "resourcesPreloading": "manually",
-          "texture": "Parallax_Atras_2.png",
+          "texture": "Cueva_Capa_Rios.png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 720,
           "variables": [
@@ -389629,7 +392000,7 @@
           "name": "BG_Cueva_Adelante2",
           "persistentUuid": "b6ada2a0-e294-4f25-9717-be3ce868176e",
           "resourcesPreloading": "manually",
-          "texture": "Parallax_Adelante.png",
+          "texture": "Cueva_Capa_Cerca.png",
           "type": "TiledSpriteObject::TiledSprite",
           "width": 720,
           "variables": [
@@ -698959,6 +701330,44 @@
                         ">=",
                         "IA_Cangrejo.Stats.ComportamientoEspecial.TiempoCerrado"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "Temporal.Partida.Tiempo.Reloj",
+                        ">=",
+                        "Temporal.Combate.Artilleria.Libre"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Or"
+                      },
+                      "parameters": [],
+                      "subInstructions": [
+                        {
+                          "type": {
+                            "value": "NumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Generador.Opcionales.MaxProyectiles",
+                            "=",
+                            "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Count(ProyectilesEnemigos)",
+                            "<",
+                            "Temporal.Generador.Opcionales.MaxProyectiles"
+                          ]
+                        }
+                      ]
                     }
                   ],
                   "actions": [
@@ -699016,6 +701425,16 @@
                         "IA_Cangrejo.Stats.ComportamientoEspecial.TiempoMarca",
                         "\"DañoFeel\"",
                         ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Temporal.Combate.Artilleria.Libre",
+                        "=",
+                        "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.TurnoArtilleria"
                       ]
                     }
                   ]
@@ -700682,6 +703101,44 @@
                                 "<",
                                 "IA_PolillaGeoda.Stats.ComportamientoEspecial.Ciclos"
                               ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Temporal.Partida.Tiempo.Reloj",
+                                ">=",
+                                "Temporal.Combate.Artilleria.Libre"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::Or"
+                              },
+                              "parameters": [],
+                              "subInstructions": [
+                                {
+                                  "type": {
+                                    "value": "NumberVariable"
+                                  },
+                                  "parameters": [
+                                    "Temporal.Generador.Opcionales.MaxProyectiles",
+                                    "=",
+                                    "0"
+                                  ]
+                                },
+                                {
+                                  "type": {
+                                    "value": "BuiltinCommonInstructions::CompareNumbers"
+                                  },
+                                  "parameters": [
+                                    "Count(ProyectilesEnemigos)",
+                                    "<",
+                                    "Temporal.Generador.Opcionales.MaxProyectiles"
+                                  ]
+                                }
+                              ]
                             }
                           ],
                           "actions": [
@@ -700739,6 +703196,16 @@
                                 "IA_PolillaGeoda.Stats.ComportamientoEspecial.TiempoMarca",
                                 "\"DañoFeel\"",
                                 ""
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "SetNumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Combate.Artilleria.Libre",
+                                "=",
+                                "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.TurnoArtilleria"
                               ]
                             }
                           ]
@@ -701342,6 +703809,44 @@
                             ">=",
                             "IA_Sifon.Comportamientos.ObjetivoY"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Artilleria.Libre"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Opcionales.MaxProyectiles",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Count(ProyectilesEnemigos)",
+                                "<",
+                                "Temporal.Generador.Opcionales.MaxProyectiles"
+                              ]
+                            }
+                          ]
                         }
                       ],
                       "actions": [
@@ -701387,6 +703892,16 @@
                             "Comportamientos.Animaciones.AnimSiguiente",
                             "=",
                             "\"\""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Artilleria.Libre",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.TurnoArtilleria"
                           ]
                         }
                       ]
@@ -702104,6 +704619,44 @@
                             "<",
                             "4"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Artilleria.Libre"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Opcionales.MaxProyectiles",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Count(ProyectilesEnemigos)",
+                                "<",
+                                "Temporal.Generador.Opcionales.MaxProyectiles"
+                              ]
+                            }
+                          ]
                         }
                       ],
                       "actions": [
@@ -702160,6 +704713,16 @@
                             "Stats.IA.Lado",
                             "=",
                             "-IA_Sifon.Stats.IA.Lado"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Artilleria.Libre",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.TurnoArtilleria"
                           ]
                         }
                       ]
@@ -703757,6 +706320,44 @@
                             "<",
                             "IA_Escarabajo.Stats.ComportamientoEspecial.Ciclos"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::CompareNumbers"
+                          },
+                          "parameters": [
+                            "Temporal.Partida.Tiempo.Reloj",
+                            ">=",
+                            "Temporal.Combate.Artilleria.Libre"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "BuiltinCommonInstructions::Or"
+                          },
+                          "parameters": [],
+                          "subInstructions": [
+                            {
+                              "type": {
+                                "value": "NumberVariable"
+                              },
+                              "parameters": [
+                                "Temporal.Generador.Opcionales.MaxProyectiles",
+                                "=",
+                                "0"
+                              ]
+                            },
+                            {
+                              "type": {
+                                "value": "BuiltinCommonInstructions::CompareNumbers"
+                              },
+                              "parameters": [
+                                "Count(ProyectilesEnemigos)",
+                                "<",
+                                "Temporal.Generador.Opcionales.MaxProyectiles"
+                              ]
+                            }
+                          ]
                         }
                       ],
                       "actions": [
@@ -703814,6 +706415,16 @@
                             "IA_Escarabajo.Stats.ComportamientoEspecial.TiempoMarca",
                             "\"DañoFeel\"",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberVariable"
+                          },
+                          "parameters": [
+                            "Temporal.Combate.Artilleria.Libre",
+                            "=",
+                            "Temporal.Partida.Tiempo.Reloj + ConfigGame.Combate.Enemigos.TurnoArtilleria"
                           ]
                         }
                       ]

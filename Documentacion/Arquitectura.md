@@ -904,3 +904,9 @@ El recorrido se calcula igual en los dos teléfonos a partir de unos pocos valor
 
 ## Mods: cómo entra lo nuevo (r93)
 Guía para quien crea mods: `Mods.md`. En el motor: `Sistema_Mods` comprueba cada paso con el esquema, pone los datos del mod en los mismos sitios que lee el juego y los retira al salir de su nivel. `Jefe_Plantilla` y las tres `Enemigo_Plantilla` son moldes: no salen en ningún nivel normal ni van al Códice. `Datos.Escenarios.DB.<nivel>.ObjetosMod` dice qué imágenes cargar.
+
+## Nivel Cueva Cristalina (r94, 2027-01-02, probado solo en navegador)
+- Datos: `Datos.Escenarios.DB.Cueva` (12 tramos, distancia 0 a 1450), jefes `Cangrejo_Colosal` (650) y `Coloso_Geodico` (1450). Visible en el mapa a la izquierda del Bosque Hexa; se desbloquea al completar el Bosque.
+- Composiciones por datos: `Presupuesto` del tramo (suma de `Amenaza` de los vivos: Escarabajo 1, Mantis, Sifón, Polilla y Ciempiés 2, Cangrejo 3) más `LimitePantalla` por enemigo. Con presupuesto 5 o menos no caben los tres tríos que se querían evitar.
+- Cadencia: Escarabajo, Polilla, Sifón y Cangrejo respetan el turno de artillería y `MaxProyectiles` (mismas condiciones de r83) antes de empezar su ataque. El turno también afecta a `TestCueva`.
+- Fondos: `Herramientas/arte/generar_fondo_cueva.py` genera `Cueva_Capa_*.png` y `Vista_CuevaCristalina.png` (provisionales, mismos nombres para sustituirlos).

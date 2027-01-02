@@ -22,5 +22,6 @@ Los `generar_*` de música que dicen `cd Herramientas/audio` en su cabecera se l
 | Cooperativo | `probar/probar_red.js` |
 | Guardado | `probar/probar_guardado.py` y `probar/probar_partida.js` |
 | Niveles o imágenes | `probar/probar_imagenes.js` |
+| Equilibrio de un nivel (piloto automático, `NIVEL` y `FUERZA`) | `probar/probar_cueva.js` |
 
 Un archivo nuevo va en la carpeta de su tipo, nunca suelto aquí.
