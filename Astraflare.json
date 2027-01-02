@@ -731763,7 +731763,7 @@
                 "}",
                 "for (const n in C.Enemigos.DB) pide(n === \"Enemigo_Plantilla\" || grupo(\"Grp_Enemigos\").includes(n), \"Enemigo \" + n + \": falta el objeto o no esta en Grp_Enemigos\");",
                 "for (const n of grupo(\"Grp_Bosses\")) {",
-                "  pide(enCodice(n), \"Jefe \" + n + \": falta en el Codice (Datos.Bestiario.Lista)\");",
+                "  if (n !== \"Jefe_Plantilla\") pide(enCodice(n), \"Jefe \" + n + \": falta en el Codice (Datos.Bestiario.Lista)\"); // molde de mods",
                 "  pide(anims(juego, \"IconoBossMarcador\").includes(n), \"Jefe \" + n + \": falta su icono en IconoBossMarcador\");",
                 "}",
                 "for (const e of lista) {",

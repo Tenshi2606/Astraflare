@@ -139,7 +139,7 @@ Notas:
 - **Medido:** balas vivas de media 6,5 (Titán) y 9,8 (Arconte), máximo 41; lógica del fotograma entre 2,4 y 3,3 ms de media en PC.
 - **Cambio de contenido:** el nivel elemental ya no tiene daño de fuego ni erupciones; la inmunidad al fuego del protagonista sigue funcionando, pero ninguna bala la usa ahora en este mundo.
 - **Sin probar:** teléfono, red real, ayudas en cooperativo con dos personas y dificultad con una persona. El piloto automático recibe entre 1,5 y 10,5 golpes por minuto según jefe y fase.
-- **Ya fallaban antes de ordenar las carpetas:** `generar_brote_muerte_sin_piezas.py`, `generar_sprites_ambiente.py` y `generar_vista_bosque.py` buscan dibujos originales que se movieron o borraron en rondas anteriores.
+- **Ya fallaban antes de ordenar las carpetas (retirados en r93):** `generar_brote_muerte_sin_piezas.py`, `generar_sprites_ambiente.py` y `generar_vista_bosque.py` buscan dibujos originales que se movieron o borraron en rondas anteriores.
 ## 2027-01-02 (r92) — Todo el proyecto ordenado y sistema de Espíritus (prueba en GDevelop y teléfono pendiente)
 - **Espíritus:** el sistema de hadas pasa a `Espiritu` (objeto, datos, nivel, red). Cada nivel elige su criatura con `Espiritus {variante: peso}`. Las variantes `Cadencia` y `Regeneracion` ahora son `HadaCadencia` y `HadaRegeneracion`. `Protocolo` 13.
 - **Carpetas:** objetos, eventos externos, `assets/sprites`, `assets/sfx` y documentos; 1290 archivos cambian de sitio, ninguno borrado. Los nombres de recurso no cambian.
@@ -147,3 +147,14 @@ Notas:
 - **Comprobado:** el código generado antes y después es el mismo línea a línea, salvo los nombres nuevos y el orden alfabético dentro de los grupos. Pasan los validadores, guardado, guiones, red simulada, partida, mods, imágenes por nivel, proyección, sinergias, criatura por nivel (`probar_espiritus.js`) y vista previa; ningún recurso apunta a un archivo que falte.
 - **Generadores de arte:** ejecutados en una copia con las rutas nuevas; los cuatro que ya fallaban antes de r92 siguen igual (`generar_brote_muerte_sin_piezas`, `generar_fuego_ondas` sin argumento, `generar_sprites_ambiente`, `generar_vista_bosque`).
 - **Falta:** abrirlo en GDevelop y jugar en teléfono; cooperativo con red real.
+
+## 2027-01-02 (r93) — Rework de calidad del Mundo Elemental y mods (prueba en GDevelop y teléfono pendiente)
+- **Decisión de Tenshi:** propuesta aprobada entera (`ReworkJefes.md` 7). El nivel `TestElemental` sigue oculto.
+- **Hecho:** seis enemigos, Titán y Arconte rehechos; tres maniobras en lugar de las cinco reglas entre balas; Espíritus con entrada, nado, permanencia y salida por datos; una sola lista de campos para juego, creador y validadores; mods con balas, coreografías, enemigos por pasos, maniobras y jefe a medida; creador con editor de pasos, vista previa y tres ejemplos. Detalle en Arquitectura «(r93)», `Expansion.md` y `Mods.md`. `Protocolo` 14.
+- **Retirado (lista aprobada):** siete generadores de arte sin uso o que ya no funcionaban (`generar_hada`, `generar_hada_regen`, `generar_dorado`, `generar_sprites_ambiente`, `generar_vista_bosque`, `generar_brote_muerte_sin_piezas`, `generar_placeholders_bosque`), `mover_variables.py`, las cinco reglas de sinergia y los ataques y balas que solo usaban las versiones anteriores. Todo sigue en git. El mapa de variables de r84 está en `Historial/`.
+- **Jugado en navegador de PC (exportado):** las tres maniobras, las cuatro variantes de Espíritu, los dos jefes en sus tres fases, los dos jefes con dos partidas y red simulada, los tres ejemplos de mod, doce archivos de mod que deben rechazarse, mods anteriores, partida en curso, proyección, carga de imágenes por nivel y vista previa. También pasan red, textos, guardado y guiones, que se prueban sin abrir el juego.
+- **Medido:** los dos jefes cuestan menos por fotograma que los de la Caverna (tabla en `ReworkJefes.md` 7).
+- **Corregido en las pruebas del repositorio:** `probar_red.js` cargaba los módulos en orden alfabético y fallaba con los nuevos; ahora sigue el orden del juego.
+- **Límite conocido:** en cooperativo, el invitado ve los saltos más rápidos del jefe con una fracción de segundo de retraso (visto en la red simulada).
+- **Sin probar:** abrirlo en GDevelop, teléfono, red real y dificultad con una persona. Instalar un mod desde el selector de archivos de Android.
+- **Pendiente:** arte definitivo y música propia de los dos jefes.

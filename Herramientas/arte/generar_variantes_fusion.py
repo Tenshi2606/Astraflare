@@ -1,6 +1,7 @@
 """Recolorea sprites existentes para las fusiones (placeholder). Uso, desde la raiz:
 python3 Herramientas/arte/generar_variantes_fusion.py  -> assets/sprites/Mejoras/Fusiones/<Animacion>_<n>.png
-VARIANTES[animacion nueva] = (objeto, animacion original, tono 0-360)."""
+VARIANTES[animacion nueva] = (objeto, animacion original, tono 0-360).
+AVISO: algunas imagenes en uso ya no son las que salen de aqui. Ejecutarlo las pisa: haz antes un commit y revisa git diff."""
 import colorsys, json, os
 from PIL import Image
 VARIANTES = {

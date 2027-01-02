@@ -60,8 +60,8 @@ function Banco(gdjs, proyecto) {
   gdjs.evtTools.camera = { setCameraZoom() {}, setCameraX() {}, setCameraY() {} };
   const codigo = (function busca(es) { for (const e of es) { if (e.type.endsWith("JsCode")) return e.inlineCode; const r = busca(e.events || []); if (r) return r; } })(proyecto.externalEvents.find((e) => e.name === "Red_Conexion").events);
   const caja = {}, almacen = { getItem: (k) => (k in caja ? caja[k] : null), setItem: (k, x) => { caja[k] = String(x); }, removeItem: (k) => { delete caja[k]; } }; // un almacen por telefono
-  // Los modulos comunes del juego (dano, objetivos): los usa la red para saber a que apuntan las esferas.
-  (function modulos(es) { for (const e of es) { if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.filter((e) => e.name === "Sistema_ReferenciasJs" || e.name.startsWith("Modulo_")).flatMap((e) => e.events));
+  // Los modulos comunes del juego (dano, objetivos), en el orden en que los enlaza Sistema_ReferenciasJs: los usa la red para saber a que apuntan las esferas.
+  (function modulos(es) { for (const e of es) { if (e.type.endsWith("Link")) { const h = proyecto.externalEvents.find((x) => x.name === e.target); if (h) modulos(h.events); continue; } if (e.type.endsWith("JsCode")) new Function("gdjs", "runtimeScene", [].concat(e.inlineCode).join("\n"))(gdjs, null); modulos(e.events || []); } })(proyecto.externalEvents.find((e) => e.name === "Sistema_ReferenciasJs").events);
   gdjs.projectFireMods = { huella: () => "" }; // sin mods: Sistema_Mods se prueba en probar_mods.js
   const paso = new Function("gdjs", "runtimeScene", "localStorage", (Array.isArray(codigo) ? codigo.join("\n") : codigo));
   const G = (n) => proyecto.layouts.find((l) => l.name === "Game").objectsGroups.find((g) => g.name === n).objects.map((o) => o.name);

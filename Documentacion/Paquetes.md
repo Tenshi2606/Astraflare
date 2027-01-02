@@ -41,5 +41,15 @@ Solo guarda si pasan todos los validadores. **Quitar:** volver al commit anterio
 | `Disparo.Apuntar` 1, o 0 con `Angulo` (90 = abajo) y `Giro` | Hacia el jugador, o dirección fija que gira en cada salva |
 | `TipoProyectil` | Una entrada de `ConfigGame.Combate.Proyectiles.DB` |
 
+## Enemigo por pasos, ataque de jefe y maniobra (r93)
+Son datos, no eventos:
+| Qué | Dónde se escribe en `Datos` |
+|---|---|
+| Enemigo por pasos | `Base` = `Enemigo_Plantilla`, `Grupos` = `["Grp_Enemigos", "IA_Guion"]`, `TipoIA` = `Guion`, `EstadoInicial` = `Activo`, y sus pasos en `ConfigGame.Combate.Enemigos.Guiones.<Objeto>` |
+| Ataque de jefe | La lista de pasos en `ConfigGame.Combate.Bosses.Coreografias.DB`, su nombre por fase en `.Pools`, y en el jefe `Stats.Ataques.<X>` con `Primitiva` `Coreografia` |
+| Maniobra | `ConfigGame.Combate.Maniobras.DB` y `Maniobras` en el nivel |
+
+Recetas en `Arquitectura.md` «(r90)» y «(r93)». Lo más cómodo es armarlo y verlo en el creador de mods, y copiar los pasos.
+
 ## Lo que un paquete no puede hacer
-Un comportamiento, ataque de jefe o efecto de mejora nuevo necesita eventos en GDevelop. Un paquete usa los que ya existen. Se instala en el proyecto, antes de exportar. Para que lo instale un jugador dentro del juego, conviértelo en mod (`Mods.md`).
+Un movimiento o efecto de mejora que el motor no tenga necesita eventos o código en GDevelop. Se instala en el proyecto, antes de exportar. Para que lo instale un jugador dentro del juego, conviértelo en mod (`Mods.md`).

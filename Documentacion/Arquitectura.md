@@ -477,7 +477,7 @@ Contenido nuevo = una entrada de datos; los ajustes viven en estas carpetas de v
 - **Anadir un jefe o cambiar un umbral:** ejecutar `python3 Herramientas/validar/validar_niveles.py`. En cada nivel los jefes van en orden de `PuntuacionUmbral` y solo el ultimo lleva `EsFinal` = 1; el umbral del final debe quedar por encima del ultimo `Tiers[].DistanciaUmbral` para que se jueguen todos los tramos. Si se cruzan dos umbrales a la vez sale primero el que va antes en la lista.
 - **Carpetas:** ver "Orden del contenido" (r66).
 - **Luz por objeto:** `AudioCamara.Luces.Enemigos.<Objeto>` + grupo `Grp_PerfilLuzEnemigo` + variable `Luz`.
-- **Cambiar el arte provisional:** sustituir `<Objeto>_<Anim>_<nn>.png` en la carpeta del objeto (ver "Orden del contenido") sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`). No volver a ejecutar `generar_placeholders_bosque.py` después sin nombres de objeto: pisa las imágenes.
+- **Cambiar el arte provisional:** sustituir `<Objeto>_<Anim>_<nn>.png` en la carpeta del objeto (ver "Orden del contenido") sin renombrar las animaciones. Puntos que usan los eventos: `Nucleo`, `Rama1`, `Rama2` (jefes), `Boca` (`RamaGuardian`).
 - **Nivel de prueba:** `TestNoche` (oculto; "Ver niveles" del menú de prueba). Un enemigo por tramo y los tres jefes seguidos (620, 700, 800), en el mismo orden que `BosqueNoche`.
 
 ## Orden del contenido (2026-12-28, r66)
@@ -681,7 +681,7 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 ## Memoria de imágenes (r78)
 - **Medido en navegador con el juego exportado, durante la partida:** 227 → 106 MB. En el menú, tras jugar: 227 → 187 MB.
 - `Menu Principal` suelta sus imágenes al salir (propiedad de la escena `resourcesUnloading`). `Game` no: se queda cargada para que reintentar sea inmediato.
-- `Hexaptero_Primigenio`, `Corazon_Bosque`, `EstelaJefe` y `Amb_Niebla` estaban ampliados 3 veces dentro del PNG. Ahora el PNG tiene su tamaño real y el objeto lleva "Preescala" (x3; `EstelaJefe` 1,2). **Al cambiar su arte, dibujar a 1/3 del tamaño anterior.** `generar_placeholders_bosque.py` aún los crea al tamaño antiguo.
+- `Hexaptero_Primigenio`, `Corazon_Bosque`, `EstelaJefe` y `Amb_Niebla` estaban ampliados 3 veces dentro del PNG. Ahora el PNG tiene su tamaño real y el objeto lleva "Preescala" (x3; `EstelaJefe` 1,2). **Al cambiar su arte, dibujar a 1/3 del tamaño anterior.**
 
 
 ## Música, marcas de proyectil y diálogos con el doble (r79, 2026-12-29)
@@ -725,7 +725,7 @@ Todo vive en `Datos.Mejoras`. `Sistema_Contenido` (enlazado en las dos escenas) 
 - **Casilla del código** (`RedEntrada`): es un campo del sistema y se dibuja sobre el juego; se esconde fuera del estado `Reposo` de la transición.
 
 ## Variables por carpetas, segunda pasada (r84, 2026-12-31)
-- Unas 900 definiciones sueltas pasaron a subestructuras. La lista completa vieja → nueva está en `Herramientas/datos/mapa_variables_r84.txt` y la aplicó `Herramientas/datos/mover_variables.py`. **Los apuntes anteriores a esta fecha pueden citar la ruta vieja: manda ese mapa.**
+- Unas 900 definiciones sueltas pasaron a subestructuras. La lista completa vieja → nueva está en `Documentacion/Historial/mapa_variables_r84.txt`. **Los apuntes anteriores a esta fecha pueden citar la ruta vieja: manda ese mapa.**
 - No se movió nada de `Guardado` ni de los campos existentes de `Perfil`, así que las partidas guardadas siguen valiendo.
 
 ## Daño y defensa en un solo sitio (r84, `Sistema_ReferenciasJs`)
@@ -825,7 +825,7 @@ Para un ataque en el que el cuerpo, las piezas, las balas y los cristales actúa
 - **Cristales `Nodos`:** `Crear` (un `IA_Guion`), `N`, `Tope`, `Puntos`, `Ordenes` = pasos de guion que reciben. El jefe es su Padre y mueren con él. Sin entrada en oleadas.
 - **`Marcha`** en las fases del jefe: movimiento entre ataques, `Patas` o `Elipse`.
 - **Límites:** 5 nodos, cola de 32 (una corona grande espera sitio), 250 balas. El validador es `Herramientas/validar/validar_coreografias.py`.
-- **Cooperativo:** corre solo en el anfitrión y apunta a quien diga `Temporal.Red.Objetivo`. Balas, piezas y cristales viajan por los canales que ya existían; `Protocolo` sigue en 12.
+- **Cooperativo:** corre solo en el anfitrión y apunta a quien diga `Temporal.Red.Objetivo`. Balas, piezas y cristales viajan por los canales que ya existían; No necesitan cambiar `Protocolo`.
 - **Ojo:** `Enemigos.DB.<X>.Categoria` solo puede ser Basico, Defensivo, Elite u Ofensivo. Con otra, la vida se multiplica por 0 y nace muerto.
 
 ## Balas con tramos (r90)
@@ -837,23 +837,20 @@ Para un ataque en el que el cuerpo, las piezas, las balas y los cristales actúa
 - Fuego puro (0): `BolaFuego`, `ZonaFuego`, `ZonaFuegoGrande`. Con impacto: `BolaFuegoGrande` 0,5; `GotaMagma` y `ErupcionMagma` 0,7. Las zonas de fuego revientan en `FragmentoBasalto` al apagarse, así que siguen siendo peligrosas.
 - Elemento nuevo = campo en la bala + entrada en `Elementos`.
 
-## Sinergias elementales, ayudas de nivel y piezas de jefe (r91, 2027-01-02, prueba en teléfono pendiente)
-- **Dónde:** `gdjs.projectFireSinergia` (`Modulo_Balas`), llamado desde `Combate_ProyectilesEnemigos` tras los tramos. Solo el anfitrión decide la reacción: gasta la bala vieja y pide la nueva por la cola, así que los dos teléfonos ven lo mismo.
-- **Regla:** `ConfigGame.Combate.Sinergias.DB.<regla>` = `Con` (elemento que dispara), `Radio`, `Cambia {bala: bala}`, `Ordenes {enemigo hijo: pasos de guion}`, `Max` reacciones cada `Cada` segundos. Regla nueva = una entrada.
-- **Cuándo:** `Datos.Escenarios.DB.<nivel>.Sinergias.<regla>` = tramo desde el que vale. Una bala con `Potente: 1` reacciona siempre (la usan los enemigos que buscan la combinación a propósito, y los jefes). Sin ese mapa, el nivel no tiene sinergias.
-- **Bala:** `Elemento` y `Corriente {Ancho, Alto, Gira, Empuje}`. Una corriente desvía balas enemigas y, en el anfitrión, arrastra enemigos por guion. Nunca mueve al jugador.
-- **Guion, campos nuevos:** `GiroI` (grados por número de hijo), `Busca` (apunta a lo más cercano que reaccione con ese elemento) y `TipoB` (bala si lo encuentra), `Muere`, `Ref: "Grupo"`, y `Tipo` acabado en `*` (elige la versión D o I según el lado).
-- **Ayudas de nivel:** los Espíritus son el sistema de ayudas (receta en "(r92)"). `Datos.Escenarios.DB.<nivel>.Espiritus {variante: peso}` elige cuáles salen; sin ese mapa manda el `Peso` de cada variante. Variantes nuevas `Salamandra` (Mods.Proteccion) y `Medusa` (cura y regeneración); campos `Cura`, `Escala`, `Onda`, `Ritmo`. La protección llega a `defender()` por `Temporal.Jugador.Defensa.Mods.Ayuda`.
-- **Jefe que cambia de cuerpo:** no hay sistema nuevo. Un ataque por ranura y una coreografía por fase en `Coreografias.Pools` (F1, F2, F3), más `Marcha` y `Coraza` por fase. `Marcha.Ocho: 1` convierte la elipse en un ocho con inclinación.
-- **Balas:** nacen ya con su animación. Antes se veía un fotograma la primera animación del objeto (Espina o la marca de raíz), en todas las balas.
-- **Herramientas:** repartidas por carpetas, ver `Herramientas/LEEME.md`.
+## Corrientes, ayudas de nivel y jefes que cambian de cuerpo (r91, revisado en r93)
+Las reglas de sinergia entre balas de r91 se retiraron en r93; las sustituyen las maniobras.
+- **Corriente:** campo `Corriente {Ancho, Alto, Gira, Empuje}` en una bala (`gdjs.projectFireCorriente`, `Modulo_Balas`). Desvía balas enemigas y, en el anfitrión, arrastra enemigos por guion. Nunca mueve al jugador.
+- **Guion:** `GiroI` (grados por número de hijo), `Muere`, `Ref: "Grupo"`, y `Tipo` acabado en `*` (elige la versión D o I según el lado).
+- **Ayudas de nivel:** los Espíritus. Recetas en "(r92)" y "(r93)". La protección llega a `defender()` por `Temporal.Jugador.Defensa.Mods.Ayuda`.
+- **Jefe que cambia de cuerpo:** no hay sistema nuevo. Un ataque por ranura y una coreografía por fase en `Coreografias.Pools` (F1, F2, F3), más `Marcha` y `Coraza` por fase.
+- **Balas:** nacen ya con su animación.
 
 ## Organización del proyecto (r92, 2027-01-02)
 Misma idea en los cuatro sitios: carpeta por tema y, dentro, constelación y nivel. Lo nuevo va junto a sus hermanos, nunca suelto.
 - **Eventos externos:** `01_Jugador` (Habilidades, Mejoras), `02_Combate` (Dano, Proyectiles y Marcas), `03_Enemigos` (Por datos, Constelacion1/<nivel>, Raros, Pruebas), `04_Bosses`, `05_Nivel` (Aparicion, Fondo), `06_Recompensas`, `07_Efectos`, `08_Interfaz` (Partida, Menu Principal), `09_Sistema` (Nucleo, Datos, Modulos Js, Dialogos y Guia, Musica, Anuncios), `10_Cooperativo`, `11_Debug`. Los nombres de las hojas no cambian: los Link dependen de ellos.
 - **Objetos de `Game`:** `01_Jugador_y_Camara` a `06_UI_y_HUD`. Cada nivel de `03_Enemigos` separa `Bosses` e `Invocados`. GDevelop no tiene carpetas para los grupos de objetos: van por orden alfabético y su prefijo dice el uso (`Grp_`, `IA_`).
 - **Dentro de una hoja:** todo en grupos con numeración corrida (1, 1.1, 1.2, 2…). En las secciones de este documento anteriores a r92, un número de tres o más niveles es la posición que tenía el evento entonces; puede no coincidir.
-- **Módulos JS:** `Sistema_ReferenciasJs` enlaza `Modulo_Objetivos`, `Modulo_Guion`, `Modulo_Coreografia` y `Modulo_Balas` (tramos y sinergias). Un módulo nuevo es otra hoja `Modulo_*` enlazada ahí.
+- **Módulos JS:** `Sistema_ReferenciasJs` enlaza `Modulo_Objetivos`, `Modulo_Guion`, `Modulo_Coreografia`, `Modulo_Balas` (tramos y corrientes), `Modulo_Maniobras` y `Modulo_Espiritus`. `Modulo_Esquema` lo enlaza `Sistema_Mods`, porque también hace falta en el menú. Un módulo nuevo es otra hoja `Modulo_*` enlazada ahí.
 - **Disco, `assets/sprites/`:** `Jugador`, `Habilidades`, `Mejoras`, `Proyectiles`, `Enemigos`, `Jefes`, `Colectables`, `Escenarios`, `Efectos`, `Interfaz`. **`assets/sfx/`:** `voces`, `interfaz`, `jugador`, `enemigos`, `jefes`, `colectables`. El arte de partida que el juego no carga está en `Herramientas/arte/fuentes/`.
 - **Nombre de recurso y archivo son cosas distintas:** el nombre del recurso en GDevelop no se toca (las voces se cargan por nombre); solo cambió la ruta del archivo.
 
@@ -862,4 +859,48 @@ El sistema se llama `Espiritu`; hada, salamandra o medusa son variantes. No hay 
 - **Elegir en un nivel:** `Datos.Escenarios.DB.<nivel>.Espiritus = {variante: peso}`. Ejemplo: `{Salamandra: 60, Medusa: 40}`. Sin ese campo, sale según el `Peso` de cada variante (hoy, las hadas).
 - **Criatura nueva:** una animación en el objeto `Espiritu` (imágenes en `assets/sprites/Colectables/Espiritus`), una entrada en `ConfigGame.Combate.Colectables.DB.Espiritu.Variantes` con los mismos campos que las demás (`Peso` 0 si solo sale donde se pida), y su efecto en `Temporal.Jugador.Efectos`. Lo comprueban `validar_guiones_enemigo.py` y `probar_espiritus.js`.
 - **Nombres que siguen diciendo «hada»** a propósito: los de esa criatura concreta (variantes `Hada*`, efectos `CadenciaHada` y `RegenHada`, luces, dibujos y sonidos).
-- **Red:** `Datos.Red.Protocolo` = 13. Los dos teléfonos necesitan esta versión.
+- **Red:** `Datos.Red.Protocolo` = 14 desde r93. Los dos teléfonos necesitan la misma versión.
+
+## Esquema de pasos: una sola lista de campos (r93, 2027-01-02)
+`Modulo_Esquema` (`gdjs.projectFireEsquema`) tiene cada campo de coreografía, guion, bala, maniobra y jefe a medida, con límites y explicación. La leen el cargador de mods, el creador y los validadores. **Campo nuevo del motor = escribirlo en su módulo y aquí**, y ejecutar `Herramientas/mods/generar_creador_mods.py`. Para consultar un campo, mira ese archivo: esta guía solo explica las ideas.
+- `ficha(clase, x, nombres, donde)` y `revisar(clase, pasos, …)` devuelven los errores con sitio y motivo. Los pasos se cuentan desde 0, como en `Bucle` y `CortaA`.
+
+## Coreografías: lo añadido (r93)
+- **El cuerpo manda:** `Pendulo` (cuelga de un punto), `Martillo` (gira sobre un punto y sale lanzado), `Resbala` (inercia, rebota y cuenta `Choque`), `Rastro` (recorre el camino que hizo el jugador), `Salto`, y `Ref` `Mano`, `Nodo`, `Fuga`, `ZonaX`, `ZonaY`.
+- **Interrupciones:** `Corta {Por, N, A}`. `Por` = `Mano` (daño a una mano), `Dano` (daño al jefe), `Choques` o `Nodos`. Salta al paso con `Id` = `A`. Salvo los choques, una cada 12 s como mucho.
+- **Elegir según el jugador:** `Si` en el primer paso (`Abajo`, `Quieto`, `Movido`). Si alguna coreografía del pool cumple, solo salen esas.
+- **Avisos:** `Marca` dibuja flechas por donde va a pasar el cuerpo o una mano, simulando rebotes.
+- **Otros:** `E` (tamaño), `Opa`, `Fuera` (lejos: ni golpea ni recibe), `Suelta` (mano sin cadena), `Hasta`/`En` (balas que llegan a puntos dados).
+- **Entre ataques:** `Stats.Movimiento.Marcha.F<n> = {Tipo: "Coreo", Coreo: <pool>}` repite coreografías, y `Stats.Movimiento.Libre` 1 quita el límite de la franja alta. Con las dos, el jefe no tiene vaivén común.
+- **Topes:** 40 pasos, 8 nodos, 120 balas por paso. Objetivo de diseño: 90 balas vivas con un jefe.
+
+## Maniobras entre enemigos (r93)
+Dos enemigos por guion dejan lo suyo unos segundos y hacen juntos algo que solos no pueden. `Modulo_Maniobras`, solo en el anfitrión.
+- **Datos:** `ConfigGame.Combate.Maniobras` = `Pausa` (14 s entre maniobras), `Repite` (25 s para la misma), `Novato` (3 s de vida mínima) y `DB.<X>`: `A`, `B`, `Dura`, `YMax`, `PasosA`, `PasosB`, `CorteA`, `CorteB`. Los pasos son los de Enemigo por guion, con dos `Ref` más: `Socio` y `Punto`.
+- **Interrumpir:** si muere uno, o por `CortaDano` (parte de la vida de A) o `CortaHijos`, hasta el segundo `CortaHasta`. Entonces corren `CorteA` y `CorteB`.
+- **Hijos:** `Hijos {Objeto, N, Pasos, Adopta}` da pasos a las piezas de la pareja. `Cerca` llena de balas el hueco entre dos de ellas.
+- **Nivel:** `Datos.Escenarios.DB.<nivel>.Maniobras = {<X>: tramo desde el que vale}`. Nunca sale con un jefe en escena y solo hay una a la vez.
+- **Maniobra nueva:** una entrada en `DB` y su línea en el nivel. Prueba: `probar_elemental.js`.
+
+## Enemigos por guion: lo añadido (r93)
+- **Refugio:** `Enemigos.DB.<X>.Refugio {Ancho, Alto}`: mientras está quieto, para las balas enemigas. Lo usa la columna de basalto.
+- **Reacción:** `Corta` (`Dano` o `Hijo`) salta al paso `CortaA`.
+- **Movimiento:** `Rebote` (con `Rebotes`, `Encoge`, `Divide`), `Pegado` y `Llevado`; `Ref` `Columna`, `Rastro` e `Hijo`. `Aparta` aleja a otros enemigos.
+- **Carriles:** `TipoC`, `Carriles`, `Huecos` reparte balas por columnas y deja huecos.
+- GDevelop reutiliza los objetos borrados: cualquier memoria en JS sobre una instancia se guarda con `memoria()` de `Modulo_Guion`, que va con su identificador.
+
+## Espíritus: entrada, nado y salida (r93)
+Por variante, en `ConfigGame.Combate.Colectables.DB.Espiritu.Variantes.<X>`:
+| Campo | Qué decide |
+|---|---|
+| `Entradas` | Pesos de `Arriba`, `Abajo`, `Lados`, `Diagonal`, `DiagonalAbajo`. No repite la misma dos veces seguidas si tiene varias |
+| `Velocidad`, `Perfil`, `Onda {Alto, Ritmo}` | Cómo se mueve: `Nado`, `Pulso`, `Nervio` u `Hoja` |
+| `Permanencia {Tipo, Radio, Tiempo}` | Cerca del jugador: `Vuelta`, `Flota`, `Quiebros` u `Hoja`. Nunca a menos de 110 px |
+| `Salida {Tipo, Tiempo}` | `Coletazo`, `Disparo`, `Sube` o `Posa` |
+| `Cuerpo {N, Paso}` | Trozos que siguen a la cabeza (`EspirituCuerpo`, animaciones `<Anim>_1`, `_2`…) |
+| `Cada {Min, Max}`, `Condicion {VidaMenorQue}` | Cuándo puede salir |
+
+El recorrido se calcula igual en los dos teléfonos a partir de unos pocos valores compartidos; no se envían posiciones.
+
+## Mods: cómo entra lo nuevo (r93)
+Guía para quien crea mods: `Mods.md`. En el motor: `Sistema_Mods` comprueba cada paso con el esquema, pone los datos del mod en los mismos sitios que lee el juego y los retira al salir de su nivel. `Jefe_Plantilla` y las tres `Enemigo_Plantilla` son moldes: no salen en ningún nivel normal ni van al Códice. `Datos.Escenarios.DB.<nivel>.ObjetosMod` dice qué imágenes cargar.

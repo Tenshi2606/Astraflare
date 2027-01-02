@@ -66,28 +66,28 @@ Escarabajo que flota lejos y llena el espacio de luz. El núcleo solo recibe tod
 Fases: **Guardián Geódico** > **Núcleo Despertado** (caparazón abierto más tiempo) > **Sobrecarga Prismática** (dos rayos cruzados, órbita doble).
 
 ## Mundo Elemental
-Rediseñado en r91 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
+Rehecho en r93 (2027-01-02). Nivel de prueba `TestElemental`, oculto.
 
-**Ayudas de fuego** (no atacan, entran como Espíritus, antes «hadas»): la Salamandra Ígnea da un manto que quita la mitad del daño durante 9 s; la Medusa Magmática cura un 15 % y regenera 7 s.
+**Ayudas de fuego** (Espíritus, no atacan): la Salamandra Ígnea entra en diagonal o por los lados, nada en S, da una vuelta amplia y quita la mitad del daño durante 9 s. La Medusa Magmática sube a pulsos desde abajo, flota a tu lado, cura un 15 % y regenera 7 s; solo sale si falta vida.
 
-| Enemigo | Papel | Cómo se le gana |
-|---|---|---|
-| Medusa Abisal (agua) | Suelta burbujas que se agrupan y estallan en ondas | Romper burbujas antes de que se junten |
-| Mantarraya Tormentosa (rayo) | Cruza de lado, carga y encadena descargas | La línea de aviso marca dónde cae |
-| Gólem de Basalto (tierra) | Resistente; rocas con curva por ambos lados | Pegarle cuando se abre |
-| Ave del Vendaval (viento) | Muy móvil; deja corrientes que tuercen balas y arrastran enemigos | Leer las flechas de la corriente |
-| Escarabajo Glacial (hielo) | Coraza; agujas que aceleran | Atacar con la coraza abierta |
-| Tortuga de Mareas (agua y tierra) | Caparazón, corriente de marea y oleada | Esperar a que asome |
+Cada criatura tiene un oficio que deja huella en el campo:
+| Enemigo | Oficio | Qué hace | Cómo se le gana |
+|---|---|---|---|
+| Medusa Abisal | Pescadora | Busca quedar encima; cuelga hilos mientras se hunde y suelta burbujas encadenadas | Pasar cuando recoge los hilos; dañarla mientras incuba |
+| Gólem de Basalto | Constructor | Cae a plomo y deja columnas que paran balas enemigas; luego las empuja | Usarlas de refugio y romper la que empuja: queda abierto |
+| Mantarraya Tormentosa | Tejedora | Cada pasada más baja; los rayos caen en el orden en que voló y la cola azota en el giro | El interior de la curva es seguro |
+| Escarabajo Glacial | Pelotero | Hace crecer una bola y la patea; rebota y se encoge | Romper la bola: cae de espaldas |
+| Ave del Vendaval | Cazadora | Marca la columna donde más estuviste y cae en picado | Moverse antes del aviso; al subir va abierta |
+| Tortuga de Mareas | Metrónomo | La marea se retira por unos carriles y vuelve por los mismos | Los carriles vacíos son seguros; asoma al retirarla |
 
-| Sinergia | Resultado | Desde el tramo |
-|---|---|---|
-| Agua + rayo | La burbuja se electrifica y pasa la descarga a las cercanas | 1 |
-| Tierra + viento | La roca se levanta y acelera | 2 |
-| Agua + hielo | La burbuja se congela, baja como obstáculo y se parte | 3 |
-| Viento + rayo | La chispa sigue en zigzag | 4 |
-| Tierra + hielo | Roca helada que se fragmenta | 5 |
+**Maniobras** (dos enemigos que se buscan, máximo una a la vez, con aviso común de 0,9 s):
+| Maniobra | Qué pasa | Cómo se corta | Desde el tramo |
+|---|---|---|---|
+| Carga aérea (Ave y Gólem) | Lo levanta, lo lleva hasta ti y lo suelta; nacen dos columnas | Dañar al Ave: lo suelta antes | 3 |
+| Criadero de la marea (Medusa y Tortuga) | Las burbujas giran alrededor de la Tortuga y bajan con la ola | Romper tres burbujas | 5 |
+| Cerca viva (Mantarraya y Gólem) | Une dos columnas con una valla de rayo que baja | Romper una columna | 6 |
 
-Cada regla tiene tope de reacciones por segundos. El tramo 7 mezcla a los seis en versión élite. Los jefes las usan aunque el tramo no haya llegado. Jefes: `ReworkJefes.md`, punto 7.
+El Escarabajo trabaja solo. Datos y receta: Arquitectura «Maniobras (r93)». Jefes: `ReworkJefes.md`, punto 7.
 
 ## Mundo Psíquico
 Violeta, geometría imposible, formas que no parecen animales. Nunca toca los controles.
@@ -158,7 +158,7 @@ Oscuro, auroras verdes y violetas, oro estelar. El mundo más exigente: patrones
 - Los dos jefes salen en los niveles ocultos `TestCueva` (1000 y 1100) y `Cueva`. Vida provisional: 9000/11000 y 14000/19000; decidir al publicar.
 - Arte provisional: `Herramientas/arte/generar_caverna_jefes.py`.
 ### Etapa E: Mundo Elemental (r89, 2027-01-01)
-- **Sustituida en r91** (ver «Mundo Elemental»). Lo que sigue es el registro de r89.
+- **Sustituida en r91 y r93** (ver «Mundo Elemental»). Lo que sigue es el registro de r89.
 - Nivel de prueba `TestElemental` (oculto): un enemigo por tramo, tramo de élites y los dos jefes a 1000 y 1100. Erupciones y corrientes con `Peligros`; la luz cambia por tramo (convergencia).
 - Seis enemigos por guion (`IA_Guion`), sin eventos propios. Vida 95-300 y daño 90-110, dentro de lo que usa la Caverna (130-340 y 80-110), salvo el Ave, más frágil a propósito.
 - Titán de los Elementos: cuatro afinidades (`Guion`) que se encadenan en las fases 2 y 3, pisotón (`Marcas`) y convergencia (`Circulos`, desde fase 2). El color del núcleo es la postura del ataque.

@@ -96,22 +96,32 @@ Medido con un piloto automático sencillo que esquiva (40 s por fase, sin contar
 ## 6. Arte provisional
 Lo genera `Herramientas/arte/generar_rework_jefes.py`. Se sustituye con el mismo nombre de archivo. Falta arte definitivo de: pinza abierta de cada lado, eslabón del brazo, cambio de fase del Cangrejo, los tres cristales (reposo, carga, rotura), marcas de zona, pasillo, ruta y franja, hilo y meridiano, geodas y agujas.
 
-## 7. Mundo Elemental (r91, 2027-01-02)
-**Titán de los Elementos.** El mismo nombre de ataque es otra coreografía en cada cuerpo:
+## 7. Mundo Elemental (r93, 2027-01-02)
+Propuesta aprobada por Tenshi: https://claude.ai/artifact/TEAfwLXnSASj7RX8EV1yP2
 
-| | Roca (fase 1) | Hielo (fase 2) | Losas y rayo (fase 3) |
+**Titán de los Elementos: una montaña que se arrastra hacia ti.** Clava un puño, tira del cuerpo y clava el otro. El puño clavado anuncia adónde irá. Los puños se pueden golpear: si cede el que lo sostiene, resbala y abre el núcleo.
+| Ataque | Fase 1, montaña | Fase 2, glaciar | Fase 3, tormenta |
 |---|---|---|---|
-| Movimiento | Pasos pesados | Se desliza en elipse | Zancadas cortas y rápidas |
-| Daño que recibe | 60 % | 85 % | 110 % |
-| Desarme (el núcleo queda abierto) | Las piezas vuelven por parejas soltando escombro | Las piezas disparan agujas por turnos y vuelven | Dos cruces de rayo entre piezas y núcleo |
-| Avance | Tres pisotones con rocas que rebotan | Surca una curva dibujada y siembra placas que caen en orden | Saltos en zigzag; un rayo cae donde estuvo |
-| Cantera | Rocas curvas por los dos lados | Lanza agujas a sus propias rocas y las congela | Rocas heladas y chispas en zigzag |
-| Solo en fase 3 | | | Campo magnético: chispas que dan la vuelta y pasan otra vez por el núcleo |
+| `PesoColosal` | Péndulo desde un puño, con piedras en los extremos | Muro por los dos lados | Lanza los dos puños |
+| `FuerzaBruta` | Arranca una losa y la empuja | Martillo: gira sobre un puño y sale lanzado | Río de piedra de puño a puño, que se dobla e invierte |
+| `GolpeErrante` | Puño perdido: rebota, se clava y va a buscarlo | Patinazo: resbala y rebota hasta romper su hielo | Desplome: cae en piezas que se atraen y queda encajado |
 
-Entre fases, los fragmentos orbitan, cambian de elemento y se recolocan; en ese momento casi no recibe daño.
+**Arconte Primordial: un cazador que usa tu recorrido.** Recorre toda la pantalla, sale por un borde y vuelve por otro con una marca previa.
+| Ataque | Fase 1, cielo | Fase 2, mar y piedra | Fase 3, tormenta |
+|---|---|---|---|
+| `RastroTrueno` | Recorre tu propio camino | Igual | Elige según estés en movimiento, quieto o abajo: rastro, pilares o marea |
+| `TerrenoVivo` | Ojo del huracán: hay que andar con la zona tranquila | Marea alta, tres saltos desde el agua | Caza doble |
+| `CazaSilencio` | | Desaparece, entra, frena y gira en ángulo recto hacia donde huiste | Juicio: encadena terrenos sin limpiar el anterior |
+| `Pararrayos` | | Pilares que te cubren de la ventisca y después atraen el rayo | Ojo del huracán |
 
-**Arconte Primordial.** Vuela en ocho. Cada ataque es una cadena, un elemento prepara y otro dispara: Marea eléctrica (burbujas y chispa que salta entre ellas), Cometa de escombros (rocas suspendidas que su pasada de viento lanza), Picado del trueno (deja chispas y una ráfaga las tuerce), Ventisca cruzada (nieve que dobla entre dos corrientes opuestas), Fosa primordial (anillo de agua que gira alrededor con un hueco, y una roca en el centro), Juicio primordial (burbujas, hielo, rocas y rayos seguidos; después, su ventana más larga).
+**Medido** (juego exportado en navegador de PC, mismo piloto, 60 s por jefe, 2027-01-02):
+| Jefe | Media por fotograma | Percentil 95 | Balas, media y máximo |
+|---|---|---|---|
+| Titán de los Elementos | 3,3 ms | 4,8 ms | 5 y 21 |
+| Arconte Primordial | 2,8 ms | 3,9 ms | 10 y 37 |
+| Cangrejo de Cuarzo Colosal | 4,3 ms | 6,8 ms | 15 y 90 |
+| Coloso Geódico | 4,4 ms | 6,3 ms | 12 y 47 |
 
-**Contrajuego:** romper las burbujas corta la cadena, las rutas y líneas se dibujan antes, y cada ataque acaba con el núcleo expuesto.
+Ninguno de los dos estuvo por debajo del jugador más de 0,4 s seguidos en esa medición.
 
-**Arte provisional de r91:** los seis enemigos y la burbuja, los tres cuerpos del Titán y sus fragmentos, el Arconte, y las balas y marcas nuevas. Se sustituyen con el mismo nombre de archivo. Generador: `Herramientas/arte/generar_mundo_elemental.py`. Los jefes usan música de jefes del bosque.
+**Arte provisional de r93:** enemigos, columnas y bola, los tres cuerpos del Titán con puños y eslabones, el Arconte, la Salamandra por trozos, y las balas y marcas nuevas. Se sustituye con el mismo nombre de archivo. Generador: `Herramientas/arte/generar_mundo_elemental.py`. Los jefes usan música de jefes del bosque.

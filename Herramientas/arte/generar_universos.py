@@ -1,4 +1,5 @@
 # Placeholders del selector de universos (fondos, decoraciones, portadas, flecha). Reemplazables: mismo nombre de archivo.
+# AVISO: algunas imagenes en uso ya no son las que salen de aqui. Ejecutarlo las pisa: haz antes un commit y revisa git diff.
 import math, random
 from PIL import Image, ImageDraw, ImageFilter
 OUT = __import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', 'assets', 'sprites', 'Escenarios/Universos')
